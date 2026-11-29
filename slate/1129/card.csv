@@ -1,11 +1,11 @@
-game,team,player,stat,tier,line,side,p,price,ev,top,mean,lo,hi,min,gap,where,vol3
-LAL@MEM,MEM,Taylor Hendricks,REB,standard,4.5,Less,0.564,-142,-0.039,False,4.0,2,6,20.6,0.7,PrizePicks / Underdog,
-PHX@UTAH,UTAH,Keyonte George,RA,standard,10.5,Less,0.582,-144,-0.014,True,9.04,6,12,32.2,1.1,PrizePicks / Underdog,
-PHX@UTAH,UTAH,Ace Bailey,RA,standard,7.5,Less,0.5623,-135,-0.021,False,6.66,4,9,29.1,0.7,PrizePicks / Underdog,
-ATL@NY,ATL,Aaron Wiggins,3PM,standard,1.5,More,0.6,-182,-0.07,True,2.17,1,4,25.4,-0.7,Kalshi / Underdog,7.1
-DEN@TOR,TOR,Immanuel Quickley,AST,standard,7.5,Less,0.5864,-145,-0.009,True,6.23,4,8,33.4,-1.9,PrizePicks / Underdog,
-MIN@SAC,MIN,Jonathan Kuminga,REB,standard,6.5,Less,0.5748,-146,-0.032,True,5.63,3,8,32.0,0.2,PrizePicks / Underdog,
-LAC@GS,GS,Brandin Podziemski,RA,standard,9.5,Less,0.5724,-143,-0.027,False,8.38,6,11,31.5,1.6,PrizePicks / Underdog,
-ATL@NY,NY,Karl-Anthony Towns,AST,standard,4.5,Less,0.5696,-144,-0.035,False,3.97,2,6,35.4,-2.7,PrizePicks / Underdog,
-DEN@TOR,TOR,Ja'Kobe Walter,RA,standard,6.5,Less,0.5667,-130,0.003,False,5.94,4,8,31.0,1.4,Kalshi / Underdog,
-DEN@TOR,DEN,Spencer Jones,REB,standard,2.5,Less,0.5622,-144,-0.047,False,2.22,1,4,15.8,1.9,Kalshi / Underdog,
+game,team,player,stat,tier,line,side,p,price,ev,top,mean,lo,hi,min,gap,where,vol3,line_open,line_now,move,line_move,keep
+LAL@MEM,MEM,Taylor Hendricks,REB,standard,4.5,Less,0.564,-142,-0.039,False,4.0,2,6,20.6,0.7,PrizePicks / Underdog,,4.5,4.5,0.0,,True
+PHX@UTAH,UTAH,Keyonte George,RA,standard,10.5,Less,0.582,-144,-0.014,True,9.04,6,12,32.2,1.1,PrizePicks / Underdog,,10.5,10.5,0.0,,True
+PHX@UTAH,UTAH,Ace Bailey,RA,standard,7.5,Less,0.5623,-135,-0.021,False,6.66,4,9,29.1,0.7,PrizePicks / Underdog,,7.5,7.5,0.0,,True
+ATL@NY,ATL,Aaron Wiggins,3PM,standard,1.5,More,0.6,-182,-0.07,True,2.17,1,4,25.4,-0.7,Kalshi / Underdog,7.1,,,,,True
+DEN@TOR,TOR,Immanuel Quickley,AST,standard,7.5,Less,0.5864,-145,-0.009,True,6.23,4,8,33.4,-1.9,PrizePicks / Underdog,,7.5,7.5,0.0,,True
+MIN@SAC,MIN,Jonathan Kuminga,REB,standard,6.5,Less,0.5748,-146,-0.032,True,5.63,3,8,32.0,0.2,PrizePicks / Underdog,,6.5,6.5,0.0,,True
+LAC@GS,GS,Brandin Podziemski,RA,standard,9.5,Less,0.5724,-143,-0.027,False,8.38,6,11,31.5,1.6,PrizePicks / Underdog,,9.5,9.5,0.0,,True
+ATL@NY,NY,Karl-Anthony Towns,AST,standard,4.5,Less,0.5696,-144,-0.035,False,3.97,2,6,35.4,-2.7,PrizePicks / Underdog,,3.5,4.5,1.0,against,False
+DEN@TOR,TOR,Ja'Kobe Walter,RA,standard,6.5,Less,0.5667,-130,0.003,False,5.94,4,8,31.0,1.4,Kalshi / Underdog,,6.5,6.5,0.0,,True
+DEN@TOR,DEN,Spencer Jones,REB,standard,2.5,Less,0.5622,-144,-0.047,False,2.22,1,4,15.8,1.9,Kalshi / Underdog,,2.5,2.5,0.0,,True
