@@ -1,32 +1,38 @@
 date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,pos,opp,opp_reb_pos,soft_reb_vs_pos,teammates_cold,under_check,note,summary
 2026-11-28,ORL@WSH,ORL,Jalen Suggs,AST,4.5,Less,9,4.0,4.11,0.444,G,WSH,1.061,True,False,OK,,cleared 4.5 AST in 4 of last 9
+2026-11-28,ORL@WSH,ORL,Anthony Black,AST,4.5,Less,10,8.0,5.3,0.714,G,WSH,1.061,True,False,SKIP,clears this line often: 8 of 10,cleared 4.5 AST in 8 of last 10
+2026-11-28,ORL@WSH,WSH,Anthony Davis,AST,1.5,More,10,5.0,2.0,0.471,F,ORL,0.901,False,True,,,cleared 1.5 AST in 5 of last 10
 2026-11-28,ORL@WSH,WSH,Trae Young,AST,8.5,Less,10,4.0,8.4,0.579,G,ORL,1.007,False,False,OK,,cleared 8.5 AST in 4 of last 10
 2026-11-28,ORL@WSH,ORL,Franz Wagner,AST,7.5,Less,10,5.0,8.5,0.471,F,WSH,1.072,True,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 7.5 AST in 5 of last 10
 2026-11-28,ORL@WSH,WSH,Kyshawn George,AST,4.5,Less,10,3.0,3.7,0.368,F,ORL,0.901,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 4.5 AST in 3 of last 10
-2026-11-28,ORL@WSH,ORL,Desmond Bane,AST,3.5,More,10,4.0,3.3,0.375,G,WSH,1.061,True,True,,,cleared 3.5 AST in 4 of last 10
+2026-11-28,ORL@WSH,ORL,Desmond Bane,AST,3.5,Less,10,4.0,3.3,0.375,G,WSH,1.061,True,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 3.5 AST in 4 of last 10
 2026-11-28,ORL@WSH,WSH,AJ Dybantsa,AST,3.5,Less,10,4.0,3.5,0.267,F,ORL,0.901,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 3.5 AST in 4 of last 10
 2026-11-28,ORL@WSH,ORL,Tristan da Silva,REB,3.5,More,10,5.0,4.4,0.333,F,WSH,1.072,True,False,,,cleared 3.5 REB in 5 of last 10
 2026-11-28,ORL@WSH,WSH,Trae Young,REB,2.5,Less,10,3.0,2.1,0.421,G,ORL,1.007,False,False,OK,,cleared 2.5 REB in 3 of last 10
 2026-11-28,ORL@WSH,ORL,Wendell Carter Jr,REB,8.5,More,0,,,,,WSH,,False,False,NO DATA,,no recent games
 2026-11-28,ORL@WSH,WSH,Alex Sarr,REB,6.5,Less,10,6.0,6.8,0.556,C,ORL,0.955,False,False,OK,,cleared 6.5 REB in 6 of last 10
 2026-11-28,ORL@WSH,WSH,AJ Dybantsa,REB,7.5,Less,10,6.0,7.9,0.467,F,ORL,0.901,False,True,OK,,cleared 7.5 REB in 6 of last 10
+2026-11-28,ORL@WSH,ORL,Anthony Black,REB,4.5,Less,10,6.0,5.1,0.571,G,WSH,1.061,True,False,OK,WSH gives up a lot of REB to Gs (lean against Under),cleared 4.5 REB in 6 of last 10
+2026-11-28,ORL@WSH,WSH,Anthony Davis,REB,10.5,Less,10,6.0,10.8,0.471,F,ORL,0.901,False,True,OK,,cleared 10.5 REB in 6 of last 10
 2026-11-28,ORL@WSH,ORL,Franz Wagner,REB,6.5,More,10,8.0,7.6,0.529,F,WSH,1.072,True,True,,,cleared 6.5 REB in 8 of last 10
 2026-11-28,ORL@WSH,ORL,Jalen Suggs,REB,4.5,Less,9,5.0,4.89,0.556,G,WSH,1.061,True,False,OK,WSH gives up a lot of REB to Gs (lean against Under),cleared 4.5 REB in 5 of last 9
-2026-11-28,ORL@WSH,WSH,Kyshawn George,REB,4.5,More,10,5.0,4.9,0.368,F,ORL,0.901,False,True,,,cleared 4.5 REB in 5 of last 10
+2026-11-28,ORL@WSH,WSH,Kyshawn George,REB,4.5,Less,10,5.0,4.9,0.368,F,ORL,0.901,False,True,OK,,cleared 4.5 REB in 5 of last 10
 2026-11-28,ORL@WSH,ORL,Desmond Bane,REB,3.5,More,10,4.0,3.8,0.438,G,WSH,1.061,True,True,,,cleared 3.5 REB in 4 of last 10
-2026-11-28,ORL@WSH,WSH,Bilal Coulibaly,REB,3.5,More,10,7.0,4.9,0.611,G,ORL,1.007,False,False,,,cleared 3.5 REB in 7 of last 10
+2026-11-28,ORL@WSH,WSH,Bilal Coulibaly,REB,3.5,Less,10,7.0,4.9,0.611,G,ORL,1.007,False,False,SKIP,clears this line often: 7 of 10,cleared 3.5 REB in 7 of last 10
 2026-11-28,ORL@WSH,ORL,Franz Wagner,RA,14.5,Less,10,6.0,16.1,0.529,F,WSH,1.072,True,True,SKIP,clears this line often: 6 of 10; WSH gives up a lot of REB to Fs (lean against Under); teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 14.5 RA in 6 of last 10
-2026-11-28,ORL@WSH,ORL,Wendell Carter Jr,RA,10.5,More,0,,,,,WSH,,False,False,NO DATA,,no recent games
+2026-11-28,ORL@WSH,ORL,Wendell Carter Jr,RA,10.5,Less,0,,,,,WSH,,False,False,NO DATA,,no recent games
 2026-11-28,ORL@WSH,ORL,Desmond Bane,RA,7.5,More,10,3.0,7.1,0.375,G,WSH,1.061,True,True,,,cleared 7.5 RA in 3 of last 10
 2026-11-28,ORL@WSH,WSH,Trae Young,RA,10.5,Less,10,4.0,10.5,0.632,G,ORL,1.007,False,False,OK,,cleared 10.5 RA in 4 of last 10
+2026-11-28,ORL@WSH,ORL,Anthony Black,RA,8.5,Less,10,6.0,10.4,0.571,G,WSH,1.061,True,False,SKIP,clears this line often: 6 of 10; WSH gives up a lot of REB to Gs (lean against Under),cleared 8.5 RA in 6 of last 10
+2026-11-28,ORL@WSH,WSH,Anthony Davis,RA,12.5,Less,10,8.0,12.8,0.588,F,ORL,0.901,False,True,SKIP,clears this line often: 8 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 12.5 RA in 8 of last 10
 2026-11-28,ORL@WSH,WSH,Kyshawn George,RA,8.5,Less,10,4.0,8.6,0.474,F,ORL,0.901,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 8.5 RA in 4 of last 10
 2026-11-28,ORL@WSH,ORL,Jalen Suggs,RA,9.5,Less,9,4.0,9.0,0.444,G,WSH,1.061,True,False,OK,WSH gives up a lot of REB to Gs (lean against Under),cleared 9.5 RA in 4 of last 9
 2026-11-28,ORL@WSH,WSH,AJ Dybantsa,RA,10.5,Less,10,5.0,11.4,0.4,F,ORL,0.901,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 10.5 RA in 5 of last 10
-2026-11-28,ORL@WSH,ORL,Wendell Carter Jr,AST,1.5,More,0,,,,,WSH,,False,False,NO DATA,,no recent games
+2026-11-28,ORL@WSH,ORL,Wendell Carter Jr,AST,1.5,Less,0,,,,,WSH,,False,False,NO DATA,,no recent games
 2026-11-28,ORL@WSH,WSH,Alex Sarr,AST,1.5,Less,10,4.0,1.1,0.5,C,ORL,0.955,False,False,OK,,cleared 1.5 AST in 4 of last 10
-2026-11-28,ORL@WSH,WSH,Alex Sarr,RA,7.5,More,10,6.0,7.9,0.611,C,ORL,0.955,False,False,,,cleared 7.5 RA in 6 of last 10
+2026-11-28,ORL@WSH,WSH,Alex Sarr,RA,7.5,Less,10,6.0,7.9,0.611,C,ORL,0.955,False,False,SKIP,clears this line often: 6 of 10,cleared 7.5 RA in 6 of last 10
 2026-11-28,ORL@WSH,ORL,Tristan da Silva,RA,5.5,More,10,5.0,6.0,0.333,F,WSH,1.072,True,False,,,cleared 5.5 RA in 5 of last 10
-2026-11-28,ORL@WSH,WSH,Bilal Coulibaly,RA,4.5,More,10,7.0,5.5,0.556,G,ORL,1.007,False,False,,,cleared 4.5 RA in 7 of last 10
+2026-11-28,ORL@WSH,WSH,Bilal Coulibaly,RA,4.5,Less,10,7.0,5.5,0.556,G,ORL,1.007,False,False,SKIP,clears this line often: 7 of 10,cleared 4.5 RA in 7 of last 10
 2026-11-28,BKN@CHA,BKN,Day'Ron Sharpe,AST,3.5,Less,10,7.0,5.1,0.5,C,CHA,0.756,False,False,SKIP,clears this line often: 7 of 10,cleared 3.5 AST in 7 of last 10
 2026-11-28,BKN@CHA,CHA,Sion James,AST,2.5,More,10,6.0,3.0,0.647,G,BKN,1.011,False,True,,,cleared 2.5 AST in 6 of last 10
 2026-11-28,BKN@CHA,CHA,Coby White,AST,4.5,Less,10,3.0,4.0,0.3,G,BKN,1.011,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 4.5 AST in 3 of last 10
