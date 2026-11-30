@@ -1,6 +1,6 @@
 # Model error report
 
-_Updated 2026-11-29 22:39 CT. 403 graded picks with a model probability (2026-10-21 to 2026-11-29). Report only: nothing here changes the model._
+_Updated 2026-11-30 01:00 CT. 403 graded picks with a model probability (2026-10-21 to 2026-11-29). Report only: nothing here changes the model._
 
 **Overall:** model said 64.9%, picks hit 58.3% (235-168). z = -2.8 -> LIKELY REAL (model too high).
 
@@ -92,7 +92,7 @@ _Positive miss = players beat the projection (model too low). Only players the m
 | PRA | 10 | 21.8 | 24.3 | +2.50 | 60% | 1.2 | watch (projects too low) |
 | PTS | 20 | 12.27 | 12.85 | +0.58 | 50% | 0.5 | noise |
 | RA | 67 | 7.89 | 8.93 | +1.04 | 64% | 2.7 | LIKELY REAL (projects too low) |
-| REB | 62 | 5.05 | 5.53 | +0.48 | 58% | 1.4 | watch (projects too low) |
+| REB | 62 | 5.05 | 5.55 | +0.50 | 58% | 1.4 | watch (projects too low) |
 | STL | 8 | 0.65 | 0.88 | +0.23 | 62% | 0.8 | noise |
 
 ## 8. Price check (card picks with a real book price)
