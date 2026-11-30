@@ -1,47 +1,47 @@
 # Model performance
 
-_Updated 2026-11-29 01:45 CT from `bet_ledger.csv`. Flat 1 unit per pick. Rows are never deleted or edited, losses and voids included._
+_Updated 2026-11-29 22:39 CT from `bet_ledger.csv`. Flat 1 unit per pick. Rows are never deleted or edited, losses and voids included._
 
 ## Live (logged at grading, from the day this tracker started)
 
-**54-63-0 (3 void)**, win rate 46.2%, **-25.06 units**, ROI -21.4%, max drawdown 29.58u
+**62-65-0 (3 void)**, win rate 48.8%, **-21.58 units**, ROI -17.0%, max drawdown 29.58u
 
-Cumulative units by day: 11-14 -1.99, 11-15 -1.85, 11-16 -8.19, 11-17 -14.19, 11-18 -15.79, 11-19 -21.17, 11-20 -16.74, 11-21 -20.12, 11-22 -21.67, 11-23 -23.11, 11-24 -25.67, 11-25 -27.85, 11-27 -29.16, 11-28 -25.06
+Cumulative units by day: 11-14 -1.99, 11-15 -1.85, 11-16 -8.19, 11-17 -14.19, 11-18 -15.79, 11-19 -21.17, 11-20 -16.74, 11-21 -20.12, 11-22 -21.67, 11-23 -23.11, 11-24 -25.67, 11-25 -27.85, 11-27 -29.16, 11-28 -25.06, 11-29 -21.58
 
 ### By price basis
 
 | price_basis | picks | record | win_pct | units | roi | max_dd |
 |---|---|---|---|---|---|---|
 | DFS (-120 assumed) | 1 | 0-0-0 (1 void) | - | +0.00 | - | - |
-| real book price | 119 | 54-63-0 (2 void) | 46.2% | -25.06 | -21.4% | 29.58u |
+| real book price | 129 | 62-65-0 (2 void) | 48.8% | -21.58 | -17.0% | 29.58u |
 
 ### By tier
 
 | tier | picks | record | win_pct | units | roi | max_dd |
 |---|---|---|---|---|---|---|
-| standard | 120 | 54-63-0 (3 void) | 46.2% | -25.06 | -21.4% | 29.58u |
+| standard | 130 | 62-65-0 (3 void) | 48.8% | -21.58 | -17.0% | 29.58u |
 
 ### By stat group
 
 | stat_group | picks | record | win_pct | units | roi | max_dd |
 |---|---|---|---|---|---|---|
-| other | 33 | 18-14-0 (1 void) | 56.2% | -1.92 | -6.0% | 5.37u |
+| other | 34 | 19-14-0 (1 void) | 57.6% | -1.37 | -4.1% | 5.37u |
 | points | 13 | 4-9-0 | 30.8% | -5.80 | -44.7% | 6.61u |
-| reb/ast | 74 | 32-40-0 (2 void) | 44.4% | -17.34 | -24.1% | 19.88u |
+| reb/ast | 83 | 39-42-0 (2 void) | 48.1% | -14.40 | -17.8% | 19.88u |
 
 ### Over vs Under
 
 | side | picks | record | win_pct | units | roi | max_dd |
 |---|---|---|---|---|---|---|
-| Less | 95 | 41-52-0 (2 void) | 44.1% | -22.69 | -24.4% | 26.04u |
-| More | 25 | 13-11-0 (1 void) | 54.2% | -2.37 | -9.9% | 5.10u |
+| Less | 104 | 48-54-0 (2 void) | 47.1% | -19.75 | -19.4% | 26.04u |
+| More | 26 | 14-11-0 (1 void) | 56.0% | -1.82 | -7.3% | 5.10u |
 
 ### Top-5 vs rest
 
 | top | picks | record | win_pct | units | roi | max_dd |
 |---|---|---|---|---|---|---|
-| False | 50 | 21-28-0 (1 void) | 42.9% | -12.17 | -24.8% | 12.97u |
-| True | 70 | 33-35-0 (2 void) | 48.5% | -12.90 | -19.0% | 19.45u |
+| False | 56 | 26-29-0 (1 void) | 47.3% | -9.61 | -17.5% | 12.97u |
+| True | 74 | 36-36-0 (2 void) | 50.0% | -11.97 | -16.6% | 19.45u |
 
 ## History (backfilled from graded_log.csv; posting times and some prices unknown)
 
