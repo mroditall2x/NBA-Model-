@@ -1,6 +1,6 @@
 # Review calls: did AGREE / SKIP help?
 
-_Built by `review_grade.py` from `review_log.csv` (logging started 2026-11-30). 24 graded calls, 0 pending. AGREE units use the recommended size; SKIP and LEAN rows are a hypothetical flat 1u on the same price basis (book price on Kalshi/Novig/moneyline, -120 on PrizePicks/Underdog)._
+_Built by `review_grade.py` from `review_log.csv` (logging started 2026-11-30). 24 graded calls, 15 pending. AGREE units use the recommended size; SKIP and LEAN rows are a hypothetical flat 1u on the same price basis (book price on Kalshi/Novig/moneyline, -120 on PrizePicks/Underdog)._
 
 ## The question
 
