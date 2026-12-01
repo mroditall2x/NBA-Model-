@@ -45,6 +45,7 @@ if '--no-log' not in sys.argv and not partial:
     print(len(G),'picks logged for',DATE)
     import subprocess   # 11/15: append-only bet ledger (units/ROI/drawdown -> performance.md) + model error report
     subprocess.run(f'python3 ledger.py add {DATE}', shell=True); subprocess.run('python3 model_report.py > /dev/null', shell=True)
+    subprocess.run('python3 review_grade.py > /dev/null', shell=True)   # 12/1: grade the daily review's AGREE/SKIP calls -> review_report.md
 
 if os.path.exists(f'{D}/early_status.csv') or os.path.exists(f'{D}/card_early.csv'):
     X=pd.read_csv(f'{D}/early_status.csv') if os.path.exists(f'{D}/early_status.csv') else pd.read_csv(f'{D}/card_early.csv').assign(status='Hold')

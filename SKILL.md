@@ -767,3 +767,9 @@ if __name__ == '__main__':
 - Card rule (run_day.py): side-specific calibration + market agreement. Unders above adj .62 fold back, Overs shrink k=.25; standard picks need market >= .50 and price no worse than -150; card p = q = .5*cal + .5*market (so card p now runs ~.55-.62, NOT on the old .58+ scale). Replay `research/replay_card_rules.py`: out-of-sample 11/12-11/13 old 7-13 (-7.1u) vs new 13-7 (+4.0u).
 - RotoWire lineups (lineups.py): projected starter with model < 24 min -> 'minutes unclear' (off card); RotoWire Out joins the out list. No-op if the page can't be read.
 - Tracker live: `bet_ledger.csv` (append-only, flat 1u), `performance.md`, `model_report.md` rebuilt after every grade; `data_check.py` stale-data warnings. model_report emails (GitHub issue) when its LIKELY REAL list changes. Report only: model changes still need an out-of-sample pass + Deon's OK.
+
+## 12/1/26: review-call log (are the AGREE / SKIP rules helping?)
+- The daily card review appends one row per call to `review_log.csv` (AGREE / SKIP / LEAN, units, app, p, market, price, reason_code, reason, lineup). Append-only: never edit or delete rows; log every card pick (AGREE or SKIP), every off-card prop discussed, the moneyline/total calls, 30+ spots and long shots.
+- `review_grade.py` (run by grade_day.py after grading, and by the review itself) grades the log from slate/MMDD/espn_box.csv -> `review_graded.csv` + `review_report.md`. SKIPs are graded as a hypothetical flat 1u so they compare with AGREEs.
+- reason_code for SKIPs: below_bar | market | weak_over | team_play | minutes | injury | same_player | line_move | kalshi_price | model_report | other.
+- Nov reconstruction (rules re-applied to saved card data, lineup skips not included): skipped 18-18 vs agreed 96-101. Only change a skip rule after the log shows its skips hitting clearly worse than the kept picks.
