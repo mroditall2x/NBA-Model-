@@ -1,285 +1,285 @@
 game,team,player,stat,mean,lo,hi,min,gap,flags,type,line,side,model,market,edge,p_over,o,u,vol3,where
-MEM@PHI,PHI,LeBron James,AST,6.26,4,8,32.7,1.2,lineup: starter (expected),PP standard,6.5,Less,0.563,0.46,0.103,0.437,-136,104,,PrizePicks / Underdog
-MEM@PHI,PHI,Joel Embiid,AST,3.43,2,5,31.6,2.4,lineup: starter (expected),PP standard,4.5,Less,0.73,0.565,0.166,0.27,115,-152,,PrizePicks / Underdog
-MEM@PHI,PHI,VJ Edgecombe,AST,4.23,2,6,36.2,-3.8,lineup: starter (expected); role up (last 8: 6.0),book line,4.5,Less,0.588,0.562,0.026,0.412,114,-149,,Kalshi / Underdog
-MEM@PHI,PHI,Tyrese Maxey,AST,5.61,3,8,37.6,-0.8,lineup: starter (expected),PP standard,5.5,Less,0.517,0.556,-0.039,0.483,110,-148,,PrizePicks / Underdog
+MEM@PHI,PHI,LeBron James,AST,6.26,4,8,32.7,1.2,lineup: starter (confirmed),PP standard,6.5,Less,0.563,0.46,0.103,0.437,-136,104,,PrizePicks / Underdog
+MEM@PHI,PHI,Joel Embiid,AST,3.43,2,5,31.6,2.4,lineup: starter (confirmed),PP standard,4.5,Less,0.73,0.565,0.166,0.27,115,-152,,PrizePicks / Underdog
+MEM@PHI,PHI,VJ Edgecombe,AST,4.23,2,6,36.2,-3.8,lineup: starter (confirmed); role up (last 8: 6.0),book line,4.5,Less,0.588,0.562,0.026,0.412,114,-149,,Kalshi / Underdog
+MEM@PHI,PHI,Tyrese Maxey,AST,5.61,3,8,37.6,-0.8,lineup: starter (confirmed),PP standard,5.5,Less,0.517,0.556,-0.039,0.483,110,-148,,PrizePicks / Underdog
 MEM@PHI,MEM,Cam Spencer,AST,6.27,4,8,29.2,-4.2,minutes unclear (-4),PP standard,4.5,More,0.724,0.569,0.155,0.724,-153,118,,PrizePicks / Underdog
-MEM@PHI,MEM,Ty Jerome,AST,4.88,3,7,30.2,-0.0,lineup: starter (expected),PP standard,5.5,Less,0.635,0.574,0.061,0.365,120,-158,,PrizePicks / Underdog
-MEM@PHI,MEM,Cedric Coward,AST,3.25,2,5,33.8,-3.4,lineup: starter (expected),book line,3.5,Less,0.593,0.552,0.041,0.407,108,-146,,Kalshi / Underdog
-MEM@PHI,PHI,Tyrese Maxey,PTS,24.5,17,32,37.6,-0.8,lineup: starter (expected),PP standard,24.5,Less,0.523,0.501,0.022,0.477,-114,-115,,PrizePicks / Underdog
-MEM@PHI,PHI,Joel Embiid,PTS,22.48,16,29,31.6,2.4,lineup: starter (expected),PP standard,24.5,Less,0.625,0.521,0.104,0.375,-105,-126,,PrizePicks / Underdog
-MEM@PHI,PHI,LeBron James,PTS,17.81,11,24,32.7,1.2,lineup: starter (expected),PP standard,18.5,Less,0.566,0.52,0.046,0.434,-105,-125,,PrizePicks / Underdog
+MEM@PHI,MEM,Ty Jerome,AST,4.88,3,7,30.2,-0.0,lineup: starter (confirmed),PP standard,5.5,Less,0.635,0.574,0.061,0.365,120,-158,,PrizePicks / Underdog
+MEM@PHI,MEM,Cedric Coward,AST,3.25,2,5,33.8,-3.4,lineup: starter (confirmed),book line,3.5,Less,0.593,0.552,0.041,0.407,108,-146,,Kalshi / Underdog
+MEM@PHI,PHI,Tyrese Maxey,PTS,24.5,17,32,37.6,-0.8,lineup: starter (confirmed),PP standard,24.5,Less,0.523,0.501,0.022,0.477,-114,-115,,PrizePicks / Underdog
+MEM@PHI,PHI,Joel Embiid,PTS,22.48,16,29,31.6,2.4,lineup: starter (confirmed),PP standard,24.5,Less,0.625,0.521,0.104,0.375,-105,-126,,PrizePicks / Underdog
+MEM@PHI,PHI,LeBron James,PTS,17.81,11,24,32.7,1.2,lineup: starter (confirmed),PP standard,18.5,Less,0.566,0.52,0.046,0.434,-105,-125,,PrizePicks / Underdog
 MEM@PHI,PHI,Anfernee Simons,PTS,12.04,6,18,25.5,-1.3,,PP standard,11.5,Less,0.522,0.531,-0.009,0.478,100,-130,,PrizePicks / Underdog
-MEM@PHI,MEM,Jaylen Wells,PTS,13.14,7,19,30.8,-8.6,minutes unclear (-9); lineup: starter (expected),PP standard,10.5,More,0.619,0.479,0.14,0.619,-107,-128,,PrizePicks / Underdog
-MEM@PHI,PHI,VJ Edgecombe,PTS,14.09,8,20,36.2,-3.8,lineup: starter (expected),PP standard,13.5,Less,0.504,0.489,0.015,0.496,-121,-110,,PrizePicks / Underdog
-MEM@PHI,MEM,Ty Jerome,PTS,22.93,15,30,30.2,-0.0,lineup: starter (expected),PP standard,21.5,More,0.54,0.501,0.039,0.54,-115,-114,,PrizePicks / Underdog
-MEM@PHI,PHI,Dominick Barlow,PTS,5.3,2,8,16.4,8.2,minutes unclear (+8),PP standard,6.5,Less,0.678,0.497,0.181,0.322,-117,-114,,PrizePicks / Underdog
+MEM@PHI,MEM,Jaylen Wells,PTS,13.14,7,19,30.8,-8.6,minutes unclear (-9); lineup: starter (confirmed),PP standard,10.5,More,0.619,0.479,0.14,0.619,-107,-128,,PrizePicks / Underdog
+MEM@PHI,PHI,VJ Edgecombe,PTS,14.09,8,20,36.2,-3.8,lineup: starter (confirmed),PP standard,13.5,Less,0.504,0.489,0.015,0.496,-121,-110,,PrizePicks / Underdog
+MEM@PHI,MEM,Ty Jerome,PTS,22.93,15,30,30.2,-0.0,lineup: starter (confirmed),PP standard,21.5,More,0.54,0.501,0.039,0.54,-115,-114,,PrizePicks / Underdog
+MEM@PHI,PHI,Dominick Barlow,PTS,5.3,2,8,16.4,8.2,minutes unclear (+8); projected starter (confirmed) - minutes unclear (model 16),PP standard,6.5,Less,0.678,0.497,0.181,0.322,-117,-114,,PrizePicks / Underdog
 MEM@PHI,MEM,Cam Spencer,PTS,12.81,7,18,29.2,-4.2,minutes unclear (-4),PP standard,12.5,Less,0.526,0.519,0.007,0.474,-108,-127,,PrizePicks / Underdog
-MEM@PHI,PHI,Kentavious Caldwell-Pope,PTS,5.9,2,9,23.2,-4.4,minutes unclear (-4); projected starter (expected) - minutes unclear (model 23),PP standard,5.5,Less,0.535,0.474,0.061,0.465,-128,-102,,PrizePicks / Underdog
-MEM@PHI,MEM,Kris Murray,PTS,6.1,2,10,22.8,3.3,projected starter (expected) - minutes unclear (model 23),PP standard,6.5,Less,0.602,0.486,0.116,0.398,-122,-108,,PrizePicks / Underdog
-MEM@PHI,MEM,Cedric Coward,PTS,18.53,12,25,33.8,-3.4,lineup: starter (expected),PP standard,17.5,More,0.52,0.481,0.04,0.52,-106,-125,,PrizePicks / Underdog
+MEM@PHI,PHI,Kentavious Caldwell-Pope,PTS,5.9,2,9,23.2,-4.4,minutes unclear (-4),PP standard,5.5,Less,0.535,0.474,0.061,0.465,-128,-102,,PrizePicks / Underdog
+MEM@PHI,MEM,Kris Murray,PTS,6.1,2,10,22.8,3.3,projected starter (confirmed) - minutes unclear (model 23),PP standard,6.5,Less,0.602,0.486,0.116,0.398,-122,-108,,PrizePicks / Underdog
+MEM@PHI,MEM,Cedric Coward,PTS,18.53,12,25,33.8,-3.4,lineup: starter (confirmed),PP standard,17.5,More,0.52,0.481,0.04,0.52,-106,-125,,PrizePicks / Underdog
 MEM@PHI,MEM,Taylor Hendricks,PTS,8.75,4,13,20.6,0.0,,PP standard,8.5,Less,0.54,0.479,0.062,0.46,-125,-104,,PrizePicks / Underdog
-MEM@PHI,PHI,Joel Embiid,PA,25.91,19,32,31.6,2.4,lineup: starter (expected),PP standard,28.5,Less,0.645,0.5,0.145,0.355,-115,-115,,PrizePicks / Underdog
-MEM@PHI,PHI,Tyrese Maxey,PA,30.1,22,38,37.6,-0.8,lineup: starter (expected),PP standard,29.5,More,0.503,0.519,-0.016,0.503,-125,-106,,PrizePicks / Underdog
-MEM@PHI,PHI,LeBron James,PA,24.07,17,31,32.7,1.2,lineup: starter (expected),PP standard,25.5,Less,0.597,0.51,0.087,0.402,-110,-120,,PrizePicks / Underdog
-MEM@PHI,MEM,Ty Jerome,PA,27.81,20,35,30.2,-0.0,lineup: starter (expected),PP standard,26.5,More,0.532,0.51,0.022,0.532,-120,-110,,PrizePicks / Underdog
-MEM@PHI,PHI,VJ Edgecombe,PA,18.32,12,24,36.2,-3.8,lineup: starter (expected),PP standard,18.5,Less,0.544,0.515,0.03,0.456,-110,-125,,PrizePicks / Underdog
+MEM@PHI,PHI,Joel Embiid,PA,25.91,19,32,31.6,2.4,lineup: starter (confirmed),PP standard,28.5,Less,0.645,0.5,0.145,0.355,-115,-115,,PrizePicks / Underdog
+MEM@PHI,PHI,Tyrese Maxey,PA,30.1,22,38,37.6,-0.8,lineup: starter (confirmed),PP standard,29.5,More,0.503,0.519,-0.016,0.503,-125,-106,,PrizePicks / Underdog
+MEM@PHI,PHI,LeBron James,PA,24.07,17,31,32.7,1.2,lineup: starter (confirmed),PP standard,25.5,Less,0.597,0.51,0.087,0.402,-110,-120,,PrizePicks / Underdog
+MEM@PHI,MEM,Ty Jerome,PA,27.81,20,35,30.2,-0.0,lineup: starter (confirmed),PP standard,26.5,More,0.532,0.51,0.022,0.532,-120,-110,,PrizePicks / Underdog
+MEM@PHI,PHI,VJ Edgecombe,PA,18.32,12,24,36.2,-3.8,lineup: starter (confirmed),PP standard,18.5,Less,0.544,0.515,0.03,0.456,-110,-125,,PrizePicks / Underdog
 MEM@PHI,MEM,Cam Spencer,PA,19.08,13,25,29.2,-4.2,minutes unclear (-4),PP standard,17.5,More,0.547,0.499,0.048,0.547,-114,-115,,PrizePicks / Underdog
-MEM@PHI,MEM,Cedric Coward,PA,21.78,15,28,33.8,-3.4,lineup: starter (expected),PP standard,20.5,More,0.534,0.51,0.024,0.534,-120,-110,,PrizePicks / Underdog
-MEM@PHI,PHI,Tyrese Maxey,PR,28.16,20,35,37.6,-0.8,lineup: starter (expected),PP standard,27.5,More,0.51,0.51,-0.001,0.51,-120,-110,,PrizePicks / Underdog
-MEM@PHI,PHI,Joel Embiid,PR,31.32,24,38,31.6,2.4,lineup: starter (expected),PP standard,32.5,Less,0.572,0.487,0.084,0.428,-125,-112,,PrizePicks / Underdog
-MEM@PHI,MEM,Jaylen Wells,PR,17.3,11,23,30.8,-8.6,minutes unclear (-9); lineup: starter (expected),PP standard,13.5,More,0.678,0.51,0.168,0.678,-120,-110,,PrizePicks / Underdog
+MEM@PHI,MEM,Cedric Coward,PA,21.78,15,28,33.8,-3.4,lineup: starter (confirmed),PP standard,20.5,More,0.534,0.51,0.024,0.534,-120,-110,,PrizePicks / Underdog
+MEM@PHI,PHI,Tyrese Maxey,PR,28.16,20,35,37.6,-0.8,lineup: starter (confirmed),PP standard,27.5,More,0.51,0.51,-0.001,0.51,-120,-110,,PrizePicks / Underdog
+MEM@PHI,PHI,Joel Embiid,PR,31.32,24,38,31.6,2.4,lineup: starter (confirmed),PP standard,32.5,Less,0.572,0.487,0.084,0.428,-125,-112,,PrizePicks / Underdog
+MEM@PHI,MEM,Jaylen Wells,PR,17.3,11,23,30.8,-8.6,minutes unclear (-9); lineup: starter (confirmed),PP standard,13.5,More,0.678,0.51,0.168,0.678,-120,-110,,PrizePicks / Underdog
 MEM@PHI,MEM,Taylor Hendricks,PR,12.96,7,18,20.6,0.0,,PP standard,12.5,Less,0.521,0.486,0.035,0.479,-122,-108,,PrizePicks / Underdog
-MEM@PHI,PHI,LeBron James,PR,24.56,18,31,32.7,1.2,lineup: starter (expected),PP standard,24.5,Less,0.523,0.482,0.041,0.477,-124,-106,,PrizePicks / Underdog
-MEM@PHI,PHI,VJ Edgecombe,PR,20.42,14,26,36.2,-3.8,lineup: starter (expected),PP standard,19.5,More,0.517,0.507,0.01,0.517,-118,-111,,PrizePicks / Underdog
-MEM@PHI,MEM,Ty Jerome,PR,26.7,19,34,30.2,-0.0,lineup: starter (expected),PP standard,24.5,More,0.571,0.51,0.061,0.571,-120,-110,,PrizePicks / Underdog
-MEM@PHI,PHI,Dominick Barlow,PR,9.18,5,13,16.4,8.2,minutes unclear (+8),PP standard,10.5,Less,0.653,0.629,0.024,0.347,-134,3,,PrizePicks / Underdog
-MEM@PHI,MEM,Kris Murray,PR,9.6,5,14,22.8,3.3,projected starter (expected) - minutes unclear (model 23),PP standard,10.5,Less,0.615,0.504,0.111,0.385,-112,-116,,PrizePicks / Underdog
-MEM@PHI,MEM,Cedric Coward,PR,27.7,20,35,33.8,-3.4,lineup: starter (expected),PP standard,25.5,More,0.58,0.49,0.09,0.58,-110,-120,,PrizePicks / Underdog
+MEM@PHI,PHI,LeBron James,PR,24.56,18,31,32.7,1.2,lineup: starter (confirmed),PP standard,24.5,Less,0.523,0.482,0.041,0.477,-124,-106,,PrizePicks / Underdog
+MEM@PHI,PHI,VJ Edgecombe,PR,20.42,14,26,36.2,-3.8,lineup: starter (confirmed),PP standard,19.5,More,0.517,0.507,0.01,0.517,-118,-111,,PrizePicks / Underdog
+MEM@PHI,MEM,Ty Jerome,PR,26.7,19,34,30.2,-0.0,lineup: starter (confirmed),PP standard,24.5,More,0.571,0.51,0.061,0.571,-120,-110,,PrizePicks / Underdog
+MEM@PHI,PHI,Dominick Barlow,PR,9.18,5,13,16.4,8.2,minutes unclear (+8); projected starter (confirmed) - minutes unclear (model 16),PP standard,10.5,Less,0.653,0.629,0.024,0.347,-134,3,,PrizePicks / Underdog
+MEM@PHI,MEM,Kris Murray,PR,9.6,5,14,22.8,3.3,projected starter (confirmed) - minutes unclear (model 23),PP standard,10.5,Less,0.615,0.504,0.111,0.385,-112,-116,,PrizePicks / Underdog
+MEM@PHI,MEM,Cedric Coward,PR,27.7,20,35,33.8,-3.4,lineup: starter (confirmed),PP standard,25.5,More,0.58,0.49,0.09,0.58,-110,-120,,PrizePicks / Underdog
 MEM@PHI,MEM,Cam Spencer,PR,16.55,10,22,29.2,-4.2,minutes unclear (-4),PP standard,15.5,More,0.519,0.482,0.038,0.519,-106,-124,,PrizePicks / Underdog
 MEM@PHI,PHI,Anfernee Simons,PRA,16.13,9,22,25.5,-1.3,,PP standard,15.5,Less,0.521,0.514,0.007,0.479,-108,-122,,PrizePicks / Underdog
-MEM@PHI,PHI,Tyrese Maxey,PRA,33.76,26,42,37.6,-0.8,lineup: starter (expected),PP standard,33.5,Less,0.508,0.512,-0.004,0.492,-110,-122,,PrizePicks / Underdog
-MEM@PHI,PHI,Joel Embiid,PRA,34.75,27,42,31.6,2.4,lineup: starter (expected),PP standard,36.5,Less,0.595,0.5,0.095,0.405,-114,-114,,PrizePicks / Underdog
-MEM@PHI,PHI,VJ Edgecombe,PRA,24.65,18,31,36.2,-3.8,lineup: starter (expected),PP standard,23.5,More,0.531,0.508,0.022,0.531,-118,-110,,PrizePicks / Underdog
-MEM@PHI,MEM,Ty Jerome,PRA,31.58,23,40,30.2,-0.0,lineup: starter (expected),PP standard,30.5,More,0.522,0.49,0.032,0.522,-110,-120,,PrizePicks / Underdog
-MEM@PHI,PHI,LeBron James,PRA,30.82,23,38,32.7,1.2,lineup: starter (expected),PP standard,31.5,Less,0.552,0.486,0.066,0.448,-122,-108,,PrizePicks / Underdog
+MEM@PHI,PHI,Tyrese Maxey,PRA,33.76,26,42,37.6,-0.8,lineup: starter (confirmed),PP standard,33.5,Less,0.508,0.512,-0.004,0.492,-110,-122,,PrizePicks / Underdog
+MEM@PHI,PHI,Joel Embiid,PRA,34.75,27,42,31.6,2.4,lineup: starter (confirmed),PP standard,36.5,Less,0.595,0.5,0.095,0.405,-114,-114,,PrizePicks / Underdog
+MEM@PHI,PHI,VJ Edgecombe,PRA,24.65,18,31,36.2,-3.8,lineup: starter (confirmed),PP standard,23.5,More,0.531,0.508,0.022,0.531,-118,-110,,PrizePicks / Underdog
+MEM@PHI,MEM,Ty Jerome,PRA,31.58,23,40,30.2,-0.0,lineup: starter (confirmed),PP standard,30.5,More,0.522,0.49,0.032,0.522,-110,-120,,PrizePicks / Underdog
+MEM@PHI,PHI,LeBron James,PRA,30.82,23,38,32.7,1.2,lineup: starter (confirmed),PP standard,31.5,Less,0.552,0.486,0.066,0.448,-122,-108,,PrizePicks / Underdog
 MEM@PHI,MEM,Cam Spencer,PRA,22.82,16,29,29.2,-4.2,minutes unclear (-4),PP standard,20.5,More,0.58,0.49,0.091,0.58,-110,-120,,PrizePicks / Underdog
-MEM@PHI,MEM,Cedric Coward,PRA,30.95,23,39,33.8,-3.4,lineup: starter (expected),PP standard,28.5,More,0.586,0.506,0.08,0.586,-118,-112,,PrizePicks / Underdog
-MEM@PHI,PHI,LeBron James,REB,6.74,4,9,32.7,1.2,lineup: starter (expected),PP standard,6.5,More,0.504,0.475,0.029,0.504,-103,-128,,PrizePicks / Underdog
-MEM@PHI,PHI,Tyrese Maxey,REB,3.66,2,5,37.6,-0.8,lineup: starter (expected); role down (last 8: 2.5),book line,3.5,Less,0.512,0.594,-0.081,0.488,130,-174,,Kalshi / Underdog
-MEM@PHI,PHI,Joel Embiid,REB,8.84,6,12,31.6,2.4,lineup: starter (expected),PP standard,8.5,More,0.516,0.503,0.013,0.516,-116,-113,,PrizePicks / Underdog
-MEM@PHI,MEM,Kris Murray,REB,3.5,2,5,22.8,3.3,projected starter (expected) - minutes unclear (model 23); role down (last 8: 2.0),PP standard,3.5,Less,0.556,0.485,0.071,0.444,-124,-109,,PrizePicks / Underdog
-MEM@PHI,MEM,Ty Jerome,REB,3.77,2,6,30.2,-0.0,lineup: starter (expected),book line,3.5,More,0.502,0.414,0.088,0.502,125,-170,,Kalshi / Underdog
+MEM@PHI,MEM,Cedric Coward,PRA,30.95,23,39,33.8,-3.4,lineup: starter (confirmed),PP standard,28.5,More,0.586,0.506,0.08,0.586,-118,-112,,PrizePicks / Underdog
+MEM@PHI,PHI,LeBron James,REB,6.74,4,9,32.7,1.2,lineup: starter (confirmed),PP standard,6.5,More,0.504,0.475,0.029,0.504,-103,-128,,PrizePicks / Underdog
+MEM@PHI,PHI,Tyrese Maxey,REB,3.66,2,5,37.6,-0.8,lineup: starter (confirmed); role down (last 8: 2.5),book line,3.5,Less,0.512,0.594,-0.081,0.488,130,-174,,Kalshi / Underdog
+MEM@PHI,PHI,Joel Embiid,REB,8.84,6,12,31.6,2.4,lineup: starter (confirmed),PP standard,8.5,More,0.516,0.503,0.013,0.516,-116,-113,,PrizePicks / Underdog
+MEM@PHI,MEM,Kris Murray,REB,3.5,2,5,22.8,3.3,projected starter (confirmed) - minutes unclear (model 23); role down (last 8: 2.0),PP standard,3.5,Less,0.556,0.485,0.071,0.444,-124,-109,,PrizePicks / Underdog
+MEM@PHI,MEM,Ty Jerome,REB,3.77,2,6,30.2,-0.0,lineup: starter (confirmed),book line,3.5,More,0.502,0.414,0.088,0.502,125,-170,,Kalshi / Underdog
 MEM@PHI,MEM,Cam Spencer,REB,3.74,2,5,29.2,-4.2,minutes unclear (-4),PP standard,2.5,More,0.683,0.525,0.159,0.683,-130,-105,,PrizePicks / Underdog
-MEM@PHI,PHI,VJ Edgecombe,REB,6.33,4,9,36.2,-3.8,lineup: starter (expected),PP standard,5.5,More,0.586,0.519,0.067,0.586,-124,-105,,PrizePicks / Underdog
+MEM@PHI,PHI,VJ Edgecombe,REB,6.33,4,9,36.2,-3.8,lineup: starter (confirmed),PP standard,5.5,More,0.586,0.519,0.067,0.586,-124,-105,,PrizePicks / Underdog
 MEM@PHI,MEM,Taylor Hendricks,REB,4.21,2,6,20.6,0.0,,PP standard,3.5,More,0.567,0.526,0.041,0.567,-129,-103,,PrizePicks / Underdog
-MEM@PHI,MEM,Cedric Coward,REB,9.17,6,12,33.8,-3.4,lineup: starter (expected),book line,7.5,More,0.668,0.537,0.131,0.668,-135,102,,Kalshi / Underdog
-MEM@PHI,MEM,Jaylen Wells,REB,4.17,2,6,30.8,-8.6,minutes unclear (-9); lineup: starter (expected),book line,3.5,More,0.576,0.453,0.123,0.576,106,-142,,Kalshi / Underdog
-MEM@PHI,PHI,Dominick Barlow,REB,3.88,2,6,16.4,8.2,minutes unclear (+8),PP standard,4.5,Less,0.649,0.566,0.084,0.351,116,-152,,PrizePicks / Underdog
-MEM@PHI,PHI,Tyrese Maxey,RA,9.26,6,12,37.6,-0.8,lineup: starter (expected),PP standard,8.5,More,0.567,0.479,0.088,0.567,-105,-126,,PrizePicks / Underdog
-MEM@PHI,PHI,Joel Embiid,RA,12.27,9,16,31.6,2.4,lineup: starter (expected),PP standard,12.5,Less,0.546,0.467,0.08,0.454,-132,101,,PrizePicks / Underdog
-MEM@PHI,PHI,VJ Edgecombe,RA,10.56,7,14,36.2,-3.8,lineup: starter (expected),PP standard,10.5,Less,0.518,0.54,-0.021,0.482,104,-135,,PrizePicks / Underdog
-MEM@PHI,PHI,LeBron James,RA,13.01,10,16,32.7,1.2,lineup: starter (expected),PP standard,13.5,Less,0.568,0.519,0.048,0.432,-106,-125,,PrizePicks / Underdog
-MEM@PHI,MEM,Ty Jerome,RA,8.65,6,11,30.2,-0.0,lineup: starter (expected),PP standard,8.5,Less,0.514,0.52,-0.006,0.486,-105,-125,,PrizePicks / Underdog
+MEM@PHI,MEM,Cedric Coward,REB,9.17,6,12,33.8,-3.4,lineup: starter (confirmed),book line,7.5,More,0.668,0.537,0.131,0.668,-135,102,,Kalshi / Underdog
+MEM@PHI,MEM,Jaylen Wells,REB,4.17,2,6,30.8,-8.6,minutes unclear (-9); lineup: starter (confirmed),book line,3.5,More,0.576,0.453,0.123,0.576,106,-142,,Kalshi / Underdog
+MEM@PHI,PHI,Dominick Barlow,REB,3.88,2,6,16.4,8.2,minutes unclear (+8); projected starter (confirmed) - minutes unclear (model 16),PP standard,4.5,Less,0.649,0.566,0.084,0.351,116,-152,,PrizePicks / Underdog
+MEM@PHI,PHI,Tyrese Maxey,RA,9.26,6,12,37.6,-0.8,lineup: starter (confirmed),PP standard,8.5,More,0.567,0.479,0.088,0.567,-105,-126,,PrizePicks / Underdog
+MEM@PHI,PHI,Joel Embiid,RA,12.27,9,16,31.6,2.4,lineup: starter (confirmed),PP standard,12.5,Less,0.546,0.467,0.08,0.454,-132,101,,PrizePicks / Underdog
+MEM@PHI,PHI,VJ Edgecombe,RA,10.56,7,14,36.2,-3.8,lineup: starter (confirmed),PP standard,10.5,Less,0.518,0.54,-0.021,0.482,104,-135,,PrizePicks / Underdog
+MEM@PHI,PHI,LeBron James,RA,13.01,10,16,32.7,1.2,lineup: starter (confirmed),PP standard,13.5,Less,0.568,0.519,0.048,0.432,-106,-125,,PrizePicks / Underdog
+MEM@PHI,MEM,Ty Jerome,RA,8.65,6,11,30.2,-0.0,lineup: starter (confirmed),PP standard,8.5,Less,0.514,0.52,-0.006,0.486,-105,-125,,PrizePicks / Underdog
 MEM@PHI,MEM,Cam Spencer,RA,10.0,7,13,29.2,-4.2,minutes unclear (-4),book line,7.5,More,0.74,0.52,0.219,0.74,-125,-105,,Kalshi / Underdog
-MEM@PHI,MEM,Cedric Coward,RA,12.43,9,16,33.8,-3.4,lineup: starter (expected),PP standard,11.5,More,0.568,0.639,-0.071,0.568,0,-130,,PrizePicks / Underdog
-MEM@PHI,PHI,LeBron James,3PM,1.27,0,2,32.7,1.2,lineup: starter (expected),PP standard,1.5,Less,0.643,0.532,0.11,0.357,100,-132,4.2,PrizePicks / Underdog
-MEM@PHI,PHI,Tyrese Maxey,3PM,2.54,1,4,37.6,-0.8,lineup: starter (expected),book line,2.5,Less,0.544,0.586,-0.042,0.456,125,-170,7.1,Kalshi / Underdog
-MEM@PHI,PHI,VJ Edgecombe,3PM,1.68,0,3,36.2,-3.8,lineup: starter (expected),PP standard,1.5,Less,0.524,0.533,-0.009,0.476,101,-132,4.8,PrizePicks / Underdog
-MEM@PHI,MEM,Cedric Coward,3PM,2.24,1,4,33.8,-3.4,lineup: starter (expected),book line,1.5,More,0.609,0.617,-0.008,0.609,-192,145,6.5,Kalshi / Underdog
-MEM@PHI,MEM,Ty Jerome,3PM,2.68,1,4,30.2,-0.0,lineup: starter (expected),PP standard,2.5,Less,0.522,0.509,0.012,0.478,-110,-119,8.2,PrizePicks / Underdog
-MEM@PHI,MEM,Jaylen Wells,3PM,2.1,1,3,30.8,-8.6,minutes unclear (-9); lineup: starter (expected),PP standard,1.5,More,0.579,0.518,0.061,0.579,-125,-107,5.8,PrizePicks / Underdog
+MEM@PHI,MEM,Cedric Coward,RA,12.43,9,16,33.8,-3.4,lineup: starter (confirmed),PP standard,11.5,More,0.568,0.639,-0.071,0.568,0,-130,,PrizePicks / Underdog
+MEM@PHI,PHI,LeBron James,3PM,1.27,0,2,32.7,1.2,lineup: starter (confirmed),PP standard,1.5,Less,0.643,0.532,0.11,0.357,100,-132,4.2,PrizePicks / Underdog
+MEM@PHI,PHI,Tyrese Maxey,3PM,2.54,1,4,37.6,-0.8,lineup: starter (confirmed),book line,2.5,Less,0.544,0.586,-0.042,0.456,125,-170,7.1,Kalshi / Underdog
+MEM@PHI,PHI,VJ Edgecombe,3PM,1.68,0,3,36.2,-3.8,lineup: starter (confirmed),PP standard,1.5,Less,0.524,0.533,-0.009,0.476,101,-132,4.8,PrizePicks / Underdog
+MEM@PHI,MEM,Cedric Coward,3PM,2.24,1,4,33.8,-3.4,lineup: starter (confirmed),book line,1.5,More,0.609,0.617,-0.008,0.609,-192,145,6.5,Kalshi / Underdog
+MEM@PHI,MEM,Ty Jerome,3PM,2.68,1,4,30.2,-0.0,lineup: starter (confirmed),PP standard,2.5,Less,0.522,0.509,0.012,0.478,-110,-119,8.2,PrizePicks / Underdog
+MEM@PHI,MEM,Jaylen Wells,3PM,2.1,1,3,30.8,-8.6,minutes unclear (-9); lineup: starter (confirmed),PP standard,1.5,More,0.579,0.518,0.061,0.579,-125,-107,5.8,PrizePicks / Underdog
 MEM@PHI,MEM,Cam Spencer,3PM,1.96,1,3,29.2,-4.2,minutes unclear (-4),PP standard,1.5,More,0.54,0.494,0.046,0.54,-112,-118,5.1,PrizePicks / Underdog
 MEM@PHI,PHI,Anfernee Simons,3PM,2.49,1,4,25.5,-1.3,,PP standard,2.5,Less,0.565,0.525,0.041,0.435,-105,-130,6.6,PrizePicks / Underdog
 MEM@PHI,PHI,Anfernee Simons,AST,1.79,0,3,25.5,-1.3,,book line,1.5,More,0.502,0.531,-0.029,0.502,-130,100,,Kalshi / Underdog
-MEM@PHI,MEM,Jaylen Wells,AST,1.38,0,2,30.8,-8.6,minutes unclear (-9); lineup: starter (expected),book line,1.5,Less,0.608,0.595,0.013,0.392,132,-172,,Kalshi / Underdog
-MEM@PHI,MEM,Kris Murray,AST,1.33,0,2,22.8,3.3,projected starter (expected) - minutes unclear (model 23),book line,1.5,Less,0.627,0.553,0.074,0.373,110,-143,,Kalshi / Underdog
-MEM@PHI,MEM,Jaylen Wells,PRA,18.68,12,25,30.8,-8.6,minutes unclear (-9); lineup: starter (expected),book line,15.5,More,0.639,0.462,0.178,0.639,110,-125,,Kalshi / Underdog
-MEM@PHI,PHI,Dominick Barlow,PRA,9.9,5,14,16.4,8.2,minutes unclear (+8),PP standard,12.5,Less,0.719,0.511,0.207,0.281,-109,-120,,PrizePicks / Underdog
-MEM@PHI,MEM,Kris Murray,PRA,10.94,6,16,22.8,3.3,projected starter (expected) - minutes unclear (model 23),PP standard,11.5,Less,0.588,0.075,0.513,0.412,-14,-1,,PrizePicks / Underdog
+MEM@PHI,MEM,Jaylen Wells,AST,1.38,0,2,30.8,-8.6,minutes unclear (-9); lineup: starter (confirmed),book line,1.5,Less,0.608,0.595,0.013,0.392,132,-172,,Kalshi / Underdog
+MEM@PHI,MEM,Kris Murray,AST,1.33,0,2,22.8,3.3,projected starter (confirmed) - minutes unclear (model 23),book line,1.5,Less,0.627,0.553,0.074,0.373,110,-143,,Kalshi / Underdog
+MEM@PHI,MEM,Jaylen Wells,PRA,18.68,12,25,30.8,-8.6,minutes unclear (-9); lineup: starter (confirmed),book line,15.5,More,0.639,0.462,0.178,0.639,110,-125,,Kalshi / Underdog
+MEM@PHI,PHI,Dominick Barlow,PRA,9.9,5,14,16.4,8.2,minutes unclear (+8); projected starter (confirmed) - minutes unclear (model 16),PP standard,12.5,Less,0.719,0.511,0.207,0.281,-109,-120,,PrizePicks / Underdog
+MEM@PHI,MEM,Kris Murray,PRA,10.94,6,16,22.8,3.3,projected starter (confirmed) - minutes unclear (model 23),PP standard,11.5,Less,0.588,0.075,0.513,0.412,-14,-1,,PrizePicks / Underdog
 MEM@PHI,PHI,Anfernee Simons,REB,2.29,1,4,25.5,-1.3,role down (last 8: 0.9),book line,1.5,More,0.624,0.599,0.025,0.624,-175,135,,Kalshi / Underdog
-MEM@PHI,PHI,Kentavious Caldwell-Pope,REB,2.62,1,4,23.2,-4.4,minutes unclear (-4); projected starter (expected) - minutes unclear (model 23),book line,2.5,Less,0.537,0.573,-0.036,0.463,120,-156,,Kalshi / Underdog
-MEM@PHI,PHI,Kentavious Caldwell-Pope,3PM,1.11,0,2,23.2,-4.4,minutes unclear (-4); projected starter (expected) - minutes unclear (model 23),book line,1.5,Less,0.7,0.598,0.102,0.3,136,-170,3.5,Kalshi / Underdog
-MEM@PHI,PHI,Joel Embiid,3PM,0.93,0,2,31.6,2.4,lineup: starter (expected),book line,0.5,More,0.548,0.599,-0.051,0.548,-175,135,3.0,Kalshi / Underdog
-MEM@PHI,MEM,Jaylen Wells,PA,14.51,8,20,30.8,-8.6,minutes unclear (-9); lineup: starter (expected),PP standard,12.5,More,0.577,0.473,0.104,0.577,112,-111,,PrizePicks / Underdog
+MEM@PHI,PHI,Kentavious Caldwell-Pope,REB,2.62,1,4,23.2,-4.4,minutes unclear (-4),book line,2.5,Less,0.537,0.573,-0.036,0.463,120,-156,,Kalshi / Underdog
+MEM@PHI,PHI,Kentavious Caldwell-Pope,3PM,1.11,0,2,23.2,-4.4,minutes unclear (-4),book line,1.5,Less,0.7,0.598,0.102,0.3,136,-170,3.5,Kalshi / Underdog
+MEM@PHI,PHI,Joel Embiid,3PM,0.93,0,2,31.6,2.4,lineup: starter (confirmed),book line,0.5,More,0.548,0.599,-0.051,0.548,-175,135,3.0,Kalshi / Underdog
+MEM@PHI,MEM,Jaylen Wells,PA,14.51,8,20,30.8,-8.6,minutes unclear (-9); lineup: starter (confirmed),PP standard,12.5,More,0.577,0.473,0.104,0.577,112,-111,,PrizePicks / Underdog
 MEM@PHI,PHI,Anfernee Simons,PA,13.83,7,20,25.5,-1.3,,book line,11.5,More,0.578,0.545,0.033,0.578,-120,120,,Kalshi / Underdog
 MEM@PHI,MEM,Taylor Hendricks,PA,9.66,5,14,20.6,0.0,,book line,9.5,Less,0.544,0.517,0.027,0.456,108,-106,,Kalshi / Underdog
 MEM@PHI,MEM,Taylor Hendricks,PRA,13.87,8,19,20.6,0.0,,PP standard,13.5,Less,0.526,0.5,0.026,0.474,-14,-14,,PrizePicks / Underdog
-MEM@PHI,PHI,Kentavious Caldwell-Pope,RA,4.37,2,6,23.2,-4.4,minutes unclear (-4); projected starter (expected) - minutes unclear (model 23),book line,4.5,Less,0.57,0.579,-0.009,0.43,138,-137,,Kalshi / Underdog
-MEM@PHI,MEM,Jaylen Wells,RA,5.54,3,8,30.8,-8.6,minutes unclear (-9); lineup: starter (expected),book line,4.5,More,0.624,0.429,0.195,0.624,134,-132,,Kalshi / Underdog
-MEM@PHI,MEM,Kris Murray,RA,4.84,2,7,22.8,3.3,projected starter (expected) - minutes unclear (model 23),book line,5.5,Less,0.636,0.554,0.083,0.364,125,-123,,Kalshi / Underdog
+MEM@PHI,PHI,Kentavious Caldwell-Pope,RA,4.37,2,6,23.2,-4.4,minutes unclear (-4),book line,4.5,Less,0.57,0.579,-0.009,0.43,138,-137,,Kalshi / Underdog
+MEM@PHI,MEM,Jaylen Wells,RA,5.54,3,8,30.8,-8.6,minutes unclear (-9); lineup: starter (confirmed),book line,4.5,More,0.624,0.429,0.195,0.624,134,-132,,Kalshi / Underdog
+MEM@PHI,MEM,Kris Murray,RA,4.84,2,7,22.8,3.3,projected starter (confirmed) - minutes unclear (model 23),book line,5.5,Less,0.636,0.554,0.083,0.364,125,-123,,Kalshi / Underdog
 MEM@PHI,MEM,Taylor Hendricks,RA,5.12,3,7,20.6,0.0,,book line,4.5,More,0.542,0.551,-0.009,0.542,-122,123,,Kalshi / Underdog
-MEM@PHI,PHI,Dominick Barlow,RA,4.6,2,7,16.4,8.2,minutes unclear (+8),book line,4.5,Less,0.537,0.461,0.076,0.463,-116,118,,Kalshi / Underdog
-MEM@PHI,MEM,Kris Murray,PA,7.43,3,11,22.8,3.3,projected starter (expected) - minutes unclear (model 23),PP standard,8.5,Less,0.639,0.5,0.139,0.361,-119,-119,,PrizePicks / Underdog
-MEM@PHI,PHI,Kentavious Caldwell-Pope,PRA,10.27,5,15,23.2,-4.4,minutes unclear (-4); projected starter (expected) - minutes unclear (model 23),PP standard,9.5,Less,0.509,0.5,0.009,0.491,-128,-128,,PrizePicks / Underdog
-ATL@MIA,MIA,Bam Adebayo,AST,3.49,2,5,34.3,2.6,lineup: starter (expected),PP standard,3.5,Less,0.545,0.502,0.043,0.455,-114,-116,,PrizePicks / Underdog
-ATL@MIA,MIA,Pelle Larsson,AST,3.11,1,5,25.7,1.4,lineup: starter (expected),book line,2.5,More,0.568,0.554,0.014,0.568,-146,109,,Kalshi / Underdog
-ATL@MIA,ATL,Nickeil Alexander-Walker,AST,3.16,1,5,33.0,-4.4,minutes unclear (-4); lineup: starter (expected),PP standard,2.5,More,0.589,0.522,0.068,0.589,-128,-106,,PrizePicks / Underdog
-ATL@MIA,ATL,Jalen Johnson,AST,6.61,4,9,34.0,0.2,lineup: starter (expected),PP standard,6.5,Less,0.512,0.513,-0.001,0.488,-109,-122,,PrizePicks / Underdog
-ATL@MIA,ATL,Dyson Daniels,AST,6.0,4,8,34.2,-2.5,lineup: starter (expected),PP standard,5.5,More,0.543,0.554,-0.011,0.543,-145,110,,PrizePicks / Underdog
-ATL@MIA,ATL,Kingston Flemings,AST,4.38,2,6,25.1,5.6,minutes unclear (+6); small sample; lineup: starter (expected),PP standard,4.5,Less,0.567,0.487,0.08,0.433,-126,-112,,PrizePicks / Underdog
-ATL@MIA,ATL,Onyeka Okongwu,AST,2.6,1,4,32.5,-2.8,lineup: starter (expected),PP standard,2.5,Less,0.535,0.494,0.041,0.465,-118,-112,,PrizePicks / Underdog
-ATL@MIA,MIA,Davion Mitchell,AST,8.33,6,11,35.2,4.7,minutes unclear (+5); lineup: starter (expected),PP standard,8.5,Less,0.55,0.482,0.068,0.45,-124,-106,,PrizePicks / Underdog
-ATL@MIA,MIA,Giannis Antetokounmpo,AST,5.29,3,7,31.0,1.5,lineup: starter (expected),book line,5.5,Less,0.568,0.554,0.013,0.432,110,-145,,Kalshi / Underdog
-ATL@MIA,MIA,Klay Thompson,PTS,12.19,6,18,23.2,2.6,projected starter (expected) - minutes unclear (model 23),PP standard,13.5,Less,0.618,0.518,0.1,0.382,-108,-126,,PrizePicks / Underdog
-ATL@MIA,ATL,Dyson Daniels,PTS,12.13,7,17,34.2,-2.5,lineup: starter (expected),book line,10.5,More,0.568,0.468,0.1,0.568,100,-132,,Kalshi / Underdog
-ATL@MIA,ATL,Jalen Johnson,PTS,22.57,15,29,34.0,0.2,lineup: starter (expected),PP standard,20.5,More,0.573,0.51,0.063,0.573,-120,-110,,PrizePicks / Underdog
-ATL@MIA,MIA,Pelle Larsson,PTS,9.33,4,14,25.7,1.4,lineup: starter (expected),PP standard,10.5,Less,0.632,0.486,0.147,0.368,-122,-108,,PrizePicks / Underdog
+MEM@PHI,PHI,Dominick Barlow,RA,4.6,2,7,16.4,8.2,minutes unclear (+8); projected starter (confirmed) - minutes unclear (model 16),book line,4.5,Less,0.537,0.461,0.076,0.463,-116,118,,Kalshi / Underdog
+MEM@PHI,MEM,Kris Murray,PA,7.43,3,11,22.8,3.3,projected starter (confirmed) - minutes unclear (model 23),PP standard,8.5,Less,0.639,0.5,0.139,0.361,-119,-119,,PrizePicks / Underdog
+MEM@PHI,PHI,Kentavious Caldwell-Pope,PRA,10.27,5,15,23.2,-4.4,minutes unclear (-4),PP standard,9.5,Less,0.509,0.5,0.009,0.491,-128,-128,,PrizePicks / Underdog
+ATL@MIA,MIA,Bam Adebayo,AST,3.49,2,5,34.3,2.6,lineup: starter (confirmed),PP standard,3.5,Less,0.545,0.502,0.043,0.455,-114,-116,,PrizePicks / Underdog
+ATL@MIA,MIA,Pelle Larsson,AST,3.11,1,5,25.7,1.4,lineup: starter (confirmed),book line,2.5,More,0.568,0.554,0.014,0.568,-146,109,,Kalshi / Underdog
+ATL@MIA,ATL,Nickeil Alexander-Walker,AST,3.16,1,5,33.0,-4.4,minutes unclear (-4); lineup: starter (confirmed),PP standard,2.5,More,0.589,0.522,0.068,0.589,-128,-106,,PrizePicks / Underdog
+ATL@MIA,ATL,Jalen Johnson,AST,6.61,4,9,34.0,0.2,lineup: starter (confirmed),PP standard,6.5,Less,0.512,0.513,-0.001,0.488,-109,-122,,PrizePicks / Underdog
+ATL@MIA,ATL,Dyson Daniels,AST,6.0,4,8,34.2,-2.5,lineup: starter (confirmed),PP standard,5.5,More,0.543,0.554,-0.011,0.543,-145,110,,PrizePicks / Underdog
+ATL@MIA,ATL,Kingston Flemings,AST,4.38,2,6,25.1,5.6,minutes unclear (+6); small sample; lineup: starter (confirmed),PP standard,4.5,Less,0.567,0.487,0.08,0.433,-126,-112,,PrizePicks / Underdog
+ATL@MIA,ATL,Onyeka Okongwu,AST,2.6,1,4,32.5,-2.8,lineup: starter (confirmed),PP standard,2.5,Less,0.535,0.494,0.041,0.465,-118,-112,,PrizePicks / Underdog
+ATL@MIA,MIA,Davion Mitchell,AST,8.33,6,11,35.2,4.7,minutes unclear (+5); lineup: starter (confirmed),PP standard,8.5,Less,0.55,0.482,0.068,0.45,-124,-106,,PrizePicks / Underdog
+ATL@MIA,MIA,Giannis Antetokounmpo,AST,5.29,3,7,31.0,1.5,lineup: starter (confirmed),book line,5.5,Less,0.568,0.554,0.013,0.432,110,-145,,Kalshi / Underdog
+ATL@MIA,MIA,Klay Thompson,PTS,12.19,6,18,23.2,2.6,projected starter (confirmed) - minutes unclear (model 23),PP standard,13.5,Less,0.618,0.518,0.1,0.382,-108,-126,,PrizePicks / Underdog
+ATL@MIA,ATL,Dyson Daniels,PTS,12.13,7,17,34.2,-2.5,lineup: starter (confirmed),book line,10.5,More,0.568,0.468,0.1,0.568,100,-132,,Kalshi / Underdog
+ATL@MIA,ATL,Jalen Johnson,PTS,22.57,15,29,34.0,0.2,lineup: starter (confirmed),PP standard,20.5,More,0.573,0.51,0.063,0.573,-120,-110,,PrizePicks / Underdog
+ATL@MIA,MIA,Pelle Larsson,PTS,9.33,4,14,25.7,1.4,lineup: starter (confirmed),PP standard,10.5,Less,0.632,0.486,0.147,0.368,-122,-108,,PrizePicks / Underdog
 ATL@MIA,ATL,Luguentz Dort,PTS,10.69,5,16,27.0,-2.6,,PP standard,9.5,More,0.525,0.469,0.056,0.525,100,-130,,PrizePicks / Underdog
-ATL@MIA,ATL,Nickeil Alexander-Walker,PTS,22.4,15,29,33.0,-4.4,minutes unclear (-4); lineup: starter (expected),PP standard,20.5,More,0.561,0.512,0.049,0.561,-122,-110,,PrizePicks / Underdog
-ATL@MIA,MIA,Bam Adebayo,PTS,20.19,13,27,34.3,2.6,lineup: starter (expected),PP standard,21.5,Less,0.595,0.501,0.094,0.405,-114,-115,,PrizePicks / Underdog
-ATL@MIA,ATL,Kingston Flemings,PTS,8.73,4,13,25.1,5.6,minutes unclear (+6); small sample; lineup: starter (expected),PP standard,8.5,Less,0.545,0.481,0.064,0.455,-125,-106,,PrizePicks / Underdog
-ATL@MIA,ATL,Onyeka Okongwu,PTS,15.27,9,21,32.5,-2.8,lineup: starter (expected),PP standard,13.5,More,0.56,0.527,0.033,0.56,-133,-105,,PrizePicks / Underdog
-ATL@MIA,MIA,Giannis Antetokounmpo,PTS,28.22,21,35,31.0,1.5,lineup: starter (expected),PP standard,29.5,Less,0.577,0.516,0.06,0.423,-106,-122,,PrizePicks / Underdog
+ATL@MIA,ATL,Nickeil Alexander-Walker,PTS,22.4,15,29,33.0,-4.4,minutes unclear (-4); lineup: starter (confirmed),PP standard,20.5,More,0.561,0.512,0.049,0.561,-122,-110,,PrizePicks / Underdog
+ATL@MIA,MIA,Bam Adebayo,PTS,20.19,13,27,34.3,2.6,lineup: starter (confirmed),PP standard,21.5,Less,0.595,0.501,0.094,0.405,-114,-115,,PrizePicks / Underdog
+ATL@MIA,ATL,Kingston Flemings,PTS,8.73,4,13,25.1,5.6,minutes unclear (+6); small sample; lineup: starter (confirmed),PP standard,8.5,Less,0.545,0.481,0.064,0.455,-125,-106,,PrizePicks / Underdog
+ATL@MIA,ATL,Onyeka Okongwu,PTS,15.27,9,21,32.5,-2.8,lineup: starter (confirmed),PP standard,13.5,More,0.56,0.527,0.033,0.56,-133,-105,,PrizePicks / Underdog
+ATL@MIA,MIA,Giannis Antetokounmpo,PTS,28.22,21,35,31.0,1.5,lineup: starter (confirmed),PP standard,29.5,Less,0.577,0.516,0.06,0.423,-106,-122,,PrizePicks / Underdog
 ATL@MIA,ATL,Aaron Wiggins,PTS,12.52,6,18,24.3,-2.6,,PP standard,11.5,More,0.502,0.486,0.016,0.502,-109,-123,,PrizePicks / Underdog
-ATL@MIA,MIA,Davion Mitchell,PTS,13.0,7,18,35.2,4.7,minutes unclear (+5); lineup: starter (expected); role up (last 8: 17.1),PP standard,14.5,Less,0.627,0.513,0.114,0.373,-109,-122,,PrizePicks / Underdog
-ATL@MIA,MIA,Pelle Larsson,PA,12.44,7,17,25.7,1.4,lineup: starter (expected),PP standard,13.5,Less,0.615,0.491,0.124,0.385,-119,-110,,PrizePicks / Underdog
-ATL@MIA,ATL,Nickeil Alexander-Walker,PA,25.56,18,33,33.0,-4.4,minutes unclear (-4); lineup: starter (expected),PP standard,23.5,More,0.567,0.499,0.068,0.567,-115,-116,,PrizePicks / Underdog
-ATL@MIA,ATL,Dyson Daniels,PA,18.13,12,24,34.2,-2.5,lineup: starter (expected),PP standard,16.5,More,0.564,0.489,0.075,0.564,-110,-121,,PrizePicks / Underdog
-ATL@MIA,ATL,Jalen Johnson,PA,29.18,21,37,34.0,0.2,lineup: starter (expected),PP standard,27.5,More,0.55,0.491,0.059,0.55,-110,-119,,PrizePicks / Underdog
-ATL@MIA,MIA,Bam Adebayo,PA,23.68,16,30,34.3,2.6,lineup: starter (expected),PP standard,25.5,Less,0.612,0.506,0.106,0.388,-114,-120,,PrizePicks / Underdog
-ATL@MIA,MIA,Giannis Antetokounmpo,PA,33.51,26,41,31.0,1.5,lineup: starter (expected),PP standard,34.5,Less,0.559,0.499,0.06,0.441,-115,-114,,PrizePicks / Underdog
-ATL@MIA,ATL,Onyeka Okongwu,PA,17.87,11,24,32.5,-2.8,lineup: starter (expected),PP standard,16.5,More,0.536,0.513,0.023,0.536,-122,-109,,PrizePicks / Underdog
-ATL@MIA,ATL,Kingston Flemings,PA,13.11,8,18,25.1,5.6,minutes unclear (+6); small sample; lineup: starter (expected),PP standard,13.5,Less,0.577,0.488,0.09,0.423,-121,-109,,PrizePicks / Underdog
-ATL@MIA,MIA,Davion Mitchell,PA,21.33,15,27,35.2,4.7,minutes unclear (+5); lineup: starter (expected),PP standard,23.5,Less,0.641,0.518,0.123,0.359,-106,-124,,PrizePicks / Underdog
-ATL@MIA,MIA,Pelle Larsson,PR,12.55,7,18,25.7,1.4,lineup: starter (expected),PP standard,14.5,Less,0.662,0.983,-0.32,0.338,-1,-127,,PrizePicks / Underdog
-ATL@MIA,ATL,Dyson Daniels,PR,19.92,14,26,34.2,-2.5,lineup: starter (expected),PP standard,18.5,More,0.551,0.49,0.061,0.551,-110,-120,,PrizePicks / Underdog
-ATL@MIA,ATL,Jalen Johnson,PR,31.72,24,39,34.0,0.2,lineup: starter (expected),PP standard,30.5,More,0.534,0.5,0.034,0.534,-115,-115,,PrizePicks / Underdog
-ATL@MIA,ATL,Nickeil Alexander-Walker,PR,25.95,18,33,33.0,-4.4,minutes unclear (-4); lineup: starter (expected),PP standard,24.5,More,0.538,0.49,0.048,0.538,-110,-120,,PrizePicks / Underdog
+ATL@MIA,MIA,Davion Mitchell,PTS,13.0,7,18,35.2,4.7,minutes unclear (+5); lineup: starter (confirmed); role up (last 8: 17.1),PP standard,14.5,Less,0.627,0.513,0.114,0.373,-109,-122,,PrizePicks / Underdog
+ATL@MIA,MIA,Pelle Larsson,PA,12.44,7,17,25.7,1.4,lineup: starter (confirmed),PP standard,13.5,Less,0.615,0.491,0.124,0.385,-119,-110,,PrizePicks / Underdog
+ATL@MIA,ATL,Nickeil Alexander-Walker,PA,25.56,18,33,33.0,-4.4,minutes unclear (-4); lineup: starter (confirmed),PP standard,23.5,More,0.567,0.499,0.068,0.567,-115,-116,,PrizePicks / Underdog
+ATL@MIA,ATL,Dyson Daniels,PA,18.13,12,24,34.2,-2.5,lineup: starter (confirmed),PP standard,16.5,More,0.564,0.489,0.075,0.564,-110,-121,,PrizePicks / Underdog
+ATL@MIA,ATL,Jalen Johnson,PA,29.18,21,37,34.0,0.2,lineup: starter (confirmed),PP standard,27.5,More,0.55,0.491,0.059,0.55,-110,-119,,PrizePicks / Underdog
+ATL@MIA,MIA,Bam Adebayo,PA,23.68,16,30,34.3,2.6,lineup: starter (confirmed),PP standard,25.5,Less,0.612,0.506,0.106,0.388,-114,-120,,PrizePicks / Underdog
+ATL@MIA,MIA,Giannis Antetokounmpo,PA,33.51,26,41,31.0,1.5,lineup: starter (confirmed),PP standard,34.5,Less,0.559,0.499,0.06,0.441,-115,-114,,PrizePicks / Underdog
+ATL@MIA,ATL,Onyeka Okongwu,PA,17.87,11,24,32.5,-2.8,lineup: starter (confirmed),PP standard,16.5,More,0.536,0.513,0.023,0.536,-122,-109,,PrizePicks / Underdog
+ATL@MIA,ATL,Kingston Flemings,PA,13.11,8,18,25.1,5.6,minutes unclear (+6); small sample; lineup: starter (confirmed),PP standard,13.5,Less,0.577,0.488,0.09,0.423,-121,-109,,PrizePicks / Underdog
+ATL@MIA,MIA,Davion Mitchell,PA,21.33,15,27,35.2,4.7,minutes unclear (+5); lineup: starter (confirmed),PP standard,23.5,Less,0.641,0.518,0.123,0.359,-106,-124,,PrizePicks / Underdog
+ATL@MIA,MIA,Pelle Larsson,PR,12.55,7,18,25.7,1.4,lineup: starter (confirmed),PP standard,14.5,Less,0.662,0.983,-0.32,0.338,-1,-127,,PrizePicks / Underdog
+ATL@MIA,ATL,Dyson Daniels,PR,19.92,14,26,34.2,-2.5,lineup: starter (confirmed),PP standard,18.5,More,0.551,0.49,0.061,0.551,-110,-120,,PrizePicks / Underdog
+ATL@MIA,ATL,Jalen Johnson,PR,31.72,24,39,34.0,0.2,lineup: starter (confirmed),PP standard,30.5,More,0.534,0.5,0.034,0.534,-115,-115,,PrizePicks / Underdog
+ATL@MIA,ATL,Nickeil Alexander-Walker,PR,25.95,18,33,33.0,-4.4,minutes unclear (-4); lineup: starter (confirmed),PP standard,24.5,More,0.538,0.49,0.048,0.538,-110,-120,,PrizePicks / Underdog
 ATL@MIA,ATL,Luguentz Dort,PR,14.2,8,20,27.0,-2.6,,PP standard,12.5,More,0.559,0.51,0.049,0.559,-120,-110,,PrizePicks / Underdog
 ATL@MIA,ATL,Aaron Wiggins,PR,15.71,9,22,24.3,-2.6,,PP standard,14.5,More,0.51,0.507,0.004,0.51,-121,-114,,PrizePicks / Underdog
-ATL@MIA,MIA,Bam Adebayo,PR,29.87,22,37,34.3,2.6,lineup: starter (expected),PP standard,31.5,Less,0.596,0.49,0.107,0.404,-120,-110,,PrizePicks / Underdog
-ATL@MIA,ATL,Onyeka Okongwu,PR,23.41,17,30,32.5,-2.8,lineup: starter (expected),PP standard,22.5,More,0.512,0.482,0.031,0.512,-106,-124,,PrizePicks / Underdog
-ATL@MIA,ATL,Kingston Flemings,PR,11.63,6,16,25.1,5.6,minutes unclear (+6); small sample; lineup: starter (expected),PP standard,12.5,Less,0.608,0.519,0.089,0.392,-107,-126,,PrizePicks / Underdog
-ATL@MIA,MIA,Giannis Antetokounmpo,PR,40.0,32,48,31.0,1.5,lineup: starter (expected),PP standard,41.5,Less,0.58,0.499,0.081,0.42,-115,-114,,PrizePicks / Underdog
-ATL@MIA,MIA,Davion Mitchell,PR,15.98,10,22,35.2,4.7,minutes unclear (+5); lineup: starter (expected); role up (last 8: 20.1),PP standard,17.5,Less,0.62,0.51,0.11,0.38,-110,-120,,PrizePicks / Underdog
-ATL@MIA,MIA,Davion Mitchell,PRA,24.31,18,31,35.2,4.7,minutes unclear (+5); lineup: starter (expected),PP standard,26.5,Less,0.635,0.513,0.122,0.365,-108,-121,,PrizePicks / Underdog
-ATL@MIA,ATL,Nickeil Alexander-Walker,PRA,29.11,21,37,33.0,-4.4,minutes unclear (-4); lineup: starter (expected),PP standard,26.5,More,0.59,0.51,0.08,0.59,-120,-110,,PrizePicks / Underdog
-ATL@MIA,ATL,Jalen Johnson,PRA,38.33,30,47,34.0,0.2,lineup: starter (expected),PP standard,37.5,More,0.518,0.486,0.032,0.518,-108,-122,,PrizePicks / Underdog
-ATL@MIA,MIA,Pelle Larsson,PRA,15.66,10,21,25.7,1.4,lineup: starter (expected),PP standard,16.5,Less,0.595,0.48,0.115,0.405,-125,-105,,PrizePicks / Underdog
+ATL@MIA,MIA,Bam Adebayo,PR,29.87,22,37,34.3,2.6,lineup: starter (confirmed),PP standard,31.5,Less,0.596,0.49,0.107,0.404,-120,-110,,PrizePicks / Underdog
+ATL@MIA,ATL,Onyeka Okongwu,PR,23.41,17,30,32.5,-2.8,lineup: starter (confirmed),PP standard,22.5,More,0.512,0.482,0.031,0.512,-106,-124,,PrizePicks / Underdog
+ATL@MIA,ATL,Kingston Flemings,PR,11.63,6,16,25.1,5.6,minutes unclear (+6); small sample; lineup: starter (confirmed),PP standard,12.5,Less,0.608,0.519,0.089,0.392,-107,-126,,PrizePicks / Underdog
+ATL@MIA,MIA,Giannis Antetokounmpo,PR,40.0,32,48,31.0,1.5,lineup: starter (confirmed),PP standard,41.5,Less,0.58,0.499,0.081,0.42,-115,-114,,PrizePicks / Underdog
+ATL@MIA,MIA,Davion Mitchell,PR,15.98,10,22,35.2,4.7,minutes unclear (+5); lineup: starter (confirmed); role up (last 8: 20.1),PP standard,17.5,Less,0.62,0.51,0.11,0.38,-110,-120,,PrizePicks / Underdog
+ATL@MIA,MIA,Davion Mitchell,PRA,24.31,18,31,35.2,4.7,minutes unclear (+5); lineup: starter (confirmed),PP standard,26.5,Less,0.635,0.513,0.122,0.365,-108,-121,,PrizePicks / Underdog
+ATL@MIA,ATL,Nickeil Alexander-Walker,PRA,29.11,21,37,33.0,-4.4,minutes unclear (-4); lineup: starter (confirmed),PP standard,26.5,More,0.59,0.51,0.08,0.59,-120,-110,,PrizePicks / Underdog
+ATL@MIA,ATL,Jalen Johnson,PRA,38.33,30,47,34.0,0.2,lineup: starter (confirmed),PP standard,37.5,More,0.518,0.486,0.032,0.518,-108,-122,,PrizePicks / Underdog
+ATL@MIA,MIA,Pelle Larsson,PRA,15.66,10,21,25.7,1.4,lineup: starter (confirmed),PP standard,16.5,Less,0.595,0.48,0.115,0.405,-125,-105,,PrizePicks / Underdog
 ATL@MIA,ATL,Luguentz Dort,PRA,15.58,9,21,27.0,-2.6,,PP standard,14.5,More,0.52,0.482,0.038,0.52,-106,-124,,PrizePicks / Underdog
-ATL@MIA,MIA,Bam Adebayo,PRA,33.36,25,41,34.3,2.6,lineup: starter (expected),PP standard,35.5,Less,0.612,0.51,0.102,0.388,-110,-120,,PrizePicks / Underdog
-ATL@MIA,ATL,Dyson Daniels,PRA,25.92,19,32,34.2,-2.5,lineup: starter (expected),PP standard,24.5,More,0.548,0.493,0.056,0.548,-111,-118,,PrizePicks / Underdog
-ATL@MIA,MIA,Giannis Antetokounmpo,PRA,45.29,37,54,31.0,1.5,lineup: starter (expected),PP standard,47.5,Less,0.601,0.508,0.092,0.399,-109,-117,,PrizePicks / Underdog
-ATL@MIA,ATL,Onyeka Okongwu,PRA,26.01,19,33,32.5,-2.8,lineup: starter (expected),PP standard,24.5,More,0.544,0.52,0.024,0.544,-125,-105,,PrizePicks / Underdog
-ATL@MIA,ATL,Kingston Flemings,PRA,16.01,10,22,25.1,5.6,minutes unclear (+6); small sample; lineup: starter (expected),PP standard,17.5,Less,0.629,0.524,0.106,0.371,-105,-129,,PrizePicks / Underdog
+ATL@MIA,MIA,Bam Adebayo,PRA,33.36,25,41,34.3,2.6,lineup: starter (confirmed),PP standard,35.5,Less,0.612,0.51,0.102,0.388,-110,-120,,PrizePicks / Underdog
+ATL@MIA,ATL,Dyson Daniels,PRA,25.92,19,32,34.2,-2.5,lineup: starter (confirmed),PP standard,24.5,More,0.548,0.493,0.056,0.548,-111,-118,,PrizePicks / Underdog
+ATL@MIA,MIA,Giannis Antetokounmpo,PRA,45.29,37,54,31.0,1.5,lineup: starter (confirmed),PP standard,47.5,Less,0.601,0.508,0.092,0.399,-109,-117,,PrizePicks / Underdog
+ATL@MIA,ATL,Onyeka Okongwu,PRA,26.01,19,33,32.5,-2.8,lineup: starter (confirmed),PP standard,24.5,More,0.544,0.52,0.024,0.544,-125,-105,,PrizePicks / Underdog
+ATL@MIA,ATL,Kingston Flemings,PRA,16.01,10,22,25.1,5.6,minutes unclear (+6); small sample; lineup: starter (confirmed),PP standard,17.5,Less,0.629,0.524,0.106,0.371,-105,-129,,PrizePicks / Underdog
 ATL@MIA,ATL,Aaron Wiggins,PRA,17.85,11,24,24.3,-2.6,,PP standard,16.5,More,0.518,0.5,0.018,0.518,-114,-114,,PrizePicks / Underdog
-ATL@MIA,MIA,Klay Thompson,PRA,16.19,10,22,23.2,2.6,projected starter (expected) - minutes unclear (model 23),PP standard,17.5,Less,0.613,0.515,0.098,0.387,-106,-120,,PrizePicks / Underdog
-ATL@MIA,ATL,Dyson Daniels,REB,7.78,5,10,34.2,-2.5,lineup: starter (expected),PP standard,7.5,More,0.508,0.538,-0.03,0.508,-136,102,,PrizePicks / Underdog
-ATL@MIA,ATL,Jalen Johnson,REB,9.16,6,12,34.0,0.2,lineup: starter (expected),PP standard,9.5,Less,0.565,0.486,0.079,0.435,-122,-108,,PrizePicks / Underdog
-ATL@MIA,MIA,Pelle Larsson,REB,3.22,1,5,25.7,1.4,lineup: starter (expected),book line,3.5,Less,0.605,0.582,0.023,0.395,124,-165,,Kalshi / Underdog
+ATL@MIA,MIA,Klay Thompson,PRA,16.19,10,22,23.2,2.6,projected starter (confirmed) - minutes unclear (model 23),PP standard,17.5,Less,0.613,0.515,0.098,0.387,-106,-120,,PrizePicks / Underdog
+ATL@MIA,ATL,Dyson Daniels,REB,7.78,5,10,34.2,-2.5,lineup: starter (confirmed),PP standard,7.5,More,0.508,0.538,-0.03,0.508,-136,102,,PrizePicks / Underdog
+ATL@MIA,ATL,Jalen Johnson,REB,9.16,6,12,34.0,0.2,lineup: starter (confirmed),PP standard,9.5,Less,0.565,0.486,0.079,0.435,-122,-108,,PrizePicks / Underdog
+ATL@MIA,MIA,Pelle Larsson,REB,3.22,1,5,25.7,1.4,lineup: starter (confirmed),book line,3.5,Less,0.605,0.582,0.023,0.395,124,-165,,Kalshi / Underdog
 ATL@MIA,ATL,Luguentz Dort,REB,3.51,2,5,27.0,-2.6,,book line,3.5,Less,0.546,0.538,0.008,0.454,102,-136,,Kalshi / Underdog
-ATL@MIA,MIA,Bam Adebayo,REB,9.68,7,13,34.3,2.6,lineup: starter (expected),PP standard,9.5,Less,0.504,0.466,0.038,0.496,-134,100,,PrizePicks / Underdog
-ATL@MIA,ATL,Nickeil Alexander-Walker,REB,3.55,2,5,33.0,-4.4,minutes unclear (-4); lineup: starter (expected),book line,3.5,Less,0.538,0.583,-0.045,0.462,124,-166,,Kalshi / Underdog
-ATL@MIA,ATL,Kingston Flemings,REB,2.91,1,4,25.1,5.6,minutes unclear (+6); small sample; lineup: starter (expected),book line,3.5,Less,0.669,0.565,0.104,0.331,115,-152,,Kalshi / Underdog
-ATL@MIA,ATL,Onyeka Okongwu,REB,8.14,5,11,32.5,-2.8,lineup: starter (expected),PP standard,7.5,More,0.546,0.55,-0.004,0.546,-143,108,,PrizePicks / Underdog
-ATL@MIA,MIA,Giannis Antetokounmpo,REB,11.78,9,15,31.0,1.5,lineup: starter (expected),PP standard,12.5,Less,0.597,0.523,0.074,0.403,-105,-128,,PrizePicks / Underdog
+ATL@MIA,MIA,Bam Adebayo,REB,9.68,7,13,34.3,2.6,lineup: starter (confirmed),PP standard,9.5,Less,0.504,0.466,0.038,0.496,-134,100,,PrizePicks / Underdog
+ATL@MIA,ATL,Nickeil Alexander-Walker,REB,3.55,2,5,33.0,-4.4,minutes unclear (-4); lineup: starter (confirmed),book line,3.5,Less,0.538,0.583,-0.045,0.462,124,-166,,Kalshi / Underdog
+ATL@MIA,ATL,Kingston Flemings,REB,2.91,1,4,25.1,5.6,minutes unclear (+6); small sample; lineup: starter (confirmed),book line,3.5,Less,0.669,0.565,0.104,0.331,115,-152,,Kalshi / Underdog
+ATL@MIA,ATL,Onyeka Okongwu,REB,8.14,5,11,32.5,-2.8,lineup: starter (confirmed),PP standard,7.5,More,0.546,0.55,-0.004,0.546,-143,108,,PrizePicks / Underdog
+ATL@MIA,MIA,Giannis Antetokounmpo,REB,11.78,9,15,31.0,1.5,lineup: starter (confirmed),PP standard,12.5,Less,0.597,0.523,0.074,0.403,-105,-128,,PrizePicks / Underdog
 ATL@MIA,ATL,Aaron Wiggins,REB,3.19,1,5,24.3,-2.6,,book line,3.5,Less,0.611,0.582,0.03,0.389,122,-168,,Kalshi / Underdog
-ATL@MIA,MIA,Davion Mitchell,REB,2.98,1,5,35.2,4.7,minutes unclear (+5); lineup: starter (expected),book line,2.5,More,0.546,0.566,-0.02,0.546,-162,111,,Kalshi / Underdog
-ATL@MIA,MIA,Pelle Larsson,RA,6.34,4,9,25.7,1.4,lineup: starter (expected),PP standard,5.5,More,0.567,0.565,0.003,0.567,-154,114,,PrizePicks / Underdog
-ATL@MIA,MIA,Giannis Antetokounmpo,RA,17.08,13,21,31.0,1.5,lineup: starter (expected),PP standard,17.5,Less,0.551,0.492,0.059,0.449,-120,-112,,PrizePicks / Underdog
-ATL@MIA,ATL,Nickeil Alexander-Walker,RA,6.71,4,9,33.0,-4.4,minutes unclear (-4); lineup: starter (expected),book line,5.5,More,0.635,0.538,0.097,0.635,-136,102,,Kalshi / Underdog
-ATL@MIA,ATL,Jalen Johnson,RA,15.77,12,20,34.0,0.2,lineup: starter (expected),PP standard,16.5,Less,0.579,0.531,0.048,0.421,-103,-135,,PrizePicks / Underdog
-ATL@MIA,ATL,Kingston Flemings,RA,7.29,4,10,25.1,5.6,minutes unclear (+6); small sample; lineup: starter (expected),PP standard,7.5,Less,0.571,0.46,0.11,0.429,-135,104,,PrizePicks / Underdog
-ATL@MIA,ATL,Dyson Daniels,RA,13.78,10,17,34.2,-2.5,lineup: starter (expected),PP standard,13.5,More,0.503,0.52,-0.017,0.503,-125,-105,,PrizePicks / Underdog
-ATL@MIA,MIA,Bam Adebayo,RA,13.17,10,17,34.3,2.6,lineup: starter (expected),PP standard,13.5,Less,0.554,0.496,0.058,0.446,-116,-112,,PrizePicks / Underdog
-ATL@MIA,ATL,Onyeka Okongwu,RA,10.74,8,14,32.5,-2.8,lineup: starter (expected),PP standard,10.5,Less,0.502,0.482,0.021,0.498,-124,-106,,PrizePicks / Underdog
-ATL@MIA,MIA,Davion Mitchell,RA,11.31,8,14,35.2,4.7,minutes unclear (+5); lineup: starter (expected),PP standard,11.5,Less,0.545,0.49,0.055,0.455,-120,-110,,PrizePicks / Underdog
+ATL@MIA,MIA,Davion Mitchell,REB,2.98,1,5,35.2,4.7,minutes unclear (+5); lineup: starter (confirmed),book line,2.5,More,0.546,0.566,-0.02,0.546,-162,111,,Kalshi / Underdog
+ATL@MIA,MIA,Pelle Larsson,RA,6.34,4,9,25.7,1.4,lineup: starter (confirmed),PP standard,5.5,More,0.567,0.565,0.003,0.567,-154,114,,PrizePicks / Underdog
+ATL@MIA,MIA,Giannis Antetokounmpo,RA,17.08,13,21,31.0,1.5,lineup: starter (confirmed),PP standard,17.5,Less,0.551,0.492,0.059,0.449,-120,-112,,PrizePicks / Underdog
+ATL@MIA,ATL,Nickeil Alexander-Walker,RA,6.71,4,9,33.0,-4.4,minutes unclear (-4); lineup: starter (confirmed),book line,5.5,More,0.635,0.538,0.097,0.635,-136,102,,Kalshi / Underdog
+ATL@MIA,ATL,Jalen Johnson,RA,15.77,12,20,34.0,0.2,lineup: starter (confirmed),PP standard,16.5,Less,0.579,0.531,0.048,0.421,-103,-135,,PrizePicks / Underdog
+ATL@MIA,ATL,Kingston Flemings,RA,7.29,4,10,25.1,5.6,minutes unclear (+6); small sample; lineup: starter (confirmed),PP standard,7.5,Less,0.571,0.46,0.11,0.429,-135,104,,PrizePicks / Underdog
+ATL@MIA,ATL,Dyson Daniels,RA,13.78,10,17,34.2,-2.5,lineup: starter (confirmed),PP standard,13.5,More,0.503,0.52,-0.017,0.503,-125,-105,,PrizePicks / Underdog
+ATL@MIA,MIA,Bam Adebayo,RA,13.17,10,17,34.3,2.6,lineup: starter (confirmed),PP standard,13.5,Less,0.554,0.496,0.058,0.446,-116,-112,,PrizePicks / Underdog
+ATL@MIA,ATL,Onyeka Okongwu,RA,10.74,8,14,32.5,-2.8,lineup: starter (confirmed),PP standard,10.5,Less,0.502,0.482,0.021,0.498,-124,-106,,PrizePicks / Underdog
+ATL@MIA,MIA,Davion Mitchell,RA,11.31,8,14,35.2,4.7,minutes unclear (+5); lineup: starter (confirmed),PP standard,11.5,Less,0.545,0.49,0.055,0.455,-120,-110,,PrizePicks / Underdog
 ATL@MIA,ATL,Luguentz Dort,3PM,2.01,0,3,27.0,-2.6,,book line,1.5,More,0.55,0.532,0.018,0.55,-132,100,5.5,Kalshi / Underdog
-ATL@MIA,ATL,Jalen Johnson,3PM,1.48,0,3,34.0,0.2,lineup: starter (expected),book line,1.5,Less,0.587,0.594,-0.007,0.413,130,-175,4.4,Kalshi / Underdog
-ATL@MIA,MIA,Pelle Larsson,3PM,0.97,0,2,25.7,1.4,lineup: starter (expected); role up (last 8: 2.0),book line,1.5,Less,0.745,0.63,0.115,0.255,152,-209,3.8,Kalshi / Underdog
-ATL@MIA,ATL,Nickeil Alexander-Walker,3PM,3.68,2,5,33.0,-4.4,minutes unclear (-4); lineup: starter (expected),book line,3.5,Less,0.514,0.55,-0.036,0.486,109,-141,9.8,Kalshi / Underdog
+ATL@MIA,ATL,Jalen Johnson,3PM,1.48,0,3,34.0,0.2,lineup: starter (confirmed),book line,1.5,Less,0.587,0.594,-0.007,0.413,130,-175,4.4,Kalshi / Underdog
+ATL@MIA,MIA,Pelle Larsson,3PM,0.97,0,2,25.7,1.4,lineup: starter (confirmed); role up (last 8: 2.0),book line,1.5,Less,0.745,0.63,0.115,0.255,152,-209,3.8,Kalshi / Underdog
+ATL@MIA,ATL,Nickeil Alexander-Walker,3PM,3.68,2,5,33.0,-4.4,minutes unclear (-4); lineup: starter (confirmed),book line,3.5,Less,0.514,0.55,-0.036,0.486,109,-141,9.8,Kalshi / Underdog
 ATL@MIA,ATL,Aaron Wiggins,3PM,2.31,1,4,24.3,-2.6,,book line,2.5,Less,0.604,0.625,-0.021,0.396,148,-205,7.0,Kalshi / Underdog
-ATL@MIA,MIA,Bam Adebayo,3PM,1.22,0,2,34.3,2.6,lineup: starter (expected),book line,1.5,Less,0.661,0.649,0.013,0.339,167,-224,3.7,Kalshi / Underdog
-ATL@MIA,ATL,Onyeka Okongwu,3PM,1.98,1,3,32.5,-2.8,lineup: starter (expected),book line,1.5,More,0.546,0.58,-0.034,0.546,-162,123,6.3,Kalshi / Underdog
-ATL@MIA,MIA,Klay Thompson,3PM,3.03,1,5,23.2,2.6,projected starter (expected) - minutes unclear (model 23),book line,3.5,Less,0.635,0.58,0.055,0.365,123,-162,8.7,Kalshi / Underdog
-ATL@MIA,MIA,Davion Mitchell,3PM,1.75,0,3,35.2,4.7,minutes unclear (+5); lineup: starter (expected),book line,1.5,Less,0.514,0.411,0.104,0.486,-172,127,5.2,Kalshi / Underdog
+ATL@MIA,MIA,Bam Adebayo,3PM,1.22,0,2,34.3,2.6,lineup: starter (confirmed),book line,1.5,Less,0.661,0.649,0.013,0.339,167,-224,3.7,Kalshi / Underdog
+ATL@MIA,ATL,Onyeka Okongwu,3PM,1.98,1,3,32.5,-2.8,lineup: starter (confirmed),book line,1.5,More,0.546,0.58,-0.034,0.546,-162,123,6.3,Kalshi / Underdog
+ATL@MIA,MIA,Klay Thompson,3PM,3.03,1,5,23.2,2.6,projected starter (confirmed) - minutes unclear (model 23),book line,3.5,Less,0.635,0.58,0.055,0.365,123,-162,8.7,Kalshi / Underdog
+ATL@MIA,MIA,Davion Mitchell,3PM,1.75,0,3,35.2,4.7,minutes unclear (+5); lineup: starter (confirmed),book line,1.5,Less,0.514,0.411,0.104,0.486,-172,127,5.2,Kalshi / Underdog
 ATL@MIA,ATL,Luguentz Dort,AST,1.38,0,2,27.0,-2.6,,book line,1.5,Less,0.613,0.553,0.06,0.387,110,-143,,Kalshi / Underdog
-ATL@MIA,MIA,Klay Thompson,AST,1.97,1,3,23.2,2.6,projected starter (expected) - minutes unclear (model 23),book line,1.5,More,0.554,0.601,-0.047,0.554,-181,134,,Kalshi / Underdog
+ATL@MIA,MIA,Klay Thompson,AST,1.97,1,3,23.2,2.6,projected starter (confirmed) - minutes unclear (model 23),book line,1.5,More,0.554,0.601,-0.047,0.554,-181,134,,Kalshi / Underdog
 ATL@MIA,ATL,Aaron Wiggins,AST,2.15,1,3,24.3,-2.6,,book line,1.5,More,0.596,0.573,0.023,0.596,-159,119,,Kalshi / Underdog
-ATL@MIA,MIA,Klay Thompson,REB,2.03,1,3,23.2,2.6,projected starter (expected) - minutes unclear (model 23),book line,2.5,Less,0.673,0.572,0.101,0.327,118,-158,,Kalshi / Underdog
-ATL@MIA,ATL,Kingston Flemings,3PM,0.84,0,2,25.1,5.6,minutes unclear (+6); small sample; lineup: starter (expected),book line,0.5,More,0.502,0.606,-0.104,0.502,-185,137,2.4,Kalshi / Underdog
-ATL@MIA,MIA,Giannis Antetokounmpo,3PM,0.5,0,1,31.0,1.5,lineup: starter (expected),book line,0.5,Less,0.65,0.966,-0.316,0.35,-2,-130,1.9,Kalshi / Underdog
+ATL@MIA,MIA,Klay Thompson,REB,2.03,1,3,23.2,2.6,projected starter (confirmed) - minutes unclear (model 23),book line,2.5,Less,0.673,0.572,0.101,0.327,118,-158,,Kalshi / Underdog
+ATL@MIA,ATL,Kingston Flemings,3PM,0.84,0,2,25.1,5.6,minutes unclear (+6); small sample; lineup: starter (confirmed),book line,0.5,More,0.502,0.606,-0.104,0.502,-185,137,2.4,Kalshi / Underdog
+ATL@MIA,MIA,Giannis Antetokounmpo,3PM,0.5,0,1,31.0,1.5,lineup: starter (confirmed),book line,0.5,Less,0.65,0.966,-0.316,0.35,-2,-130,1.9,Kalshi / Underdog
 ATL@MIA,ATL,Aaron Wiggins,PA,14.67,8,21,24.3,-2.6,,book line,13.5,More,0.512,0.5,0.012,0.512,100,100,,Kalshi / Underdog
-ATL@MIA,MIA,Klay Thompson,PA,14.17,8,20,23.2,2.6,projected starter (expected) - minutes unclear (model 23),book line,16.5,Less,0.665,0.545,0.119,0.335,120,-120,,Kalshi / Underdog
-ATL@MIA,MIA,Klay Thompson,PR,14.22,8,20,23.2,2.6,projected starter (expected) - minutes unclear (model 23),PP standard,15.5,Less,0.614,0.489,0.125,0.386,-104,105,,PrizePicks / Underdog
-ATL@MIA,MIA,Klay Thompson,RA,4.0,2,6,23.2,2.6,projected starter (expected) - minutes unclear (model 23),book line,4.5,Less,0.63,0.545,0.084,0.37,120,-120,,Kalshi / Underdog
+ATL@MIA,MIA,Klay Thompson,PA,14.17,8,20,23.2,2.6,projected starter (confirmed) - minutes unclear (model 23),book line,16.5,Less,0.665,0.545,0.119,0.335,120,-120,,Kalshi / Underdog
+ATL@MIA,MIA,Klay Thompson,PR,14.22,8,20,23.2,2.6,projected starter (confirmed) - minutes unclear (model 23),PP standard,15.5,Less,0.614,0.489,0.125,0.386,-104,105,,PrizePicks / Underdog
+ATL@MIA,MIA,Klay Thompson,RA,4.0,2,6,23.2,2.6,projected starter (confirmed) - minutes unclear (model 23),book line,4.5,Less,0.63,0.545,0.084,0.37,120,-120,,Kalshi / Underdog
 ATL@MIA,ATL,Aaron Wiggins,RA,5.33,3,8,24.3,-2.6,,book line,5.5,Less,0.571,0.453,0.118,0.429,-120,121,,Kalshi / Underdog
 ATL@MIA,ATL,Luguentz Dort,PA,12.07,6,17,27.0,-2.6,,book line,11.5,Less,0.513,0.494,0.019,0.487,-102,103,,Kalshi / Underdog
 ATL@MIA,ATL,Luguentz Dort,RA,4.89,3,7,27.0,-2.6,,book line,4.5,More,0.518,0.525,-0.007,0.518,-110,111,,Kalshi / Underdog
 LAC@PHX,LAC,Brook Lopez,AST,1.51,0,3,24.4,-0.6,lineup: starter (expected),PP standard,1.5,Less,0.566,0.526,0.04,0.434,-104,-130,,PrizePicks / Underdog
-LAC@PHX,PHX,Miles Bridges,AST,2.99,1,4,29.4,-1.5,lineup: starter (expected),PP standard,2.5,More,0.561,0.504,0.057,0.561,-118,-114,,PrizePicks / Underdog
-LAC@PHX,PHX,Oso Ighodaro,AST,2.93,1,4,23.8,4.7,minutes unclear (+5); projected starter (expected) - minutes unclear (model 24),book line,2.5,More,0.536,0.582,-0.047,0.536,-165,124,,Kalshi / Underdog
-LAC@PHX,PHX,Dillon Brooks,AST,2.14,1,3,28.3,-2.5,lineup: starter (expected); role up (last 8: 3.4),book line,2.5,Less,0.644,0.618,0.026,0.356,144,-197,,Kalshi / Underdog
-LAC@PHX,PHX,Devin Booker,AST,5.7,3,8,34.3,0.1,lineup: starter (expected),book line,5.5,Less,0.504,0.53,-0.026,0.496,-102,-132,,Kalshi / Underdog
+LAC@PHX,PHX,Miles Bridges,AST,2.99,1,4,29.4,-1.5,lineup: starter (confirmed),PP standard,2.5,More,0.561,0.504,0.057,0.561,-118,-114,,PrizePicks / Underdog
+LAC@PHX,PHX,Oso Ighodaro,AST,2.93,1,4,23.8,4.7,minutes unclear (+5); projected starter (confirmed) - minutes unclear (model 24),book line,2.5,More,0.536,0.582,-0.047,0.536,-165,124,,Kalshi / Underdog
+LAC@PHX,PHX,Dillon Brooks,AST,2.14,1,3,28.3,-2.5,lineup: starter (confirmed); role up (last 8: 3.4),book line,2.5,Less,0.644,0.618,0.026,0.356,144,-197,,Kalshi / Underdog
+LAC@PHX,PHX,Devin Booker,AST,5.7,3,8,34.3,0.1,lineup: starter (confirmed),book line,5.5,Less,0.504,0.53,-0.026,0.496,-102,-132,,Kalshi / Underdog
 LAC@PHX,PHX,Collin Gillespie,AST,3.96,2,6,25.7,-1.1,,PP standard,3.5,More,0.537,0.51,0.027,0.537,-120,-110,,PrizePicks / Underdog
 LAC@PHX,LAC,Max Strus,AST,2.35,1,4,21.0,2.8,,PP standard,2.5,Less,0.591,0.52,0.07,0.409,-105,-125,,PrizePicks / Underdog
 LAC@PHX,PHX,Jordan Goodwin,AST,2.31,1,4,20.1,2.8,,book line,2.5,Less,0.603,0.593,0.009,0.397,128,-178,,Kalshi / Underdog
 LAC@PHX,LAC,Darius Garland,AST,6.5,4,9,32.3,-3.0,lineup: starter (expected),PP standard,6.5,Less,0.532,0.494,0.038,0.468,-118,-112,,PrizePicks / Underdog
 LAC@PHX,LAC,Brandon Ingram,AST,2.46,1,4,23.9,12.3,minutes unclear (+12); projected starter (expected) - minutes unclear (model 24),PP standard,3.5,Less,0.754,0.485,0.269,0.246,-123,-108,,PrizePicks / Underdog
-LAC@PHX,PHX,Jalen Green,AST,2.9,1,4,26.4,-0.7,lineup: starter (expected),book line,2.5,More,0.525,0.569,-0.044,0.525,-155,117,,Kalshi / Underdog
+LAC@PHX,PHX,Jalen Green,AST,2.9,1,4,26.4,-0.7,lineup: starter (confirmed),book line,2.5,More,0.525,0.569,-0.044,0.525,-155,117,,Kalshi / Underdog
 LAC@PHX,LAC,Rui Hachimura,AST,1.46,0,2,30.5,2.6,lineup: starter (expected),PP standard,1.5,Less,0.583,0.473,0.111,0.417,-129,-102,,PrizePicks / Underdog
 LAC@PHX,LAC,Kris Dunn,PTS,6.17,2,10,23.8,-7.1,minutes unclear (-7),book line,4.5,More,0.586,0.534,0.052,0.586,-134,100,,Kalshi / Underdog
 LAC@PHX,PHX,Jordan Goodwin,PTS,7.88,3,12,20.1,2.8,,PP standard,8.5,Less,0.602,0.529,0.074,0.398,-101,-129,,PrizePicks / Underdog
-LAC@PHX,PHX,Oso Ighodaro,PTS,6.73,3,10,23.8,4.7,minutes unclear (+5); projected starter (expected) - minutes unclear (model 24),PP standard,7.5,Less,0.617,0.51,0.107,0.383,-110,-120,,PrizePicks / Underdog
-LAC@PHX,PHX,Miles Bridges,PTS,14.65,9,20,29.4,-1.5,lineup: starter (expected),PP standard,14.5,Less,0.528,0.511,0.017,0.472,-112,-123,,PrizePicks / Underdog
-LAC@PHX,PHX,Jalen Green,PTS,15.2,9,21,26.4,-0.7,lineup: starter (expected),PP standard,14.5,Less,0.501,0.489,0.012,0.499,-120,-109,,PrizePicks / Underdog
+LAC@PHX,PHX,Oso Ighodaro,PTS,6.73,3,10,23.8,4.7,minutes unclear (+5); projected starter (confirmed) - minutes unclear (model 24),PP standard,7.5,Less,0.617,0.51,0.107,0.383,-110,-120,,PrizePicks / Underdog
+LAC@PHX,PHX,Miles Bridges,PTS,14.65,9,20,29.4,-1.5,lineup: starter (confirmed),PP standard,14.5,Less,0.528,0.511,0.017,0.472,-112,-123,,PrizePicks / Underdog
+LAC@PHX,PHX,Jalen Green,PTS,15.2,9,21,26.4,-0.7,lineup: starter (confirmed),PP standard,14.5,Less,0.501,0.489,0.012,0.499,-120,-109,,PrizePicks / Underdog
 LAC@PHX,LAC,Max Strus,PTS,7.45,3,12,21.0,2.8,,PP standard,7.5,Less,0.565,0.472,0.093,0.435,-130,-102,,PrizePicks / Underdog
 LAC@PHX,LAC,Brook Lopez,PTS,11.65,6,17,24.4,-0.6,lineup: starter (expected),PP standard,11.5,Less,0.537,0.5,0.037,0.463,-114,-114,,PrizePicks / Underdog
 LAC@PHX,LAC,Brandon Ingram,PTS,15.06,9,20,23.9,12.3,minutes unclear (+12); projected starter (expected) - minutes unclear (model 24),PP standard,18.5,Less,0.717,0.507,0.21,0.283,-112,-119,,PrizePicks / Underdog
 LAC@PHX,PHX,Collin Gillespie,PTS,10.58,5,16,25.7,-1.1,,PP standard,10.5,Less,0.547,0.52,0.027,0.453,-105,-125,,PrizePicks / Underdog
 LAC@PHX,LAC,Darius Garland,PTS,19.7,13,26,32.3,-3.0,lineup: starter (expected),PP standard,18.5,More,0.529,0.48,0.049,0.529,-105,-125,,PrizePicks / Underdog
 LAC@PHX,LAC,Rui Hachimura,PTS,13.23,7,19,30.5,2.6,lineup: starter (expected),PP standard,13.5,Less,0.56,0.05,0.509,0.44,-122,-3,,PrizePicks / Underdog
-LAC@PHX,PHX,Dillon Brooks,PTS,15.55,9,21,28.3,-2.5,lineup: starter (expected),PP standard,14.5,More,0.522,0.49,0.032,0.522,-111,-121,,PrizePicks / Underdog
-LAC@PHX,PHX,Devin Booker,PTS,25.64,18,33,34.3,0.1,lineup: starter (expected),PP standard,25.5,Less,0.518,0.507,0.011,0.482,-111,-118,,PrizePicks / Underdog
-LAC@PHX,PHX,Jalen Green,PA,18.1,11,24,26.4,-0.7,lineup: starter (expected),PP standard,17.5,Less,0.507,0.481,0.027,0.493,-125,-106,,PrizePicks / Underdog
-LAC@PHX,PHX,Devin Booker,PA,31.33,23,39,34.3,0.1,lineup: starter (expected),PP standard,30.5,More,0.516,0.52,-0.004,0.516,-125,-105,,PrizePicks / Underdog
+LAC@PHX,PHX,Dillon Brooks,PTS,15.55,9,21,28.3,-2.5,lineup: starter (confirmed),PP standard,14.5,More,0.522,0.49,0.032,0.522,-111,-121,,PrizePicks / Underdog
+LAC@PHX,PHX,Devin Booker,PTS,25.64,18,33,34.3,0.1,lineup: starter (confirmed),PP standard,25.5,Less,0.518,0.507,0.011,0.482,-111,-118,,PrizePicks / Underdog
+LAC@PHX,PHX,Jalen Green,PA,18.1,11,24,26.4,-0.7,lineup: starter (confirmed),PP standard,17.5,Less,0.507,0.481,0.027,0.493,-125,-106,,PrizePicks / Underdog
+LAC@PHX,PHX,Devin Booker,PA,31.33,23,39,34.3,0.1,lineup: starter (confirmed),PP standard,30.5,More,0.516,0.52,-0.004,0.516,-125,-105,,PrizePicks / Underdog
 LAC@PHX,LAC,Brook Lopez,PA,13.16,8,18,24.4,-0.6,lineup: starter (expected),PP standard,13.5,Less,0.567,0.531,0.037,0.433,100,-130,,PrizePicks / Underdog
 LAC@PHX,LAC,Rui Hachimura,PA,14.69,9,20,30.5,2.6,lineup: starter (expected),PP standard,15.5,Less,0.585,0.486,0.099,0.415,-112,100,,PrizePicks / Underdog
-LAC@PHX,PHX,Oso Ighodaro,PA,9.66,5,14,23.8,4.7,minutes unclear (+5); projected starter (expected) - minutes unclear (model 24),PP standard,10.5,Less,0.612,0.514,0.098,0.388,-108,-122,,PrizePicks / Underdog
+LAC@PHX,PHX,Oso Ighodaro,PA,9.66,5,14,23.8,4.7,minutes unclear (+5); projected starter (confirmed) - minutes unclear (model 24),PP standard,10.5,Less,0.612,0.514,0.098,0.388,-108,-122,,PrizePicks / Underdog
 LAC@PHX,LAC,Max Strus,PA,9.8,5,14,21.0,2.8,,PP standard,10.5,Less,0.599,0.49,0.109,0.401,-120,-110,,PrizePicks / Underdog
 LAC@PHX,LAC,Brandon Ingram,PA,17.52,11,23,23.9,12.3,minutes unclear (+12); projected starter (expected) - minutes unclear (model 24),PP standard,22.5,Less,0.776,0.51,0.266,0.224,-111,-121,,PrizePicks / Underdog
 LAC@PHX,LAC,Darius Garland,PA,26.2,18,34,32.3,-3.0,lineup: starter (expected),PP standard,24.5,More,0.549,0.515,0.035,0.549,-125,-110,,PrizePicks / Underdog
 LAC@PHX,PHX,Jordan Goodwin,PA,10.2,5,15,20.1,2.8,,PP standard,10.5,Less,0.578,0.508,0.07,0.422,-111,-119,,PrizePicks / Underdog
 LAC@PHX,PHX,Collin Gillespie,PA,14.54,8,20,25.7,-1.1,,PP standard,13.5,More,0.507,0.526,-0.018,0.507,-130,-104,,PrizePicks / Underdog
-LAC@PHX,PHX,Dillon Brooks,PA,17.69,11,24,28.3,-2.5,lineup: starter (expected),PP standard,16.5,More,0.531,0.484,0.047,0.531,-107,-123,,PrizePicks / Underdog
-LAC@PHX,PHX,Miles Bridges,PA,17.64,11,24,29.4,-1.5,lineup: starter (expected),PP standard,16.5,More,0.526,0.503,0.024,0.526,-123,-120,,PrizePicks / Underdog
+LAC@PHX,PHX,Dillon Brooks,PA,17.69,11,24,28.3,-2.5,lineup: starter (confirmed),PP standard,16.5,More,0.531,0.484,0.047,0.531,-107,-123,,PrizePicks / Underdog
+LAC@PHX,PHX,Miles Bridges,PA,17.64,11,24,29.4,-1.5,lineup: starter (confirmed),PP standard,16.5,More,0.526,0.503,0.024,0.526,-123,-120,,PrizePicks / Underdog
 LAC@PHX,LAC,Max Strus,PR,11.28,6,16,21.0,2.8,,PP standard,11.5,Less,0.566,0.635,-0.069,0.434,-129,2,,PrizePicks / Underdog
 LAC@PHX,PHX,Jordan Goodwin,PR,12.12,7,17,20.1,2.8,,PP standard,12.5,Less,0.578,0.491,0.087,0.422,-119,-110,,PrizePicks / Underdog
 LAC@PHX,LAC,Rui Hachimura,PR,19.02,12,25,30.5,2.6,lineup: starter (expected),PP standard,19.5,Less,0.565,0.487,0.078,0.435,-118,-106,,PrizePicks / Underdog
-LAC@PHX,PHX,Devin Booker,PR,28.96,21,36,34.3,0.1,lineup: starter (expected),PP standard,29.5,Less,0.546,0.522,0.023,0.454,-104,-126,,PrizePicks / Underdog
+LAC@PHX,PHX,Devin Booker,PR,28.96,21,36,34.3,0.1,lineup: starter (confirmed),PP standard,29.5,Less,0.546,0.522,0.023,0.454,-104,-126,,PrizePicks / Underdog
 LAC@PHX,LAC,Kris Dunn,PR,9.96,6,14,23.8,-7.1,minutes unclear (-7),book line,8.5,More,0.57,0.463,0.107,0.57,102,-135,,Kalshi / Underdog
 LAC@PHX,LAC,Darius Garland,PR,22.35,15,29,32.3,-3.0,lineup: starter (expected),PP standard,20.5,More,0.558,0.51,0.048,0.558,-120,-110,,PrizePicks / Underdog
-LAC@PHX,PHX,Miles Bridges,PR,21.3,15,27,29.4,-1.5,lineup: starter (expected),PP standard,20.5,More,0.509,0.494,0.015,0.509,-112,-118,,PrizePicks / Underdog
-LAC@PHX,PHX,Jalen Green,PR,18.8,12,25,26.4,-0.7,lineup: starter (expected),PP standard,18.5,Less,0.52,0.499,0.021,0.48,-115,-114,,PrizePicks / Underdog
-LAC@PHX,PHX,Oso Ighodaro,PR,12.0,7,17,23.8,4.7,minutes unclear (+5); projected starter (expected) - minutes unclear (model 24),PP standard,13.5,Less,0.648,0.519,0.129,0.352,-106,-125,,PrizePicks / Underdog
+LAC@PHX,PHX,Miles Bridges,PR,21.3,15,27,29.4,-1.5,lineup: starter (confirmed),PP standard,20.5,More,0.509,0.494,0.015,0.509,-112,-118,,PrizePicks / Underdog
+LAC@PHX,PHX,Jalen Green,PR,18.8,12,25,26.4,-0.7,lineup: starter (confirmed),PP standard,18.5,Less,0.52,0.499,0.021,0.48,-115,-114,,PrizePicks / Underdog
+LAC@PHX,PHX,Oso Ighodaro,PR,12.0,7,17,23.8,4.7,minutes unclear (+5); projected starter (confirmed) - minutes unclear (model 24),PP standard,13.5,Less,0.648,0.519,0.129,0.352,-106,-125,,PrizePicks / Underdog
 LAC@PHX,LAC,Brandon Ingram,PR,19.47,13,25,23.9,12.3,minutes unclear (+12); projected starter (expected) - minutes unclear (model 24),PP standard,23.5,Less,0.73,0.491,0.239,0.27,-120,-111,,PrizePicks / Underdog
 LAC@PHX,PHX,Collin Gillespie,PR,14.12,8,20,25.7,-1.1,,PP standard,13.5,Less,0.515,0.49,0.025,0.485,-120,-110,,PrizePicks / Underdog
 LAC@PHX,LAC,Brook Lopez,PR,17.04,11,23,24.4,-0.6,lineup: starter (expected),PP standard,17.5,Less,0.567,0.512,0.055,0.433,-104,-115,,PrizePicks / Underdog
-LAC@PHX,PHX,Dillon Brooks,PR,19.24,13,25,28.3,-2.5,lineup: starter (expected),PP standard,17.5,More,0.56,0.51,0.05,0.56,-120,-110,,PrizePicks / Underdog
+LAC@PHX,PHX,Dillon Brooks,PR,19.24,13,25,28.3,-2.5,lineup: starter (confirmed),PP standard,17.5,More,0.56,0.51,0.05,0.56,-120,-110,,PrizePicks / Underdog
 LAC@PHX,PHX,Jordan Goodwin,PRA,14.43,9,20,20.1,2.8,,PP standard,15.5,Less,0.612,0.531,0.081,0.388,100,-130,,PrizePicks / Underdog
 LAC@PHX,LAC,Rui Hachimura,PRA,20.48,14,27,30.5,2.6,lineup: starter (expected),PP standard,21.5,Less,0.589,0.503,0.086,0.411,-112,-115,,PrizePicks / Underdog
 LAC@PHX,LAC,Brandon Ingram,PRA,21.93,16,28,23.9,12.3,minutes unclear (+12); projected starter (expected) - minutes unclear (model 24),PP standard,27.5,Less,0.78,0.497,0.283,0.22,-116,-113,,PrizePicks / Underdog
-LAC@PHX,PHX,Dillon Brooks,PRA,21.38,15,28,28.3,-2.5,lineup: starter (expected),PP standard,20.5,More,0.512,0.487,0.025,0.512,-108,-121,,PrizePicks / Underdog
+LAC@PHX,PHX,Dillon Brooks,PRA,21.38,15,28,28.3,-2.5,lineup: starter (confirmed),PP standard,20.5,More,0.512,0.487,0.025,0.512,-108,-121,,PrizePicks / Underdog
 LAC@PHX,LAC,Darius Garland,PRA,28.85,21,37,32.3,-3.0,lineup: starter (expected),PP standard,27.5,More,0.532,0.498,0.034,0.532,-114,-116,,PrizePicks / Underdog
 LAC@PHX,PHX,Collin Gillespie,PRA,18.08,12,24,25.7,-1.1,,PP standard,17.5,Less,0.518,0.501,0.016,0.482,-115,-116,,PrizePicks / Underdog
 LAC@PHX,LAC,Brook Lopez,PRA,18.56,12,24,24.4,-0.6,lineup: starter (expected),PP standard,18.5,Less,0.537,0.499,0.038,0.463,-115,-114,,PrizePicks / Underdog
-LAC@PHX,PHX,Jalen Green,PRA,21.7,15,29,26.4,-0.7,lineup: starter (expected),PP standard,21.5,Less,0.525,0.5,0.025,0.475,-115,-115,,PrizePicks / Underdog
+LAC@PHX,PHX,Jalen Green,PRA,21.7,15,29,26.4,-0.7,lineup: starter (confirmed),PP standard,21.5,Less,0.525,0.5,0.025,0.475,-115,-115,,PrizePicks / Underdog
 LAC@PHX,LAC,Max Strus,PRA,13.63,8,18,21.0,2.8,,PP standard,14.5,Less,0.601,0.497,0.104,0.399,-116,-113,,PrizePicks / Underdog
-LAC@PHX,PHX,Miles Bridges,PRA,24.29,17,31,29.4,-1.5,lineup: starter (expected),PP standard,23.5,More,0.512,0.491,0.021,0.512,-110,-119,,PrizePicks / Underdog
-LAC@PHX,PHX,Devin Booker,PRA,34.66,27,42,34.3,0.1,lineup: starter (expected),PP standard,34.5,Less,0.512,0.501,0.011,0.488,-114,-115,,PrizePicks / Underdog
-LAC@PHX,PHX,Oso Ighodaro,PRA,14.92,10,20,23.8,4.7,minutes unclear (+5); projected starter (expected) - minutes unclear (model 24),PP standard,16.5,Less,0.637,0.506,0.131,0.363,-112,-118,,PrizePicks / Underdog
+LAC@PHX,PHX,Miles Bridges,PRA,24.29,17,31,29.4,-1.5,lineup: starter (confirmed),PP standard,23.5,More,0.512,0.491,0.021,0.512,-110,-119,,PrizePicks / Underdog
+LAC@PHX,PHX,Devin Booker,PRA,34.66,27,42,34.3,0.1,lineup: starter (confirmed),PP standard,34.5,Less,0.512,0.501,0.011,0.488,-114,-115,,PrizePicks / Underdog
+LAC@PHX,PHX,Oso Ighodaro,PRA,14.92,10,20,23.8,4.7,minutes unclear (+5); projected starter (confirmed) - minutes unclear (model 24),PP standard,16.5,Less,0.637,0.506,0.131,0.363,-112,-118,,PrizePicks / Underdog
 LAC@PHX,LAC,Rui Hachimura,REB,5.79,3,8,30.5,2.6,lineup: starter (expected),PP standard,5.5,More,0.505,0.516,-0.011,0.505,-122,-106,,PrizePicks / Underdog
-LAC@PHX,PHX,Miles Bridges,REB,6.65,4,9,29.4,-1.5,lineup: starter (expected),PP standard,6.5,Less,0.509,0.52,-0.012,0.491,-105,-125,,PrizePicks / Underdog
+LAC@PHX,PHX,Miles Bridges,REB,6.65,4,9,29.4,-1.5,lineup: starter (confirmed),PP standard,6.5,Less,0.509,0.52,-0.012,0.491,-105,-125,,PrizePicks / Underdog
 LAC@PHX,LAC,Max Strus,REB,3.82,2,6,21.0,2.8,,PP standard,3.5,More,0.512,0.559,-0.046,0.512,-148,112,,PrizePicks / Underdog
-LAC@PHX,PHX,Devin Booker,REB,3.32,2,5,34.3,0.1,lineup: starter (expected),PP standard,3.5,Less,0.583,0.527,0.056,0.417,-103,-130,,PrizePicks / Underdog
+LAC@PHX,PHX,Devin Booker,REB,3.32,2,5,34.3,0.1,lineup: starter (confirmed),PP standard,3.5,Less,0.583,0.527,0.056,0.417,-103,-130,,PrizePicks / Underdog
 LAC@PHX,LAC,Brandon Ingram,REB,4.41,2,6,23.9,12.3,minutes unclear (+12); projected starter (expected) - minutes unclear (model 24),PP standard,5.5,Less,0.71,0.555,0.154,0.29,111,-145,,PrizePicks / Underdog
 LAC@PHX,LAC,Darius Garland,REB,2.65,1,4,32.3,-3.0,lineup: starter (expected),book line,2.5,Less,0.523,0.54,-0.017,0.477,102,-139,,Kalshi / Underdog
-LAC@PHX,PHX,Dillon Brooks,REB,3.69,2,5,28.3,-2.5,lineup: starter (expected),PP standard,3.5,Less,0.507,0.518,-0.011,0.493,-107,-125,,PrizePicks / Underdog
-LAC@PHX,PHX,Jalen Green,REB,3.6,2,5,26.4,-0.7,lineup: starter (expected),PP standard,3.5,Less,0.529,0.49,0.039,0.471,-120,-110,,PrizePicks / Underdog
+LAC@PHX,PHX,Dillon Brooks,REB,3.69,2,5,28.3,-2.5,lineup: starter (confirmed),PP standard,3.5,Less,0.507,0.518,-0.011,0.493,-107,-125,,PrizePicks / Underdog
+LAC@PHX,PHX,Jalen Green,REB,3.6,2,5,26.4,-0.7,lineup: starter (confirmed),PP standard,3.5,Less,0.529,0.49,0.039,0.471,-120,-110,,PrizePicks / Underdog
 LAC@PHX,PHX,Collin Gillespie,REB,3.54,2,5,25.7,-1.1,,book line,3.5,Less,0.54,0.544,-0.003,0.46,105,-139,,Kalshi / Underdog
 LAC@PHX,LAC,Brook Lopez,REB,5.39,3,7,24.4,-0.6,lineup: starter (expected),book line,5.5,Less,0.558,0.539,0.019,0.442,103,-136,,Kalshi / Underdog
-LAC@PHX,PHX,Oso Ighodaro,REB,5.26,3,7,23.8,4.7,minutes unclear (+5); projected starter (expected) - minutes unclear (model 24),book line,5.5,Less,0.575,0.458,0.117,0.425,-140,103,,Kalshi / Underdog
-LAC@PHX,PHX,Oso Ighodaro,RA,8.19,5,11,23.8,4.7,minutes unclear (+5); projected starter (expected) - minutes unclear (model 24),PP standard,8.5,Less,0.574,0.452,0.122,0.426,-141,107,,PrizePicks / Underdog
+LAC@PHX,PHX,Oso Ighodaro,REB,5.26,3,7,23.8,4.7,minutes unclear (+5); projected starter (confirmed) - minutes unclear (model 24),book line,5.5,Less,0.575,0.458,0.117,0.425,-140,103,,Kalshi / Underdog
+LAC@PHX,PHX,Oso Ighodaro,RA,8.19,5,11,23.8,4.7,minutes unclear (+5); projected starter (confirmed) - minutes unclear (model 24),PP standard,8.5,Less,0.574,0.452,0.122,0.426,-141,107,,PrizePicks / Underdog
 LAC@PHX,LAC,Brook Lopez,RA,6.91,4,9,24.4,-0.6,lineup: starter (expected),PP standard,6.5,More,0.519,0.545,-0.025,0.519,-140,105,,PrizePicks / Underdog
 LAC@PHX,PHX,Jordan Goodwin,RA,6.55,4,9,20.1,2.8,,PP standard,6.5,Less,0.529,0.484,0.046,0.471,-132,-114,,PrizePicks / Underdog
-LAC@PHX,PHX,Jalen Green,RA,6.5,4,9,26.4,-0.7,lineup: starter (expected),PP standard,6.5,Less,0.534,0.494,0.04,0.466,-118,-112,,PrizePicks / Underdog
+LAC@PHX,PHX,Jalen Green,RA,6.5,4,9,26.4,-0.7,lineup: starter (confirmed),PP standard,6.5,Less,0.534,0.494,0.04,0.466,-118,-112,,PrizePicks / Underdog
 LAC@PHX,LAC,Max Strus,RA,6.17,4,8,21.0,2.8,,PP standard,6.5,Less,0.582,0.508,0.074,0.418,-114,-122,,PrizePicks / Underdog
-LAC@PHX,PHX,Devin Booker,RA,9.02,6,12,34.3,0.1,lineup: starter (expected),PP standard,8.5,More,0.537,0.538,-0.002,0.537,-140,100,,PrizePicks / Underdog
+LAC@PHX,PHX,Devin Booker,RA,9.02,6,12,34.3,0.1,lineup: starter (confirmed),PP standard,8.5,More,0.537,0.538,-0.002,0.537,-140,100,,PrizePicks / Underdog
 LAC@PHX,LAC,Rui Hachimura,RA,7.26,5,10,30.5,2.6,lineup: starter (expected),PP standard,7.5,Less,0.565,0.496,0.07,0.435,-115,-111,,PrizePicks / Underdog
 LAC@PHX,LAC,Darius Garland,RA,9.14,6,12,32.3,-3.0,lineup: starter (expected),PP standard,9.5,Less,0.572,0.551,0.021,0.428,109,-142,,PrizePicks / Underdog
-LAC@PHX,PHX,Miles Bridges,RA,9.64,7,13,29.4,-1.5,lineup: starter (expected),PP standard,9.5,Less,0.51,0.545,-0.034,0.49,105,-140,,PrizePicks / Underdog
+LAC@PHX,PHX,Miles Bridges,RA,9.64,7,13,29.4,-1.5,lineup: starter (confirmed),PP standard,9.5,Less,0.51,0.545,-0.034,0.49,105,-140,,PrizePicks / Underdog
 LAC@PHX,LAC,Brandon Ingram,RA,6.87,4,9,23.9,12.3,minutes unclear (+12); projected starter (expected) - minutes unclear (model 24),PP standard,8.5,Less,0.728,0.455,0.272,0.272,-140,105,,PrizePicks / Underdog
-LAC@PHX,PHX,Dillon Brooks,RA,5.82,3,8,28.3,-2.5,lineup: starter (expected),PP standard,5.5,More,0.512,0.514,-0.001,0.512,-124,-110,,PrizePicks / Underdog
+LAC@PHX,PHX,Dillon Brooks,RA,5.82,3,8,28.3,-2.5,lineup: starter (confirmed),PP standard,5.5,More,0.512,0.514,-0.001,0.512,-124,-110,,PrizePicks / Underdog
 LAC@PHX,PHX,Collin Gillespie,RA,7.5,5,10,25.7,-1.1,,PP standard,6.5,More,0.592,0.559,0.034,0.592,-148,112,,PrizePicks / Underdog
 LAC@PHX,LAC,Brook Lopez,3PM,1.34,0,2,24.4,-0.6,lineup: starter (expected),PP standard,1.5,Less,0.625,0.523,0.102,0.375,-105,-128,4.9,PrizePicks / Underdog
-LAC@PHX,PHX,Jalen Green,3PM,1.75,0,3,26.4,-0.7,lineup: starter (expected),PP standard,1.5,Less,0.513,0.531,-0.018,0.487,100,-130,5.0,PrizePicks / Underdog
+LAC@PHX,PHX,Jalen Green,3PM,1.75,0,3,26.4,-0.7,lineup: starter (confirmed),PP standard,1.5,Less,0.513,0.531,-0.018,0.487,100,-130,5.0,PrizePicks / Underdog
 LAC@PHX,LAC,Brandon Ingram,3PM,1.07,0,2,23.9,12.3,minutes unclear (+12); projected starter (expected) - minutes unclear (model 24),PP standard,1.5,Less,0.71,0.538,0.171,0.29,103,-135,5.2,PrizePicks / Underdog
 LAC@PHX,LAC,Max Strus,3PM,1.76,0,3,21.0,2.8,,book line,1.5,Less,0.507,0.421,0.085,0.493,-162,122,5.3,Kalshi / Underdog
-LAC@PHX,PHX,Dillon Brooks,3PM,1.8,0,3,28.3,-2.5,lineup: starter (expected),PP standard,1.5,More,0.503,0.522,-0.019,0.503,-126,-104,4.8,PrizePicks / Underdog
-LAC@PHX,PHX,Miles Bridges,3PM,1.7,0,3,29.4,-1.5,lineup: starter (expected),book line,1.5,Less,0.522,0.542,-0.02,0.478,105,-136,4.9,Kalshi / Underdog
+LAC@PHX,PHX,Dillon Brooks,3PM,1.8,0,3,28.3,-2.5,lineup: starter (confirmed),PP standard,1.5,More,0.503,0.522,-0.019,0.503,-126,-104,4.8,PrizePicks / Underdog
+LAC@PHX,PHX,Miles Bridges,3PM,1.7,0,3,29.4,-1.5,lineup: starter (confirmed),book line,1.5,Less,0.522,0.542,-0.02,0.478,105,-136,4.9,Kalshi / Underdog
 LAC@PHX,LAC,Rui Hachimura,3PM,1.75,0,3,30.5,2.6,lineup: starter (expected),book line,1.5,Less,0.513,0.399,0.114,0.487,-175,137,5.0,Kalshi / Underdog
-LAC@PHX,PHX,Devin Booker,3PM,2.09,1,3,34.3,0.1,lineup: starter (expected),book line,1.5,More,0.575,0.608,-0.033,0.575,-190,137,6.2,Kalshi / Underdog
+LAC@PHX,PHX,Devin Booker,3PM,2.09,1,3,34.3,0.1,lineup: starter (confirmed),book line,1.5,More,0.575,0.608,-0.033,0.575,-190,137,6.2,Kalshi / Underdog
 LAC@PHX,LAC,Darius Garland,3PM,2.5,1,4,32.3,-3.0,lineup: starter (expected),PP standard,2.5,Less,0.559,0.517,0.042,0.441,-107,-124,6.8,PrizePicks / Underdog
 LAC@PHX,LAC,Kris Dunn,AST,3.34,2,5,23.8,-7.1,minutes unclear (-7),PP standard,3.5,Less,0.576,0.592,-0.016,0.424,128,-175,,PrizePicks / Underdog
 LAC@PHX,LAC,Kris Dunn,PRA,13.3,9,18,23.8,-7.1,minutes unclear (-7),PP standard,11.5,More,0.589,0.488,0.101,0.589,-109,-121,,PrizePicks / Underdog
@@ -392,99 +392,99 @@ UTAH@GS,UTAH,Ace Bailey,PRA,19.46,13,26,28.5,-0.0,lineup: starter (expected),PP 
 UTAH@GS,GS,Charles Bassey,RA,7.72,5,10,19.9,6.8,minutes unclear (+7); projected starter (expected) - minutes unclear (model 20),PP standard,9.5,Less,0.721,0.494,0.227,0.279,-102,103,,PrizePicks / Underdog
 UTAH@GS,UTAH,Brice Sensabaugh,RA,4.62,2,7,20.5,1.0,role up (last 8: 6.9),book line,4.5,Less,0.527,0.429,0.098,0.473,-132,134,,Kalshi / Underdog
 UTAH@GS,UTAH,Jaxson Hayes,RA,5.17,3,7,18.0,1.1,role up (last 8: 7.2),book line,5.5,Less,0.588,0.481,0.107,0.412,-108,108,,Kalshi / Underdog
-NY@CHI,NY,Jalen Brunson,AST,7.04,5,9,38.1,-1.6,lineup: starter (expected),book line,6.5,More,0.548,0.529,0.019,0.548,-130,-101,,Kalshi / Underdog
-NY@CHI,CHI,Buddy Hield,AST,2.11,1,3,23.6,8.2,minutes unclear (+8); projected starter (expected) - minutes unclear (model 24),PP standard,2.5,Less,0.649,0.518,0.131,0.351,-106,-124,,PrizePicks / Underdog
-NY@CHI,CHI,Josh Giddey,AST,8.86,6,12,33.0,-4.6,minutes unclear (-5); lineup: starter (expected),PP standard,8.5,More,0.515,0.467,0.048,0.515,100,-133,,PrizePicks / Underdog
+NY@CHI,NY,Jalen Brunson,AST,7.04,5,9,38.1,-1.6,lineup: starter (confirmed),book line,6.5,More,0.548,0.529,0.019,0.548,-130,-101,,Kalshi / Underdog
+NY@CHI,CHI,Buddy Hield,AST,2.11,1,3,23.6,8.2,minutes unclear (+8); projected starter (confirmed) - minutes unclear (model 24),PP standard,2.5,Less,0.649,0.518,0.131,0.351,-106,-124,,PrizePicks / Underdog
+NY@CHI,CHI,Josh Giddey,AST,8.86,6,12,33.0,-4.6,minutes unclear (-5); lineup: starter (confirmed),PP standard,8.5,More,0.515,0.467,0.048,0.515,100,-133,,PrizePicks / Underdog
 NY@CHI,CHI,Tre Jones,AST,4.39,2,6,24.2,-7.5,minutes unclear (-8); role up (last 8: 6.5),PP standard,4.5,Less,0.562,0.559,0.003,0.438,113,-147,,PrizePicks / Underdog
 NY@CHI,NY,Jose Alvarado,AST,2.81,1,4,16.0,-0.3,,book line,2.5,Less,0.512,0.462,0.05,0.488,-138,101,,Kalshi / Underdog
-NY@CHI,NY,Karl-Anthony Towns,AST,4.14,2,6,36.6,-4.4,minutes unclear (-4); lineup: starter (expected),PP standard,4.5,Less,0.601,0.567,0.034,0.399,116,-154,,PrizePicks / Underdog
-NY@CHI,NY,Mikal Bridges,AST,3.23,1,5,34.3,-6.5,minutes unclear (-6); lineup: starter (expected),PP standard,2.5,More,0.601,0.516,0.084,0.601,-122,-106,,PrizePicks / Underdog
-NY@CHI,NY,OG Anunoby,PTS,16.71,11,23,36.4,-2.3,lineup: starter (expected),PP standard,15.5,More,0.529,0.51,0.019,0.529,-120,-110,,PrizePicks / Underdog
-NY@CHI,NY,Karl-Anthony Towns,PTS,23.35,16,30,36.6,-4.4,minutes unclear (-4); lineup: starter (expected),PP standard,21.5,More,0.563,0.496,0.067,0.563,-114,-118,,PrizePicks / Underdog
+NY@CHI,NY,Karl-Anthony Towns,AST,4.14,2,6,36.6,-4.4,minutes unclear (-4); lineup: starter (confirmed),PP standard,4.5,Less,0.601,0.567,0.034,0.399,116,-154,,PrizePicks / Underdog
+NY@CHI,NY,Mikal Bridges,AST,3.23,1,5,34.3,-6.5,minutes unclear (-6); lineup: starter (confirmed),PP standard,2.5,More,0.601,0.516,0.084,0.601,-122,-106,,PrizePicks / Underdog
+NY@CHI,NY,OG Anunoby,PTS,16.71,11,23,36.4,-2.3,lineup: starter (confirmed),PP standard,15.5,More,0.529,0.51,0.019,0.529,-120,-110,,PrizePicks / Underdog
+NY@CHI,NY,Karl-Anthony Towns,PTS,23.35,16,30,36.6,-4.4,minutes unclear (-4); lineup: starter (confirmed),PP standard,21.5,More,0.563,0.496,0.067,0.563,-114,-118,,PrizePicks / Underdog
 NY@CHI,CHI,Nic Claxton,PTS,8.67,4,13,21.3,0.0,,PP standard,7.5,More,0.544,0.499,0.045,0.544,-114,-115,,PrizePicks / Underdog
 NY@CHI,NY,Miles McBride,PTS,8.71,3,14,22.2,-5.7,minutes unclear (-6),PP standard,6.5,More,0.553,0.506,0.047,0.553,-118,-112,,PrizePicks / Underdog
-NY@CHI,CHI,Jalen Smith,PTS,12.66,7,18,26.6,1.3,lineup: starter (expected),PP standard,12.5,Less,0.541,0.515,0.027,0.459,-106,-120,,PrizePicks / Underdog
-NY@CHI,CHI,Buddy Hield,PTS,11.45,5,17,23.6,8.2,minutes unclear (+8); projected starter (expected) - minutes unclear (model 24); role up (last 8: 15.8),PP standard,13.5,Less,0.654,0.505,0.149,0.346,-114,-119,,PrizePicks / Underdog
-NY@CHI,CHI,Josh Giddey,PTS,14.38,8,20,33.0,-4.6,minutes unclear (-5); lineup: starter (expected),PP standard,12.5,More,0.567,0.469,0.098,0.567,100,-130,,PrizePicks / Underdog
-NY@CHI,NY,Mikal Bridges,PTS,12.13,6,17,34.3,-6.5,minutes unclear (-6); lineup: starter (expected),PP standard,11.5,Less,0.505,0.52,-0.015,0.495,-105,-125,,PrizePicks / Underdog
-NY@CHI,NY,Jalen Brunson,PTS,28.0,20,35,38.1,-1.6,lineup: starter (expected),PP standard,26.5,More,0.541,0.499,0.042,0.541,-114,-115,,PrizePicks / Underdog
-NY@CHI,NY,Landry Shamet,PTS,11.13,6,16,32.6,0.4,lineup: starter (expected),PP standard,11.5,Less,0.568,0.501,0.066,0.432,-115,-116,,PrizePicks / Underdog
+NY@CHI,CHI,Jalen Smith,PTS,12.66,7,18,26.6,1.3,lineup: starter (confirmed),PP standard,12.5,Less,0.541,0.515,0.027,0.459,-106,-120,,PrizePicks / Underdog
+NY@CHI,CHI,Buddy Hield,PTS,11.45,5,17,23.6,8.2,minutes unclear (+8); projected starter (confirmed) - minutes unclear (model 24); role up (last 8: 15.8),PP standard,13.5,Less,0.654,0.505,0.149,0.346,-114,-119,,PrizePicks / Underdog
+NY@CHI,CHI,Josh Giddey,PTS,14.38,8,20,33.0,-4.6,minutes unclear (-5); lineup: starter (confirmed),PP standard,12.5,More,0.567,0.469,0.098,0.567,100,-130,,PrizePicks / Underdog
+NY@CHI,NY,Mikal Bridges,PTS,12.13,6,17,34.3,-6.5,minutes unclear (-6); lineup: starter (confirmed),PP standard,11.5,Less,0.505,0.52,-0.015,0.495,-105,-125,,PrizePicks / Underdog
+NY@CHI,NY,Jalen Brunson,PTS,28.0,20,35,38.1,-1.6,lineup: starter (confirmed),PP standard,26.5,More,0.541,0.499,0.042,0.541,-114,-115,,PrizePicks / Underdog
+NY@CHI,NY,Landry Shamet,PTS,11.13,6,16,32.6,0.4,lineup: starter (confirmed),PP standard,11.5,Less,0.568,0.501,0.066,0.432,-115,-116,,PrizePicks / Underdog
 NY@CHI,CHI,Tre Jones,PTS,13.0,7,18,24.2,-7.5,minutes unclear (-8),PP standard,10.5,More,0.616,0.484,0.132,0.616,-106,-122,,PrizePicks / Underdog
 NY@CHI,NY,Jose Alvarado,PTS,5.91,1,10,16.0,-0.3,,PP standard,5.5,Less,0.554,0.491,0.062,0.446,-122,-113,,PrizePicks / Underdog
-NY@CHI,CHI,Isaac Okoro,PTS,9.77,5,14,30.0,-2.6,lineup: starter (expected),book line,9.5,Less,0.535,0.532,0.002,0.465,100,-132,,Kalshi / Underdog
-NY@CHI,CHI,Matas Buzelis,PTS,18.11,11,25,32.9,-3.9,lineup: starter (expected),PP standard,16.5,More,0.546,0.5,0.046,0.546,-116,-116,,PrizePicks / Underdog
-NY@CHI,NY,Karl-Anthony Towns,PA,27.49,20,35,36.6,-4.4,minutes unclear (-4); lineup: starter (expected),PP standard,25.5,More,0.563,0.518,0.045,0.563,-122,-105,,PrizePicks / Underdog
-NY@CHI,NY,Jalen Brunson,PA,35.04,27,43,38.1,-1.6,lineup: starter (expected),PP standard,33.5,More,0.54,0.504,0.036,0.54,-117,-113,,PrizePicks / Underdog
-NY@CHI,CHI,Buddy Hield,PA,13.56,7,20,23.6,8.2,minutes unclear (+8); projected starter (expected) - minutes unclear (model 24); role up (last 8: 18.8),PP standard,16.5,Less,0.687,0.523,0.164,0.313,-104,-127,,PrizePicks / Underdog
-NY@CHI,CHI,Josh Giddey,PA,23.25,16,30,33.0,-4.6,minutes unclear (-5); lineup: starter (expected),PP standard,20.5,More,0.601,0.505,0.096,0.601,-117,-112,,PrizePicks / Underdog
+NY@CHI,CHI,Isaac Okoro,PTS,9.77,5,14,30.0,-2.6,lineup: starter (confirmed),book line,9.5,Less,0.535,0.532,0.002,0.465,100,-132,,Kalshi / Underdog
+NY@CHI,CHI,Matas Buzelis,PTS,18.11,11,25,32.9,-3.9,lineup: starter (confirmed),PP standard,16.5,More,0.546,0.5,0.046,0.546,-116,-116,,PrizePicks / Underdog
+NY@CHI,NY,Karl-Anthony Towns,PA,27.49,20,35,36.6,-4.4,minutes unclear (-4); lineup: starter (confirmed),PP standard,25.5,More,0.563,0.518,0.045,0.563,-122,-105,,PrizePicks / Underdog
+NY@CHI,NY,Jalen Brunson,PA,35.04,27,43,38.1,-1.6,lineup: starter (confirmed),PP standard,33.5,More,0.54,0.504,0.036,0.54,-117,-113,,PrizePicks / Underdog
+NY@CHI,CHI,Buddy Hield,PA,13.56,7,20,23.6,8.2,minutes unclear (+8); projected starter (confirmed) - minutes unclear (model 24); role up (last 8: 18.8),PP standard,16.5,Less,0.687,0.523,0.164,0.313,-104,-127,,PrizePicks / Underdog
+NY@CHI,CHI,Josh Giddey,PA,23.25,16,30,33.0,-4.6,minutes unclear (-5); lineup: starter (confirmed),PP standard,20.5,More,0.601,0.505,0.096,0.601,-117,-112,,PrizePicks / Underdog
 NY@CHI,NY,Jose Alvarado,PA,8.72,3,13,16.0,-0.3,,PP standard,8.5,Less,0.568,0.505,0.064,0.432,-118,-123,,PrizePicks / Underdog
 NY@CHI,CHI,Tre Jones,PA,17.4,11,23,24.2,-7.5,minutes unclear (-8),PP standard,14.5,More,0.625,0.48,0.145,0.625,-105,-125,,PrizePicks / Underdog
-NY@CHI,NY,Mikal Bridges,PA,15.36,9,21,34.3,-6.5,minutes unclear (-6); lineup: starter (expected),PP standard,13.5,More,0.566,0.361,0.205,0.566,-130,0,,PrizePicks / Underdog
-NY@CHI,CHI,Isaac Okoro,PR,12.83,7,18,30.0,-2.6,lineup: starter (expected),PP standard,11.5,More,0.535,0.514,0.021,0.535,-122,-108,,PrizePicks / Underdog
-NY@CHI,NY,Jalen Brunson,PR,32.08,24,40,38.1,-1.6,lineup: starter (expected),PP standard,29.5,More,0.592,0.518,0.075,0.592,-122,-105,,PrizePicks / Underdog
-NY@CHI,NY,OG Anunoby,PR,23.38,17,30,36.4,-2.3,lineup: starter (expected),PP standard,21.5,More,0.566,0.495,0.071,0.566,-112,-117,,PrizePicks / Underdog
+NY@CHI,NY,Mikal Bridges,PA,15.36,9,21,34.3,-6.5,minutes unclear (-6); lineup: starter (confirmed),PP standard,13.5,More,0.566,0.361,0.205,0.566,-130,0,,PrizePicks / Underdog
+NY@CHI,CHI,Isaac Okoro,PR,12.83,7,18,30.0,-2.6,lineup: starter (confirmed),PP standard,11.5,More,0.535,0.514,0.021,0.535,-122,-108,,PrizePicks / Underdog
+NY@CHI,NY,Jalen Brunson,PR,32.08,24,40,38.1,-1.6,lineup: starter (confirmed),PP standard,29.5,More,0.592,0.518,0.075,0.592,-122,-105,,PrizePicks / Underdog
+NY@CHI,NY,OG Anunoby,PR,23.38,17,30,36.4,-2.3,lineup: starter (confirmed),PP standard,21.5,More,0.566,0.495,0.071,0.566,-112,-117,,PrizePicks / Underdog
 NY@CHI,CHI,Nic Claxton,PR,13.19,8,18,21.3,0.0,,PP standard,12.5,More,0.506,0.494,0.012,0.506,-112,-118,,PrizePicks / Underdog
-NY@CHI,CHI,Jalen Smith,PR,19.75,13,26,26.6,1.3,lineup: starter (expected),PP standard,19.5,Less,0.525,0.498,0.027,0.475,-116,-114,,PrizePicks / Underdog
-NY@CHI,CHI,Matas Buzelis,PR,23.66,16,31,32.9,-3.9,lineup: starter (expected),PP standard,21.5,More,0.571,0.518,0.052,0.571,-124,-106,,PrizePicks / Underdog
-NY@CHI,CHI,Buddy Hield,PR,14.57,8,21,23.6,8.2,minutes unclear (+8); projected starter (expected) - minutes unclear (model 24); role up (last 8: 20.1),PP standard,17.5,Less,0.679,0.519,0.16,0.321,-106,-125,,PrizePicks / Underdog
-NY@CHI,CHI,Josh Giddey,PR,21.29,14,28,33.0,-4.6,minutes unclear (-5); lineup: starter (expected),PP standard,18.5,More,0.607,0.51,0.097,0.607,-120,-110,,PrizePicks / Underdog
-NY@CHI,NY,Mikal Bridges,PR,17.05,11,23,34.3,-6.5,minutes unclear (-6); lineup: starter (expected),PP standard,15.5,More,0.548,0.486,0.063,0.548,-108,-122,,PrizePicks / Underdog
-NY@CHI,NY,Landry Shamet,PR,13.97,8,19,32.6,0.4,lineup: starter (expected),PP standard,13.5,Less,0.511,0.502,0.009,0.489,-114,-116,,PrizePicks / Underdog
-NY@CHI,NY,Karl-Anthony Towns,PR,39.97,32,48,36.6,-4.4,minutes unclear (-4); lineup: starter (expected),PP standard,35.5,More,0.662,0.49,0.172,0.662,-110,-120,,PrizePicks / Underdog
-NY@CHI,NY,Karl-Anthony Towns,PRA,44.1,35,52,36.6,-4.4,minutes unclear (-4); lineup: starter (expected),PP standard,39.5,More,0.662,0.51,0.152,0.662,-120,-110,,PrizePicks / Underdog
-NY@CHI,CHI,Jalen Smith,PRA,21.44,14,28,26.6,1.3,lineup: starter (expected); role up (last 8: 27.1),PP standard,21.5,Less,0.538,0.5,0.038,0.462,-115,-115,,PrizePicks / Underdog
-NY@CHI,CHI,Buddy Hield,PRA,16.68,10,23,23.6,8.2,minutes unclear (+8); projected starter (expected) - minutes unclear (model 24); role up (last 8: 23.1),PP standard,19.5,Less,0.668,0.49,0.178,0.332,-120,-110,,PrizePicks / Underdog
-NY@CHI,CHI,Josh Giddey,PRA,30.16,22,38,33.0,-4.6,minutes unclear (-5); lineup: starter (expected),PP standard,27.5,More,0.586,0.493,0.093,0.586,-115,-122,,PrizePicks / Underdog
-NY@CHI,CHI,Matas Buzelis,PRA,25.33,18,33,32.9,-3.9,lineup: starter (expected),PP standard,23.5,More,0.55,0.51,0.04,0.55,-120,-110,,PrizePicks / Underdog
-NY@CHI,NY,Mikal Bridges,PRA,20.28,14,27,34.3,-6.5,minutes unclear (-6); lineup: starter (expected),PP standard,17.5,More,0.611,0.512,0.099,0.611,-121,-109,,PrizePicks / Underdog
-NY@CHI,NY,OG Anunoby,PRA,25.42,18,32,36.4,-2.3,lineup: starter (expected),PP standard,23.5,More,0.564,0.5,0.064,0.564,-115,-115,,PrizePicks / Underdog
-NY@CHI,NY,Jalen Brunson,PRA,39.12,31,48,38.1,-1.6,lineup: starter (expected),PP standard,37.5,More,0.542,0.486,0.056,0.542,-108,-122,,PrizePicks / Underdog
-NY@CHI,NY,Jalen Brunson,REB,4.07,2,6,38.1,-1.6,lineup: starter (expected),book line,3.5,More,0.561,0.461,0.1,0.561,102,-137,,Kalshi / Underdog
-NY@CHI,NY,OG Anunoby,REB,6.67,4,9,36.4,-2.3,lineup: starter (expected),PP standard,5.5,More,0.63,0.51,0.12,0.63,-120,-110,,PrizePicks / Underdog
+NY@CHI,CHI,Jalen Smith,PR,19.75,13,26,26.6,1.3,lineup: starter (confirmed),PP standard,19.5,Less,0.525,0.498,0.027,0.475,-116,-114,,PrizePicks / Underdog
+NY@CHI,CHI,Matas Buzelis,PR,23.66,16,31,32.9,-3.9,lineup: starter (confirmed),PP standard,21.5,More,0.571,0.518,0.052,0.571,-124,-106,,PrizePicks / Underdog
+NY@CHI,CHI,Buddy Hield,PR,14.57,8,21,23.6,8.2,minutes unclear (+8); projected starter (confirmed) - minutes unclear (model 24); role up (last 8: 20.1),PP standard,17.5,Less,0.679,0.519,0.16,0.321,-106,-125,,PrizePicks / Underdog
+NY@CHI,CHI,Josh Giddey,PR,21.29,14,28,33.0,-4.6,minutes unclear (-5); lineup: starter (confirmed),PP standard,18.5,More,0.607,0.51,0.097,0.607,-120,-110,,PrizePicks / Underdog
+NY@CHI,NY,Mikal Bridges,PR,17.05,11,23,34.3,-6.5,minutes unclear (-6); lineup: starter (confirmed),PP standard,15.5,More,0.548,0.486,0.063,0.548,-108,-122,,PrizePicks / Underdog
+NY@CHI,NY,Landry Shamet,PR,13.97,8,19,32.6,0.4,lineup: starter (confirmed),PP standard,13.5,Less,0.511,0.502,0.009,0.489,-114,-116,,PrizePicks / Underdog
+NY@CHI,NY,Karl-Anthony Towns,PR,39.97,32,48,36.6,-4.4,minutes unclear (-4); lineup: starter (confirmed),PP standard,35.5,More,0.662,0.49,0.172,0.662,-110,-120,,PrizePicks / Underdog
+NY@CHI,NY,Karl-Anthony Towns,PRA,44.1,35,52,36.6,-4.4,minutes unclear (-4); lineup: starter (confirmed),PP standard,39.5,More,0.662,0.51,0.152,0.662,-120,-110,,PrizePicks / Underdog
+NY@CHI,CHI,Jalen Smith,PRA,21.44,14,28,26.6,1.3,lineup: starter (confirmed); role up (last 8: 27.1),PP standard,21.5,Less,0.538,0.5,0.038,0.462,-115,-115,,PrizePicks / Underdog
+NY@CHI,CHI,Buddy Hield,PRA,16.68,10,23,23.6,8.2,minutes unclear (+8); projected starter (confirmed) - minutes unclear (model 24); role up (last 8: 23.1),PP standard,19.5,Less,0.668,0.49,0.178,0.332,-120,-110,,PrizePicks / Underdog
+NY@CHI,CHI,Josh Giddey,PRA,30.16,22,38,33.0,-4.6,minutes unclear (-5); lineup: starter (confirmed),PP standard,27.5,More,0.586,0.493,0.093,0.586,-115,-122,,PrizePicks / Underdog
+NY@CHI,CHI,Matas Buzelis,PRA,25.33,18,33,32.9,-3.9,lineup: starter (confirmed),PP standard,23.5,More,0.55,0.51,0.04,0.55,-120,-110,,PrizePicks / Underdog
+NY@CHI,NY,Mikal Bridges,PRA,20.28,14,27,34.3,-6.5,minutes unclear (-6); lineup: starter (confirmed),PP standard,17.5,More,0.611,0.512,0.099,0.611,-121,-109,,PrizePicks / Underdog
+NY@CHI,NY,OG Anunoby,PRA,25.42,18,32,36.4,-2.3,lineup: starter (confirmed),PP standard,23.5,More,0.564,0.5,0.064,0.564,-115,-115,,PrizePicks / Underdog
+NY@CHI,NY,Jalen Brunson,PRA,39.12,31,48,38.1,-1.6,lineup: starter (confirmed),PP standard,37.5,More,0.542,0.486,0.056,0.542,-108,-122,,PrizePicks / Underdog
+NY@CHI,NY,Jalen Brunson,REB,4.07,2,6,38.1,-1.6,lineup: starter (confirmed),book line,3.5,More,0.561,0.461,0.1,0.561,102,-137,,Kalshi / Underdog
+NY@CHI,NY,OG Anunoby,REB,6.67,4,9,36.4,-2.3,lineup: starter (confirmed),PP standard,5.5,More,0.63,0.51,0.12,0.63,-120,-110,,PrizePicks / Underdog
 NY@CHI,CHI,Nic Claxton,REB,4.52,2,6,21.3,0.0,,PP standard,4.5,Less,0.545,0.458,0.087,0.455,-136,105,,PrizePicks / Underdog
-NY@CHI,CHI,Matas Buzelis,REB,5.55,3,8,32.9,-3.9,lineup: starter (expected),PP standard,5.5,Less,0.531,0.566,-0.035,0.469,116,-152,,PrizePicks / Underdog
-NY@CHI,CHI,Buddy Hield,REB,3.12,1,5,23.6,8.2,minutes unclear (+8); projected starter (expected) - minutes unclear (model 24); role up (last 8: 4.4),PP standard,3.5,Less,0.625,0.51,0.115,0.375,-110,-120,,PrizePicks / Underdog
-NY@CHI,CHI,Jalen Smith,REB,7.09,4,10,26.6,1.3,lineup: starter (expected),PP standard,6.5,More,0.537,0.551,-0.014,0.537,-144,108,,PrizePicks / Underdog
-NY@CHI,CHI,Josh Giddey,REB,6.91,4,9,33.0,-4.6,minutes unclear (-5); lineup: starter (expected),PP standard,6.5,More,0.521,0.478,0.043,0.521,-105,-127,,PrizePicks / Underdog
-NY@CHI,NY,Mikal Bridges,REB,4.92,3,7,34.3,-6.5,minutes unclear (-6); lineup: starter (expected),book line,3.5,More,0.686,0.549,0.137,0.686,-141,108,,Kalshi / Underdog
-NY@CHI,NY,Landry Shamet,REB,2.83,1,4,32.6,0.4,lineup: starter (expected),book line,2.5,More,0.522,0.033,0.49,0.522,-2,-138,,Kalshi / Underdog
-NY@CHI,NY,Karl-Anthony Towns,REB,16.61,13,20,36.6,-4.4,minutes unclear (-4); lineup: starter (expected),PP standard,13.5,More,0.749,0.496,0.253,0.749,-112,-116,,PrizePicks / Underdog
-NY@CHI,CHI,Isaac Okoro,REB,3.06,1,5,30.0,-2.6,lineup: starter (expected); role up (last 8: 4.1),PP standard,2.5,More,0.559,0.47,0.089,0.559,-103,-134,,PrizePicks / Underdog
-NY@CHI,NY,Jalen Brunson,RA,11.12,8,14,38.1,-1.6,lineup: starter (expected),book line,10.5,More,0.546,0.46,0.087,0.546,104,-136,,Kalshi / Underdog
-NY@CHI,NY,Karl-Anthony Towns,RA,20.75,16,25,36.6,-4.4,minutes unclear (-4); lineup: starter (expected),PP standard,17.5,More,0.726,0.531,0.195,0.726,-130,100,,PrizePicks / Underdog
-NY@CHI,CHI,Buddy Hield,RA,5.23,3,8,23.6,8.2,minutes unclear (+8); projected starter (expected) - minutes unclear (model 24); role up (last 8: 7.4),PP standard,6.5,Less,0.702,0.558,0.145,0.298,110,-150,,PrizePicks / Underdog
-NY@CHI,CHI,Josh Giddey,RA,15.78,12,20,33.0,-4.6,minutes unclear (-5); lineup: starter (expected),PP standard,14.5,More,0.584,0.525,0.059,0.584,-128,-103,,PrizePicks / Underdog
-NY@CHI,NY,Mikal Bridges,RA,8.15,5,11,34.3,-6.5,minutes unclear (-6); lineup: starter (expected),PP standard,6.5,More,0.664,0.516,0.147,0.664,-122,-106,,PrizePicks / Underdog
-NY@CHI,NY,Jalen Brunson,3PM,2.61,1,4,38.1,-1.6,lineup: starter (expected),PP standard,2.5,Less,0.534,0.496,0.038,0.466,-118,-114,7.7,PrizePicks / Underdog
-NY@CHI,CHI,Isaac Okoro,3PM,1.38,0,2,30.0,-2.6,lineup: starter (expected),book line,1.5,Less,0.617,0.602,0.015,0.383,135,-180,4.3,Kalshi / Underdog
-NY@CHI,CHI,Jalen Smith,3PM,2.0,1,3,26.6,1.3,lineup: starter (expected),book line,1.5,More,0.545,0.581,-0.035,0.545,-164,123,5.7,Kalshi / Underdog
-NY@CHI,CHI,Buddy Hield,3PM,2.62,1,4,23.6,8.2,minutes unclear (+8); projected starter (expected) - minutes unclear (model 24); role up (last 8: 4.0),book line,2.5,Less,0.534,0.417,0.117,0.466,-165,125,7.7,Kalshi / Underdog
-NY@CHI,CHI,Josh Giddey,3PM,1.66,0,3,33.0,-4.6,minutes unclear (-5); lineup: starter (expected),book line,1.5,Less,0.539,0.613,-0.074,0.461,141,-192,5.0,Kalshi / Underdog
-NY@CHI,NY,Mikal Bridges,3PM,1.49,0,3,34.3,-6.5,minutes unclear (-6); lineup: starter (expected),book line,1.5,Less,0.58,0.568,0.012,0.42,116,-155,4.3,Kalshi / Underdog
-NY@CHI,NY,OG Anunoby,3PM,2.07,1,3,36.4,-2.3,lineup: starter (expected),book line,1.5,More,0.57,0.558,0.012,0.57,-150,110,5.9,Kalshi / Underdog
-NY@CHI,NY,Karl-Anthony Towns,3PM,1.63,0,3,36.6,-4.4,minutes unclear (-4); lineup: starter (expected),PP standard,1.5,Less,0.546,0.479,0.067,0.454,-127,-106,5.9,PrizePicks / Underdog
-NY@CHI,CHI,Matas Buzelis,3PM,2.6,1,4,32.9,-3.9,lineup: starter (expected),book line,2.5,Less,0.537,0.594,-0.056,0.463,130,-174,7.6,Kalshi / Underdog
-NY@CHI,CHI,Isaac Okoro,AST,1.59,0,3,30.0,-2.6,lineup: starter (expected),PP standard,1.5,Less,0.551,0.48,0.072,0.449,-125,-105,,PrizePicks / Underdog
-NY@CHI,NY,OG Anunoby,AST,2.04,1,3,36.4,-2.3,lineup: starter (expected),book line,1.5,More,0.579,0.609,-0.03,0.579,-185,140,,Kalshi / Underdog
-NY@CHI,CHI,Matas Buzelis,AST,1.67,0,3,32.9,-3.9,lineup: starter (expected),book line,1.5,Less,0.528,0.468,0.06,0.472,-132,100,,Kalshi / Underdog
-NY@CHI,CHI,Jalen Smith,AST,1.69,0,3,26.6,1.3,lineup: starter (expected); role up (last 8: 2.8),book line,1.5,Less,0.517,0.449,0.068,0.483,-144,108,,Kalshi / Underdog
-NY@CHI,NY,Landry Shamet,AST,2.0,1,3,32.6,0.4,lineup: starter (expected),book line,1.5,More,0.564,0.611,-0.047,0.564,-190,140,,Kalshi / Underdog
-NY@CHI,CHI,Isaac Okoro,PRA,14.42,9,20,30.0,-2.6,lineup: starter (expected),PP standard,13.5,More,0.507,0.484,0.023,0.507,-103,-118,,PrizePicks / Underdog
+NY@CHI,CHI,Matas Buzelis,REB,5.55,3,8,32.9,-3.9,lineup: starter (confirmed),PP standard,5.5,Less,0.531,0.566,-0.035,0.469,116,-152,,PrizePicks / Underdog
+NY@CHI,CHI,Buddy Hield,REB,3.12,1,5,23.6,8.2,minutes unclear (+8); projected starter (confirmed) - minutes unclear (model 24); role up (last 8: 4.4),PP standard,3.5,Less,0.625,0.51,0.115,0.375,-110,-120,,PrizePicks / Underdog
+NY@CHI,CHI,Jalen Smith,REB,7.09,4,10,26.6,1.3,lineup: starter (confirmed),PP standard,6.5,More,0.537,0.551,-0.014,0.537,-144,108,,PrizePicks / Underdog
+NY@CHI,CHI,Josh Giddey,REB,6.91,4,9,33.0,-4.6,minutes unclear (-5); lineup: starter (confirmed),PP standard,6.5,More,0.521,0.478,0.043,0.521,-105,-127,,PrizePicks / Underdog
+NY@CHI,NY,Mikal Bridges,REB,4.92,3,7,34.3,-6.5,minutes unclear (-6); lineup: starter (confirmed),book line,3.5,More,0.686,0.549,0.137,0.686,-141,108,,Kalshi / Underdog
+NY@CHI,NY,Landry Shamet,REB,2.83,1,4,32.6,0.4,lineup: starter (confirmed),book line,2.5,More,0.522,0.033,0.49,0.522,-2,-138,,Kalshi / Underdog
+NY@CHI,NY,Karl-Anthony Towns,REB,16.61,13,20,36.6,-4.4,minutes unclear (-4); lineup: starter (confirmed),PP standard,13.5,More,0.749,0.496,0.253,0.749,-112,-116,,PrizePicks / Underdog
+NY@CHI,CHI,Isaac Okoro,REB,3.06,1,5,30.0,-2.6,lineup: starter (confirmed); role up (last 8: 4.1),PP standard,2.5,More,0.559,0.47,0.089,0.559,-103,-134,,PrizePicks / Underdog
+NY@CHI,NY,Jalen Brunson,RA,11.12,8,14,38.1,-1.6,lineup: starter (confirmed),book line,10.5,More,0.546,0.46,0.087,0.546,104,-136,,Kalshi / Underdog
+NY@CHI,NY,Karl-Anthony Towns,RA,20.75,16,25,36.6,-4.4,minutes unclear (-4); lineup: starter (confirmed),PP standard,17.5,More,0.726,0.531,0.195,0.726,-130,100,,PrizePicks / Underdog
+NY@CHI,CHI,Buddy Hield,RA,5.23,3,8,23.6,8.2,minutes unclear (+8); projected starter (confirmed) - minutes unclear (model 24); role up (last 8: 7.4),PP standard,6.5,Less,0.702,0.558,0.145,0.298,110,-150,,PrizePicks / Underdog
+NY@CHI,CHI,Josh Giddey,RA,15.78,12,20,33.0,-4.6,minutes unclear (-5); lineup: starter (confirmed),PP standard,14.5,More,0.584,0.525,0.059,0.584,-128,-103,,PrizePicks / Underdog
+NY@CHI,NY,Mikal Bridges,RA,8.15,5,11,34.3,-6.5,minutes unclear (-6); lineup: starter (confirmed),PP standard,6.5,More,0.664,0.516,0.147,0.664,-122,-106,,PrizePicks / Underdog
+NY@CHI,NY,Jalen Brunson,3PM,2.61,1,4,38.1,-1.6,lineup: starter (confirmed),PP standard,2.5,Less,0.534,0.496,0.038,0.466,-118,-114,7.7,PrizePicks / Underdog
+NY@CHI,CHI,Isaac Okoro,3PM,1.38,0,2,30.0,-2.6,lineup: starter (confirmed),book line,1.5,Less,0.617,0.602,0.015,0.383,135,-180,4.3,Kalshi / Underdog
+NY@CHI,CHI,Jalen Smith,3PM,2.0,1,3,26.6,1.3,lineup: starter (confirmed),book line,1.5,More,0.545,0.581,-0.035,0.545,-164,123,5.7,Kalshi / Underdog
+NY@CHI,CHI,Buddy Hield,3PM,2.62,1,4,23.6,8.2,minutes unclear (+8); projected starter (confirmed) - minutes unclear (model 24); role up (last 8: 4.0),book line,2.5,Less,0.534,0.417,0.117,0.466,-165,125,7.7,Kalshi / Underdog
+NY@CHI,CHI,Josh Giddey,3PM,1.66,0,3,33.0,-4.6,minutes unclear (-5); lineup: starter (confirmed),book line,1.5,Less,0.539,0.613,-0.074,0.461,141,-192,5.0,Kalshi / Underdog
+NY@CHI,NY,Mikal Bridges,3PM,1.49,0,3,34.3,-6.5,minutes unclear (-6); lineup: starter (confirmed),book line,1.5,Less,0.58,0.568,0.012,0.42,116,-155,4.3,Kalshi / Underdog
+NY@CHI,NY,OG Anunoby,3PM,2.07,1,3,36.4,-2.3,lineup: starter (confirmed),book line,1.5,More,0.57,0.558,0.012,0.57,-150,110,5.9,Kalshi / Underdog
+NY@CHI,NY,Karl-Anthony Towns,3PM,1.63,0,3,36.6,-4.4,minutes unclear (-4); lineup: starter (confirmed),PP standard,1.5,Less,0.546,0.479,0.067,0.454,-127,-106,5.9,PrizePicks / Underdog
+NY@CHI,CHI,Matas Buzelis,3PM,2.6,1,4,32.9,-3.9,lineup: starter (confirmed),book line,2.5,Less,0.537,0.594,-0.056,0.463,130,-174,7.6,Kalshi / Underdog
+NY@CHI,CHI,Isaac Okoro,AST,1.59,0,3,30.0,-2.6,lineup: starter (confirmed),PP standard,1.5,Less,0.551,0.48,0.072,0.449,-125,-105,,PrizePicks / Underdog
+NY@CHI,NY,OG Anunoby,AST,2.04,1,3,36.4,-2.3,lineup: starter (confirmed),book line,1.5,More,0.579,0.609,-0.03,0.579,-185,140,,Kalshi / Underdog
+NY@CHI,CHI,Matas Buzelis,AST,1.67,0,3,32.9,-3.9,lineup: starter (confirmed),book line,1.5,Less,0.528,0.468,0.06,0.472,-132,100,,Kalshi / Underdog
+NY@CHI,CHI,Jalen Smith,AST,1.69,0,3,26.6,1.3,lineup: starter (confirmed); role up (last 8: 2.8),book line,1.5,Less,0.517,0.449,0.068,0.483,-144,108,,Kalshi / Underdog
+NY@CHI,NY,Landry Shamet,AST,2.0,1,3,32.6,0.4,lineup: starter (confirmed),book line,1.5,More,0.564,0.611,-0.047,0.564,-190,140,,Kalshi / Underdog
+NY@CHI,CHI,Isaac Okoro,PRA,14.42,9,20,30.0,-2.6,lineup: starter (confirmed),PP standard,13.5,More,0.507,0.484,0.023,0.507,-103,-118,,PrizePicks / Underdog
 NY@CHI,CHI,Nic Claxton,PRA,14.89,9,20,21.3,0.0,,PP standard,14.5,Less,0.508,0.018,0.49,0.492,-112,-1,,PrizePicks / Underdog
 NY@CHI,CHI,Tre Jones,PRA,19.9,13,26,24.2,-7.5,minutes unclear (-8),PP standard,16.5,More,0.642,0.433,0.209,0.642,-6,-8,,PrizePicks / Underdog
-NY@CHI,NY,Landry Shamet,PRA,15.96,10,21,32.6,0.4,lineup: starter (expected),PP standard,15.5,Less,0.513,0.497,0.016,0.487,-115,-112,,PrizePicks / Underdog
+NY@CHI,NY,Landry Shamet,PRA,15.96,10,21,32.6,0.4,lineup: starter (confirmed),PP standard,15.5,Less,0.513,0.497,0.016,0.487,-115,-112,,PrizePicks / Underdog
 NY@CHI,NY,Miles McBride,3PM,1.91,0,3,22.2,-5.7,minutes unclear (-6),PP standard,1.5,More,0.507,0.516,-0.009,0.507,-124,-108,5.0,PrizePicks / Underdog
-NY@CHI,NY,Landry Shamet,3PM,2.26,1,4,32.6,0.4,lineup: starter (expected),book line,2.5,Less,0.609,0.559,0.05,0.391,111,-151,5.8,Kalshi / Underdog
-NY@CHI,CHI,Matas Buzelis,PA,19.78,13,27,32.9,-3.9,lineup: starter (expected),PP standard,18.5,More,0.528,0.502,0.025,0.528,-116,-114,,PrizePicks / Underdog
-NY@CHI,NY,OG Anunoby,PA,18.75,12,25,36.4,-2.3,lineup: starter (expected),PP standard,17.5,More,0.529,0.51,0.019,0.529,-120,-110,,PrizePicks / Underdog
-NY@CHI,CHI,Jalen Smith,PA,14.35,8,20,26.6,1.3,lineup: starter (expected); role up (last 8: 19.2),PP standard,14.5,Less,0.553,0.509,0.044,0.447,-111,-120,,PrizePicks / Underdog
-NY@CHI,NY,Landry Shamet,PA,13.13,7,18,32.6,0.4,lineup: starter (expected),PP standard,13.5,Less,0.566,0.525,0.041,0.434,-103,-128,,PrizePicks / Underdog
-NY@CHI,CHI,Jalen Smith,RA,8.78,6,12,26.6,1.3,lineup: starter (expected),PP standard,8.5,Less,0.505,0.46,0.044,0.495,-135,104,,PrizePicks / Underdog
-NY@CHI,NY,OG Anunoby,RA,8.71,6,11,36.4,-2.3,lineup: starter (expected),PP standard,7.5,More,0.612,0.531,0.082,0.612,-130,100,,PrizePicks / Underdog
-NY@CHI,CHI,Matas Buzelis,RA,7.22,5,10,32.9,-3.9,lineup: starter (expected),PP standard,6.5,More,0.562,0.361,0.201,0.562,-130,0,,PrizePicks / Underdog
-NY@CHI,NY,Landry Shamet,RA,4.83,3,7,32.6,0.4,lineup: starter (expected),PP standard,4.5,More,0.511,0.502,0.009,0.511,-116,-114,,PrizePicks / Underdog
-NY@CHI,CHI,Isaac Okoro,PA,11.36,6,16,30.0,-2.6,lineup: starter (expected),PP standard,11.5,Less,0.561,0.522,0.039,0.439,109,-109,,PrizePicks / Underdog
-NY@CHI,CHI,Isaac Okoro,RA,4.64,2,7,30.0,-2.6,lineup: starter (expected),book line,4.5,Less,0.525,0.553,-0.027,0.475,115,-135,,Kalshi / Underdog
+NY@CHI,NY,Landry Shamet,3PM,2.26,1,4,32.6,0.4,lineup: starter (confirmed),book line,2.5,Less,0.609,0.559,0.05,0.391,111,-151,5.8,Kalshi / Underdog
+NY@CHI,CHI,Matas Buzelis,PA,19.78,13,27,32.9,-3.9,lineup: starter (confirmed),PP standard,18.5,More,0.528,0.502,0.025,0.528,-116,-114,,PrizePicks / Underdog
+NY@CHI,NY,OG Anunoby,PA,18.75,12,25,36.4,-2.3,lineup: starter (confirmed),PP standard,17.5,More,0.529,0.51,0.019,0.529,-120,-110,,PrizePicks / Underdog
+NY@CHI,CHI,Jalen Smith,PA,14.35,8,20,26.6,1.3,lineup: starter (confirmed); role up (last 8: 19.2),PP standard,14.5,Less,0.553,0.509,0.044,0.447,-111,-120,,PrizePicks / Underdog
+NY@CHI,NY,Landry Shamet,PA,13.13,7,18,32.6,0.4,lineup: starter (confirmed),PP standard,13.5,Less,0.566,0.525,0.041,0.434,-103,-128,,PrizePicks / Underdog
+NY@CHI,CHI,Jalen Smith,RA,8.78,6,12,26.6,1.3,lineup: starter (confirmed),PP standard,8.5,Less,0.505,0.46,0.044,0.495,-135,104,,PrizePicks / Underdog
+NY@CHI,NY,OG Anunoby,RA,8.71,6,11,36.4,-2.3,lineup: starter (confirmed),PP standard,7.5,More,0.612,0.531,0.082,0.612,-130,100,,PrizePicks / Underdog
+NY@CHI,CHI,Matas Buzelis,RA,7.22,5,10,32.9,-3.9,lineup: starter (confirmed),PP standard,6.5,More,0.562,0.361,0.201,0.562,-130,0,,PrizePicks / Underdog
+NY@CHI,NY,Landry Shamet,RA,4.83,3,7,32.6,0.4,lineup: starter (confirmed),PP standard,4.5,More,0.511,0.502,0.009,0.511,-116,-114,,PrizePicks / Underdog
+NY@CHI,CHI,Isaac Okoro,PA,11.36,6,16,30.0,-2.6,lineup: starter (confirmed),PP standard,11.5,Less,0.561,0.522,0.039,0.439,109,-109,,PrizePicks / Underdog
+NY@CHI,CHI,Isaac Okoro,RA,4.64,2,7,30.0,-2.6,lineup: starter (confirmed),book line,4.5,Less,0.525,0.553,-0.027,0.475,115,-135,,Kalshi / Underdog
 NY@CHI,CHI,Patrick Williams,PTS,7.02,3,11,20.8,2.8,,PP standard,7.5,Less,0.595,0.539,0.056,0.405,118,-116,,PrizePicks / Underdog
 NY@CHI,CHI,Nic Claxton,PA,10.37,6,15,21.3,0.0,,book line,9.5,More,0.518,0.504,0.014,0.518,-101,102,,Kalshi / Underdog
 NY@CHI,CHI,Tre Jones,PR,15.5,9,21,24.2,-7.5,minutes unclear (-8),book line,13.5,More,0.581,0.501,0.08,0.581,100,101,,Kalshi / Underdog
@@ -496,93 +496,93 @@ NY@CHI,CHI,Patrick Williams,3PM,1.18,0,2,20.8,2.8,,book line,1.5,Less,0.681,0.63
 NY@CHI,NY,Miles McBride,PRA,12.94,6,19,22.2,-5.7,minutes unclear (-6),PP standard,10.5,More,0.552,0.5,0.052,0.552,-128,-128,,PrizePicks / Underdog
 NY@CHI,CHI,Patrick Williams,REB,2.79,1,4,20.8,2.8,,PP standard,2.5,More,0.504,0.5,0.004,0.504,-119,-119,,PrizePicks / Underdog
 TOR@HOU,HOU,Jabari Smith Jr,AST,1.78,1,3,34.7,-0.1,,book line,1.5,More,0.515,0.548,-0.033,0.515,-140,108,,Kalshi / Underdog
-TOR@HOU,HOU,Amen Thompson,AST,4.0,2,6,35.7,2.5,lineup: starter (expected),PP standard,4.5,Less,0.632,0.557,0.074,0.368,111,-148,,PrizePicks / Underdog
+TOR@HOU,HOU,Amen Thompson,AST,4.0,2,6,35.7,2.5,lineup: starter (confirmed),PP standard,4.5,Less,0.632,0.557,0.074,0.368,111,-148,,PrizePicks / Underdog
 TOR@HOU,HOU,Reed Sheppard,AST,2.78,1,4,21.8,1.3,,book line,2.5,Less,0.501,0.411,0.089,0.499,-165,130,,Kalshi / Underdog
-TOR@HOU,TOR,Scottie Barnes,AST,5.01,3,7,35.0,3.3,lineup: starter (expected),PP standard,5.5,Less,0.612,0.573,0.039,0.388,119,-159,,PrizePicks / Underdog
-TOR@HOU,HOU,Kevin Durant,AST,3.9,2,6,35.3,-0.1,lineup: starter (expected),book line,3.5,More,0.538,0.539,-0.001,0.538,-134,104,,Kalshi / Underdog
-TOR@HOU,HOU,Alperen Sengun,AST,6.33,4,9,32.9,1.5,lineup: starter (expected),PP standard,6.5,Less,0.559,0.51,0.049,0.441,-110,-120,,PrizePicks / Underdog
-TOR@HOU,TOR,Immanuel Quickley,AST,6.42,4,9,34.8,-0.6,lineup: starter (expected); role up (last 8: 8.5),PP standard,6.5,Less,0.542,0.49,0.053,0.458,-125,-114,,PrizePicks / Underdog
+TOR@HOU,TOR,Scottie Barnes,AST,5.01,3,7,35.0,3.3,lineup: starter (confirmed),PP standard,5.5,Less,0.612,0.573,0.039,0.388,119,-159,,PrizePicks / Underdog
+TOR@HOU,HOU,Kevin Durant,AST,3.9,2,6,35.3,-0.1,lineup: starter (confirmed),book line,3.5,More,0.538,0.539,-0.001,0.538,-134,104,,Kalshi / Underdog
+TOR@HOU,HOU,Alperen Sengun,AST,6.33,4,9,32.9,1.5,lineup: starter (confirmed),PP standard,6.5,Less,0.559,0.51,0.049,0.441,-110,-120,,PrizePicks / Underdog
+TOR@HOU,TOR,Immanuel Quickley,AST,6.42,4,9,34.8,-0.6,lineup: starter (confirmed); role up (last 8: 8.5),PP standard,6.5,Less,0.542,0.49,0.053,0.458,-125,-114,,PrizePicks / Underdog
 TOR@HOU,TOR,Jamal Shead,AST,5.47,3,8,23.7,-5.4,minutes unclear (-5),PP standard,5.5,Less,0.538,0.559,-0.021,0.462,112,-149,,PrizePicks / Underdog
-TOR@HOU,HOU,Alperen Sengun,PTS,19.99,13,26,32.9,1.5,lineup: starter (expected),PP standard,19.5,Less,0.501,0.49,0.011,0.499,-122,-112,,PrizePicks / Underdog
+TOR@HOU,HOU,Alperen Sengun,PTS,19.99,13,26,32.9,1.5,lineup: starter (confirmed),PP standard,19.5,Less,0.501,0.49,0.011,0.499,-122,-112,,PrizePicks / Underdog
 TOR@HOU,TOR,Collin Murray-Boyles,PTS,10.62,5,15,25.2,0.2,,book line,9.5,More,0.524,0.531,-0.007,0.524,-129,101,,Kalshi / Underdog
-TOR@HOU,TOR,Allen Graves,PTS,7.08,3,11,22.2,5.2,minutes unclear (+5); small sample; projected starter (expected) - minutes unclear (model 22),PP standard,7.5,Less,0.594,0.505,0.089,0.406,-115,-120,,PrizePicks / Underdog
+TOR@HOU,TOR,Allen Graves,PTS,7.08,3,11,22.2,5.2,minutes unclear (+5); small sample; projected starter (confirmed) - minutes unclear (model 22),PP standard,7.5,Less,0.594,0.505,0.089,0.406,-115,-120,,PrizePicks / Underdog
 TOR@HOU,HOU,Reed Sheppard,PTS,10.02,5,15,21.8,1.3,,PP standard,10.5,Less,0.582,0.499,0.083,0.418,-115,-114,,PrizePicks / Underdog
-TOR@HOU,TOR,Jakob Poeltl,PTS,11.04,6,16,27.2,0.1,lineup: starter (expected),PP standard,10.5,Less,0.514,0.541,-0.027,0.486,105,-135,,PrizePicks / Underdog
-TOR@HOU,TOR,Ja'Kobe Walter,PTS,11.92,6,17,32.4,2.6,lineup: starter (expected),PP standard,11.5,Less,0.515,0.48,0.035,0.485,-125,-105,,PrizePicks / Underdog
-TOR@HOU,TOR,Scottie Barnes,PTS,23.86,17,31,35.0,3.3,lineup: starter (expected),PP standard,24.5,Less,0.554,0.484,0.07,0.446,-126,-110,,PrizePicks / Underdog
-TOR@HOU,TOR,Immanuel Quickley,PTS,18.34,12,25,34.8,-0.6,lineup: starter (expected),PP standard,17.5,More,0.512,0.506,0.006,0.512,-119,-113,,PrizePicks / Underdog
-TOR@HOU,HOU,Amen Thompson,PTS,16.71,11,22,35.7,2.5,lineup: starter (expected),PP standard,16.5,Less,0.525,0.5,0.025,0.475,-114,-114,,PrizePicks / Underdog
-TOR@HOU,HOU,Kevin Durant,PTS,21.05,14,27,35.3,-0.1,lineup: starter (expected),PP standard,21.5,Less,0.55,0.497,0.053,0.45,-115,-112,,PrizePicks / Underdog
+TOR@HOU,TOR,Jakob Poeltl,PTS,11.04,6,16,27.2,0.1,lineup: starter (confirmed),PP standard,10.5,Less,0.514,0.541,-0.027,0.486,105,-135,,PrizePicks / Underdog
+TOR@HOU,TOR,Ja'Kobe Walter,PTS,11.92,6,17,32.4,2.6,lineup: starter (confirmed),PP standard,11.5,Less,0.515,0.48,0.035,0.485,-125,-105,,PrizePicks / Underdog
+TOR@HOU,TOR,Scottie Barnes,PTS,23.86,17,31,35.0,3.3,lineup: starter (confirmed),PP standard,24.5,Less,0.554,0.484,0.07,0.446,-126,-110,,PrizePicks / Underdog
+TOR@HOU,TOR,Immanuel Quickley,PTS,18.34,12,25,34.8,-0.6,lineup: starter (confirmed),PP standard,17.5,More,0.512,0.506,0.006,0.512,-119,-113,,PrizePicks / Underdog
+TOR@HOU,HOU,Amen Thompson,PTS,16.71,11,22,35.7,2.5,lineup: starter (confirmed),PP standard,16.5,Less,0.525,0.5,0.025,0.475,-114,-114,,PrizePicks / Underdog
+TOR@HOU,HOU,Kevin Durant,PTS,21.05,14,27,35.3,-0.1,lineup: starter (confirmed),PP standard,21.5,Less,0.55,0.497,0.053,0.45,-115,-112,,PrizePicks / Underdog
 TOR@HOU,HOU,Tari Eason,PTS,9.96,5,15,25.7,1.0,,PP standard,10.5,Less,0.591,0.516,0.075,0.409,-106,-121,,PrizePicks / Underdog
 TOR@HOU,HOU,Jabari Smith Jr,PTS,14.48,9,20,34.7,-0.1,,PP standard,13.5,More,0.519,0.516,0.002,0.519,-122,-106,,PrizePicks / Underdog
 TOR@HOU,TOR,Jamal Shead,PTS,7.77,3,12,23.7,-5.4,minutes unclear (-5),PP standard,6.5,More,0.543,0.473,0.07,0.543,-102,-129,,PrizePicks / Underdog
-TOR@HOU,HOU,Alperen Sengun,PA,26.32,19,33,32.9,1.5,lineup: starter (expected),PP standard,26.5,Less,0.533,0.502,0.031,0.467,-110,-112,,PrizePicks / Underdog
-TOR@HOU,HOU,Kevin Durant,PA,24.95,18,32,35.3,-0.1,lineup: starter (expected),PP standard,25.5,Less,0.553,0.501,0.051,0.447,-105,-106,,PrizePicks / Underdog
+TOR@HOU,HOU,Alperen Sengun,PA,26.32,19,33,32.9,1.5,lineup: starter (confirmed),PP standard,26.5,Less,0.533,0.502,0.031,0.467,-110,-112,,PrizePicks / Underdog
+TOR@HOU,HOU,Kevin Durant,PA,24.95,18,32,35.3,-0.1,lineup: starter (confirmed),PP standard,25.5,Less,0.553,0.501,0.051,0.447,-105,-106,,PrizePicks / Underdog
 TOR@HOU,HOU,Jabari Smith Jr,PA,16.26,10,22,34.7,-0.1,,PP standard,15.5,More,0.505,0.523,-0.018,0.505,-125,-103,,PrizePicks / Underdog
 TOR@HOU,HOU,Reed Sheppard,PA,12.79,7,18,21.8,1.3,,PP standard,13.5,Less,0.589,0.49,0.1,0.411,-120,-110,,PrizePicks / Underdog
-TOR@HOU,TOR,Immanuel Quickley,PA,24.76,17,32,34.8,-0.6,lineup: starter (expected),PP standard,24.5,Less,0.517,0.505,0.012,0.483,-115,-120,,PrizePicks / Underdog
-TOR@HOU,TOR,Scottie Barnes,PA,28.88,21,36,35.0,3.3,lineup: starter (expected),PP standard,30.5,Less,0.591,0.513,0.078,0.409,-112,-125,,PrizePicks / Underdog
-TOR@HOU,HOU,Amen Thompson,PA,20.71,14,27,35.7,2.5,lineup: starter (expected),PP standard,21.5,Less,0.572,0.982,-0.41,0.428,-1,-125,,PrizePicks / Underdog
+TOR@HOU,TOR,Immanuel Quickley,PA,24.76,17,32,34.8,-0.6,lineup: starter (confirmed),PP standard,24.5,Less,0.517,0.505,0.012,0.483,-115,-120,,PrizePicks / Underdog
+TOR@HOU,TOR,Scottie Barnes,PA,28.88,21,36,35.0,3.3,lineup: starter (confirmed),PP standard,30.5,Less,0.591,0.513,0.078,0.409,-112,-125,,PrizePicks / Underdog
+TOR@HOU,HOU,Amen Thompson,PA,20.71,14,27,35.7,2.5,lineup: starter (confirmed),PP standard,21.5,Less,0.572,0.982,-0.41,0.428,-1,-125,,PrizePicks / Underdog
 TOR@HOU,TOR,Jamal Shead,PA,13.24,8,18,23.7,-5.4,minutes unclear (-5),PP standard,11.5,More,0.573,0.502,0.071,0.573,-116,-114,,PrizePicks / Underdog
 TOR@HOU,TOR,Collin Murray-Boyles,PR,15.71,10,21,25.2,0.2,,PP standard,15.5,Less,0.53,0.501,0.029,0.47,-114,-115,,PrizePicks / Underdog
-TOR@HOU,HOU,Kevin Durant,PR,26.17,19,33,35.3,-0.1,lineup: starter (expected),PP standard,26.5,Less,0.543,0.498,0.045,0.457,-112,-110,,PrizePicks / Underdog
-TOR@HOU,HOU,Amen Thompson,PR,23.22,17,30,35.7,2.5,lineup: starter (expected),PP standard,23.5,Less,0.545,0.492,0.053,0.455,-116,-108,,PrizePicks / Underdog
+TOR@HOU,HOU,Kevin Durant,PR,26.17,19,33,35.3,-0.1,lineup: starter (confirmed),PP standard,26.5,Less,0.543,0.498,0.045,0.457,-112,-110,,PrizePicks / Underdog
+TOR@HOU,HOU,Amen Thompson,PR,23.22,17,30,35.7,2.5,lineup: starter (confirmed),PP standard,23.5,Less,0.545,0.492,0.053,0.455,-116,-108,,PrizePicks / Underdog
 TOR@HOU,HOU,Reed Sheppard,PR,12.08,6,17,21.8,1.3,,PP standard,12.5,Less,0.574,0.484,0.091,0.426,-123,-107,,PrizePicks / Underdog
-TOR@HOU,TOR,Allen Graves,PR,11.0,6,16,22.2,5.2,minutes unclear (+5); small sample; projected starter (expected) - minutes unclear (model 22),PP standard,12.5,Less,0.642,0.523,0.118,0.358,-106,-130,,PrizePicks / Underdog
-TOR@HOU,TOR,Jakob Poeltl,PR,18.23,12,24,27.2,0.1,lineup: starter (expected),PP standard,18.5,Less,0.549,0.502,0.047,0.451,-114,-116,,PrizePicks / Underdog
-TOR@HOU,TOR,Ja'Kobe Walter,PR,15.74,10,21,32.4,2.6,lineup: starter (expected),PP standard,16.5,Less,0.577,0.521,0.055,0.423,-104,-125,,PrizePicks / Underdog
-TOR@HOU,TOR,Scottie Barnes,PR,30.45,23,38,35.0,3.3,lineup: starter (expected),PP standard,31.5,Less,0.567,0.492,0.075,0.433,-120,-112,,PrizePicks / Underdog
-TOR@HOU,TOR,Immanuel Quickley,PR,22.16,15,29,34.8,-0.6,lineup: starter (expected),PP standard,21.5,More,0.503,0.498,0.006,0.503,-114,-116,,PrizePicks / Underdog
+TOR@HOU,TOR,Allen Graves,PR,11.0,6,16,22.2,5.2,minutes unclear (+5); small sample; projected starter (confirmed) - minutes unclear (model 22),PP standard,12.5,Less,0.642,0.523,0.118,0.358,-106,-130,,PrizePicks / Underdog
+TOR@HOU,TOR,Jakob Poeltl,PR,18.23,12,24,27.2,0.1,lineup: starter (confirmed),PP standard,18.5,Less,0.549,0.502,0.047,0.451,-114,-116,,PrizePicks / Underdog
+TOR@HOU,TOR,Ja'Kobe Walter,PR,15.74,10,21,32.4,2.6,lineup: starter (confirmed),PP standard,16.5,Less,0.577,0.521,0.055,0.423,-104,-125,,PrizePicks / Underdog
+TOR@HOU,TOR,Scottie Barnes,PR,30.45,23,38,35.0,3.3,lineup: starter (confirmed),PP standard,31.5,Less,0.567,0.492,0.075,0.433,-120,-112,,PrizePicks / Underdog
+TOR@HOU,TOR,Immanuel Quickley,PR,22.16,15,29,34.8,-0.6,lineup: starter (confirmed),PP standard,21.5,More,0.503,0.498,0.006,0.503,-114,-116,,PrizePicks / Underdog
 TOR@HOU,HOU,Tari Eason,PR,15.31,9,21,25.7,1.0,,PP standard,15.5,Less,0.559,0.495,0.065,0.441,-115,-110,,PrizePicks / Underdog
 TOR@HOU,HOU,Jabari Smith Jr,PR,20.57,14,27,34.7,-0.1,,PP standard,20.5,Less,0.527,0.51,0.017,0.473,-110,-120,,PrizePicks / Underdog
-TOR@HOU,HOU,Alperen Sengun,PR,27.91,20,35,32.9,1.5,lineup: starter (expected),PP standard,28.5,Less,0.55,0.49,0.06,0.45,-120,-110,,PrizePicks / Underdog
+TOR@HOU,HOU,Alperen Sengun,PR,27.91,20,35,32.9,1.5,lineup: starter (confirmed),PP standard,28.5,Less,0.55,0.49,0.06,0.45,-120,-110,,PrizePicks / Underdog
 TOR@HOU,HOU,Reed Sheppard,PRA,14.86,9,21,21.8,1.3,,PP standard,15.5,Less,0.584,0.472,0.112,0.416,-130,-102,,PrizePicks / Underdog
 TOR@HOU,HOU,Jabari Smith Jr,PRA,22.35,16,29,34.7,-0.1,,PP standard,22.5,Less,0.54,0.519,0.02,0.46,-105,-124,,PrizePicks / Underdog
-TOR@HOU,TOR,Immanuel Quickley,PRA,28.58,21,36,34.8,-0.6,lineup: starter (expected),PP standard,28.5,Less,0.521,0.513,0.008,0.479,-109,-122,,PrizePicks / Underdog
-TOR@HOU,TOR,Ja'Kobe Walter,PRA,17.71,11,24,32.4,2.6,lineup: starter (expected),PP standard,18.5,Less,0.575,0.983,-0.408,0.425,-1,-128,,PrizePicks / Underdog
-TOR@HOU,HOU,Amen Thompson,PRA,27.22,20,34,35.7,2.5,lineup: starter (expected),PP standard,28.5,Less,0.587,0.511,0.076,0.413,-108,-119,,PrizePicks / Underdog
-TOR@HOU,TOR,Jakob Poeltl,PRA,20.11,14,26,27.2,0.1,lineup: starter (expected),PP standard,20.5,Less,0.554,0.504,0.05,0.446,-112,-116,,PrizePicks / Underdog
-TOR@HOU,TOR,Scottie Barnes,PRA,35.46,27,44,35.0,3.3,lineup: starter (expected),PP standard,37.5,Less,0.601,0.514,0.087,0.399,-110,-124,,PrizePicks / Underdog
-TOR@HOU,HOU,Alperen Sengun,PRA,34.25,26,42,32.9,1.5,lineup: starter (expected),PP standard,35.5,Less,0.572,0.5,0.072,0.428,-114,-114,,PrizePicks / Underdog
-TOR@HOU,HOU,Kevin Durant,PRA,30.07,23,37,35.3,-0.1,lineup: starter (expected),PP standard,30.5,Less,0.545,0.496,0.049,0.455,-116,-112,,PrizePicks / Underdog
+TOR@HOU,TOR,Immanuel Quickley,PRA,28.58,21,36,34.8,-0.6,lineup: starter (confirmed),PP standard,28.5,Less,0.521,0.513,0.008,0.479,-109,-122,,PrizePicks / Underdog
+TOR@HOU,TOR,Ja'Kobe Walter,PRA,17.71,11,24,32.4,2.6,lineup: starter (confirmed),PP standard,18.5,Less,0.575,0.983,-0.408,0.425,-1,-128,,PrizePicks / Underdog
+TOR@HOU,HOU,Amen Thompson,PRA,27.22,20,34,35.7,2.5,lineup: starter (confirmed),PP standard,28.5,Less,0.587,0.511,0.076,0.413,-108,-119,,PrizePicks / Underdog
+TOR@HOU,TOR,Jakob Poeltl,PRA,20.11,14,26,27.2,0.1,lineup: starter (confirmed),PP standard,20.5,Less,0.554,0.504,0.05,0.446,-112,-116,,PrizePicks / Underdog
+TOR@HOU,TOR,Scottie Barnes,PRA,35.46,27,44,35.0,3.3,lineup: starter (confirmed),PP standard,37.5,Less,0.601,0.514,0.087,0.399,-110,-124,,PrizePicks / Underdog
+TOR@HOU,HOU,Alperen Sengun,PRA,34.25,26,42,32.9,1.5,lineup: starter (confirmed),PP standard,35.5,Less,0.572,0.5,0.072,0.428,-114,-114,,PrizePicks / Underdog
+TOR@HOU,HOU,Kevin Durant,PRA,30.07,23,37,35.3,-0.1,lineup: starter (confirmed),PP standard,30.5,Less,0.545,0.496,0.049,0.455,-116,-112,,PrizePicks / Underdog
 TOR@HOU,TOR,Collin Murray-Boyles,REB,5.09,3,7,25.2,0.2,,PP standard,5.5,Less,0.603,0.519,0.083,0.397,-106,-125,,PrizePicks / Underdog
 TOR@HOU,HOU,Tari Eason,REB,5.35,3,8,25.7,1.0,,PP standard,5.5,Less,0.563,0.363,0.2,0.437,1,-129,,PrizePicks / Underdog
-TOR@HOU,TOR,Allen Graves,REB,3.92,2,6,22.2,5.2,minutes unclear (+5); small sample; projected starter (expected) - minutes unclear (model 22),PP standard,4.5,Less,0.638,0.518,0.12,0.362,-108,-126,,PrizePicks / Underdog
+TOR@HOU,TOR,Allen Graves,REB,3.92,2,6,22.2,5.2,minutes unclear (+5); small sample; projected starter (confirmed) - minutes unclear (model 22),PP standard,4.5,Less,0.638,0.518,0.12,0.362,-108,-126,,PrizePicks / Underdog
 TOR@HOU,HOU,Reed Sheppard,REB,2.07,1,3,21.8,1.3,,book line,2.5,Less,0.663,0.553,0.11,0.337,110,-144,,Kalshi / Underdog
-TOR@HOU,TOR,Ja'Kobe Walter,REB,3.82,2,6,32.4,2.6,lineup: starter (expected),PP standard,3.5,More,0.513,0.568,-0.055,0.513,-154,117,,PrizePicks / Underdog
+TOR@HOU,TOR,Ja'Kobe Walter,REB,3.82,2,6,32.4,2.6,lineup: starter (confirmed),PP standard,3.5,More,0.513,0.568,-0.055,0.513,-154,117,,PrizePicks / Underdog
 TOR@HOU,HOU,Jabari Smith Jr,REB,6.09,4,8,34.7,-0.1,,PP standard,6.5,Less,0.595,0.56,0.035,0.405,114,-147,,PrizePicks / Underdog
-TOR@HOU,TOR,Jakob Poeltl,REB,7.19,4,10,27.2,0.1,lineup: starter (expected),PP standard,7.5,Less,0.571,0.462,0.11,0.429,-143,-102,,PrizePicks / Underdog
-TOR@HOU,HOU,Amen Thompson,REB,6.52,4,9,35.7,2.5,lineup: starter (expected),PP standard,7.5,Less,0.662,0.561,0.1,0.338,115,-147,,PrizePicks / Underdog
-TOR@HOU,HOU,Kevin Durant,REB,5.11,3,7,35.3,-0.1,lineup: starter (expected),PP standard,5.5,Less,0.598,0.567,0.03,0.402,118,-151,,PrizePicks / Underdog
-TOR@HOU,TOR,Immanuel Quickley,REB,3.82,2,6,34.8,-0.6,lineup: starter (expected),PP standard,3.5,More,0.516,0.511,0.004,0.516,-121,-110,,PrizePicks / Underdog
-TOR@HOU,TOR,Scottie Barnes,REB,6.58,4,9,35.0,3.3,lineup: starter (expected),PP standard,6.5,Less,0.519,0.493,0.026,0.481,-120,-113,,PrizePicks / Underdog
-TOR@HOU,HOU,Alperen Sengun,REB,7.92,5,11,32.9,1.5,lineup: starter (expected),PP standard,8.5,Less,0.602,0.46,0.141,0.398,-135,104,,PrizePicks / Underdog
+TOR@HOU,TOR,Jakob Poeltl,REB,7.19,4,10,27.2,0.1,lineup: starter (confirmed),PP standard,7.5,Less,0.571,0.462,0.11,0.429,-143,-102,,PrizePicks / Underdog
+TOR@HOU,HOU,Amen Thompson,REB,6.52,4,9,35.7,2.5,lineup: starter (confirmed),PP standard,7.5,Less,0.662,0.561,0.1,0.338,115,-147,,PrizePicks / Underdog
+TOR@HOU,HOU,Kevin Durant,REB,5.11,3,7,35.3,-0.1,lineup: starter (confirmed),PP standard,5.5,Less,0.598,0.567,0.03,0.402,118,-151,,PrizePicks / Underdog
+TOR@HOU,TOR,Immanuel Quickley,REB,3.82,2,6,34.8,-0.6,lineup: starter (confirmed),PP standard,3.5,More,0.516,0.511,0.004,0.516,-121,-110,,PrizePicks / Underdog
+TOR@HOU,TOR,Scottie Barnes,REB,6.58,4,9,35.0,3.3,lineup: starter (confirmed),PP standard,6.5,Less,0.519,0.493,0.026,0.481,-120,-113,,PrizePicks / Underdog
+TOR@HOU,HOU,Alperen Sengun,REB,7.92,5,11,32.9,1.5,lineup: starter (confirmed),PP standard,8.5,Less,0.602,0.46,0.141,0.398,-135,104,,PrizePicks / Underdog
 TOR@HOU,HOU,Reed Sheppard,RA,4.84,3,7,21.8,1.3,,PP standard,5.5,Less,0.64,0.522,0.117,0.36,-104,-126,,PrizePicks / Underdog
 TOR@HOU,HOU,Jabari Smith Jr,RA,7.87,5,10,34.7,-0.1,,PP standard,7.5,More,0.514,0.537,-0.023,0.514,-130,105,,PrizePicks / Underdog
-TOR@HOU,TOR,Scottie Barnes,RA,11.6,8,15,35.0,3.3,lineup: starter (expected),PP standard,11.5,Less,0.512,0.481,0.031,0.488,-125,-106,,PrizePicks / Underdog
-TOR@HOU,TOR,Immanuel Quickley,RA,10.23,7,13,34.8,-0.6,lineup: starter (expected),PP standard,10.5,Less,0.559,0.523,0.035,0.441,-104,-127,,PrizePicks / Underdog
-TOR@HOU,HOU,Amen Thompson,RA,10.52,7,14,35.7,2.5,lineup: starter (expected),PP standard,11.5,Less,0.63,0.519,0.111,0.37,-106,-125,,PrizePicks / Underdog
-TOR@HOU,HOU,Alperen Sengun,RA,14.26,10,18,32.9,1.5,lineup: starter (expected),PP standard,15.5,Less,0.626,0.5,0.126,0.374,-114,-114,,PrizePicks / Underdog
-TOR@HOU,HOU,Kevin Durant,RA,9.01,6,12,35.3,-0.1,lineup: starter (expected),PP standard,8.5,More,0.535,0.551,-0.016,0.535,-140,110,,PrizePicks / Underdog
+TOR@HOU,TOR,Scottie Barnes,RA,11.6,8,15,35.0,3.3,lineup: starter (confirmed),PP standard,11.5,Less,0.512,0.481,0.031,0.488,-125,-106,,PrizePicks / Underdog
+TOR@HOU,TOR,Immanuel Quickley,RA,10.23,7,13,34.8,-0.6,lineup: starter (confirmed),PP standard,10.5,Less,0.559,0.523,0.035,0.441,-104,-127,,PrizePicks / Underdog
+TOR@HOU,HOU,Amen Thompson,RA,10.52,7,14,35.7,2.5,lineup: starter (confirmed),PP standard,11.5,Less,0.63,0.519,0.111,0.37,-106,-125,,PrizePicks / Underdog
+TOR@HOU,HOU,Alperen Sengun,RA,14.26,10,18,32.9,1.5,lineup: starter (confirmed),PP standard,15.5,Less,0.626,0.5,0.126,0.374,-114,-114,,PrizePicks / Underdog
+TOR@HOU,HOU,Kevin Durant,RA,9.01,6,12,35.3,-0.1,lineup: starter (confirmed),PP standard,8.5,More,0.535,0.551,-0.016,0.535,-140,110,,PrizePicks / Underdog
 TOR@HOU,HOU,Reed Sheppard,3PM,2.29,1,4,21.8,1.3,,PP standard,2.5,Less,0.608,0.551,0.057,0.392,110,-141,6.1,PrizePicks / Underdog
-TOR@HOU,TOR,Immanuel Quickley,3PM,2.76,1,4,34.8,-0.6,lineup: starter (expected),PP standard,2.5,More,0.502,0.488,0.014,0.502,-109,-121,8.3,PrizePicks / Underdog
-TOR@HOU,TOR,Ja'Kobe Walter,3PM,2.35,1,4,32.4,2.6,lineup: starter (expected),book line,2.5,Less,0.59,0.534,0.057,0.41,102,-131,7.6,Kalshi / Underdog
+TOR@HOU,TOR,Immanuel Quickley,3PM,2.76,1,4,34.8,-0.6,lineup: starter (confirmed),PP standard,2.5,More,0.502,0.488,0.014,0.502,-109,-121,8.3,PrizePicks / Underdog
+TOR@HOU,TOR,Ja'Kobe Walter,3PM,2.35,1,4,32.4,2.6,lineup: starter (confirmed),book line,2.5,Less,0.59,0.534,0.057,0.41,102,-131,7.6,Kalshi / Underdog
 TOR@HOU,HOU,Jabari Smith Jr,3PM,2.24,1,4,34.7,-0.1,,book line,1.5,More,0.612,0.61,0.002,0.612,-185,141,5.9,Kalshi / Underdog
-TOR@HOU,HOU,Kevin Durant,3PM,1.73,0,3,35.3,-0.1,lineup: starter (expected),book line,1.5,Less,0.517,0.433,0.084,0.483,-154,116,4.5,Kalshi / Underdog
-TOR@HOU,HOU,Alperen Sengun,3PM,0.61,0,1,32.9,1.5,lineup: starter (expected),PP standard,0.5,Less,0.59,0.474,0.117,0.41,-128,-102,2.3,PrizePicks / Underdog
-TOR@HOU,TOR,Allen Graves,3PM,1.07,0,2,22.2,5.2,minutes unclear (+5); small sample; projected starter (expected) - minutes unclear (model 22),book line,1.5,Less,0.712,0.611,0.101,0.288,140,-190,3.5,Kalshi / Underdog
+TOR@HOU,HOU,Kevin Durant,3PM,1.73,0,3,35.3,-0.1,lineup: starter (confirmed),book line,1.5,Less,0.517,0.433,0.084,0.483,-154,116,4.5,Kalshi / Underdog
+TOR@HOU,HOU,Alperen Sengun,3PM,0.61,0,1,32.9,1.5,lineup: starter (confirmed),PP standard,0.5,Less,0.59,0.474,0.117,0.41,-128,-102,2.3,PrizePicks / Underdog
+TOR@HOU,TOR,Allen Graves,3PM,1.07,0,2,22.2,5.2,minutes unclear (+5); small sample; projected starter (confirmed) - minutes unclear (model 22),book line,1.5,Less,0.712,0.611,0.101,0.288,140,-190,3.5,Kalshi / Underdog
 TOR@HOU,HOU,Tari Eason,3PM,1.24,0,2,25.7,1.0,,book line,1.5,Less,0.662,0.594,0.068,0.338,130,-174,3.6,Kalshi / Underdog
-TOR@HOU,TOR,Jakob Poeltl,AST,1.88,1,3,27.2,0.1,lineup: starter (expected),book line,1.5,More,0.533,0.573,-0.04,0.533,-158,119,,Kalshi / Underdog
-TOR@HOU,TOR,Ja'Kobe Walter,AST,1.96,1,3,32.4,2.6,lineup: starter (expected),book line,1.5,More,0.556,0.386,0.17,0.556,-143,7,,Kalshi / Underdog
-TOR@HOU,TOR,Ja'Kobe Walter,PA,13.88,8,19,32.4,2.6,lineup: starter (expected),PP standard,13.5,Less,0.518,0.475,0.043,0.482,-110,111,,PrizePicks / Underdog
-TOR@HOU,TOR,Jakob Poeltl,PA,12.92,7,18,27.2,0.1,lineup: starter (expected),PP standard,12.5,Less,0.516,0.529,-0.013,0.484,113,-112,,PrizePicks / Underdog
-TOR@HOU,TOR,Ja'Kobe Walter,RA,5.79,3,8,32.4,2.6,lineup: starter (expected),book line,5.5,More,0.506,0.449,0.056,0.506,123,-122,,Kalshi / Underdog
-TOR@HOU,TOR,Jakob Poeltl,RA,9.07,6,12,27.2,0.1,lineup: starter (expected),PP standard,10.5,Less,0.674,0.545,0.129,0.326,120,-120,,PrizePicks / Underdog
-TOR@HOU,TOR,Scottie Barnes,3PM,0.99,0,2,35.0,3.3,lineup: starter (expected),book line,0.5,More,0.575,0.631,-0.055,0.575,-210,152,3.3,Kalshi / Underdog
+TOR@HOU,TOR,Jakob Poeltl,AST,1.88,1,3,27.2,0.1,lineup: starter (confirmed),book line,1.5,More,0.533,0.573,-0.04,0.533,-158,119,,Kalshi / Underdog
+TOR@HOU,TOR,Ja'Kobe Walter,AST,1.96,1,3,32.4,2.6,lineup: starter (confirmed),book line,1.5,More,0.556,0.386,0.17,0.556,-143,7,,Kalshi / Underdog
+TOR@HOU,TOR,Ja'Kobe Walter,PA,13.88,8,19,32.4,2.6,lineup: starter (confirmed),PP standard,13.5,Less,0.518,0.475,0.043,0.482,-110,111,,PrizePicks / Underdog
+TOR@HOU,TOR,Jakob Poeltl,PA,12.92,7,18,27.2,0.1,lineup: starter (confirmed),PP standard,12.5,Less,0.516,0.529,-0.013,0.484,113,-112,,PrizePicks / Underdog
+TOR@HOU,TOR,Ja'Kobe Walter,RA,5.79,3,8,32.4,2.6,lineup: starter (confirmed),book line,5.5,More,0.506,0.449,0.056,0.506,123,-122,,Kalshi / Underdog
+TOR@HOU,TOR,Jakob Poeltl,RA,9.07,6,12,27.2,0.1,lineup: starter (confirmed),PP standard,10.5,Less,0.674,0.545,0.129,0.326,120,-120,,PrizePicks / Underdog
+TOR@HOU,TOR,Scottie Barnes,3PM,0.99,0,2,35.0,3.3,lineup: starter (confirmed),book line,0.5,More,0.575,0.631,-0.055,0.575,-210,152,3.3,Kalshi / Underdog
 TOR@HOU,TOR,Jamal Shead,3PM,1.05,0,2,23.7,-5.4,minutes unclear (-5),book line,0.5,More,0.594,0.565,0.028,0.594,-155,114,3.9,Kalshi / Underdog
 TOR@HOU,TOR,Collin Murray-Boyles,AST,1.55,0,3,25.2,0.2,,PP standard,1.5,Less,0.563,0.48,0.082,0.437,-123,-104,,PrizePicks / Underdog
 TOR@HOU,TOR,Jamal Shead,REB,1.82,1,3,23.7,-5.4,minutes unclear (-5),book line,1.5,More,0.514,0.579,-0.065,0.514,-161,123,,Kalshi / Underdog
-TOR@HOU,TOR,Allen Graves,PRA,11.9,6,17,22.2,5.2,minutes unclear (+5); small sample; projected starter (expected) - minutes unclear (model 22),PP standard,13.5,Less,0.64,0.501,0.139,0.36,-114,-115,,PrizePicks / Underdog
+TOR@HOU,TOR,Allen Graves,PRA,11.9,6,17,22.2,5.2,minutes unclear (+5); small sample; projected starter (confirmed) - minutes unclear (model 22),PP standard,13.5,Less,0.64,0.501,0.139,0.36,-114,-115,,PrizePicks / Underdog
 TOR@HOU,TOR,Jamal Shead,PRA,15.07,10,20,23.7,-5.4,minutes unclear (-5),PP standard,13.5,More,0.555,0.492,0.063,0.555,-110,-118,,PrizePicks / Underdog
 TOR@HOU,TOR,Collin Murray-Boyles,PRA,17.26,11,23,25.2,0.2,,PP standard,17.5,Less,0.553,0.523,0.03,0.447,-103,-125,,PrizePicks / Underdog
 TOR@HOU,TOR,Collin Murray-Boyles,PA,12.17,7,17,25.2,0.2,,PP standard,11.5,Less,0.507,0.5,0.007,0.493,-119,-119,,PrizePicks / Underdog
@@ -704,97 +704,97 @@ MIN@POR,MIN,Joan Beringer,REB,5.46,3,8,19.0,-0.8,,book line,5.5,Less,0.552,0.48,
 MIN@POR,MIN,Trey Lyles,RA,5.96,3,8,22.2,-2.2,,book line,5.5,More,0.524,0.534,-0.01,0.524,-114,115,,Kalshi / Underdog
 MIN@POR,MIN,Joan Beringer,RA,6.13,4,9,19.0,-0.8,,book line,6.5,Less,0.592,0.519,0.073,0.408,108,-108,,Kalshi / Underdog
 MIN@POR,POR,Scoot Henderson,RA,5.75,3,8,28.3,-0.5,,book line,5.5,Less,0.501,0.476,0.025,0.499,-110,110,,Kalshi / Underdog
-IND@CLE,CLE,Sam Merrill,AST,2.32,1,4,25.0,-3.2,lineup: starter (expected),book line,1.5,More,0.647,0.584,0.063,0.647,-168,124,,Kalshi / Underdog
-IND@CLE,CLE,Peyton Watson,AST,2.61,1,4,29.4,-2.7,lineup: starter (expected),book line,2.5,Less,0.532,0.607,-0.075,0.468,135,-192,,Kalshi / Underdog
-IND@CLE,CLE,Jaylon Tyson,AST,2.83,1,4,26.5,3.7,lineup: starter (expected),book line,2.5,More,0.516,0.453,0.064,0.516,106,-142,,Kalshi / Underdog
-IND@CLE,IND,Andrew Nembhard,AST,6.26,4,8,29.2,2.0,lineup: starter (expected); teammate back (Tyrese Haliburton; last 8: 7.8),PP standard,5.5,More,0.584,0.563,0.021,0.584,-153,113,,PrizePicks / Underdog
-IND@CLE,IND,Tyrese Haliburton,AST,7.29,5,10,27.2,-4.4,minutes unclear (-4); lineup: starter (expected); returning (missed 16) - minutes unclear,PP standard,6.5,More,0.579,0.521,0.058,0.579,-124,-104,,PrizePicks / Underdog
-IND@CLE,CLE,Donovan Mitchell,AST,6.71,4,9,36.2,-2.0,lineup: starter (expected),book line,5.5,More,0.644,0.532,0.111,0.644,-132,100,,Kalshi / Underdog
-IND@CLE,CLE,Jarrett Allen,AST,2.06,1,3,30.3,-2.8,lineup: starter (expected),book line,2.5,Less,0.659,0.576,0.083,0.341,121,-160,,Kalshi / Underdog
+IND@CLE,CLE,Sam Merrill,AST,2.32,1,4,25.0,-3.2,lineup: starter (confirmed),book line,1.5,More,0.647,0.584,0.063,0.647,-168,124,,Kalshi / Underdog
+IND@CLE,CLE,Peyton Watson,AST,2.61,1,4,29.4,-2.7,lineup: starter (confirmed),book line,2.5,Less,0.532,0.607,-0.075,0.468,135,-192,,Kalshi / Underdog
+IND@CLE,CLE,Jaylon Tyson,AST,2.83,1,4,26.5,3.7,lineup: starter (confirmed),book line,2.5,More,0.516,0.453,0.064,0.516,106,-142,,Kalshi / Underdog
+IND@CLE,IND,Andrew Nembhard,AST,6.26,4,8,29.2,2.0,lineup: starter (confirmed); teammate back (Tyrese Haliburton; last 8: 7.8),PP standard,5.5,More,0.584,0.563,0.021,0.584,-153,113,,PrizePicks / Underdog
+IND@CLE,IND,Tyrese Haliburton,AST,7.29,5,10,27.2,-4.4,minutes unclear (-4); lineup: starter (confirmed); returning (missed 16) - minutes unclear,PP standard,6.5,More,0.579,0.521,0.058,0.579,-124,-104,,PrizePicks / Underdog
+IND@CLE,CLE,Donovan Mitchell,AST,6.71,4,9,36.2,-2.0,lineup: starter (confirmed),book line,5.5,More,0.644,0.532,0.111,0.644,-132,100,,Kalshi / Underdog
+IND@CLE,CLE,Jarrett Allen,AST,2.06,1,3,30.3,-2.8,lineup: starter (confirmed),book line,2.5,Less,0.659,0.576,0.083,0.341,121,-160,,Kalshi / Underdog
 IND@CLE,CLE,Tyrese Proctor,AST,3.14,1,5,22.7,7.4,minutes unclear (+7),book line,3.5,Less,0.617,0.421,0.197,0.383,-163,122,,Kalshi / Underdog
-IND@CLE,IND,Pascal Siakam,AST,3.09,1,5,31.2,-0.7,lineup: starter (expected),book line,3.5,Less,0.63,0.576,0.054,0.37,120,-161,,Kalshi / Underdog
-IND@CLE,CLE,Sam Merrill,PTS,9.33,4,14,25.0,-3.2,lineup: starter (expected),PP standard,8.5,More,0.504,0.524,-0.02,0.504,-128,-104,,PrizePicks / Underdog
+IND@CLE,IND,Pascal Siakam,AST,3.09,1,5,31.2,-0.7,lineup: starter (confirmed),book line,3.5,Less,0.63,0.576,0.054,0.37,120,-161,,Kalshi / Underdog
+IND@CLE,CLE,Sam Merrill,PTS,9.33,4,14,25.0,-3.2,lineup: starter (confirmed),PP standard,8.5,More,0.504,0.524,-0.02,0.504,-128,-104,,PrizePicks / Underdog
 IND@CLE,IND,Obi Toppin,PTS,10.03,5,15,18.8,0.7,,PP standard,10.5,Less,0.59,0.508,0.082,0.41,-112,-120,,PrizePicks / Underdog
 IND@CLE,CLE,Meleek Thomas,PTS,11.06,5,16,21.6,-0.0,small sample,PP standard,11.5,Less,0.578,0.484,0.094,0.422,-120,-105,,PrizePicks / Underdog
-IND@CLE,IND,Aaron Nesmith,PTS,11.66,6,17,26.8,1.8,lineup: starter (expected),PP standard,12.5,Less,0.598,0.517,0.081,0.402,-108,-125,,PrizePicks / Underdog
-IND@CLE,IND,Ivica Zubac,PTS,11.9,7,17,26.8,8.1,minutes unclear (+8); lineup: starter (expected),PP standard,13.5,Less,0.633,0.51,0.123,0.367,-110,-120,,PrizePicks / Underdog
-IND@CLE,CLE,Jaylon Tyson,PTS,11.18,6,16,26.5,3.7,lineup: starter (expected); role down (last 8: 7.1),PP standard,11.5,Less,0.568,0.487,0.081,0.432,-122,-109,,PrizePicks / Underdog
-IND@CLE,CLE,Peyton Watson,PTS,13.19,7,19,29.4,-2.7,lineup: starter (expected),PP standard,12.5,More,0.504,0.5,0.004,0.504,-114,-114,,PrizePicks / Underdog
-IND@CLE,IND,Pascal Siakam,PTS,21.73,15,28,31.2,-0.7,lineup: starter (expected),PP standard,21.5,Less,0.516,0.505,0.011,0.484,-113,-118,,PrizePicks / Underdog
+IND@CLE,IND,Aaron Nesmith,PTS,11.66,6,17,26.8,1.8,lineup: starter (confirmed),PP standard,12.5,Less,0.598,0.517,0.081,0.402,-108,-125,,PrizePicks / Underdog
+IND@CLE,IND,Ivica Zubac,PTS,11.9,7,17,26.8,8.1,minutes unclear (+8); lineup: starter (confirmed),PP standard,13.5,Less,0.633,0.51,0.123,0.367,-110,-120,,PrizePicks / Underdog
+IND@CLE,CLE,Jaylon Tyson,PTS,11.18,6,16,26.5,3.7,lineup: starter (confirmed); role down (last 8: 7.1),PP standard,11.5,Less,0.568,0.487,0.081,0.432,-122,-109,,PrizePicks / Underdog
+IND@CLE,CLE,Peyton Watson,PTS,13.19,7,19,29.4,-2.7,lineup: starter (confirmed),PP standard,12.5,More,0.504,0.5,0.004,0.504,-114,-114,,PrizePicks / Underdog
+IND@CLE,IND,Pascal Siakam,PTS,21.73,15,28,31.2,-0.7,lineup: starter (confirmed),PP standard,21.5,Less,0.516,0.505,0.011,0.484,-113,-118,,PrizePicks / Underdog
 IND@CLE,IND,Kelly Oubre Jr.,PTS,11.37,6,17,24.6,-2.1,teammate back (Tyrese Haliburton; last 8: 16.0),PP standard,10.5,More,0.502,0.524,-0.021,0.502,-129,-105,,PrizePicks / Underdog
-IND@CLE,IND,Andrew Nembhard,PTS,13.87,8,19,29.2,2.0,lineup: starter (expected),PP standard,14.5,Less,0.577,0.49,0.087,0.423,-120,-110,,PrizePicks / Underdog
-IND@CLE,CLE,Donovan Mitchell,PTS,29.31,21,37,36.2,-2.0,lineup: starter (expected),PP standard,28.5,More,0.511,0.497,0.014,0.511,-114,-117,,PrizePicks / Underdog
-IND@CLE,IND,Tyrese Haliburton,PTS,14.97,9,21,27.2,-4.4,minutes unclear (-4); lineup: starter (expected); returning (missed 16) - minutes unclear,PP standard,13.5,More,0.542,0.479,0.063,0.542,-108,-130,,PrizePicks / Underdog
-IND@CLE,CLE,Jarrett Allen,PTS,15.65,10,21,30.3,-2.8,lineup: starter (expected),PP standard,13.5,More,0.593,0.508,0.085,0.593,-120,-112,,PrizePicks / Underdog
+IND@CLE,IND,Andrew Nembhard,PTS,13.87,8,19,29.2,2.0,lineup: starter (confirmed),PP standard,14.5,Less,0.577,0.49,0.087,0.423,-120,-110,,PrizePicks / Underdog
+IND@CLE,CLE,Donovan Mitchell,PTS,29.31,21,37,36.2,-2.0,lineup: starter (confirmed),PP standard,28.5,More,0.511,0.497,0.014,0.511,-114,-117,,PrizePicks / Underdog
+IND@CLE,IND,Tyrese Haliburton,PTS,14.97,9,21,27.2,-4.4,minutes unclear (-4); lineup: starter (confirmed); returning (missed 16) - minutes unclear,PP standard,13.5,More,0.542,0.479,0.063,0.542,-108,-130,,PrizePicks / Underdog
+IND@CLE,CLE,Jarrett Allen,PTS,15.65,10,21,30.3,-2.8,lineup: starter (confirmed),PP standard,13.5,More,0.593,0.508,0.085,0.593,-120,-112,,PrizePicks / Underdog
 IND@CLE,CLE,Tyrese Proctor,PTS,9.78,4,15,22.7,7.4,minutes unclear (+7),PP standard,9.5,Less,0.534,0.486,0.049,0.466,-122,-108,,PrizePicks / Underdog
-IND@CLE,CLE,Sam Merrill,PA,11.66,6,17,25.0,-3.2,lineup: starter (expected),PP standard,11.5,Less,0.546,0.363,0.184,0.454,0,-132,,PrizePicks / Underdog
-IND@CLE,IND,Aaron Nesmith,PA,13.45,8,19,26.8,1.8,lineup: starter (expected),PP standard,13.5,Less,0.549,0.479,0.07,0.451,-125,-104,,PrizePicks / Underdog
-IND@CLE,CLE,Peyton Watson,PA,15.79,10,21,29.4,-2.7,lineup: starter (expected),PP standard,14.5,More,0.536,0.514,0.022,0.536,-122,-108,,PrizePicks / Underdog
-IND@CLE,CLE,Jaylon Tyson,PA,14.0,8,20,26.5,3.7,lineup: starter (expected); role down (last 8: 9.1),PP standard,14.5,Less,0.573,0.511,0.062,0.427,-110,-121,,PrizePicks / Underdog
-IND@CLE,IND,Ivica Zubac,PA,13.67,8,19,26.8,8.1,minutes unclear (+8); lineup: starter (expected),PP standard,15.5,Less,0.643,0.508,0.135,0.357,-111,-119,,PrizePicks / Underdog
-IND@CLE,IND,Pascal Siakam,PA,24.82,17,32,31.2,-0.7,lineup: starter (expected),PP standard,24.5,Less,0.509,0.49,0.02,0.491,-120,-110,,PrizePicks / Underdog
-IND@CLE,IND,Andrew Nembhard,PA,20.13,13,26,29.2,2.0,lineup: starter (expected),PP standard,20.5,Less,0.554,0.485,0.069,0.446,-125,-110,,PrizePicks / Underdog
-IND@CLE,IND,Tyrese Haliburton,PA,22.27,15,29,27.2,-4.4,minutes unclear (-4); lineup: starter (expected); returning (missed 16) - minutes unclear,PP standard,20.5,More,0.553,0.479,0.074,0.553,-105,-126,,PrizePicks / Underdog
-IND@CLE,CLE,Donovan Mitchell,PA,36.02,27,44,36.2,-2.0,lineup: starter (expected),PP standard,34.5,More,0.54,0.864,-0.324,0.54,-110,-9,,PrizePicks / Underdog
-IND@CLE,CLE,Jarrett Allen,PA,17.71,12,24,30.3,-2.8,lineup: starter (expected),PP standard,16.5,More,0.536,0.018,0.519,0.536,-1,-122,,PrizePicks / Underdog
+IND@CLE,CLE,Sam Merrill,PA,11.66,6,17,25.0,-3.2,lineup: starter (confirmed),PP standard,11.5,Less,0.546,0.363,0.184,0.454,0,-132,,PrizePicks / Underdog
+IND@CLE,IND,Aaron Nesmith,PA,13.45,8,19,26.8,1.8,lineup: starter (confirmed),PP standard,13.5,Less,0.549,0.479,0.07,0.451,-125,-104,,PrizePicks / Underdog
+IND@CLE,CLE,Peyton Watson,PA,15.79,10,21,29.4,-2.7,lineup: starter (confirmed),PP standard,14.5,More,0.536,0.514,0.022,0.536,-122,-108,,PrizePicks / Underdog
+IND@CLE,CLE,Jaylon Tyson,PA,14.0,8,20,26.5,3.7,lineup: starter (confirmed); role down (last 8: 9.1),PP standard,14.5,Less,0.573,0.511,0.062,0.427,-110,-121,,PrizePicks / Underdog
+IND@CLE,IND,Ivica Zubac,PA,13.67,8,19,26.8,8.1,minutes unclear (+8); lineup: starter (confirmed),PP standard,15.5,Less,0.643,0.508,0.135,0.357,-111,-119,,PrizePicks / Underdog
+IND@CLE,IND,Pascal Siakam,PA,24.82,17,32,31.2,-0.7,lineup: starter (confirmed),PP standard,24.5,Less,0.509,0.49,0.02,0.491,-120,-110,,PrizePicks / Underdog
+IND@CLE,IND,Andrew Nembhard,PA,20.13,13,26,29.2,2.0,lineup: starter (confirmed),PP standard,20.5,Less,0.554,0.485,0.069,0.446,-125,-110,,PrizePicks / Underdog
+IND@CLE,IND,Tyrese Haliburton,PA,22.27,15,29,27.2,-4.4,minutes unclear (-4); lineup: starter (confirmed); returning (missed 16) - minutes unclear,PP standard,20.5,More,0.553,0.479,0.074,0.553,-105,-126,,PrizePicks / Underdog
+IND@CLE,CLE,Donovan Mitchell,PA,36.02,27,44,36.2,-2.0,lineup: starter (confirmed),PP standard,34.5,More,0.54,0.864,-0.324,0.54,-110,-9,,PrizePicks / Underdog
+IND@CLE,CLE,Jarrett Allen,PA,17.71,12,24,30.3,-2.8,lineup: starter (confirmed),PP standard,16.5,More,0.536,0.018,0.519,0.536,-1,-122,,PrizePicks / Underdog
 IND@CLE,CLE,Tyrese Proctor,PA,12.92,7,18,22.7,7.4,minutes unclear (+7),PP standard,13.5,Less,0.582,0.481,0.101,0.418,-125,-106,,PrizePicks / Underdog
 IND@CLE,IND,Obi Toppin,PR,13.76,8,19,18.8,0.7,,PP standard,14.5,Less,0.596,0.5,0.096,0.404,-115,-115,,PrizePicks / Underdog
-IND@CLE,CLE,Donovan Mitchell,PR,34.13,26,42,36.2,-2.0,lineup: starter (expected),PP standard,33.5,More,0.504,0.5,0.004,0.504,-115,-115,,PrizePicks / Underdog
-IND@CLE,CLE,Sam Merrill,PR,12.09,7,17,25.0,-3.2,lineup: starter (expected),PP standard,11.5,Less,0.515,0.49,0.025,0.485,-120,-110,,PrizePicks / Underdog
-IND@CLE,IND,Aaron Nesmith,PR,15.09,9,21,26.8,1.8,lineup: starter (expected),PP standard,15.5,Less,0.566,0.632,-0.066,0.434,-122,6,,PrizePicks / Underdog
-IND@CLE,IND,Ivica Zubac,PR,21.65,15,28,26.8,8.1,minutes unclear (+8); lineup: starter (expected),PP standard,24.5,Less,0.666,0.488,0.178,0.334,-121,-109,,PrizePicks / Underdog
-IND@CLE,CLE,Peyton Watson,PR,17.89,12,24,29.4,-2.7,lineup: starter (expected),PP standard,17.5,Less,0.513,0.499,0.014,0.487,-115,-114,,PrizePicks / Underdog
+IND@CLE,CLE,Donovan Mitchell,PR,34.13,26,42,36.2,-2.0,lineup: starter (confirmed),PP standard,33.5,More,0.504,0.5,0.004,0.504,-115,-115,,PrizePicks / Underdog
+IND@CLE,CLE,Sam Merrill,PR,12.09,7,17,25.0,-3.2,lineup: starter (confirmed),PP standard,11.5,Less,0.515,0.49,0.025,0.485,-120,-110,,PrizePicks / Underdog
+IND@CLE,IND,Aaron Nesmith,PR,15.09,9,21,26.8,1.8,lineup: starter (confirmed),PP standard,15.5,Less,0.566,0.632,-0.066,0.434,-122,6,,PrizePicks / Underdog
+IND@CLE,IND,Ivica Zubac,PR,21.65,15,28,26.8,8.1,minutes unclear (+8); lineup: starter (confirmed),PP standard,24.5,Less,0.666,0.488,0.178,0.334,-121,-109,,PrizePicks / Underdog
+IND@CLE,CLE,Peyton Watson,PR,17.89,12,24,29.4,-2.7,lineup: starter (confirmed),PP standard,17.5,Less,0.513,0.499,0.014,0.487,-115,-114,,PrizePicks / Underdog
 IND@CLE,IND,Kelly Oubre Jr.,PR,15.01,9,21,24.6,-2.1,teammate back (Tyrese Haliburton; last 8: 20.4),PP standard,14.5,Less,0.517,0.477,0.04,0.483,-125,-103,,PrizePicks / Underdog
-IND@CLE,IND,Pascal Siakam,PR,27.43,20,35,31.2,-0.7,lineup: starter (expected),PP standard,27.5,Less,0.525,0.49,0.036,0.475,-120,-110,,PrizePicks / Underdog
-IND@CLE,IND,Andrew Nembhard,PR,16.3,10,22,29.2,2.0,lineup: starter (expected),PP standard,17.5,Less,0.603,0.524,0.079,0.397,-104,-128,,PrizePicks / Underdog
-IND@CLE,IND,Tyrese Haliburton,PR,17.98,11,24,27.2,-4.4,minutes unclear (-4); lineup: starter (expected); returning (missed 16) - minutes unclear,PP standard,15.5,More,0.598,0.52,0.077,0.598,-125,-105,,PrizePicks / Underdog
+IND@CLE,IND,Pascal Siakam,PR,27.43,20,35,31.2,-0.7,lineup: starter (confirmed),PP standard,27.5,Less,0.525,0.49,0.036,0.475,-120,-110,,PrizePicks / Underdog
+IND@CLE,IND,Andrew Nembhard,PR,16.3,10,22,29.2,2.0,lineup: starter (confirmed),PP standard,17.5,Less,0.603,0.524,0.079,0.397,-104,-128,,PrizePicks / Underdog
+IND@CLE,IND,Tyrese Haliburton,PR,17.98,11,24,27.2,-4.4,minutes unclear (-4); lineup: starter (confirmed); returning (missed 16) - minutes unclear,PP standard,15.5,More,0.598,0.52,0.077,0.598,-125,-105,,PrizePicks / Underdog
 IND@CLE,CLE,Tyrese Proctor,PR,12.86,7,18,22.7,7.4,minutes unclear (+7),PP standard,13.5,Less,0.583,0.49,0.093,0.417,-120,-110,,PrizePicks / Underdog
-IND@CLE,CLE,Jarrett Allen,PR,24.84,18,32,30.3,-2.8,lineup: starter (expected),PP standard,23.5,More,0.538,0.492,0.046,0.538,-113,-121,,PrizePicks / Underdog
-IND@CLE,CLE,Jaylon Tyson,PR,15.49,9,21,26.5,3.7,lineup: starter (expected); role down (last 8: 10.4),PP standard,16.5,Less,0.593,0.484,0.109,0.407,-122,-106,,PrizePicks / Underdog
-IND@CLE,CLE,Sam Merrill,PRA,14.42,9,20,25.0,-3.2,lineup: starter (expected),PP standard,13.5,More,0.504,0.507,-0.003,0.504,-118,-111,,PrizePicks / Underdog
-IND@CLE,IND,Aaron Nesmith,PRA,16.88,11,23,26.8,1.8,lineup: starter (expected),PP standard,17.5,Less,0.572,0.493,0.08,0.428,-117,-110,,PrizePicks / Underdog
-IND@CLE,CLE,Peyton Watson,PRA,20.5,14,27,29.4,-2.7,lineup: starter (expected),PP standard,19.5,More,0.523,0.513,0.009,0.523,-121,-108,,PrizePicks / Underdog
-IND@CLE,CLE,Jaylon Tyson,PRA,18.32,12,25,26.5,3.7,lineup: starter (expected); role down (last 8: 12.4),PP standard,19.5,Less,0.596,0.51,0.086,0.404,-109,-119,,PrizePicks / Underdog
-IND@CLE,IND,Ivica Zubac,PRA,23.43,17,30,26.8,8.1,minutes unclear (+8); lineup: starter (expected),PP standard,27.5,Less,0.709,0.521,0.188,0.291,-104,-125,,PrizePicks / Underdog
-IND@CLE,IND,Pascal Siakam,PRA,30.53,23,38,31.2,-0.7,lineup: starter (expected),PP standard,30.5,Less,0.52,0.484,0.036,0.48,-120,-105,,PrizePicks / Underdog
-IND@CLE,IND,Andrew Nembhard,PRA,22.56,16,29,29.2,2.0,lineup: starter (expected),PP standard,23.5,Less,0.579,0.508,0.071,0.421,-110,-118,,PrizePicks / Underdog
-IND@CLE,CLE,Donovan Mitchell,PRA,40.84,32,50,36.2,-2.0,lineup: starter (expected),PP standard,39.5,More,0.533,0.501,0.032,0.533,-115,-114,,PrizePicks / Underdog
-IND@CLE,IND,Tyrese Haliburton,PRA,25.27,18,32,27.2,-4.4,minutes unclear (-4); lineup: starter (expected); returning (missed 16) - minutes unclear,PP standard,23.5,More,0.552,0.481,0.071,0.552,-106,-125,,PrizePicks / Underdog
-IND@CLE,CLE,Jarrett Allen,PRA,26.9,20,34,30.3,-2.8,lineup: starter (expected),PP standard,25.5,More,0.542,0.494,0.048,0.542,-111,-117,,PrizePicks / Underdog
+IND@CLE,CLE,Jarrett Allen,PR,24.84,18,32,30.3,-2.8,lineup: starter (confirmed),PP standard,23.5,More,0.538,0.492,0.046,0.538,-113,-121,,PrizePicks / Underdog
+IND@CLE,CLE,Jaylon Tyson,PR,15.49,9,21,26.5,3.7,lineup: starter (confirmed); role down (last 8: 10.4),PP standard,16.5,Less,0.593,0.484,0.109,0.407,-122,-106,,PrizePicks / Underdog
+IND@CLE,CLE,Sam Merrill,PRA,14.42,9,20,25.0,-3.2,lineup: starter (confirmed),PP standard,13.5,More,0.504,0.507,-0.003,0.504,-118,-111,,PrizePicks / Underdog
+IND@CLE,IND,Aaron Nesmith,PRA,16.88,11,23,26.8,1.8,lineup: starter (confirmed),PP standard,17.5,Less,0.572,0.493,0.08,0.428,-117,-110,,PrizePicks / Underdog
+IND@CLE,CLE,Peyton Watson,PRA,20.5,14,27,29.4,-2.7,lineup: starter (confirmed),PP standard,19.5,More,0.523,0.513,0.009,0.523,-121,-108,,PrizePicks / Underdog
+IND@CLE,CLE,Jaylon Tyson,PRA,18.32,12,25,26.5,3.7,lineup: starter (confirmed); role down (last 8: 12.4),PP standard,19.5,Less,0.596,0.51,0.086,0.404,-109,-119,,PrizePicks / Underdog
+IND@CLE,IND,Ivica Zubac,PRA,23.43,17,30,26.8,8.1,minutes unclear (+8); lineup: starter (confirmed),PP standard,27.5,Less,0.709,0.521,0.188,0.291,-104,-125,,PrizePicks / Underdog
+IND@CLE,IND,Pascal Siakam,PRA,30.53,23,38,31.2,-0.7,lineup: starter (confirmed),PP standard,30.5,Less,0.52,0.484,0.036,0.48,-120,-105,,PrizePicks / Underdog
+IND@CLE,IND,Andrew Nembhard,PRA,22.56,16,29,29.2,2.0,lineup: starter (confirmed),PP standard,23.5,Less,0.579,0.508,0.071,0.421,-110,-118,,PrizePicks / Underdog
+IND@CLE,CLE,Donovan Mitchell,PRA,40.84,32,50,36.2,-2.0,lineup: starter (confirmed),PP standard,39.5,More,0.533,0.501,0.032,0.533,-115,-114,,PrizePicks / Underdog
+IND@CLE,IND,Tyrese Haliburton,PRA,25.27,18,32,27.2,-4.4,minutes unclear (-4); lineup: starter (confirmed); returning (missed 16) - minutes unclear,PP standard,23.5,More,0.552,0.481,0.071,0.552,-106,-125,,PrizePicks / Underdog
+IND@CLE,CLE,Jarrett Allen,PRA,26.9,20,34,30.3,-2.8,lineup: starter (confirmed),PP standard,25.5,More,0.542,0.494,0.048,0.542,-111,-117,,PrizePicks / Underdog
 IND@CLE,CLE,Tyrese Proctor,PRA,16.0,10,22,22.7,7.4,minutes unclear (+7),PP standard,18.5,Less,0.668,0.522,0.145,0.332,-104,-126,,PrizePicks / Underdog
-IND@CLE,CLE,Sam Merrill,REB,2.76,1,4,25.0,-3.2,lineup: starter (expected),PP standard,2.5,Less,0.502,0.966,-0.464,0.498,-2,-129,,PrizePicks / Underdog
-IND@CLE,IND,Aaron Nesmith,REB,3.43,2,5,26.8,1.8,lineup: starter (expected); teammate back (Tyrese Haliburton; last 8: 4.6),PP standard,3.5,Less,0.562,0.474,0.088,0.438,-129,-103,,PrizePicks / Underdog
-IND@CLE,CLE,Peyton Watson,REB,4.71,3,7,29.4,-2.7,lineup: starter (expected),book line,4.5,Less,0.507,0.033,0.474,0.493,-132,-2,,Kalshi / Underdog
-IND@CLE,CLE,Donovan Mitchell,REB,4.82,3,7,36.2,-2.0,lineup: starter (expected),book line,4.5,More,0.516,0.546,-0.03,0.516,-140,106,,Kalshi / Underdog
-IND@CLE,CLE,Jaylon Tyson,REB,4.32,2,6,26.5,3.7,lineup: starter (expected),PP standard,4.5,Less,0.574,0.474,0.1,0.426,-130,-104,,PrizePicks / Underdog
-IND@CLE,IND,Ivica Zubac,REB,9.75,7,13,26.8,8.1,minutes unclear (+8); lineup: starter (expected); teammate back (Tyrese Haliburton; last 8: 11.5),PP standard,11.5,Less,0.697,0.518,0.18,0.303,-108,-126,,PrizePicks / Underdog
+IND@CLE,CLE,Sam Merrill,REB,2.76,1,4,25.0,-3.2,lineup: starter (confirmed),PP standard,2.5,Less,0.502,0.966,-0.464,0.498,-2,-129,,PrizePicks / Underdog
+IND@CLE,IND,Aaron Nesmith,REB,3.43,2,5,26.8,1.8,lineup: starter (confirmed); teammate back (Tyrese Haliburton; last 8: 4.6),PP standard,3.5,Less,0.562,0.474,0.088,0.438,-129,-103,,PrizePicks / Underdog
+IND@CLE,CLE,Peyton Watson,REB,4.71,3,7,29.4,-2.7,lineup: starter (confirmed),book line,4.5,Less,0.507,0.033,0.474,0.493,-132,-2,,Kalshi / Underdog
+IND@CLE,CLE,Donovan Mitchell,REB,4.82,3,7,36.2,-2.0,lineup: starter (confirmed),book line,4.5,More,0.516,0.546,-0.03,0.516,-140,106,,Kalshi / Underdog
+IND@CLE,CLE,Jaylon Tyson,REB,4.32,2,6,26.5,3.7,lineup: starter (confirmed),PP standard,4.5,Less,0.574,0.474,0.1,0.426,-130,-104,,PrizePicks / Underdog
+IND@CLE,IND,Ivica Zubac,REB,9.75,7,13,26.8,8.1,minutes unclear (+8); lineup: starter (confirmed); teammate back (Tyrese Haliburton; last 8: 11.5),PP standard,11.5,Less,0.697,0.518,0.18,0.303,-108,-126,,PrizePicks / Underdog
 IND@CLE,IND,Kelly Oubre Jr.,REB,3.64,2,5,24.6,-2.1,teammate back (Tyrese Haliburton; last 8: 4.4),book line,3.5,Less,0.524,0.48,0.044,0.476,-125,-105,,Kalshi / Underdog
-IND@CLE,IND,Pascal Siakam,REB,5.7,3,8,31.2,-0.7,lineup: starter (expected),PP standard,5.5,Less,0.506,0.443,0.063,0.494,-143,114,,PrizePicks / Underdog
-IND@CLE,IND,Tyrese Haliburton,REB,3.01,1,5,27.2,-4.4,minutes unclear (-4); lineup: starter (expected); returning (missed 16) - minutes unclear,PP standard,2.5,More,0.555,0.528,0.026,0.555,-130,-102,,PrizePicks / Underdog
-IND@CLE,CLE,Jarrett Allen,REB,9.19,6,12,30.3,-2.8,lineup: starter (expected),PP standard,9.5,Less,0.562,0.516,0.046,0.438,-108,-124,,PrizePicks / Underdog
-IND@CLE,IND,Andrew Nembhard,REB,2.43,1,4,29.2,2.0,lineup: starter (expected),book line,2.5,Less,0.575,0.535,0.04,0.425,100,-135,,Kalshi / Underdog
-IND@CLE,CLE,Sam Merrill,RA,5.08,3,7,25.0,-3.2,lineup: starter (expected),PP standard,4.5,More,0.549,0.484,0.065,0.549,-107,-123,,PrizePicks / Underdog
-IND@CLE,IND,Aaron Nesmith,RA,5.22,3,7,26.8,1.8,lineup: starter (expected); teammate back (Tyrese Haliburton; last 8: 7.4),PP standard,5.5,Less,0.58,0.512,0.067,0.42,-109,-121,,PrizePicks / Underdog
-IND@CLE,CLE,Peyton Watson,RA,7.31,5,10,29.4,-2.7,lineup: starter (expected),book line,6.5,More,0.572,0.563,0.008,0.572,-150,115,,Kalshi / Underdog
-IND@CLE,IND,Ivica Zubac,RA,11.53,8,15,26.8,8.1,minutes unclear (+8); lineup: starter (expected); teammate back (Tyrese Haliburton; last 8: 13.6),PP standard,13.5,Less,0.701,0.503,0.198,0.299,-112,-115,,PrizePicks / Underdog
-IND@CLE,CLE,Donovan Mitchell,RA,11.53,8,15,36.2,-2.0,lineup: starter (expected),PP standard,10.5,More,0.584,0.521,0.063,0.584,-126,-105,,PrizePicks / Underdog
-IND@CLE,IND,Pascal Siakam,RA,8.8,6,12,31.2,-0.7,lineup: starter (expected),PP standard,9.5,Less,0.611,0.966,-0.355,0.389,-2,-126,,PrizePicks / Underdog
-IND@CLE,IND,Andrew Nembhard,RA,8.69,6,11,29.2,2.0,lineup: starter (expected); teammate back (Tyrese Haliburton; last 8: 10.4),PP standard,8.5,Less,0.506,0.498,0.008,0.494,-116,-114,,PrizePicks / Underdog
-IND@CLE,CLE,Jaylon Tyson,RA,7.15,4,10,26.5,3.7,lineup: starter (expected),PP standard,7.5,Less,0.581,0.536,0.045,0.419,102,-134,,PrizePicks / Underdog
-IND@CLE,IND,Tyrese Haliburton,RA,10.3,7,13,27.2,-4.4,minutes unclear (-4); lineup: starter (expected); returning (missed 16) - minutes unclear,PP standard,9.5,More,0.562,0.501,0.061,0.562,-115,-114,,PrizePicks / Underdog
-IND@CLE,CLE,Jarrett Allen,RA,11.25,8,15,30.3,-2.8,lineup: starter (expected),PP standard,11.5,Less,0.554,0.493,0.061,0.446,-120,-113,,PrizePicks / Underdog
+IND@CLE,IND,Pascal Siakam,REB,5.7,3,8,31.2,-0.7,lineup: starter (confirmed),PP standard,5.5,Less,0.506,0.443,0.063,0.494,-143,114,,PrizePicks / Underdog
+IND@CLE,IND,Tyrese Haliburton,REB,3.01,1,5,27.2,-4.4,minutes unclear (-4); lineup: starter (confirmed); returning (missed 16) - minutes unclear,PP standard,2.5,More,0.555,0.528,0.026,0.555,-130,-102,,PrizePicks / Underdog
+IND@CLE,CLE,Jarrett Allen,REB,9.19,6,12,30.3,-2.8,lineup: starter (confirmed),PP standard,9.5,Less,0.562,0.516,0.046,0.438,-108,-124,,PrizePicks / Underdog
+IND@CLE,IND,Andrew Nembhard,REB,2.43,1,4,29.2,2.0,lineup: starter (confirmed),book line,2.5,Less,0.575,0.535,0.04,0.425,100,-135,,Kalshi / Underdog
+IND@CLE,CLE,Sam Merrill,RA,5.08,3,7,25.0,-3.2,lineup: starter (confirmed),PP standard,4.5,More,0.549,0.484,0.065,0.549,-107,-123,,PrizePicks / Underdog
+IND@CLE,IND,Aaron Nesmith,RA,5.22,3,7,26.8,1.8,lineup: starter (confirmed); teammate back (Tyrese Haliburton; last 8: 7.4),PP standard,5.5,Less,0.58,0.512,0.067,0.42,-109,-121,,PrizePicks / Underdog
+IND@CLE,CLE,Peyton Watson,RA,7.31,5,10,29.4,-2.7,lineup: starter (confirmed),book line,6.5,More,0.572,0.563,0.008,0.572,-150,115,,Kalshi / Underdog
+IND@CLE,IND,Ivica Zubac,RA,11.53,8,15,26.8,8.1,minutes unclear (+8); lineup: starter (confirmed); teammate back (Tyrese Haliburton; last 8: 13.6),PP standard,13.5,Less,0.701,0.503,0.198,0.299,-112,-115,,PrizePicks / Underdog
+IND@CLE,CLE,Donovan Mitchell,RA,11.53,8,15,36.2,-2.0,lineup: starter (confirmed),PP standard,10.5,More,0.584,0.521,0.063,0.584,-126,-105,,PrizePicks / Underdog
+IND@CLE,IND,Pascal Siakam,RA,8.8,6,12,31.2,-0.7,lineup: starter (confirmed),PP standard,9.5,Less,0.611,0.966,-0.355,0.389,-2,-126,,PrizePicks / Underdog
+IND@CLE,IND,Andrew Nembhard,RA,8.69,6,11,29.2,2.0,lineup: starter (confirmed); teammate back (Tyrese Haliburton; last 8: 10.4),PP standard,8.5,Less,0.506,0.498,0.008,0.494,-116,-114,,PrizePicks / Underdog
+IND@CLE,CLE,Jaylon Tyson,RA,7.15,4,10,26.5,3.7,lineup: starter (confirmed),PP standard,7.5,Less,0.581,0.536,0.045,0.419,102,-134,,PrizePicks / Underdog
+IND@CLE,IND,Tyrese Haliburton,RA,10.3,7,13,27.2,-4.4,minutes unclear (-4); lineup: starter (confirmed); returning (missed 16) - minutes unclear,PP standard,9.5,More,0.562,0.501,0.061,0.562,-115,-114,,PrizePicks / Underdog
+IND@CLE,CLE,Jarrett Allen,RA,11.25,8,15,30.3,-2.8,lineup: starter (confirmed),PP standard,11.5,Less,0.554,0.493,0.061,0.446,-120,-113,,PrizePicks / Underdog
 IND@CLE,CLE,Tyrese Proctor,RA,6.22,4,9,22.7,7.4,minutes unclear (+7),book line,7.5,Less,0.692,0.458,0.234,0.308,-136,105,,Kalshi / Underdog
 IND@CLE,CLE,Meleek Thomas,3PM,1.95,0,3,21.6,-0.0,small sample,book line,1.5,More,0.533,0.566,-0.033,0.533,-152,116,5.3,Kalshi / Underdog
-IND@CLE,CLE,Sam Merrill,3PM,2.15,1,4,25.0,-3.2,lineup: starter (expected),book line,1.5,More,0.581,0.602,-0.022,0.581,-181,135,5.7,Kalshi / Underdog
-IND@CLE,IND,Aaron Nesmith,3PM,1.88,0,3,26.8,1.8,lineup: starter (expected); role down (last 8: 0.6),book line,1.5,More,0.521,0.565,-0.044,0.521,-152,115,5.2,Kalshi / Underdog
-IND@CLE,CLE,Donovan Mitchell,3PM,3.02,1,5,36.2,-2.0,lineup: starter (expected),PP standard,2.5,More,0.549,0.529,0.019,0.549,-130,-101,8.2,PrizePicks / Underdog
-IND@CLE,CLE,Peyton Watson,3PM,1.46,0,3,29.4,-2.7,lineup: starter (expected),book line,1.5,Less,0.594,0.573,0.021,0.406,118,-160,4.3,Kalshi / Underdog
-IND@CLE,IND,Andrew Nembhard,3PM,1.82,0,3,29.2,2.0,lineup: starter (expected),book line,1.5,More,0.506,0.569,-0.063,0.506,-156,117,5.0,Kalshi / Underdog
-IND@CLE,IND,Tyrese Haliburton,3PM,2.46,1,4,27.2,-4.4,minutes unclear (-4); lineup: starter (expected); returning (missed 16) - minutes unclear,book line,1.5,More,0.65,0.577,0.073,0.65,-160,122,6.8,Kalshi / Underdog
-IND@CLE,IND,Pascal Siakam,3PM,1.69,0,3,31.2,-0.7,lineup: starter (expected),book line,1.5,Less,0.532,0.017,0.515,0.468,-132,-1,5.0,Kalshi / Underdog
-IND@CLE,CLE,Jaylon Tyson,3PM,1.8,0,3,26.5,3.7,lineup: starter (expected),book line,1.5,More,0.5,0.553,-0.053,0.5,-147,108,4.8,Kalshi / Underdog
-IND@CLE,IND,Aaron Nesmith,AST,1.79,0,3,26.8,1.8,lineup: starter (expected); teammate back (Tyrese Haliburton; last 8: 2.8),PP standard,1.5,More,0.509,0.503,0.006,0.509,-128,-125,,PrizePicks / Underdog
-IND@CLE,IND,Ivica Zubac,AST,1.77,0,3,26.8,8.1,minutes unclear (+8); lineup: starter (expected); teammate back (Tyrese Haliburton; last 8: 2.1),book line,1.5,More,0.504,0.595,-0.091,0.504,-175,131,,Kalshi / Underdog
+IND@CLE,CLE,Sam Merrill,3PM,2.15,1,4,25.0,-3.2,lineup: starter (confirmed),book line,1.5,More,0.581,0.602,-0.022,0.581,-181,135,5.7,Kalshi / Underdog
+IND@CLE,IND,Aaron Nesmith,3PM,1.88,0,3,26.8,1.8,lineup: starter (confirmed); role down (last 8: 0.6),book line,1.5,More,0.521,0.565,-0.044,0.521,-152,115,5.2,Kalshi / Underdog
+IND@CLE,CLE,Donovan Mitchell,3PM,3.02,1,5,36.2,-2.0,lineup: starter (confirmed),PP standard,2.5,More,0.549,0.529,0.019,0.549,-130,-101,8.2,PrizePicks / Underdog
+IND@CLE,CLE,Peyton Watson,3PM,1.46,0,3,29.4,-2.7,lineup: starter (confirmed),book line,1.5,Less,0.594,0.573,0.021,0.406,118,-160,4.3,Kalshi / Underdog
+IND@CLE,IND,Andrew Nembhard,3PM,1.82,0,3,29.2,2.0,lineup: starter (confirmed),book line,1.5,More,0.506,0.569,-0.063,0.506,-156,117,5.0,Kalshi / Underdog
+IND@CLE,IND,Tyrese Haliburton,3PM,2.46,1,4,27.2,-4.4,minutes unclear (-4); lineup: starter (confirmed); returning (missed 16) - minutes unclear,book line,1.5,More,0.65,0.577,0.073,0.65,-160,122,6.8,Kalshi / Underdog
+IND@CLE,IND,Pascal Siakam,3PM,1.69,0,3,31.2,-0.7,lineup: starter (confirmed),book line,1.5,Less,0.532,0.017,0.515,0.468,-132,-1,5.0,Kalshi / Underdog
+IND@CLE,CLE,Jaylon Tyson,3PM,1.8,0,3,26.5,3.7,lineup: starter (confirmed),book line,1.5,More,0.5,0.553,-0.053,0.5,-147,108,4.8,Kalshi / Underdog
+IND@CLE,IND,Aaron Nesmith,AST,1.79,0,3,26.8,1.8,lineup: starter (confirmed); teammate back (Tyrese Haliburton; last 8: 2.8),PP standard,1.5,More,0.509,0.503,0.006,0.509,-128,-125,,PrizePicks / Underdog
+IND@CLE,IND,Ivica Zubac,AST,1.77,0,3,26.8,8.1,minutes unclear (+8); lineup: starter (confirmed); teammate back (Tyrese Haliburton; last 8: 2.1),book line,1.5,More,0.504,0.595,-0.091,0.504,-175,131,,Kalshi / Underdog
 IND@CLE,IND,Obi Toppin,PRA,15.18,9,21,18.8,0.7,,PP standard,15.5,Less,0.57,0.5,0.07,0.43,100,100,,PrizePicks / Underdog
 IND@CLE,IND,Kelly Oubre Jr.,PRA,16.05,10,22,24.6,-2.1,teammate back (Tyrese Haliburton; last 8: 20.9),PP standard,15.5,Less,0.517,0.5,0.017,0.483,100,100,,PrizePicks / Underdog
 IND@CLE,IND,Obi Toppin,REB,3.73,2,6,18.8,0.7,,PP standard,3.5,Less,0.508,0.46,0.048,0.492,-136,104,,PrizePicks / Underdog
