@@ -82,15 +82,15 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-02,IND@ATL,ATL,Luguentz Dort,REB,3.5,Less,10,4.0,3.3,0.35,G,IND,1.024,False,False,OK,,cleared 3.5 REB in 4 of last 10
 2026-12-02,IND@ATL,ATL,Jalen Johnson,REB,9.5,Less,10,6.0,9.8,0.412,F,IND,1.029,False,True,OK,,cleared 9.5 REB in 6 of last 10
 2026-12-02,IND@ATL,IND,Pascal Siakam,REB,6.5,Less,10,3.0,4.7,0.4,F,ATL,1.05,True,False,OK,ATL gives up a lot of REB to Fs (lean against Under),cleared 6.5 REB in 3 of last 10
-2026-12-02,IND@ATL,ATL,Dyson Daniels,REB,7.5,More,10,8.0,9.2,0.65,G,IND,1.024,False,True,,,cleared 7.5 REB in 8 of last 10
+2026-12-02,IND@ATL,ATL,Dyson Daniels,REB,7.5,Less,10,8.0,9.2,0.65,G,IND,1.024,False,True,SKIP,clears this line often: 8 of 10,cleared 7.5 REB in 8 of last 10
 2026-12-02,IND@ATL,IND,Kelly Oubre Jr.,REB,4.5,Less,10,4.0,4.5,0.211,G,ATL,0.953,False,False,OK,,cleared 4.5 REB in 4 of last 10
 2026-12-02,IND@ATL,IND,Obi Toppin,RA,5.5,Less,10,2.0,4.3,0.5,F,ATL,1.05,True,False,OK,ATL gives up a lot of REB to Fs (lean against Under),cleared 5.5 RA in 2 of last 10
 2026-12-02,IND@ATL,IND,Ivica Zubac,RA,13.5,Less,10,5.0,13.4,0.438,C,ATL,1.027,False,False,OK,,cleared 13.5 RA in 5 of last 10
 2026-12-02,IND@ATL,ATL,Jalen Johnson,RA,16.5,Less,10,3.0,15.7,0.353,F,IND,1.029,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 16.5 RA in 3 of last 10
 2026-12-02,IND@ATL,ATL,Onyeka Okongwu,RA,11.5,Less,10,3.0,10.3,0.35,F,IND,1.029,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 11.5 RA in 3 of last 10
-2026-12-02,IND@ATL,ATL,Luguentz Dort,RA,4.5,More,10,4.0,4.2,0.5,G,IND,1.024,False,False,,,cleared 4.5 RA in 4 of last 10
+2026-12-02,IND@ATL,ATL,Luguentz Dort,RA,4.5,Less,10,4.0,4.2,0.5,G,IND,1.024,False,False,OK,,cleared 4.5 RA in 4 of last 10
 2026-12-02,IND@ATL,ATL,Kingston Flemings,RA,7.5,Less,10,3.0,6.6,0.312,G,IND,1.024,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 7.5 RA in 3 of last 10
-2026-12-02,IND@ATL,ATL,Dyson Daniels,RA,13.5,More,10,8.0,15.4,0.55,G,IND,1.024,False,True,,,cleared 13.5 RA in 8 of last 10
+2026-12-02,IND@ATL,ATL,Dyson Daniels,RA,13.5,Less,10,8.0,15.4,0.55,G,IND,1.024,False,True,SKIP,clears this line often: 8 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 13.5 RA in 8 of last 10
 2026-12-02,IND@ATL,IND,Kelly Oubre Jr.,RA,5.5,Less,10,5.0,5.2,0.263,G,ATL,0.953,False,False,OK,,cleared 5.5 RA in 5 of last 10
 2026-12-02,IND@ATL,IND,Pascal Siakam,RA,10.5,Less,10,2.0,7.7,0.3,F,ATL,1.05,True,False,OK,ATL gives up a lot of REB to Fs (lean against Under),cleared 10.5 RA in 2 of last 10
 2026-12-02,IND@ATL,IND,Andrew Nembhard,RA,10.5,Less,10,3.0,9.9,0.353,G,ATL,0.953,False,False,OK,,cleared 10.5 RA in 3 of last 10
@@ -166,7 +166,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-02,ORL@DAL,ORL,Jalen Suggs,REB,4.5,Less,10,7.0,5.7,0.636,G,DAL,1.052,True,False,SKIP,clears this line often: 7 of 10; DAL gives up a lot of REB to Gs (lean against Under),cleared 4.5 REB in 7 of last 10
 2026-12-02,ORL@DAL,DAL,Zaccharie Risacher,REB,4.5,Less,10,6.0,4.7,0.65,F,ORL,0.888,False,True,OK,,cleared 4.5 REB in 6 of last 10
 2026-12-02,ORL@DAL,DAL,P.J. Washington,REB,5.5,Less,10,5.0,5.5,0.556,F,ORL,0.888,False,False,OK,,cleared 5.5 REB in 5 of last 10
-2026-12-02,ORL@DAL,DAL,Kyrie Irving,REB,3.5,More,10,4.0,3.4,0.5,G,ORL,1.007,False,False,,,cleared 3.5 REB in 4 of last 10
+2026-12-02,ORL@DAL,DAL,Kyrie Irving,REB,3.5,Less,10,4.0,3.4,0.5,G,ORL,1.007,False,False,OK,,cleared 3.5 REB in 4 of last 10
 2026-12-02,ORL@DAL,ORL,Tristan da Silva,REB,3.5,Less,10,5.0,3.8,0.412,F,DAL,1.028,False,False,OK,,cleared 3.5 REB in 5 of last 10
 2026-12-02,ORL@DAL,ORL,Wendell Carter Jr,REB,8.5,Less,0,,,,,DAL,,False,False,NO DATA,,no recent games
 2026-12-02,ORL@DAL,DAL,Cooper Flagg,REB,6.5,Less,10,5.0,6.2,0.421,F,ORL,0.888,False,True,OK,,cleared 6.5 REB in 5 of last 10

@@ -1,11 +1,11 @@
-game,team,player,stat,tier,line,side,p,price,ev,top,mean,lo,hi,min,gap,where,vol3
-NY@MIL,NY,OG Anunoby,3PM,standard,1.5,More,0.6,-173,-0.053,True,2.09,1,3,32.2,2.5,Kalshi / Underdog,5.8
-IND@ATL,ATL,Onyeka Okongwu,3PM,standard,1.5,More,0.6,-179,-0.065,True,2.02,1,3,33.4,-0.4,Kalshi / Underdog,6.6
-DEN@PHI,PHI,Tyrese Maxey,AST,standard,6.5,Less,0.5735,-137,-0.008,True,5.49,3,8,38.1,1.7,Kalshi / Underdog,
-BKN@OKC,BKN,Julius Randle,REB,standard,6.5,Less,0.5731,-150,-0.045,True,5.77,3,8,32.9,-1.5,PrizePicks / Underdog,
-TOR@SA,TOR,Ja'Kobe Walter,AST,standard,2.5,Less,0.567,-145,-0.042,True,2.2,1,3,36.7,-1.5,Kalshi / Underdog,
-IND@ATL,IND,Kelly Oubre Jr.,REB,standard,4.5,Less,0.5661,-146,-0.046,False,4.02,2,6,27.2,-1.1,PrizePicks / Underdog,
-DEN@PHI,PHI,Kentavious Caldwell-Pope,PA,standard,11.5,Less,0.5537,-129,-0.017,False,10.24,5,15,29.7,1.4,Kalshi / Underdog,
-DEN@PHI,DEN,Nikola Jokic,AST,standard,9.5,Less,0.553,-130,-0.022,False,8.69,6,11,36.9,-0.5,PrizePicks / Underdog,
-NY@MIL,NY,Jalen Brunson,RA,standard,10.5,Less,0.5518,-136,-0.042,False,9.79,7,13,35.9,-1.0,Kalshi / Underdog,
-SAC@PHX,PHX,Khaman Maluach,RA,standard,7.5,Less,0.5514,-109,0.057,False,6.73,4,9,18.8,0.7,PrizePicks / Underdog,
+game,team,player,stat,tier,line,side,p,price,ev,top,mean,lo,hi,min,gap,where,vol3,line_open,line_now,move,line_move,keep
+NY@MIL,NY,OG Anunoby,3PM,standard,1.5,More,0.6,-173,-0.053,True,2.11,1,3,32.2,2.1,Kalshi / Underdog,5.8,,,,,True
+IND@ATL,ATL,Onyeka Okongwu,3PM,standard,1.5,More,0.6,-179,-0.065,True,2.0,1,3,33.5,-0.4,Kalshi / Underdog,6.6,,,,,True
+BKN@OKC,BKN,Julius Randle,REB,standard,6.5,Less,0.5719,-150,-0.047,True,5.78,3,8,32.9,-1.7,PrizePicks / Underdog,,6.5,6.5,0.0,,True
+IND@ATL,IND,Kelly Oubre Jr.,REB,standard,4.5,Less,0.5679,-146,-0.043,True,3.96,2,6,27.1,-1.3,PrizePicks / Underdog,,4.5,4.5,0.0,,True
+TOR@SA,TOR,Ja'Kobe Walter,AST,standard,2.5,Less,0.5664,-145,-0.043,True,2.2,1,3,36.6,-1.7,Kalshi / Underdog,,1.5,2.5,1.0,against,False
+BKN@OKC,BKN,Egor Demin,REB,standard,2.5,Less,0.5584,-145,-0.056,False,2.21,1,3,20.9,1.9,Kalshi / Underdog,,2.5,2.5,0.0,,True
+DEN@PHI,DEN,Nikola Jokic,AST,standard,9.5,Less,0.5527,-130,-0.022,False,8.68,6,11,36.9,-0.7,PrizePicks / Underdog,,8.5,9.5,1.0,against,False
+IND@ATL,ATL,Jalen Johnson,3PM,standard,1.5,Less,0.5527,-138,-0.047,False,1.42,0,2,33.4,-0.5,Kalshi / Underdog,4.2,,,,,True
+ORL@DAL,ORL,Wendell Carter Jr,RA,standard,10.5,Less,0.5515,-136,-0.043,False,9.8,7,13,31.2,-0.8,Kalshi / Underdog,,10.5,10.5,0.0,,True
+NY@MIL,NY,Jalen Brunson,RA,standard,10.5,Less,0.5512,-136,-0.044,False,9.83,7,13,35.9,-1.2,Kalshi / Underdog,,10.5,10.5,0.0,,True
