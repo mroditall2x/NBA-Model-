@@ -227,12 +227,11 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-02,SAC@PHX,PHX,Khaman Maluach,REB,6.5,Less,10,2.0,5.2,0.3,C,SAC,1.045,True,False,OK,SAC gives up a lot of REB to Cs (lean against Under),cleared 6.5 REB in 2 of last 10
 2026-12-02,SAC@PHX,SAC,Precious Achiuwa,RA,7.5,Less,10,3.0,6.1,0.353,F,PHX,0.931,False,False,OK,,cleared 7.5 RA in 3 of last 10
 2026-12-02,SAC@PHX,PHX,Khaman Maluach,RA,7.5,Less,10,1.0,5.4,0.35,C,SAC,1.045,True,False,OK,SAC gives up a lot of REB to Cs (lean against Under),cleared 7.5 RA in 1 of last 10
-2026-12-02,MIN@LAC,LAC,Darius Garland,AST,6.5,Less,10,7.0,6.4,0.6,G,MIN,1.036,True,True,SKIP,clears this line often: 7 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 6.5 AST in 7 of last 10
+2026-12-02,MIN@LAC,LAC,Darius Garland,AST,6.5,More,10,7.0,6.4,0.6,G,MIN,1.036,True,True,,,cleared 6.5 AST in 7 of last 10
 2026-12-02,MIN@LAC,MIN,Jonathan Kuminga,AST,2.5,More,10,6.0,2.7,0.619,F,LAC,1.045,True,False,,,cleared 2.5 AST in 6 of last 10
 2026-12-02,MIN@LAC,MIN,Bones Hyland,AST,3.5,More,10,6.0,3.7,0.409,G,LAC,0.986,False,False,,,cleared 3.5 AST in 6 of last 10
 2026-12-02,MIN@LAC,MIN,Ayo Dosunmu,AST,4.5,More,10,4.0,3.6,0.318,G,LAC,0.986,False,False,,,cleared 4.5 AST in 4 of last 10
-2026-12-02,MIN@LAC,LAC,Brandon Ingram,AST,3.5,Less,5,4.0,4.8,0.8,F,MIN,0.948,False,False,SKIP,clears this line often: 4 of 5,cleared 3.5 AST in 4 of last 5
-2026-12-02,MIN@LAC,MIN,Jaden McDaniels,AST,3.5,More,10,5.0,3.5,0.455,F,LAC,1.045,True,True,,,cleared 3.5 AST in 5 of last 10
+2026-12-02,MIN@LAC,MIN,Jaden McDaniels,AST,3.5,Less,10,5.0,3.5,0.455,F,LAC,1.045,True,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 3.5 AST in 5 of last 10
 2026-12-02,MIN@LAC,MIN,Terrence Shannon Jr.,AST,3.5,Less,10,5.0,3.3,0.421,G,LAC,0.986,False,False,OK,,cleared 3.5 AST in 5 of last 10
 2026-12-02,MIN@LAC,LAC,Rui Hachimura,AST,1.5,Less,10,6.0,2.2,0.5,F,MIN,0.948,False,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 1.5 AST in 6 of last 10
 2026-12-02,MIN@LAC,LAC,Brook Lopez,AST,1.5,Less,10,6.0,2.6,0.4,C,MIN,0.938,False,False,SKIP,clears this line often: 6 of 10,cleared 1.5 AST in 6 of last 10
@@ -241,7 +240,6 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-02,MIN@LAC,MIN,Jonathan Kuminga,REB,5.5,Less,10,4.0,5.5,0.476,F,LAC,1.045,True,False,OK,LAC gives up a lot of REB to Fs (lean against Under),cleared 5.5 REB in 4 of last 10
 2026-12-02,MIN@LAC,MIN,Jaden McDaniels,REB,5.5,More,10,5.0,6.3,0.727,F,LAC,1.045,True,True,,,cleared 5.5 REB in 5 of last 10
 2026-12-02,MIN@LAC,MIN,Bones Hyland,REB,2.5,Less,10,3.0,2.1,0.227,G,LAC,0.986,False,False,OK,,cleared 2.5 REB in 3 of last 10
-2026-12-02,MIN@LAC,LAC,Brandon Ingram,REB,5.5,Less,5,3.0,6.0,0.6,F,MIN,0.948,False,False,OK,,cleared 5.5 REB in 3 of last 5
 2026-12-02,MIN@LAC,MIN,Ayo Dosunmu,REB,4.5,Less,10,2.0,3.9,0.318,G,LAC,0.986,False,False,OK,,cleared 4.5 REB in 2 of last 10
 2026-12-02,MIN@LAC,MIN,Rudy Gobert,REB,10.5,More,10,4.0,8.8,0.524,C,LAC,1.056,True,False,,,cleared 10.5 REB in 4 of last 10
 2026-12-02,MIN@LAC,MIN,Trey Lyles,REB,4.5,More,10,5.0,5.0,0.455,F,LAC,1.045,True,False,,,cleared 4.5 REB in 5 of last 10
@@ -251,7 +249,6 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-02,MIN@LAC,MIN,Ayo Dosunmu,RA,9.5,Less,10,2.0,7.5,0.227,G,LAC,0.986,False,False,OK,,cleared 9.5 RA in 2 of last 10
 2026-12-02,MIN@LAC,MIN,Jonathan Kuminga,RA,8.5,Less,10,4.0,8.2,0.524,F,LAC,1.045,True,False,OK,LAC gives up a lot of REB to Fs (lean against Under),cleared 8.5 RA in 4 of last 10
 2026-12-02,MIN@LAC,MIN,Bones Hyland,RA,6.5,Less,10,4.0,5.8,0.273,G,LAC,0.986,False,False,OK,,cleared 6.5 RA in 4 of last 10
-2026-12-02,MIN@LAC,LAC,Brandon Ingram,RA,8.5,Less,5,4.0,10.8,0.8,F,MIN,0.948,False,False,SKIP,clears this line often: 4 of 5,cleared 8.5 RA in 4 of last 5
 2026-12-02,MIN@LAC,MIN,Jaden McDaniels,RA,8.5,More,10,8.0,9.8,0.864,F,LAC,1.045,True,True,,,cleared 8.5 RA in 8 of last 10
 2026-12-02,MIN@LAC,LAC,Rui Hachimura,RA,7.5,Less,10,6.0,8.6,0.444,F,MIN,0.948,False,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 7.5 RA in 6 of last 10
 2026-12-02,MIN@LAC,MIN,Terrence Shannon Jr.,RA,7.5,Less,10,3.0,6.6,0.263,G,LAC,0.986,False,False,OK,,cleared 7.5 RA in 3 of last 10
