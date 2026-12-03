@@ -55,7 +55,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-03,CLE@CHI,CLE,Meleek Thomas,REB,2.5,Less,10,5,2.6,0.5,G,CHI,1.041,True,False,OK,CHI gives up a lot of REB to Gs (lean against Under),cleared 2.5 REB in 5 of last 10
 2026-12-03,CLE@CHI,CHI,Tre Jones,REB,2.5,Less,10,3,2.1,0.45,G,CLE,1.006,False,False,OK,,cleared 2.5 REB in 3 of last 10
 2026-12-03,CLE@CHI,CHI,Patrick Williams,REB,2.5,Less,10,6,3.1,0.615,F,CLE,0.922,False,False,OK,,cleared 2.5 REB in 6 of last 10
-2026-12-03,CLE@CHI,CLE,Peyton Watson,REB,4.5,Less,10,4,4.4,0.412,G,CHI,1.041,True,False,OK,CHI gives up a lot of REB to Gs (lean against Under),cleared 4.5 REB in 4 of last 10
+2026-12-03,CLE@CHI,CLE,Peyton Watson,REB,4.5,More,10,4,4.4,0.412,G,CHI,1.041,True,False,,,cleared 4.5 REB in 4 of last 10
 2026-12-03,CLE@CHI,CLE,James Harden,REB,4.5,More,10,4,4.0,0.526,G,CHI,1.041,True,False,,,cleared 4.5 REB in 4 of last 10
 2026-12-03,CLE@CHI,CLE,Jaylon Tyson,REB,4.5,Less,10,3,3.6,0.333,G,CHI,1.041,True,False,OK,CHI gives up a lot of REB to Gs (lean against Under),cleared 4.5 REB in 3 of last 10
 2026-12-03,CLE@CHI,CHI,Josh Giddey,REB,7.5,Less,10,5,7.5,0.368,G,CLE,1.006,False,False,OK,,cleared 7.5 REB in 5 of last 10
@@ -65,7 +65,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-03,CLE@CHI,CHI,Josh Giddey,RA,17.5,Less,10,4,17.7,0.368,G,CLE,1.006,False,False,OK,,cleared 17.5 RA in 4 of last 10
 2026-12-03,CLE@CHI,CLE,Jaylon Tyson,RA,7.5,Less,10,4,5.9,0.417,G,CHI,1.041,True,False,OK,CHI gives up a lot of REB to Gs (lean against Under),cleared 7.5 RA in 4 of last 10
 2026-12-03,CLE@CHI,CHI,Jalen Smith,RA,10.5,Less,10,3,9.2,0.412,F,CLE,0.922,False,False,OK,,cleared 10.5 RA in 3 of last 10
-2026-12-03,CLE@CHI,CLE,James Harden,RA,11.5,Less,10,5,10.6,0.474,G,CHI,1.041,True,False,OK,CHI gives up a lot of REB to Gs (lean against Under),cleared 11.5 RA in 5 of last 10
+2026-12-03,CLE@CHI,CLE,James Harden,RA,11.5,More,10,5,10.6,0.474,G,CHI,1.041,True,False,,,cleared 11.5 RA in 5 of last 10
 2026-12-03,CLE@CHI,CLE,Donovan Mitchell,RA,9.5,More,10,3,8.4,0.4,G,CHI,1.041,True,False,,,cleared 9.5 RA in 3 of last 10
 2026-12-03,CLE@CHI,CLE,Jarrett Allen,RA,12.5,Less,10,5,11.4,0.389,C,CHI,1.083,True,False,OK,CHI gives up a lot of REB to Cs (lean against Under),cleared 12.5 RA in 5 of last 10
 2026-12-03,CLE@CHI,CHI,Tre Jones,RA,7.5,More,10,7,8.3,0.45,G,CLE,1.006,False,False,,,cleared 7.5 RA in 7 of last 10
@@ -81,42 +81,42 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-03,CLE@CHI,CLE,Meleek Thomas,RA,4.5,Less,10,6,5.0,0.5,G,CHI,1.041,True,False,SKIP,clears this line often: 6 of 10; CHI gives up a lot of REB to Gs (lean against Under),cleared 4.5 RA in 6 of last 10
 2026-12-03,CLE@CHI,CLE,Sam Merrill,AST,1.5,More,10,6,1.7,0.667,G,CHI,1.041,True,False,,,cleared 1.5 AST in 6 of last 10
 2026-12-03,CLE@CHI,CLE,Meleek Thomas,AST,1.5,Less,10,8,2.4,0.611,G,CHI,1.041,True,False,SKIP,clears this line often: 8 of 10,cleared 1.5 AST in 8 of last 10
+2026-12-03,UTAH@POR,UTAH,Brice Sensabaugh,AST,2.5,Less,10,4,2.6,0.227,F,POR,1.041,True,False,OK,,cleared 2.5 AST in 4 of last 10
+2026-12-03,UTAH@POR,UTAH,Darryn Peterson,AST,3.5,Less,10,5,3.8,0.591,G,POR,0.925,False,False,OK,,cleared 3.5 AST in 5 of last 10
 2026-12-03,UTAH@POR,UTAH,Jusuf Nurkic,AST,6.5,Less,3,3,11.0,1.0,C,POR,1.032,False,False,NO DATA,,cleared 6.5 AST in 3 of last 3
 2026-12-03,UTAH@POR,POR,Jrue Holiday,AST,4.5,More,10,8,5.4,0.571,G,UTAH,1.017,False,True,,,cleared 4.5 AST in 8 of last 10
-2026-12-03,UTAH@POR,UTAH,Ace Bailey,AST,1.5,More,10,5,2.0,0.591,G,POR,0.925,False,False,,,cleared 1.5 AST in 5 of last 10
-2026-12-03,UTAH@POR,UTAH,Brice Sensabaugh,AST,2.5,Less,10,4,2.6,0.227,F,POR,1.041,True,False,OK,,cleared 2.5 AST in 4 of last 10
-2026-12-03,UTAH@POR,POR,Deni Avdija,AST,5.5,Less,10,6,5.5,0.579,F,UTAH,0.976,False,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 5.5 AST in 6 of last 10
+2026-12-03,UTAH@POR,POR,Deni Avdija,AST,5.5,More,10,6,5.5,0.579,F,UTAH,0.976,False,True,,,cleared 5.5 AST in 6 of last 10
 2026-12-03,UTAH@POR,POR,Scoot Henderson,AST,2.5,More,10,4,2.3,0.286,G,UTAH,1.017,False,True,,,cleared 2.5 AST in 4 of last 10
-2026-12-03,UTAH@POR,UTAH,Darryn Peterson,AST,3.5,Less,10,5,3.8,0.591,G,POR,0.925,False,False,OK,,cleared 3.5 AST in 5 of last 10
 2026-12-03,UTAH@POR,UTAH,Keyonte George,AST,5.5,Less,10,6,6.5,0.619,G,POR,0.925,False,False,SKIP,clears this line often: 6 of 10,cleared 5.5 AST in 6 of last 10
 2026-12-03,UTAH@POR,POR,Donovan Clingan,AST,2.5,Less,10,4,2.8,0.333,C,UTAH,1.014,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 2.5 AST in 4 of last 10
 2026-12-03,UTAH@POR,POR,Ja Morant,AST,6.5,Less,6,3,5.83,0.5,G,UTAH,1.017,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 6.5 AST in 3 of last 6
-2026-12-03,UTAH@POR,POR,Toumani Camara,REB,4.5,Less,10,6,4.7,0.429,F,UTAH,0.976,False,False,OK,,cleared 4.5 REB in 6 of last 10
-2026-12-03,UTAH@POR,UTAH,Jusuf Nurkic,REB,7.5,Less,3,1,8.67,0.333,C,POR,1.032,False,False,NO DATA,,cleared 7.5 REB in 1 of last 3
-2026-12-03,UTAH@POR,UTAH,Ace Bailey,REB,5.5,Less,10,5,5.2,0.636,G,POR,0.925,False,False,OK,,cleared 5.5 REB in 5 of last 10
 2026-12-03,UTAH@POR,UTAH,Brice Sensabaugh,REB,4.5,Less,10,2,4.3,0.136,F,POR,1.041,True,False,OK,POR gives up a lot of REB to Fs (lean against Under),cleared 4.5 REB in 2 of last 10
-2026-12-03,UTAH@POR,POR,Jrue Holiday,REB,3.5,More,10,6,4.3,0.571,G,UTAH,1.017,False,True,,,cleared 3.5 REB in 6 of last 10
-2026-12-03,UTAH@POR,POR,Sidy Cissoko,REB,3.5,Less,10,7,4.0,0.524,G,UTAH,1.017,False,False,SKIP,clears this line often: 7 of 10,cleared 3.5 REB in 7 of last 10
-2026-12-03,UTAH@POR,POR,Scoot Henderson,REB,2.5,Less,10,6,3.2,0.381,G,UTAH,1.017,False,True,OK,,cleared 2.5 REB in 6 of last 10
-2026-12-03,UTAH@POR,UTAH,Keyonte George,REB,3.5,Less,10,6,3.3,0.571,G,POR,0.925,False,False,OK,,cleared 3.5 REB in 6 of last 10
 2026-12-03,UTAH@POR,UTAH,Darryn Peterson,REB,4.5,Less,10,7,5.0,0.455,G,POR,0.925,False,False,SKIP,clears this line often: 7 of 10,cleared 4.5 REB in 7 of last 10
-2026-12-03,UTAH@POR,POR,Donovan Clingan,REB,11.5,Less,10,7,12.3,0.476,C,UTAH,1.014,False,True,SKIP,clears this line often: 7 of 10,cleared 11.5 REB in 7 of last 10
 2026-12-03,UTAH@POR,POR,Ja Morant,REB,3.5,Less,6,2,2.83,0.333,G,UTAH,1.017,False,True,OK,,cleared 3.5 REB in 2 of last 6
 2026-12-03,UTAH@POR,POR,Deni Avdija,REB,7.5,Less,10,4,7.6,0.368,F,UTAH,0.976,False,True,OK,,cleared 7.5 REB in 4 of last 10
-2026-12-03,UTAH@POR,POR,Deni Avdija,RA,12.5,Less,10,5,13.1,0.579,F,UTAH,0.976,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 12.5 RA in 5 of last 10
-2026-12-03,UTAH@POR,UTAH,Jusuf Nurkic,RA,14.5,Less,3,3,19.67,1.0,C,POR,1.032,False,False,NO DATA,,cleared 14.5 RA in 3 of last 3
+2026-12-03,UTAH@POR,POR,Toumani Camara,REB,4.5,More,10,6,4.7,0.429,F,UTAH,0.976,False,False,,,cleared 4.5 REB in 6 of last 10
+2026-12-03,UTAH@POR,UTAH,Jusuf Nurkic,REB,7.5,Less,3,1,8.67,0.333,C,POR,1.032,False,False,NO DATA,,cleared 7.5 REB in 1 of last 3
+2026-12-03,UTAH@POR,UTAH,Ace Bailey,REB,5.5,Less,10,5,5.2,0.636,G,POR,0.925,False,False,OK,,cleared 5.5 REB in 5 of last 10
+2026-12-03,UTAH@POR,POR,Jrue Holiday,REB,3.5,More,10,6,4.3,0.571,G,UTAH,1.017,False,True,,,cleared 3.5 REB in 6 of last 10
+2026-12-03,UTAH@POR,POR,Sidy Cissoko,REB,3.5,Less,10,7,4.0,0.524,G,UTAH,1.017,False,True,SKIP,clears this line often: 7 of 10,cleared 3.5 REB in 7 of last 10
+2026-12-03,UTAH@POR,POR,Scoot Henderson,REB,2.5,More,10,6,3.2,0.381,G,UTAH,1.017,False,True,,,cleared 2.5 REB in 6 of last 10
+2026-12-03,UTAH@POR,UTAH,Keyonte George,REB,3.5,Less,10,6,3.3,0.571,G,POR,0.925,False,False,OK,,cleared 3.5 REB in 6 of last 10
+2026-12-03,UTAH@POR,POR,Donovan Clingan,REB,12.5,More,10,5,12.3,0.333,C,UTAH,1.014,False,True,,,cleared 12.5 REB in 5 of last 10
 2026-12-03,UTAH@POR,UTAH,Brice Sensabaugh,RA,6.5,Less,10,4,6.9,0.273,F,POR,1.041,True,False,OK,POR gives up a lot of REB to Fs (lean against Under),cleared 6.5 RA in 4 of last 10
-2026-12-03,UTAH@POR,UTAH,Ace Bailey,RA,7.5,Less,10,4,7.2,0.545,G,POR,0.925,False,False,OK,,cleared 7.5 RA in 4 of last 10
-2026-12-03,UTAH@POR,POR,Jrue Holiday,RA,8.5,Less,10,7,9.7,0.476,G,UTAH,1.017,False,True,SKIP,clears this line often: 7 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 8.5 RA in 7 of last 10
-2026-12-03,UTAH@POR,POR,Scoot Henderson,RA,5.5,Less,10,5,5.5,0.238,G,UTAH,1.017,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 5.5 RA in 5 of last 10
-2026-12-03,UTAH@POR,UTAH,Keyonte George,RA,8.5,More,10,6,9.8,0.619,G,POR,0.925,False,False,,,cleared 8.5 RA in 6 of last 10
 2026-12-03,UTAH@POR,UTAH,Darryn Peterson,RA,8.5,Less,10,5,8.8,0.455,G,POR,0.925,False,False,OK,,cleared 8.5 RA in 5 of last 10
 2026-12-03,UTAH@POR,POR,Ja Morant,RA,9.5,Less,6,3,8.67,0.5,G,UTAH,1.017,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 9.5 RA in 3 of last 6
-2026-12-03,UTAH@POR,POR,Donovan Clingan,RA,14.5,Less,10,6,15.1,0.381,C,UTAH,1.014,False,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 14.5 RA in 6 of last 10
-2026-12-03,UTAH@POR,UTAH,Jaxson Hayes,REB,6.5,Less,10,4,6.6,0.389,C,POR,1.032,False,False,OK,,cleared 6.5 REB in 4 of last 10
-2026-12-03,UTAH@POR,POR,Sidy Cissoko,RA,4.5,More,10,7,5.4,0.667,G,UTAH,1.017,False,False,,,cleared 4.5 RA in 7 of last 10
+2026-12-03,UTAH@POR,POR,Deni Avdija,RA,12.5,More,10,5,13.1,0.579,F,UTAH,0.976,False,True,,,cleared 12.5 RA in 5 of last 10
+2026-12-03,UTAH@POR,UTAH,Jusuf Nurkic,RA,14.5,Less,3,3,19.67,1.0,C,POR,1.032,False,False,NO DATA,,cleared 14.5 RA in 3 of last 3
+2026-12-03,UTAH@POR,UTAH,Ace Bailey,RA,7.5,Less,10,4,7.2,0.545,G,POR,0.925,False,False,OK,,cleared 7.5 RA in 4 of last 10
+2026-12-03,UTAH@POR,POR,Jrue Holiday,RA,8.5,More,10,7,9.7,0.476,G,UTAH,1.017,False,True,,,cleared 8.5 RA in 7 of last 10
+2026-12-03,UTAH@POR,POR,Scoot Henderson,RA,4.5,More,10,6,5.5,0.381,G,UTAH,1.017,False,True,,,cleared 4.5 RA in 6 of last 10
+2026-12-03,UTAH@POR,UTAH,Keyonte George,RA,8.5,More,10,6,9.8,0.619,G,POR,0.925,False,False,,,cleared 8.5 RA in 6 of last 10
+2026-12-03,UTAH@POR,POR,Donovan Clingan,RA,14.5,More,10,6,15.1,0.381,C,UTAH,1.014,False,True,,,cleared 14.5 RA in 6 of last 10
+2026-12-03,UTAH@POR,UTAH,Jaxson Hayes,REB,5.5,Less,10,6,6.6,0.556,C,POR,1.032,False,False,OK,,cleared 5.5 REB in 6 of last 10
+2026-12-03,UTAH@POR,POR,Toumani Camara,RA,6.5,More,10,4,6.1,0.286,F,UTAH,0.976,False,False,,,cleared 6.5 RA in 4 of last 10
 2026-12-03,UTAH@POR,UTAH,Jaxson Hayes,RA,6.5,Less,10,6,7.8,0.667,C,POR,1.032,False,False,SKIP,clears this line often: 6 of 10,cleared 6.5 RA in 6 of last 10
-2026-12-03,UTAH@POR,POR,Toumani Camara,RA,5.5,More,10,6,6.1,0.524,F,UTAH,0.976,False,False,,,cleared 5.5 RA in 6 of last 10
+2026-12-03,UTAH@POR,POR,Sidy Cissoko,RA,5.5,Less,10,5,5.4,0.524,G,UTAH,1.017,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 5.5 RA in 5 of last 10
+2026-12-03,UTAH@POR,UTAH,Ace Bailey,AST,1.5,More,10,5,2.0,0.591,G,POR,0.925,False,False,,,cleared 1.5 AST in 5 of last 10
+2026-12-03,UTAH@POR,UTAH,Josh Okogie,REB,2.5,Less,10,2,2.0,0.381,G,POR,0.925,False,False,OK,,cleared 2.5 REB in 2 of last 10
 2026-12-03,UTAH@POR,POR,Toumani Camara,AST,1.5,Less,10,4,1.4,0.381,F,UTAH,0.976,False,False,OK,,cleared 1.5 AST in 4 of last 10
-2026-12-03,UTAH@POR,POR,Sidy Cissoko,AST,1.5,Less,10,4,1.4,0.476,G,UTAH,1.017,False,False,OK,,cleared 1.5 AST in 4 of last 10
-2026-12-03,UTAH@POR,UTAH,Josh Okogie,REB,3.5,Less,10,2,2.0,0.286,G,POR,0.925,False,False,OK,,cleared 3.5 REB in 2 of last 10
+2026-12-03,UTAH@POR,POR,Sidy Cissoko,AST,1.5,Less,10,4,1.4,0.476,G,UTAH,1.017,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 1.5 AST in 4 of last 10
