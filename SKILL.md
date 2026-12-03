@@ -773,3 +773,9 @@ if __name__ == '__main__':
 - `review_grade.py` (run by grade_day.py after grading, and by the review itself) grades the log from slate/MMDD/espn_box.csv -> `review_graded.csv` + `review_report.md`. SKIPs are graded as a hypothetical flat 1u so they compare with AGREEs.
 - reason_code for SKIPs: below_bar | market | weak_over | team_play | minutes | injury | same_player | line_move | kalshi_price | model_report | other.
 - Nov reconstruction (rules re-applied to saved card data, lineup skips not included): skipped 18-18 vs agreed 96-101. Only change a skip rule after the log shows its skips hitting clearly worse than the kept picks.
+
+## 12/3/26: sharp-book EV+ (Outlier-style), tracking
+- Deon asked for Outlier's EV+ formula with Pinnacle ("pay a little extra to get it right"). `fetch_lines.py` now also pulls Pinnacle game lines (`bookmakers=pinnacle`, ~3 credits/pull, stored as `raw['sharp']`) and runs `sharp_ev.py`.
+- `sharp_ev.py DATE` -> slate/MMDD/sharp_ev.csv: for Pinnacle and Circa separately, devig the sharp's two-way price 5 ways (multiplicative, additive, power, Shin, probit; avg = mean), EV = fair x best US decimal - 1 at the same point, Kelly = EV/(dec-1). EV+ tag = EV(avg) >= 2% and EV(power) >= 0. Verified against Outlier's panel (WAS +390 vs Pinnacle +348/-421: mult +362 6.06%, add/Shin +382 1.71%, power +393 -0.60%, probit +383 1.54%, avg +380 2.08%).
+- Started games keep their last pre-tip rows. `sharp_ev.py grade DATE` (8:30 grade job) -> sharp_ev_log.csv + sharp_ev_report.md (flat 1u at best book price, by sharp/market/EV size). Circa-only backtest 11/22-11/30: 3-2, +0.11u (tiny).
+- Deon's apps (Kalshi/Novig) are not in the feed: show fair_avg as the price his app must beat. Tracking only, not a card rule yet.

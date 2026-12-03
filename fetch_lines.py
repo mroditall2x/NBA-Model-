@@ -2,7 +2,7 @@
   python3 fetch_lines.py YYYY-MM-DD [--props-teams HOU,BOS [--merge-props] | --props-all] [--snap]
 Writes slate/MMDD/lines.json (consensus spread/total/ML per game), props_p1.txt + pp_compact.json (player props),
 odds_raw.json (everything pulled, for line-movement history). --snap also saves *.open copies for line_moves.py.
-Credits: game lines ~3 per pull (all games); props = markets x regions per game (~16). 30k plan since 11/06: props_teams.json default = ALL.
+Credits: game lines ~3 per pull (all games) + ~3 for Pinnacle (12/3); props = markets x regions per game (~16). 30k plan since 11/06: props_teams.json default = ALL.
 Key comes from env ODDS_API_KEY (GitHub secret) - never hard-code it."""
 import os, sys, json, statistics, urllib.request, shutil, datetime as dt
 from zoneinfo import ZoneInfo
@@ -53,6 +53,11 @@ if _n == 0: print(f'no NBA games on {DATE} - skipping the odds pull (0 credits)'
 games = get(f'{BASE}/odds?apiKey={KEY}&regions=us&markets=h2h,spreads,totals&oddsFormat=american')
 games = [g for g in games if dt.datetime.fromisoformat(g['commence_time'].replace('Z', '+00:00')).astimezone(ct).date().isoformat() == DATE]
 raw = {'pulled_at': dt.datetime.now(ct).isoformat(), 'games': games, 'props': {}}
+try:   # 12/3: Pinnacle (sharpest book, EU region) for sharp_ev.py - bookmakers= costs the same as 1 region (~3 credits)
+    _ids = {g['id'] for g in games}
+    raw['sharp'] = [g for g in get(f'{BASE}/odds?apiKey={KEY}&bookmakers=pinnacle&markets=h2h,spreads,totals&oddsFormat=american') if g['id'] in _ids]
+    print(len(raw['sharp']), 'games with Pinnacle lines')
+except Exception as e: print('Pinnacle pull failed (sharp_ev uses Circa only):', e)
 out = []
 for g in games:
     home, away = ABB.get(g['home_team'], g['home_team']), ABB.get(g['away_team'], g['away_team'])
@@ -137,6 +142,9 @@ else:
   json.dump(alt_rows, open(f'{D}/pts_alt.json', 'w'))
   if fb: json.dump(fb, open(f'{D}/fb_odds.json', 'w'))   # best Over price per points milestone (for boom.py)
 json.dump(raw, open(f'{D}/odds_raw_{dt.datetime.now(ct):%H%M}.json', 'w'))
+try:
+    import subprocess; subprocess.run([sys.executable, 'sharp_ev.py', DATE], timeout=120)   # sharp-book EV+ (tracking)
+except Exception as e: print('sharp_ev skipped:', e)
 print(len(props_txt), 'prop lines ->', f'{D}/props_p1.txt')
 if '--snap' in args:
     for f in ('lines.json', 'props_p1.txt'): shutil.copy(f'{D}/{f}', f'{D}/{f}.open')
