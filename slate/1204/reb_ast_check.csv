@@ -1,7 +1,7 @@
 date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,pos,opp,opp_reb_pos,soft_reb_vs_pos,teammates_cold,under_check,note,summary
 2026-12-04,PHI@ATL,PHI,LeBron James,AST,7.5,Less,10,2,6.4,0.353,F,ATL,1.05,True,False,OK,,cleared 7.5 AST in 2 of last 10
 2026-12-04,PHI@ATL,ATL,Jalen Johnson,AST,6.5,Less,10,4,5.9,0.471,F,PHI,0.967,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 6.5 AST in 4 of last 10
-2026-12-04,PHI@ATL,ATL,Dyson Daniels,AST,5.5,More,10,5,6.2,0.4,G,PHI,1.148,True,True,,,cleared 5.5 AST in 5 of last 10
+2026-12-04,PHI@ATL,ATL,Dyson Daniels,AST,5.5,Less,10,5,6.2,0.4,G,PHI,1.148,True,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 5.5 AST in 5 of last 10
 2026-12-04,PHI@ATL,PHI,Tyrese Maxey,AST,5.5,Less,10,6,5.9,0.476,G,ATL,0.953,False,False,SKIP,clears this line often: 6 of 10,cleared 5.5 AST in 6 of last 10
 2026-12-04,PHI@ATL,PHI,VJ Edgecombe,AST,4.5,Less,10,9,6.2,0.571,G,ATL,0.953,False,False,SKIP,clears this line often: 9 of 10,cleared 4.5 AST in 9 of last 10
 2026-12-04,PHI@ATL,PHI,Joel Embiid,AST,4.5,Less,10,4,4.1,0.438,C,ATL,1.027,False,False,OK,,cleared 4.5 AST in 4 of last 10
@@ -18,8 +18,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-04,PHI@ATL,PHI,Dominick Barlow,REB,6.5,Less,5,3,6.2,0.6,F,ATL,1.05,True,False,OK,ATL gives up a lot of REB to Fs (lean against Under),cleared 6.5 REB in 3 of last 5
 2026-12-04,PHI@ATL,PHI,Tyrese Maxey,REB,3.5,Less,10,3,2.3,0.524,G,ATL,0.953,False,False,OK,,cleared 3.5 REB in 3 of last 10
 2026-12-04,PHI@ATL,ATL,Nickeil Alexander-Walker,REB,3.5,Less,10,6,3.6,0.5,G,PHI,1.148,True,True,OK,PHI gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 6 of last 10
-2026-12-04,PHI@ATL,ATL,Luguentz Dort,REB,3.5,Less,10,4,3.3,0.35,G,PHI,1.148,True,False,OK,PHI gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 4 of last 10
-2026-12-04,PHI@ATL,ATL,Kingston Flemings,REB,2.5,Less,10,5,2.6,0.5,G,PHI,1.148,True,True,OK,PHI gives up a lot of REB to Gs (lean against Under),cleared 2.5 REB in 5 of last 10
+2026-12-04,PHI@ATL,ATL,Kingston Flemings,REB,2.5,More,10,5,2.6,0.5,G,PHI,1.148,True,True,,,cleared 2.5 REB in 5 of last 10
 2026-12-04,PHI@ATL,ATL,Aaron Wiggins,REB,2.5,More,10,7,2.9,0.75,G,PHI,1.148,True,True,,,cleared 2.5 REB in 7 of last 10
 2026-12-04,PHI@ATL,PHI,Kentavious Caldwell-Pope,REB,2.5,Less,10,5,3.0,0.455,G,ATL,0.953,False,False,OK,,cleared 2.5 REB in 5 of last 10
 2026-12-04,PHI@ATL,ATL,Jalen Johnson,RA,16.5,Less,10,3,15.7,0.353,F,PHI,0.967,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 16.5 RA in 3 of last 10
@@ -34,43 +33,42 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-04,PHI@ATL,ATL,Aaron Wiggins,RA,4.5,More,10,7,5.6,0.7,G,PHI,1.148,True,True,,,cleared 4.5 RA in 7 of last 10
 2026-12-04,PHI@ATL,PHI,Anfernee Simons,AST,1.5,Less,10,4,1.2,0.409,G,ATL,0.953,False,False,OK,,cleared 1.5 AST in 4 of last 10
 2026-12-04,PHI@ATL,PHI,Anfernee Simons,REB,1.5,More,10,3,1.1,0.545,G,ATL,0.953,False,False,,,cleared 1.5 REB in 3 of last 10
-2026-12-04,PHI@ATL,ATL,Luguentz Dort,RA,4.5,Less,10,4,4.2,0.5,G,PHI,1.148,True,False,OK,PHI gives up a lot of REB to Gs (lean against Under),cleared 4.5 RA in 4 of last 10
 2026-12-04,PHI@ATL,PHI,Dominick Barlow,RA,6.5,Less,5,3,6.8,0.6,F,ATL,1.05,True,False,SKIP,clears this line often: 3 of 5; ATL gives up a lot of REB to Fs (lean against Under),cleared 6.5 RA in 3 of last 5
+2026-12-04,SA@DAL,SA,Stephon Castle,AST,6.5,More,10,8,8.6,0.545,G,DAL,1.052,True,True,,,cleared 6.5 AST in 8 of last 10
 2026-12-04,SA@DAL,DAL,Cooper Flagg,AST,6.5,Less,10,4,6.4,0.421,F,SA,0.934,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 6.5 AST in 4 of last 10
-2026-12-04,SA@DAL,SA,Stephon Castle,AST,5.5,More,10,10,8.6,0.636,G,DAL,1.052,True,True,,,cleared 5.5 AST in 10 of last 10
 2026-12-04,SA@DAL,SA,De'Aaron Fox,AST,5.5,Less,10,4,4.9,0.474,G,DAL,1.052,True,False,OK,,cleared 5.5 AST in 4 of last 10
 2026-12-04,SA@DAL,DAL,Kyrie Irving,AST,4.5,Less,10,4,4.6,0.438,G,SA,1.15,True,False,OK,,cleared 4.5 AST in 4 of last 10
 2026-12-04,SA@DAL,SA,Dylan Harper,AST,4.5,Less,10,2,4.0,0.412,G,DAL,1.052,True,False,OK,,cleared 4.5 AST in 2 of last 10
-2026-12-04,SA@DAL,SA,Victor Wembanyama,AST,2.5,More,10,7,3.2,0.6,F,DAL,1.028,False,False,,,cleared 2.5 AST in 7 of last 10
+2026-12-04,SA@DAL,SA,Victor Wembanyama,AST,3.5,Less,10,3,3.2,0.3,F,DAL,1.028,False,False,OK,,cleared 3.5 AST in 3 of last 10
 2026-12-04,SA@DAL,DAL,Naji Marshall,AST,2.5,More,10,4,2.7,0.588,F,SA,0.934,False,True,,,cleared 2.5 AST in 4 of last 10
 2026-12-04,SA@DAL,SA,Devin Vassell,AST,2.5,Less,10,5,3.1,0.45,G,DAL,1.052,True,False,OK,,cleared 2.5 AST in 5 of last 10
 2026-12-04,SA@DAL,SA,Julian Champagnie,AST,1.5,Less,10,5,1.9,0.5,F,DAL,1.028,False,False,OK,,cleared 1.5 AST in 5 of last 10
 2026-12-04,SA@DAL,DAL,P.J. Washington,AST,1.5,Less,10,3,1.2,0.389,F,SA,0.934,False,False,OK,,cleared 1.5 AST in 3 of last 10
 2026-12-04,SA@DAL,SA,Victor Wembanyama,REB,12.5,Less,10,4,13.1,0.45,F,DAL,1.028,False,False,OK,,cleared 12.5 REB in 4 of last 10
 2026-12-04,SA@DAL,DAL,Cooper Flagg,REB,6.5,Less,10,5,6.2,0.421,F,SA,0.934,False,True,OK,,cleared 6.5 REB in 5 of last 10
-2026-12-04,SA@DAL,DAL,Daniel Gafford,REB,6.5,Less,10,2,4.7,0.35,F,SA,0.934,False,True,OK,,cleared 6.5 REB in 2 of last 10
 2026-12-04,SA@DAL,DAL,P.J. Washington,REB,6.5,Less,10,2,5.5,0.389,F,SA,0.934,False,False,OK,,cleared 6.5 REB in 2 of last 10
+2026-12-04,SA@DAL,DAL,Daniel Gafford,REB,6.5,Less,10,2,4.7,0.35,F,SA,0.934,False,True,OK,,cleared 6.5 REB in 2 of last 10
 2026-12-04,SA@DAL,SA,Stephon Castle,REB,5.5,Less,10,4,5.3,0.455,G,DAL,1.052,True,True,OK,DAL gives up a lot of REB to Gs (lean against Under),cleared 5.5 REB in 4 of last 10
 2026-12-04,SA@DAL,SA,Dylan Harper,REB,4.5,Less,10,6,5.0,0.706,G,DAL,1.052,True,False,OK,DAL gives up a lot of REB to Gs (lean against Under),cleared 4.5 REB in 6 of last 10
-2026-12-04,SA@DAL,DAL,Zaccharie Risacher,REB,4.5,Less,10,6,4.7,0.65,F,SA,0.934,False,True,OK,,cleared 4.5 REB in 6 of last 10
 2026-12-04,SA@DAL,SA,Julian Champagnie,REB,4.5,Less,10,6,5.6,0.455,F,DAL,1.028,False,False,OK,,cleared 4.5 REB in 6 of last 10
-2026-12-04,SA@DAL,SA,Devin Vassell,REB,3.5,More,10,7,4.1,0.65,G,DAL,1.052,True,False,,,cleared 3.5 REB in 7 of last 10
+2026-12-04,SA@DAL,DAL,Zaccharie Risacher,REB,4.5,Less,10,6,4.7,0.65,F,SA,0.934,False,True,OK,,cleared 4.5 REB in 6 of last 10
 2026-12-04,SA@DAL,SA,Keldon Johnson,REB,3.5,More,10,8,5.1,0.909,F,DAL,1.028,False,False,,,cleared 3.5 REB in 8 of last 10
 2026-12-04,SA@DAL,DAL,Morez Johnson Jr.,REB,3.5,More,10,7,5.1,0.526,F,SA,0.934,False,False,,,cleared 3.5 REB in 7 of last 10
+2026-12-04,SA@DAL,SA,Devin Vassell,REB,3.5,Less,10,7,4.1,0.65,G,DAL,1.052,True,False,SKIP,clears this line often: 7 of 10; DAL gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 7 of last 10
 2026-12-04,SA@DAL,DAL,Kyrie Irving,REB,3.5,More,10,4,3.4,0.5,G,SA,1.15,True,False,,,cleared 3.5 REB in 4 of last 10
 2026-12-04,SA@DAL,SA,De'Aaron Fox,REB,3.5,Less,10,5,3.6,0.474,G,DAL,1.052,True,False,OK,DAL gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 5 of last 10
 2026-12-04,SA@DAL,DAL,Naji Marshall,REB,2.5,More,10,4,2.3,0.412,F,SA,0.934,False,True,,,cleared 2.5 REB in 4 of last 10
 2026-12-04,SA@DAL,SA,Victor Wembanyama,RA,15.5,Less,10,6,16.3,0.55,F,DAL,1.028,False,False,SKIP,clears this line often: 6 of 10,cleared 15.5 RA in 6 of last 10
 2026-12-04,SA@DAL,DAL,Cooper Flagg,RA,13.5,Less,10,5,12.6,0.526,F,SA,0.934,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 13.5 RA in 5 of last 10
-2026-12-04,SA@DAL,SA,Stephon Castle,RA,11.5,More,10,7,13.9,0.591,G,DAL,1.052,True,True,,,cleared 11.5 RA in 7 of last 10
+2026-12-04,SA@DAL,SA,Stephon Castle,RA,12.5,Less,10,7,13.9,0.455,G,DAL,1.052,True,True,SKIP,clears this line often: 7 of 10; DAL gives up a lot of REB to Gs (lean against Under); teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 12.5 RA in 7 of last 10
 2026-12-04,SA@DAL,SA,Dylan Harper,RA,9.5,Less,10,4,9.0,0.529,G,DAL,1.052,True,False,OK,DAL gives up a lot of REB to Gs (lean against Under),cleared 9.5 RA in 4 of last 10
 2026-12-04,SA@DAL,SA,De'Aaron Fox,RA,8.5,Less,10,5,8.5,0.526,G,DAL,1.052,True,False,OK,DAL gives up a lot of REB to Gs (lean against Under),cleared 8.5 RA in 5 of last 10
 2026-12-04,SA@DAL,DAL,Kyrie Irving,RA,8.5,Less,10,5,8.0,0.5,G,SA,1.15,True,False,OK,SA gives up a lot of REB to Gs (lean against Under),cleared 8.5 RA in 5 of last 10
-2026-12-04,SA@DAL,DAL,P.J. Washington,RA,7.5,Less,10,3,6.7,0.444,F,SA,0.934,False,False,OK,,cleared 7.5 RA in 3 of last 10
+2026-12-04,SA@DAL,DAL,P.J. Washington,RA,7.5,More,10,3,6.7,0.444,F,SA,0.934,False,False,,,cleared 7.5 RA in 3 of last 10
 2026-12-04,SA@DAL,SA,Devin Vassell,RA,6.5,Less,10,6,7.2,0.55,G,DAL,1.052,True,False,SKIP,clears this line often: 6 of 10; DAL gives up a lot of REB to Gs (lean against Under),cleared 6.5 RA in 6 of last 10
-2026-12-04,SA@DAL,SA,Julian Champagnie,RA,6.5,Less,10,5,7.5,0.364,F,DAL,1.028,False,False,OK,,cleared 6.5 RA in 5 of last 10
-2026-12-04,SA@DAL,DAL,Zaccharie Risacher,RA,5.5,Less,10,5,5.6,0.65,F,SA,0.934,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 5.5 RA in 5 of last 10
+2026-12-04,SA@DAL,SA,Julian Champagnie,RA,5.5,More,10,8,7.5,0.636,F,DAL,1.028,False,False,,,cleared 5.5 RA in 8 of last 10
 2026-12-04,SA@DAL,DAL,Naji Marshall,RA,5.5,More,10,4,5.0,0.588,F,SA,0.934,False,True,,,cleared 5.5 RA in 4 of last 10
+2026-12-04,SA@DAL,DAL,Zaccharie Risacher,RA,5.5,Less,10,5,5.6,0.65,F,SA,0.934,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 5.5 RA in 5 of last 10
 2026-12-04,SA@DAL,DAL,Daniel Gafford,RA,8.5,Less,10,3,7.0,0.35,F,SA,0.934,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 8.5 RA in 3 of last 10
 2026-12-04,SA@DAL,DAL,Morez Johnson Jr.,RA,5.5,More,10,7,6.8,0.526,F,SA,0.934,False,False,,,cleared 5.5 RA in 7 of last 10
 2026-12-04,SA@DAL,SA,Keldon Johnson,RA,6.5,Less,10,6,7.5,0.682,F,DAL,1.028,False,False,SKIP,clears this line often: 6 of 10,cleared 6.5 RA in 6 of last 10
