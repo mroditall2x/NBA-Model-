@@ -1,8 +1,8 @@
 # Model error report
 
-_Updated 2026-12-05 07:54 CT. 440 graded picks with a model probability (2026-10-21 to 2026-12-04). Report only: nothing here changes the model._
+_Updated 2026-12-05 23:39 CT. 445 graded picks with a model probability (2026-10-21 to 2026-12-05). Report only: nothing here changes the model._
 
-**Overall:** model said 64.2%, picks hit 58.4% (257-183). z = -2.6 -> LIKELY REAL (model too high).
+**Overall:** model said 64.1%, picks hit 58.4% (260-185). z = -2.6 -> LIKELY REAL (model too high).
 
 _How to read: `gap` = actual minus what the model said. `z` says whether the gap is bigger than luck would explain for that many picks. Only LIKELY REAL rows are worth acting on, and only after the out-of-sample check._
 
@@ -11,7 +11,7 @@ _How to read: `gap` = actual minus what the model said. `z` says whether the gap
 | model p | n | model_says | actual | gap | z | read |
 |---|---|---|---|---|---|---|
 | <55% | 23 | 54.1% | 47.8% | -6.3% | -0.6 | noise |
-| 55-60% | 189 | 57.7% | 57.1% | -0.6% | -0.2 | noise |
+| 55-60% | 194 | 57.7% | 57.2% | -0.5% | -0.1 | noise |
 | 60-65% | 105 | 62.4% | 45.7% | -16.7% | -3.5 | LIKELY REAL (model too high) |
 | 65-70% | 40 | 67.0% | 50.0% | -17.0% | -2.3 | LIKELY REAL (model too high) |
 | 70-80% | 16 | 73.1% | 62.5% | -10.6% | -1.0 | noise |
@@ -21,37 +21,37 @@ _How to read: `gap` = actual minus what the model said. `z` says whether the gap
 
 | stat | n | model_says | actual | gap | z | read |
 |---|---|---|---|---|---|---|
-| 3PM | 94 | 62.0% | 52.1% | -9.8% | -2.0 | watch (running cold) |
+| 3PM | 96 | 61.9% | 53.1% | -8.8% | -1.8 | watch (running cold) |
+| AST | 112 | 63.6% | 57.1% | -6.5% | -1.4 | watch (running cold) |
 | REB | 81 | 63.0% | 55.6% | -7.4% | -1.4 | watch (running cold) |
-| AST | 111 | 63.7% | 57.7% | -6.0% | -1.3 | watch (running cold) |
 | PA | 11 | 69.7% | 54.5% | -15.2% | -1.1 | watch (running cold) |
 | PTS | 17 | 63.8% | 52.9% | -10.8% | -1.0 | noise |
 | SB | 13 | 75.0% | 69.2% | -5.8% | -0.5 | noise |
 | PRA | 11 | 76.3% | 72.7% | -3.6% | -0.3 | noise |
 | PR | 24 | 71.3% | 70.8% | -0.5% | -0.1 | noise |
-| RA | 68 | 61.4% | 63.2% | +1.8% | 0.3 | noise |
+| RA | 70 | 61.3% | 62.9% | +1.6% | 0.3 | noise |
 
 ## 3. Over vs Under
 
 | side | n | model_says | actual | gap | z | read |
 |---|---|---|---|---|---|---|
-| Less | 307 | 60.5% | 51.1% | -9.3% | -3.4 | LIKELY REAL (model too high) |
-| More | 128 | 72.4% | 74.2% | +1.9% | 0.5 | noise |
+| Less | 310 | 60.4% | 51.0% | -9.5% | -3.4 | LIKELY REAL (model too high) |
+| More | 130 | 72.2% | 74.6% | +2.4% | 0.6 | noise |
 
 ## 4. Stat + side
 
 | stat_side | n | model_says | actual | gap | z | read |
 |---|---|---|---|---|---|---|
-| AST Less | 85 | 61.1% | 49.4% | -11.7% | -2.2 | LIKELY REAL (model too high) |
+| AST Less | 86 | 61.0% | 48.8% | -12.2% | -2.3 | LIKELY REAL (model too high) |
 | 3PM Less | 57 | 62.1% | 49.1% | -12.9% | -2.0 | LIKELY REAL (model too high) |
 | PTS Less | 11 | 56.4% | 36.4% | -20.0% | -1.3 | watch (running cold) |
 | REB More | 14 | 77.1% | 64.3% | -12.8% | -1.2 | watch (running cold) |
 | REB Less | 66 | 59.6% | 53.0% | -6.6% | -1.1 | watch (running cold) |
-| 3PM More | 37 | 61.8% | 56.8% | -5.1% | -0.6 | noise |
+| 3PM More | 39 | 61.7% | 59.0% | -2.7% | -0.4 | noise |
 | PR More | 12 | 84.4% | 83.3% | -1.1% | -0.1 | noise |
 | PR Less | 11 | 55.6% | 54.5% | -1.1% | -0.1 | noise |
+| RA Less | 57 | 58.7% | 59.6% | +0.9% | 0.1 | noise |
 | RA More | 11 | 70.2% | 72.7% | +2.6% | 0.2 | noise |
-| RA Less | 55 | 58.8% | 60.0% | +1.2% | 0.2 | noise |
 | PRA More | 8 | 82.5% | 87.5% | +5.0% | 0.4 | noise |
 | AST More | 25 | 71.7% | 84.0% | +12.3% | 1.4 | watch (running hot) |
 | SB More | 8 | 79.0% | 100.0% | +21.0% | 1.5 | watch (running hot) |
@@ -60,7 +60,7 @@ _How to read: `gap` = actual minus what the model said. `z` says whether the gap
 
 | tier | n | model_says | actual | gap | z | read |
 |---|---|---|---|---|---|---|
-| standard | 280 | 59.5% | 49.6% | -9.8% | -3.4 | LIKELY REAL (model too high) |
+| standard | 285 | 59.4% | 49.8% | -9.6% | -3.3 | LIKELY REAL (model too high) |
 | extra-line | 15 | 65.6% | 46.7% | -19.0% | -1.6 | watch (running cold) |
 | 62-65 | 14 | 63.4% | 50.0% | -13.4% | -1.0 | watch (running cold) |
 | 65-70 | 14 | 67.4% | 57.1% | -10.2% | -0.8 | noise |
@@ -74,9 +74,9 @@ _How to read: `gap` = actual minus what the model said. `z` says whether the gap
 
 | line_size | n | model_says | actual | gap | z | read |
 |---|---|---|---|---|---|---|
-| 7-15.5 | 90 | 62.8% | 53.3% | -9.4% | -1.9 | watch (running cold) |
-| 3-6.5 | 140 | 63.1% | 55.7% | -7.4% | -1.8 | watch (running cold) |
-| 0.5-2.5 | 176 | 65.1% | 60.2% | -4.9% | -1.4 | watch (running cold) |
+| 3-6.5 | 142 | 63.0% | 54.9% | -8.1% | -2.0 | LIKELY REAL (model too high) |
+| 7-15.5 | 91 | 62.7% | 53.8% | -8.9% | -1.8 | watch (running cold) |
+| 0.5-2.5 | 178 | 65.1% | 60.7% | -4.4% | -1.3 | watch (running cold) |
 | 16+ | 34 | 67.9% | 73.5% | +5.7% | 0.7 | noise |
 
 ## 7. Projection bias (projected mean vs what happened)
@@ -85,21 +85,21 @@ _Positive miss = players beat the projection (model too low). Only players the m
 
 | stat | n | avg_projection | avg_actual | miss | beat_projection | z | read |
 |---|---|---|---|---|---|---|---|
-| 3PM | 84 | 1.62 | 2.06 | +0.44 | 51% | 2.4 | LIKELY REAL (projects too low) |
-| AST | 87 | 3.44 | 4.53 | +1.09 | 56% | 3.5 | LIKELY REAL (projects too low) |
+| 3PM | 86 | 1.63 | 2.08 | +0.45 | 51% | 2.5 | LIKELY REAL (projects too low) |
+| AST | 88 | 3.46 | 4.59 | +1.13 | 57% | 3.6 | LIKELY REAL (projects too low) |
 | PA | 11 | 15.33 | 18.91 | +3.58 | 55% | 1.2 | watch (projects too low) |
 | PR | 22 | 17.29 | 19.0 | +1.71 | 55% | 1.0 | noise |
 | PRA | 11 | 22.22 | 25.09 | +2.87 | 64% | 1.5 | watch (projects too low) |
 | PTS | 22 | 12.21 | 12.77 | +0.56 | 50% | 0.5 | noise |
-| RA | 73 | 8.14 | 8.89 | +0.75 | 60% | 1.9 | watch (projects too low) |
+| RA | 75 | 8.08 | 8.84 | +0.76 | 60% | 2.0 | watch (projects too low) |
 | REB | 69 | 5.01 | 5.46 | +0.45 | 55% | 1.4 | watch (projects too low) |
 | STL | 8 | 0.65 | 0.88 | +0.23 | 62% | 0.8 | noise |
 
 ## 8. Price check (card picks with a real book price)
 
-- 251 priced picks: hit 49.4% vs average break-even 59.5% (average price -150).
-- Model's own EV was **negative at the posted price on 175 of 251** (those went 93-82, -21.38u). The card ranks by chance, not price, so heavy-juice Unders (e.g. 3PM Unders at -180 to -240) make the card even when the price eats the edge.
-- Picks the model rated +EV at the price went 31-45, -21.96u.
+- 256 priced picks: hit 49.6% vs average break-even 59.5% (average price -150).
+- Model's own EV was **negative at the posted price on 178 of 256** (those went 95-83, -21.16u). The card ranks by chance, not price, so heavy-juice Unders (e.g. 3PM Unders at -180 to -240) make the card even when the price eats the edge.
+- Picks the model rated +EV at the price went 32-46, -22.14u.
 
 ## 9. Players picked 4+ times
 
@@ -145,10 +145,10 @@ _Small samples: treat as a heads-up, not a rule._
 
 ## 10. Out-of-sample check (calibration)
 
-Fit on the oldest 308 picks (2026-10-21 to 2026-11-18), tested on the newest 132 (2026-11-18 to 2026-12-04) that the fit never saw.
+Fit on the oldest 311 picks (2026-10-21 to 2026-11-18), tested on the newest 134 (2026-11-18 to 2026-12-05) that the fit never saw.
 
 - Best extra shrink on the old picks: x0.85 (1.0 = keep the current probabilities).
-- Log loss on the new picks: current 0.6815, with x0.85: 0.6819 (lower is better).
+- Log loss on the new picks: current 0.6814, with x0.85: 0.6818 (lower is better).
 - **Does not pass: keep the current calibration.**
 
 ## Rules
