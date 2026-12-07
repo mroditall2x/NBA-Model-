@@ -247,3 +247,8 @@ date,game,home,away,home_score,away_score,open_spread,home_spread,cover_home,ats
 2026-12-04,SA@DAL,DAL,SA,122.0,129.0,8.5,8.5,1.5,home,224.5,224.5,251.0,over,1,1,away,-1.3,L,,espn
 2026-12-05,BOS@DET,DET,BOS,103.0,117.0,5.5,5.5,-8.5,away,207.0,206.0,220.0,over,2,2,home,9.8,L,skip: model >6 off market,espn
 2026-12-05,MEM@POR,POR,MEM,88.0,102.0,-4.0,-4.0,-18.0,away,224.0,223.5,190.0,under,1,2,home,1.3,L,,espn
+2026-12-06,LAC@MIN,MIN,LAC,105.0,104.0,-9.0,-6.5,-5.5,away,215.75,217.5,209.0,under,3,3,home,6.1,L,skip: model >6 off market,espn
+2026-12-06,LAL@OKC,OKC,LAL,113.0,117.0,-1.0,-1.5,-5.5,away,224.5,223.0,230.0,over,3,3,home,2.6,L,,espn
+2026-12-06,MIL@UTAH,UTAH,MIL,136.0,109.0,-3.0,2.5,29.5,home,229.5,240.5,245.0,over,2,3,home,6.9,W,skip: model >6 off market,espn
+2026-12-06,ORL@CLE,CLE,ORL,105.0,118.0,-1.0,-1.5,-14.5,away,222.25,220.5,223.0,over,2,3,home,1.3,L,,espn
+2026-12-06,WSH@NY,NY,WSH,112.0,115.0,-10.0,-9.0,-12.0,away,216.5,216.5,227.0,over,3,2,home,5.9,L,follow market: spread -10 -> -9 vs model,espn
