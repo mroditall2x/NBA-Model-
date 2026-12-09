@@ -1,13 +1,13 @@
 # Review calls: did AGREE / SKIP help?
 
-_Built by `review_grade.py` from `review_log.csv` (logging started 2026-11-30). 127 graded calls, 6 pending. AGREE units use the recommended size; SKIP and LEAN rows are a hypothetical flat 1u on the same price basis (book price on Kalshi/Novig/moneyline, -120 on PrizePicks/Underdog)._
+_Built by `review_grade.py` from `review_log.csv` (logging started 2026-11-30). 133 graded calls, 0 pending. AGREE units use the recommended size; SKIP and LEAN rows are a hypothetical flat 1u on the same price basis (book price on Kalshi/Novig/moneyline, -120 on PrizePicks/Underdog)._
 
 ## The question
 
 | call | record | hit % | units |
 |---|---|---|---|
 | AGREE | 17-14 | 54.8% | +1.33 |
-| SKIP | 24-25 | 49.0% | -5.40 |
+| SKIP | 27-25 | 51.9% | -3.30 |
 | LEAN | 1-1 | 50.0% | +0.01 |
 
 If SKIP keeps hitting as often as AGREE, the skip rules are not adding anything. A rule earns its place when the picks it skips hit clearly less than the ones we keep.
@@ -16,7 +16,7 @@ If SKIP keeps hitting as often as AGREE, the skip rules are not adding anything.
 
 | reason_code | record | hit % | units |
 |---|---|---|---|
-| below_bar | 12-13 | 48.0% | -3.28 |
+| below_bar | 15-13 | 53.6% | -1.18 |
 | injury | 0-1 | 0.0% | -1.00 |
 | line_move | 4-2 | 66.7% | +1.33 |
 | market | 0-2 | 0.0% | -2.00 |
@@ -40,9 +40,9 @@ If SKIP keeps hitting as often as AGREE, the skip rules are not adding anything.
 | kc | record | hit % | units |
 |---|---|---|---|
 | boom LEAN | 7-9 | 43.8% | +0.00 |
-| longshot LEAN | 4-12 | 25.0% | +0.00 |
+| longshot LEAN | 4-14 | 22.2% | +0.00 |
 | ml AGREE | 2-2 | 50.0% | -0.27 |
-| total LEAN | 5-4 | 55.6% | +0.24 |
+| total LEAN | 6-4 | 60.0% | +1.07 |
 
 ### By day (props, AGREE + SKIP + LEAN together)
 
@@ -56,4 +56,5 @@ If SKIP keeps hitting as often as AGREE, the skip rules are not adding anything.
 | 2026-12-05 | 3-2 | 60.0% | +0.50 |
 | 2026-12-06 | 2-9 | 18.2% | -5.95 |
 | 2026-12-07 | 7-4 | 63.6% | +2.00 |
+| 2026-12-08 | 3-0 | 100.0% | +2.10 |
 
