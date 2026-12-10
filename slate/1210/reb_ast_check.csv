@@ -29,7 +29,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-10,CHI@ORL,CHI,Nic Claxton,REB,4.5,Less,10,4.0,4.0,0.417,C,ORL,0.925,False,False,OK,,cleared 4.5 REB in 4 of last 10
 2026-12-10,CHI@ORL,CHI,Norman Powell,RA,4.5,More,10,6.0,5.2,0.692,G,ORL,0.985,False,True,,,cleared 4.5 RA in 6 of last 10
 2026-12-10,CHI@ORL,ORL,Tristan da Silva,RA,5.5,Less,10,5.0,5.4,0.421,F,CHI,1.015,False,False,OK,,cleared 5.5 RA in 5 of last 10
-2026-12-10,CHI@ORL,ORL,Wendell Carter Jr,RA,9.5,More,0,,,,,CHI,,False,False,NO DATA,,no recent games
+2026-12-10,CHI@ORL,ORL,Wendell Carter Jr,RA,9.5,Less,0,,,,,CHI,,False,False,NO DATA,,no recent games
 2026-12-10,CHI@ORL,CHI,Tre Jones,RA,7.5,Less,10,8.0,9.1,0.455,G,ORL,0.985,False,True,SKIP,clears this line often: 8 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 7.5 RA in 8 of last 10
 2026-12-10,CHI@ORL,CHI,Nic Claxton,RA,5.5,Less,10,4.0,4.9,0.5,C,ORL,0.925,False,False,OK,,cleared 5.5 RA in 4 of last 10
 2026-12-10,CHI@ORL,CHI,Buddy Hield,RA,4.5,Less,10,6.0,6.4,0.4,G,ORL,0.985,False,False,SKIP,clears this line often: 6 of 10,cleared 4.5 RA in 6 of last 10
@@ -154,12 +154,12 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-10,CLE@MIA,MIA,Giannis Antetokounmpo,AST,4.5,More,10,4.0,4.8,0.45,F,CLE,0.915,False,True,,,cleared 4.5 AST in 4 of last 10
 2026-12-10,CLE@MIA,MIA,Bam Adebayo,AST,3.5,Less,10,4.0,4.1,0.455,C,CLE,1.105,True,False,OK,,cleared 3.5 AST in 4 of last 10
 2026-12-10,CLE@MIA,CLE,James Harden,AST,6.5,More,10,5.0,7.0,0.381,G,MIA,1.017,False,False,,,cleared 6.5 AST in 5 of last 10
-2026-12-10,CLE@MIA,CLE,Donovan Mitchell,AST,4.5,More,10,4.0,5.0,0.455,G,MIA,1.017,False,True,,,cleared 4.5 AST in 4 of last 10
+2026-12-10,CLE@MIA,CLE,Donovan Mitchell,AST,4.5,More,10,4.0,5.0,0.455,G,MIA,1.017,False,False,,,cleared 4.5 AST in 4 of last 10
 2026-12-10,CLE@MIA,MIA,Davion Mitchell,AST,9.5,Less,10,3.0,8.5,0.455,G,CLE,1.044,True,False,OK,,cleared 9.5 AST in 3 of last 10
 2026-12-10,CLE@MIA,MIA,Pelle Larsson,AST,2.5,More,10,5.0,2.8,0.632,G,CLE,1.044,True,False,,,cleared 2.5 AST in 5 of last 10
 2026-12-10,CLE@MIA,MIA,Bam Adebayo,REB,9.5,Less,10,4.0,7.6,0.318,C,CLE,1.105,True,False,OK,CLE gives up a lot of REB to Cs (lean against Under),cleared 9.5 REB in 4 of last 10
 2026-12-10,CLE@MIA,CLE,Jarrett Allen,REB,8.5,More,10,6.0,9.2,0.5,C,MIA,1.017,False,False,,,cleared 8.5 REB in 6 of last 10
-2026-12-10,CLE@MIA,CLE,Donovan Mitchell,REB,4.5,Less,10,2.0,3.8,0.409,G,MIA,1.017,False,True,OK,,cleared 4.5 REB in 2 of last 10
+2026-12-10,CLE@MIA,CLE,Donovan Mitchell,REB,4.5,Less,10,2.0,3.8,0.409,G,MIA,1.017,False,False,OK,,cleared 4.5 REB in 2 of last 10
 2026-12-10,CLE@MIA,MIA,Giannis Antetokounmpo,REB,12.5,Less,10,6.0,12.9,0.6,F,CLE,0.915,False,True,OK,,cleared 12.5 REB in 6 of last 10
 2026-12-10,CLE@MIA,CLE,James Harden,REB,4.5,Less,10,6.0,4.5,0.571,G,MIA,1.017,False,False,OK,,cleared 4.5 REB in 6 of last 10
 2026-12-10,CLE@MIA,CLE,Jaylon Tyson,REB,3.5,Less,10,6.0,3.7,0.571,G,MIA,1.017,False,False,OK,,cleared 3.5 REB in 6 of last 10
@@ -169,7 +169,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-10,CLE@MIA,MIA,Klay Thompson,REB,2.5,Less,10,4.0,2.1,0.286,G,CLE,1.044,True,False,OK,CLE gives up a lot of REB to Gs (lean against Under),cleared 2.5 REB in 4 of last 10
 2026-12-10,CLE@MIA,MIA,Bam Adebayo,RA,13.5,Less,10,4.0,11.7,0.273,C,CLE,1.105,True,False,OK,CLE gives up a lot of REB to Cs (lean against Under),cleared 13.5 RA in 4 of last 10
 2026-12-10,CLE@MIA,CLE,James Harden,RA,11.5,Less,10,6.0,11.5,0.476,G,MIA,1.017,False,False,SKIP,clears this line often: 6 of 10,cleared 11.5 RA in 6 of last 10
-2026-12-10,CLE@MIA,CLE,Donovan Mitchell,RA,9.5,More,10,4.0,8.8,0.455,G,MIA,1.017,False,True,,,cleared 9.5 RA in 4 of last 10
+2026-12-10,CLE@MIA,CLE,Donovan Mitchell,RA,9.5,More,10,4.0,8.8,0.455,G,MIA,1.017,False,False,,,cleared 9.5 RA in 4 of last 10
 2026-12-10,CLE@MIA,MIA,Giannis Antetokounmpo,RA,17.5,Less,10,5.0,17.7,0.55,F,CLE,0.915,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 17.5 RA in 5 of last 10
 2026-12-10,CLE@MIA,CLE,Jarrett Allen,RA,10.5,More,10,7.0,11.5,0.55,C,MIA,1.017,False,False,,,cleared 10.5 RA in 7 of last 10
 2026-12-10,CLE@MIA,CLE,Peyton Watson,RA,6.5,More,10,4.0,6.4,0.579,G,MIA,1.017,False,False,,,cleared 6.5 RA in 4 of last 10
@@ -178,7 +178,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-10,CLE@MIA,CLE,Jarrett Allen,AST,1.5,More,10,6.0,2.3,0.5,C,MIA,1.017,False,False,,,cleared 1.5 AST in 6 of last 10
 2026-12-10,CLE@MIA,MIA,Klay Thompson,RA,4.5,Less,10,5.0,4.7,0.333,G,CLE,1.044,True,False,OK,CLE gives up a lot of REB to Gs (lean against Under),cleared 4.5 RA in 5 of last 10
 2026-12-10,CLE@MIA,CLE,Jaylon Tyson,RA,5.5,Less,10,6.0,5.6,0.571,G,MIA,1.017,False,False,SKIP,clears this line often: 6 of 10,cleared 5.5 RA in 6 of last 10
-2026-12-10,CLE@MIA,CLE,Sam Merrill,RA,4.5,More,10,6.0,4.5,0.706,G,MIA,1.017,False,False,,,cleared 4.5 RA in 6 of last 10
+2026-12-10,CLE@MIA,CLE,Sam Merrill,RA,4.5,Less,10,6.0,4.5,0.706,G,MIA,1.017,False,False,SKIP,clears this line often: 6 of 10,cleared 4.5 RA in 6 of last 10
 2026-12-10,CLE@MIA,CLE,Jaylon Tyson,AST,1.5,More,10,5.0,1.9,0.643,G,MIA,1.017,False,False,,,cleared 1.5 AST in 5 of last 10
 2026-12-10,CLE@MIA,CLE,Peyton Watson,AST,1.5,More,10,7.0,2.0,0.737,G,MIA,1.017,False,False,,,cleared 1.5 AST in 7 of last 10
 2026-12-10,POR@DAL,DAL,Kyrie Irving,AST,5.5,Less,10,4.0,5.4,0.333,G,POR,0.932,False,False,OK,,cleared 5.5 AST in 4 of last 10
@@ -368,7 +368,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-10,HOU@LAC,LAC,Max Strus,AST,2.5,Less,10,7.0,2.9,0.75,G,HOU,0.826,False,False,SKIP,clears this line often: 7 of 10,cleared 2.5 AST in 7 of last 10
 2026-12-10,HOU@LAC,HOU,Marcus Smart,AST,2.5,Less,10,6.0,3.2,0.529,G,LAC,0.961,False,False,SKIP,clears this line often: 6 of 10,cleared 2.5 AST in 6 of last 10
 2026-12-10,HOU@LAC,LAC,Brook Lopez,REB,4.5,More,10,6.0,5.6,0.591,C,HOU,0.884,False,False,,,cleared 4.5 REB in 6 of last 10
-2026-12-10,HOU@LAC,HOU,Fred VanVleet,REB,2.5,Less,10,3.0,2.3,0.474,G,LAC,0.961,False,False,OK,,cleared 2.5 REB in 3 of last 10
+2026-12-10,HOU@LAC,HOU,Fred VanVleet,REB,2.5,More,10,3.0,2.3,0.474,G,LAC,0.961,False,False,,,cleared 2.5 REB in 3 of last 10
 2026-12-10,HOU@LAC,LAC,Darius Garland,REB,2.5,Less,10,4.0,1.8,0.409,G,HOU,0.826,False,True,OK,,cleared 2.5 REB in 4 of last 10
 2026-12-10,HOU@LAC,LAC,Brandon Ingram,REB,5.5,Less,6,3.0,5.67,0.5,F,HOU,0.967,False,False,OK,,cleared 5.5 REB in 3 of last 6
 2026-12-10,HOU@LAC,HOU,Amen Thompson,REB,6.5,More,10,5.0,6.6,0.545,G,LAC,0.961,False,False,,,cleared 6.5 REB in 5 of last 10
@@ -377,7 +377,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-10,HOU@LAC,HOU,Kevin Durant,REB,5.5,Less,10,3.0,4.4,0.348,F,LAC,1.069,True,False,OK,LAC gives up a lot of REB to Fs (lean against Under),cleared 5.5 REB in 3 of last 10
 2026-12-10,HOU@LAC,HOU,Tari Eason,REB,5.5,Less,10,5.0,5.5,0.522,F,LAC,1.069,True,False,OK,LAC gives up a lot of REB to Fs (lean against Under),cleared 5.5 REB in 5 of last 10
 2026-12-10,HOU@LAC,HOU,Alperen Sengun,REB,8.5,More,10,4.0,8.4,0.571,C,LAC,1.039,False,False,,,cleared 8.5 REB in 4 of last 10
-2026-12-10,HOU@LAC,LAC,Rui Hachimura,REB,4.5,More,10,6.0,5.5,0.684,F,HOU,0.967,False,True,,,cleared 4.5 REB in 6 of last 10
+2026-12-10,HOU@LAC,LAC,Rui Hachimura,REB,4.5,Less,10,6.0,5.5,0.684,F,HOU,0.967,False,True,OK,,cleared 4.5 REB in 6 of last 10
 2026-12-10,HOU@LAC,LAC,Brook Lopez,RA,6.5,Less,10,6.0,7.3,0.545,C,HOU,0.884,False,False,SKIP,clears this line often: 6 of 10,cleared 6.5 RA in 6 of last 10
 2026-12-10,HOU@LAC,LAC,Brandon Ingram,RA,9.5,Less,6,3.0,10.33,0.5,F,HOU,0.967,False,False,OK,,cleared 9.5 RA in 3 of last 6
 2026-12-10,HOU@LAC,HOU,Kevin Durant,RA,8.5,More,10,4.0,8.1,0.522,F,LAC,1.069,True,False,,,cleared 8.5 RA in 4 of last 10
