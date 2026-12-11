@@ -1,0 +1,27 @@
+# Sharp-book EV+ (Outlier-style) - tracking
+
+_Built by `sharp_ev.py` from `sharp_ev_log.csv` (live since 2026-12-03). EV+ = best US book price beats the sharp book's no-vig fair price by 2%+ (average of 5 devig methods) and power-devig EV >= 0. Flat 1u at the best book price; his apps (Kalshi/Novig) may pay less or more. Pinnacle and Circa graded separately._
+
+## By sharp book
+
+| sharp | record | win % | units | ROI |
+|---|---|---|---|---|
+| pinnacle | 0-1 | 0.0% | -1.00 | -100.0% |
+
+## By sharp book and market
+
+| sharp | market | record | win % | units | ROI |
+|---|---|---|---|---|---|
+| pinnacle | ML | 0-1 | 0.0% | -1.00 | -100.0% |
+
+## By EV size (avg method, both sharps)
+
+| ev | record | win % | units | ROI |
+|---|---|---|---|---|
+| 2-3% | 0-1 | 0.0% | -1.00 | -100.0% |
+
+## Last 15
+
+| date | sharp | game | pick | price | fair | ev | result | units |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-10 | pinnacle | CLE@MIA | CLE ML | +112 (lowvig) | +108 | +2.0% | Loss | -1.00 |
