@@ -122,7 +122,8 @@ card=card[~card.game.isin(_started)][[c for c in _cols if c in card]]
 if _started and os.path.exists(f'{D}/card.csv'):          # games already tipped keep the card that was posted before tip
     _old=pd.read_csv(f'{D}/card.csv'); card=pd.concat([_old[_old.game.isin(_started)][[c for c in _cols if c in _old]],card])
 card.to_csv(f'{D}/card.csv',index=False)
-subprocess.run(f'python3 ledger.py stamp {D}', shell=True)   # first-seen time + posted price per pick, for bet_ledger.csv (11/15)
+subprocess.run(f'python3 ledger.py stamp {D}', shell=True)
+subprocess.run(f'python3 shadow.py card {D}', shell=True)   # 12/11 shadow card (Under-shrink test): own file, never changes card.csv   # first-seen time + posted price per pick, for bet_ledger.csv (11/15)
 if not os.path.exists(f'{D}/card_early.csv'):            # first build of the day = early card (stricter bar so it survives line moves)
     card[(card.p>=0.60)|(card.tier=='goblin')].to_csv(f'{D}/card_early.csv',index=False)
 G=pd.read_csv(f'{D}/games.csv')

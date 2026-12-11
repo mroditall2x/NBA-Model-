@@ -779,3 +779,9 @@ if __name__ == '__main__':
 - `sharp_ev.py DATE` -> slate/MMDD/sharp_ev.csv: for Pinnacle and Circa separately, devig the sharp's two-way price 5 ways (multiplicative, additive, power, Shin, probit; avg = mean), EV = fair x best US decimal - 1 at the same point, Kelly = EV/(dec-1). EV+ tag = EV(avg) >= 2% and EV(power) >= 0. Verified against Outlier's panel (WAS +390 vs Pinnacle +348/-421: mult +362 6.06%, add/Shin +382 1.71%, power +393 -0.60%, probit +383 1.54%, avg +380 2.08%).
 - Started games keep their last pre-tip rows. `sharp_ev.py grade DATE` (8:30 grade job) -> sharp_ev_log.csv + sharp_ev_report.md (flat 1u at best book price, by sharp/market/EV size). Circa-only backtest 11/22-11/30: 3-2, +0.11u (tiny).
 - Deon's apps (Kalshi/Novig) are not in the feed: show fair_avg as the price his app must beat. Tracking only, not a card rule yet.
+
+## 12/11/26 "prove it wrong" audit (research/prove_wrong_audit.md) — branch shadow-under-fix
+- Market beats raw model (Brier .248 vs .251); model's Unders overconfident (strongest Unders said 30% over, 47% hit). Live Unders since 11/15 73-79 (-25.5u).
+- shadow.py builds slate/MMDD/shadow_card.csv (market + k*(model-market), k U .25 / O .35) next to the live card; never changes card.csv. Graded into shadow_log.csv / shadow_report.md.
+- clv.py tracks closing-line value for live + shadow picks (clv_log.csv / clv_report.md); the old line_moves.py columns in card.csv were wiped by rebuilds.
+- Switch live only if shadow leads on units AND CLV after 2+ weeks.
