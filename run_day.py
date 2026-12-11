@@ -117,7 +117,11 @@ try:
     for _g in json.load(open(f'{D}/lines.json'))['games']:
         if _dt.datetime.fromisoformat(_g['commence'].replace('Z','+00:00'))<_dt.datetime.now(_dt.timezone.utc): _started.add(f"{_g['away']}@{_g['home']}")
 except Exception: pass
-_cols=['game','team','player','stat','tier','line','side','p','price','ev','top','mean','lo','hi','min','gap','where','vol3']
+# 12/11 shadow tag: 'pass' / 'skip' = would the shadow rule (market + k*(model-market)) still take this pick. Tracking only.
+try:
+    from shadow import tag as _stag; card['shadow']=_stag(card).values
+except Exception as e: print('shadow tag skipped:',e); card['shadow']=''
+_cols=['game','team','player','stat','tier','line','side','p','price','ev','top','shadow','mean','lo','hi','min','gap','where','vol3']
 card=card[~card.game.isin(_started)][[c for c in _cols if c in card]]
 if _started and os.path.exists(f'{D}/card.csv'):          # games already tipped keep the card that was posted before tip
     _old=pd.read_csv(f'{D}/card.csv'); card=pd.concat([_old[_old.game.isin(_started)][[c for c in _cols if c in _old]],card])

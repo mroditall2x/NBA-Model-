@@ -53,6 +53,19 @@ def live_filters(B):
     return ok
 
 
+def tag(df, ku=None, ko=None):
+    """'pass' / 'skip' for each standard pick: would the shadow rule (market + k*(model-market)) still take this side
+    with 2+ pts over the no-vig market? Goblins / rows without prices get ''. Tracking only - never removes a pick."""
+    ku = K_UNDER if ku is None else ku; ko = K_OVER if ko is None else ko
+    if df.empty or not {'p_over', 'o', 'u', 'side'} <= set(df.columns): return pd.Series('', index=df.index)
+    o, u, q = pd.to_numeric(df.o, errors='coerce'), pd.to_numeric(df.u, errors='coerce'), pd.to_numeric(df.p_over, errors='coerce')
+    mo = imp(o) / (imp(o) + imp(u)); ps = mo + np.where(q < mo, ku, ko) * (q - mo)
+    more = (df.side == 'More').values
+    good = clean_odds(o, u) & (np.where(more, ps - mo, mo - ps) >= MIN_EDGE)
+    std = (df['tier'] == 'standard').values if 'tier' in df else np.ones(len(df), bool)
+    return pd.Series(np.where(~std | q.isna().values | o.isna().values, '', np.where(good, 'pass', 'skip')), index=df.index)
+
+
 def build(D, ku=None, ko=None):
     ku = K_UNDER if ku is None else ku; ko = K_OVER if ko is None else ko
     B = pd.read_csv(f'{D}/board_all.csv')
@@ -101,7 +114,14 @@ def grade(DATE, quiet=False):
         px = C.price.fillna(-119).astype(float)
         C['units'] = np.where(C.result == 'Win', pay(px), np.where(C.result == 'Loss', -1.0, 0.0)).round(3)
         C['source'] = src; C['date'] = DATE
-        rows.append(C[['date', 'source', 'game', 'player', 'stat', 'line', 'side', 'p', 'price', 'top', 'actual', 'result', 'units']])
+        if src == 'live':
+            if 'shadow' not in C or C['shadow'].isna().all():          # older cards: tag from that day's saved board
+                Bd = pd.read_csv(f'{D}/board_all.csv') if os.path.exists(f'{D}/board_all.csv') else pd.DataFrame()
+                if {'p_over', 'o', 'u'} <= set(Bd.columns):
+                    m = C.drop(columns=['shadow'], errors='ignore').merge(Bd[['player', 'stat', 'line', 'p_over', 'o', 'u']].drop_duplicates(['player', 'stat', 'line']), on=['player', 'stat', 'line'], how='left')
+                    C['shadow'] = tag(m.assign(tier='standard')).values
+        else: C['shadow'] = ''
+        rows.append(C[['date', 'source', 'game', 'player', 'stat', 'line', 'side', 'p', 'price', 'top', 'shadow', 'actual', 'result', 'units']])
     if not rows: return
     new = pd.concat(rows)
     if os.path.exists(LOG):
@@ -114,13 +134,21 @@ def grade(DATE, quiet=False):
 def report():
     if not os.path.exists(LOG): return
     S = pd.read_csv(LOG); S = S[S.result.isin(['Win', 'Loss'])]
+    ALL = S; S = S[S.date.isin(S[S.source == 'shadow'].date.unique())]   # head-to-head only on days both cards exist
     out = ['# Shadow card vs live card (standard lines, 1u flat at the posted price; DFS-only lines graded at -119)', '',
-           f'Updated through {S.date.max()}. Shadow rule: market + k*(model - market), k Under {K_UNDER} / Over {K_OVER} (backfilled days used k fit only on earlier days). Test only.', '',
+           f'Head-to-head {S.date.min()} to {S.date.max()}. Shadow rule: market + k*(model - market), k Under {K_UNDER} / Over {K_OVER} (backfilled days used k fit only on earlier days). Test only.', '',
            '| card | side | bets | W-L | win % | units | ROI |', '|---|---|---|---|---|---|---|']
     for (src, sd), g in S.groupby(['source', 'side']):
         w = (g.result == 'Win').sum(); out.append(f'| {src} | {sd} | {len(g)} | {w}-{len(g) - w} | {w / len(g):.1%} | {g.units.sum():+.1f} | {g.units.sum() / len(g):+.1%} |')
     for src, g in S.groupby('source'):
         w = (g.result == 'Win').sum(); out.append(f'| {src} | all | {len(g)} | {w}-{len(g) - w} | {w / len(g):.1%} | {g.units.sum():+.1f} | {g.units.sum() / len(g):+.1%} |')
+    L = ALL[(ALL.source == 'live') & ALL['shadow'].fillna('').isin(['pass', 'skip'])] if 'shadow' in ALL else ALL.iloc[:0]
+    if len(L):
+        out += ['', '## Live card picks tagged by the shadow check (tag only, nothing skipped for real)', '',
+                '| tag | side | bets | W-L | win % | units | ROI |', '|---|---|---|---|---|---|---|']
+        for (t, sd), g in list(L.groupby(['shadow', 'side'])) + [((t, 'all'), g) for t, g in L.groupby('shadow')]:
+            w = (g.result == 'Win').sum(); out.append(f'| {t} | {sd} | {len(g)} | {w}-{len(g) - w} | {w / len(g):.1%} | {g.units.sum():+.1f} | {g.units.sum() / len(g):+.1%} |')
+        out += ['', 'If "skip" keeps doing clearly worse than "pass" (several weeks, 150+ picks each), turn the tag into a real filter.']
     out += ['', 'Noise check: on 200 bets one standard error of ROI is about 7 pts, so differences smaller than that are not proof.',
             'Switch the live card only if the shadow leads over 2+ weeks AND its closing-line value (clv_report.md) is better.']
     open('shadow_report.md', 'w').write('\n'.join(out) + '\n'); print('\n'.join(out))
