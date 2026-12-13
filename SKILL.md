@@ -785,3 +785,4 @@ if __name__ == '__main__':
 - shadow.py builds slate/MMDD/shadow_card.csv (market + k*(model-market), k U .25 / O .35) next to the live card; never changes card.csv. Graded into shadow_log.csv / shadow_report.md.
 - clv.py tracks closing-line value for live + shadow picks (clv_log.csv / clv_report.md); the old line_moves.py columns in card.csv were wiped by rebuilds.
 - Switch live only if shadow leads on units AND CLV after 2+ weeks.
+- 12/13/26 blend sweep (research/blend_sweep.md): re-checked SEASON_DISC/RATE_K/PLAYER_HL on 3,372 player-games 11/04-12/12. Live (0.4/60/30) within ~0.5% MAE of the best of 45 settings; rates given minutes not biased low, so the Under lean isn't from the rate blend. No change; re-run in Jan.
