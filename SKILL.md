@@ -785,3 +785,4 @@ if __name__ == '__main__':
 - shadow.py builds slate/MMDD/shadow_card.csv (market + k*(model-market), k U .25 / O .35) next to the live card; never changes card.csv. Graded into shadow_log.csv / shadow_report.md.
 - clv.py tracks closing-line value for live + shadow picks (clv_log.csv / clv_report.md); the old line_moves.py columns in card.csv were wiped by rebuilds.
 - Switch live only if shadow leads on units AND CLV after 2+ weeks.
+- 12/13/26 minutes study (research/minutes/minutes_study.md): model's own minutes lag role changes (role up -2.5, role down +3.0, new starter -4.8). Shadow (min_shadow.py): pull model minutes 60% toward last 5 games, keep 50/50 market blend. Backfill 11/04-12/10: minutes MAE 4.23 -> 4.13, Brier 0.2509 -> 0.2497 (beats market .2504). Runs daily as a shadow; switch only if it stays ahead 2+ weeks live.
