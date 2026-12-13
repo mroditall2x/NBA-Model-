@@ -25,7 +25,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-13,HOU@CHI,HOU,Amen Thompson,RA,10.5,Less,10,4.0,9.6,0.435,G,CHI,1.04,True,False,OK,CHI gives up a lot of REB to Gs (lean against Under),cleared 10.5 RA in 4 of last 10
 2026-12-13,HOU@CHI,HOU,Jabari Smith Jr,RA,7.5,More,0,,,,,CHI,,False,False,NO DATA,,no recent games
 2026-12-13,HOU@CHI,HOU,Fred VanVleet,RA,7.5,Less,10,7.0,8.5,0.7,G,CHI,1.04,True,False,SKIP,clears this line often: 7 of 10; CHI gives up a lot of REB to Gs (lean against Under),cleared 7.5 RA in 7 of last 10
-2026-12-13,HOU@CHI,CHI,Tre Jones,AST,4.5,Less,10,7.0,5.7,0.391,G,HOU,0.845,False,False,SKIP,clears this line often: 7 of 10,cleared 4.5 AST in 7 of last 10
+2026-12-13,HOU@CHI,CHI,Tre Jones,AST,4.5,More,10,7.0,5.7,0.391,G,HOU,0.845,False,False,,,cleared 4.5 AST in 7 of last 10
 2026-12-13,HOU@CHI,CHI,Buddy Hield,AST,1.5,More,10,4.0,2.2,0.524,G,HOU,0.845,False,False,,,cleared 1.5 AST in 4 of last 10
 2026-12-13,HOU@CHI,CHI,Matas Buzelis,AST,1.5,More,10,6.0,2.2,0.696,F,HOU,0.978,False,False,,,cleared 1.5 AST in 6 of last 10
 2026-12-13,HOU@CHI,CHI,Jalen Smith,AST,1.5,More,10,7.0,2.7,0.55,F,HOU,0.978,False,True,,,cleared 1.5 AST in 7 of last 10
@@ -50,14 +50,14 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-13,LAC@SA,SA,Luke Kornet,REB,6.5,Less,10,1.0,3.1,0.125,C,LAC,1.039,False,False,OK,,cleared 6.5 REB in 1 of last 10
 2026-12-13,LAC@SA,LAC,Brandon Ingram,REB,5.5,Less,7,3.0,5.43,0.429,F,SA,0.979,False,True,OK,,cleared 5.5 REB in 3 of last 7
 2026-12-13,LAC@SA,LAC,Brook Lopez,REB,4.5,More,10,5.0,5.2,0.565,C,SA,0.922,False,False,,,cleared 4.5 REB in 5 of last 10
-2026-12-13,LAC@SA,SA,Julian Champagnie,REB,5.5,More,10,3.0,5.2,0.308,F,LAC,1.061,True,False,,,cleared 5.5 REB in 3 of last 10
+2026-12-13,LAC@SA,SA,Julian Champagnie,REB,5.5,Less,10,3.0,5.2,0.308,F,LAC,1.061,True,False,OK,LAC gives up a lot of REB to Fs (lean against Under),cleared 5.5 REB in 3 of last 10
 2026-12-13,LAC@SA,LAC,Isaiah Jackson,REB,4.5,More,10,4.0,3.8,0.545,F,SA,0.979,False,False,,,cleared 4.5 REB in 4 of last 10
 2026-12-13,LAC@SA,SA,Devin Vassell,REB,3.5,More,10,5.0,3.8,0.583,G,LAC,0.979,False,True,,,cleared 3.5 REB in 5 of last 10
 2026-12-13,LAC@SA,LAC,Darius Garland,REB,2.5,Less,10,3.0,1.6,0.391,G,SA,1.132,True,True,OK,SA gives up a lot of REB to Gs (lean against Under),cleared 2.5 REB in 3 of last 10
 2026-12-13,LAC@SA,LAC,Max Strus,REB,3.5,Less,10,8.0,4.4,0.647,G,SA,1.132,True,False,SKIP,clears this line often: 8 of 10; SA gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 8 of last 10
 2026-12-13,LAC@SA,LAC,Rui Hachimura,REB,5.5,Less,10,6.0,6.4,0.55,F,SA,0.979,False,True,OK,,cleared 5.5 REB in 6 of last 10
 2026-12-13,LAC@SA,SA,Stephon Castle,REB,6.5,Less,10,3.0,6.0,0.32,G,LAC,0.979,False,True,OK,,cleared 6.5 REB in 3 of last 10
-2026-12-13,LAC@SA,SA,Stephon Castle,RA,14.5,More,10,4.0,13.7,0.16,G,LAC,0.979,False,True,,,cleared 14.5 RA in 4 of last 10
+2026-12-13,LAC@SA,SA,Stephon Castle,RA,14.5,Less,10,4.0,13.7,0.16,G,LAC,0.979,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 14.5 RA in 4 of last 10
 2026-12-13,LAC@SA,LAC,Darius Garland,RA,8.5,More,10,5.0,8.1,0.522,G,SA,1.132,True,True,,,cleared 8.5 RA in 5 of last 10
 2026-12-13,LAC@SA,SA,Devin Vassell,RA,7.5,More,10,5.0,7.1,0.417,G,LAC,0.979,False,True,,,cleared 7.5 RA in 5 of last 10
 2026-12-13,LAC@SA,LAC,Max Strus,RA,6.5,Less,10,7.0,7.3,0.588,G,SA,1.132,True,False,SKIP,clears this line often: 7 of 10; SA gives up a lot of REB to Gs (lean against Under),cleared 6.5 RA in 7 of last 10
@@ -71,43 +71,13 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-13,LAC@SA,SA,Victor Wembanyama,REB,11.5,More,10,6.0,13.4,0.5,F,LAC,1.061,True,True,,,cleared 11.5 REB in 6 of last 10
 2026-12-13,LAC@SA,SA,Victor Wembanyama,RA,14.5,More,10,7.0,15.9,0.625,F,LAC,1.061,True,True,,,cleared 14.5 RA in 7 of last 10
 2026-12-13,LAC@SA,SA,Dylan Harper,RA,9.5,Less,10,4.0,8.7,0.476,G,LAC,0.979,False,False,OK,,cleared 9.5 RA in 4 of last 10
-2026-12-13,LAC@SA,SA,Julian Champagnie,RA,7.5,More,10,5.0,7.5,0.308,F,LAC,1.061,True,False,,,cleared 7.5 RA in 5 of last 10
-2026-12-13,NO@SAC,SAC,Domantas Sabonis,AST,4.5,More,10,4.0,4.3,0.545,F,NO,1.141,True,True,,,cleared 4.5 AST in 4 of last 10
-2026-12-13,NO@SAC,NO,Jeremiah Fears,AST,5.5,Less,10,3.0,5.4,0.4,G,SAC,1.019,True,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 5.5 AST in 3 of last 10
-2026-12-13,NO@SAC,NO,Jalen Green,AST,2.5,Less,10,6.0,3.0,0.545,G,SAC,1.019,True,False,SKIP,clears this line often: 6 of 10,cleared 2.5 AST in 6 of last 10
-2026-12-13,NO@SAC,SAC,Darius Acuff Jr.,AST,7.5,Less,10,3.0,6.7,0.304,G,NO,0.885,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 7.5 AST in 3 of last 10
-2026-12-13,NO@SAC,NO,Zion Williamson,AST,3.5,Less,10,5.0,3.6,0.409,F,SAC,0.969,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 3.5 AST in 5 of last 10
-2026-12-13,NO@SAC,SAC,Domantas Sabonis,REB,11.5,More,10,7.0,13.1,0.773,F,NO,1.141,True,True,,,cleared 11.5 REB in 7 of last 10
-2026-12-13,NO@SAC,NO,Yves Missi,REB,5.5,Less,10,6.0,8.5,0.615,C,SAC,1.068,True,False,OK,SAC gives up a lot of REB to Cs (lean against Under),cleared 5.5 REB in 6 of last 10
-2026-12-13,NO@SAC,NO,Jeremiah Fears,REB,3.5,Less,10,6.0,4.2,0.72,G,SAC,1.019,True,True,OK,SAC gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 6 of last 10
-2026-12-13,NO@SAC,SAC,De'Andre Hunter,REB,4.5,Less,10,5.0,4.7,0.524,F,NO,1.141,True,True,OK,NO gives up a lot of REB to Fs (lean against Under),cleared 4.5 REB in 5 of last 10
-2026-12-13,NO@SAC,NO,Jalen Green,REB,3.5,Less,10,7.0,3.9,0.545,G,SAC,1.019,True,False,SKIP,clears this line often: 7 of 10; SAC gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 7 of last 10
-2026-12-13,NO@SAC,NO,Derik Queen,REB,5.5,More,10,6.0,7.9,0.6,C,SAC,1.068,True,False,,,cleared 5.5 REB in 6 of last 10
-2026-12-13,NO@SAC,NO,Zion Williamson,REB,5.5,Less,10,7.0,6.7,0.5,F,SAC,0.969,False,True,SKIP,clears this line often: 7 of 10,cleared 5.5 REB in 7 of last 10
-2026-12-13,NO@SAC,SAC,Zach LaVine,REB,2.5,More,10,10.0,4.3,0.875,G,NO,0.885,False,False,,,cleared 2.5 REB in 10 of last 10
-2026-12-13,NO@SAC,SAC,Darius Acuff Jr.,REB,3.5,Less,10,5.0,3.8,0.478,G,NO,0.885,False,True,OK,,cleared 3.5 REB in 5 of last 10
-2026-12-13,NO@SAC,NO,Saddiq Bey,REB,3.5,More,10,8.0,5.0,0.76,F,SAC,0.969,False,False,,,cleared 3.5 REB in 8 of last 10
-2026-12-13,NO@SAC,SAC,Domantas Sabonis,RA,16.5,More,10,7.0,17.4,0.727,F,NO,1.141,True,True,,,cleared 16.5 RA in 7 of last 10
-2026-12-13,NO@SAC,NO,Jeremiah Fears,RA,9.5,Less,10,3.0,9.6,0.48,G,SAC,1.019,True,True,OK,SAC gives up a lot of REB to Gs (lean against Under); teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 9.5 RA in 3 of last 10
-2026-12-13,NO@SAC,NO,Jalen Green,RA,6.5,Less,10,6.0,6.9,0.455,G,SAC,1.019,True,False,SKIP,clears this line often: 6 of 10; SAC gives up a lot of REB to Gs (lean against Under),cleared 6.5 RA in 6 of last 10
-2026-12-13,NO@SAC,NO,Zion Williamson,RA,9.5,Less,10,6.0,10.3,0.409,F,SAC,0.969,False,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 9.5 RA in 6 of last 10
-2026-12-13,NO@SAC,SAC,Darius Acuff Jr.,RA,11.5,Less,10,4.0,10.5,0.304,G,NO,0.885,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 11.5 RA in 4 of last 10
-2026-12-13,NO@SAC,SAC,Zach LaVine,AST,1.5,More,10,7.0,2.3,0.688,G,NO,0.885,False,False,,,cleared 1.5 AST in 7 of last 10
-2026-12-13,NO@SAC,SAC,Keegan Murray,REB,5.5,Less,10,6.0,6.1,0.438,F,NO,1.141,True,False,OK,NO gives up a lot of REB to Fs (lean against Under),cleared 5.5 REB in 6 of last 10
-2026-12-13,NO@SAC,SAC,Zach LaVine,RA,4.5,More,10,9.0,6.6,0.875,G,NO,0.885,False,False,,,cleared 4.5 RA in 9 of last 10
-2026-12-13,NO@SAC,NO,Derik Queen,AST,2.5,Less,10,2.0,1.5,0.32,C,SAC,1.068,True,False,OK,,cleared 2.5 AST in 2 of last 10
-2026-12-13,NO@SAC,NO,Saddiq Bey,AST,2.5,Less,10,7.0,3.1,0.64,F,SAC,0.969,False,False,SKIP,clears this line often: 7 of 10,cleared 2.5 AST in 7 of last 10
-2026-12-13,NO@SAC,SAC,De'Andre Hunter,AST,1.5,More,10,8.0,3.0,0.619,F,NO,1.141,True,True,,,cleared 1.5 AST in 8 of last 10
-2026-12-13,NO@SAC,SAC,Keegan Murray,AST,1.5,Less,10,6.0,1.8,0.5,F,NO,1.141,True,False,SKIP,clears this line often: 6 of 10,cleared 1.5 AST in 6 of last 10
-2026-12-13,NO@SAC,NO,Derik Queen,RA,9.5,Less,10,6.0,9.4,0.52,C,SAC,1.068,True,False,SKIP,clears this line often: 6 of 10; SAC gives up a lot of REB to Cs (lean against Under),cleared 9.5 RA in 6 of last 10
-2026-12-13,NO@SAC,SAC,Keegan Murray,RA,7.0,Less,10,7.0,7.9,0.5,F,NO,1.141,True,False,SKIP,clears this line often: 7 of 10; NO gives up a lot of REB to Fs (lean against Under),cleared 7 RA in 7 of last 10
-2026-12-13,NO@SAC,SAC,De'Andre Hunter,RA,6.5,Less,10,5.0,7.7,0.429,F,NO,1.141,True,True,OK,NO gives up a lot of REB to Fs (lean against Under); teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 6.5 RA in 5 of last 10
+2026-12-13,LAC@SA,SA,Julian Champagnie,RA,7.5,Less,10,5.0,7.5,0.308,F,LAC,1.061,True,False,OK,LAC gives up a lot of REB to Fs (lean against Under),cleared 7.5 RA in 5 of last 10
 2026-12-13,BOS@BKN,BKN,Mikel Brown Jr.,AST,3.5,Less,10,5.0,3.7,0.526,G,BOS,1.014,False,False,OK,,cleared 3.5 AST in 5 of last 10
 2026-12-13,BOS@BKN,BKN,Julius Randle,AST,4.5,Less,10,3.0,4.4,0.435,F,BOS,1.079,True,False,OK,,cleared 4.5 AST in 3 of last 10
-2026-12-13,BOS@BKN,BOS,Derrick White,AST,5.5,Less,10,3.0,5.0,0.375,G,BKN,1.018,False,False,OK,,cleared 5.5 AST in 3 of last 10
+2026-12-13,BOS@BKN,BOS,Derrick White,AST,5.5,More,10,3.0,5.0,0.375,G,BKN,1.018,False,False,,,cleared 5.5 AST in 3 of last 10
 2026-12-13,BOS@BKN,BOS,Baylor Scheierman,AST,2.5,Less,10,2.0,1.4,0.2,G,BKN,1.018,False,False,OK,,cleared 2.5 AST in 2 of last 10
 2026-12-13,BOS@BKN,BKN,Day'Ron Sharpe,AST,3.5,More,10,5.0,3.8,0.522,C,BOS,0.725,False,False,,,cleared 3.5 AST in 5 of last 10
-2026-12-13,BOS@BKN,BOS,Jayson Tatum,AST,6.5,Less,10,5.0,6.2,0.565,F,BKN,0.914,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 6.5 AST in 5 of last 10
+2026-12-13,BOS@BKN,BOS,Jayson Tatum,AST,6.5,More,10,5.0,6.2,0.565,F,BKN,0.914,False,True,,,cleared 6.5 AST in 5 of last 10
 2026-12-13,BOS@BKN,BKN,Mikel Brown Jr.,REB,2.5,Less,10,2.0,2.1,0.211,G,BOS,1.014,False,False,OK,,cleared 2.5 REB in 2 of last 10
 2026-12-13,BOS@BKN,BOS,Hugo Gonzalez,REB,4.5,Less,10,3.0,2.9,0.208,G,BKN,1.018,False,False,OK,,cleared 4.5 REB in 3 of last 10
 2026-12-13,BOS@BKN,BOS,Mitchell Robinson,REB,8.5,Less,10,1.0,6.3,0.105,C,BKN,0.879,False,False,OK,,cleared 8.5 REB in 1 of last 10
@@ -120,10 +90,10 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-13,BOS@BKN,BKN,Julius Randle,REB,5.5,More,10,5.0,5.7,0.565,F,BOS,1.079,True,False,,,cleared 5.5 REB in 5 of last 10
 2026-12-13,BOS@BKN,BOS,Baylor Scheierman,RA,8.5,Less,10,2.0,5.6,0.16,G,BKN,1.018,False,False,OK,,cleared 8.5 RA in 2 of last 10
 2026-12-13,BOS@BKN,BKN,Day'Ron Sharpe,RA,11.5,More,10,6.0,12.0,0.478,C,BOS,0.725,False,False,,,cleared 11.5 RA in 6 of last 10
-2026-12-13,BOS@BKN,BKN,Julius Randle,RA,10.5,More,10,4.0,10.1,0.522,F,BOS,1.079,True,False,,,cleared 10.5 RA in 4 of last 10
+2026-12-13,BOS@BKN,BKN,Julius Randle,RA,10.5,Less,10,4.0,10.1,0.522,F,BOS,1.079,True,False,OK,BOS gives up a lot of REB to Fs (lean against Under),cleared 10.5 RA in 4 of last 10
 2026-12-13,BOS@BKN,BKN,Danny Wolf,RA,7.5,Less,10,6.0,8.4,0.556,F,BOS,1.079,True,False,SKIP,clears this line often: 6 of 10; BOS gives up a lot of REB to Fs (lean against Under),cleared 7.5 RA in 6 of last 10
 2026-12-13,BOS@BKN,BOS,Derrick White,RA,8.5,More,10,5.0,8.5,0.5,G,BKN,1.018,False,False,,,cleared 8.5 RA in 5 of last 10
-2026-12-13,BOS@BKN,BOS,Jayson Tatum,RA,14.5,Less,10,4.0,15.4,0.435,F,BKN,0.914,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 14.5 RA in 4 of last 10
+2026-12-13,BOS@BKN,BOS,Jayson Tatum,RA,14.5,More,10,4.0,15.4,0.435,F,BKN,0.914,False,True,,,cleared 14.5 RA in 4 of last 10
 2026-12-13,BOS@BKN,BKN,Danny Wolf,AST,2.5,Less,10,4.0,2.5,0.333,F,BOS,1.079,True,False,OK,,cleared 2.5 AST in 4 of last 10
 2026-12-13,BOS@BKN,BOS,Sam Hauser,REB,3.5,More,10,2.0,2.8,0.28,F,BKN,0.914,False,True,,,cleared 3.5 REB in 2 of last 10
 2026-12-13,BOS@BKN,BOS,Jordan Walsh,REB,3.5,Less,10,3.0,2.1,0.261,G,BKN,1.018,False,False,OK,,cleared 3.5 REB in 3 of last 10
@@ -150,11 +120,11 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-13,TOR@OKC,OKC,Alex Caruso,RA,6.5,Less,10,4.0,5.5,0.5,G,TOR,0.958,False,False,OK,,cleared 6.5 RA in 4 of last 10
 2026-12-13,TOR@OKC,TOR,Immanuel Quickley,RA,10.5,Less,10,7.0,13.3,0.5,G,OKC,0.98,False,False,SKIP,clears this line often: 7 of 10,cleared 10.5 RA in 7 of last 10
 2026-12-13,TOR@OKC,TOR,R.J. Barrett,RA,8.5,Less,0,,,,,OKC,,False,False,NO DATA,,no recent games
-2026-12-13,TOR@OKC,TOR,Scottie Barnes,RA,12.5,Less,10,6.0,11.8,0.471,F,OKC,1.077,True,False,SKIP,clears this line often: 6 of 10; OKC gives up a lot of REB to Fs (lean against Under),cleared 12.5 RA in 6 of last 10
+2026-12-13,TOR@OKC,TOR,Scottie Barnes,RA,12.5,More,10,6.0,11.8,0.471,F,OKC,1.077,True,False,,,cleared 12.5 RA in 6 of last 10
 2026-12-13,TOR@OKC,OKC,Ajay Mitchell,RA,7.5,More,10,4.0,8.1,0.409,G,TOR,0.958,False,False,,,cleared 7.5 RA in 4 of last 10
 2026-12-13,TOR@OKC,TOR,Ja'Kobe Walter,AST,1.5,Less,10,7.0,2.3,0.652,G,OKC,0.98,False,False,SKIP,clears this line often: 7 of 10,cleared 1.5 AST in 7 of last 10
 2026-12-13,TOR@OKC,OKC,Jared McCain,AST,1.5,Less,10,2.0,1.2,0.458,G,TOR,0.958,False,False,OK,,cleared 1.5 AST in 2 of last 10
-2026-12-13,TOR@OKC,OKC,Kenrich Williams,AST,1.5,More,10,3.0,1.4,0.417,G,TOR,0.958,False,False,,,cleared 1.5 AST in 3 of last 10
+2026-12-13,TOR@OKC,OKC,Kenrich Williams,AST,1.5,Less,10,3.0,1.4,0.417,G,TOR,0.958,False,False,OK,,cleared 1.5 AST in 3 of last 10
 2026-12-13,TOR@OKC,TOR,Jamison Battle,REB,3.5,Less,10,6.0,3.8,0.348,F,OKC,1.077,True,False,OK,OKC gives up a lot of REB to Fs (lean against Under),cleared 3.5 REB in 6 of last 10
 2026-12-13,TOR@OKC,OKC,Aday Mara,REB,9.5,Less,10,5.0,9.6,0.316,C,TOR,0.986,False,False,OK,,cleared 9.5 REB in 5 of last 10
 2026-12-13,TOR@OKC,OKC,Kenrich Williams,REB,4.5,More,10,6.0,4.7,0.417,G,TOR,0.958,False,False,,,cleared 4.5 REB in 6 of last 10
@@ -195,3 +165,31 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-13,DET@IND,IND,Kelly Oubre Jr.,RA,5.5,Less,10,5.0,5.2,0.318,G,DET,0.875,False,False,OK,,cleared 5.5 RA in 5 of last 10
 2026-12-13,DET@IND,DET,Duncan Robinson,RA,4.5,More,10,2.0,3.6,0.25,F,IND,1.055,True,False,,,cleared 4.5 RA in 2 of last 10
 2026-12-13,DET@IND,IND,Kelly Oubre Jr.,AST,1.5,Less,10,3.0,0.7,0.364,G,DET,0.875,False,False,OK,,cleared 1.5 AST in 3 of last 10
+2026-12-13,NO@SAC,NO,Jeremiah Fears,AST,5.5,Less,10,3.0,5.4,0.4,G,SAC,1.019,True,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 5.5 AST in 3 of last 10
+2026-12-13,NO@SAC,NO,Jalen Green,AST,2.5,Less,10,6.0,3.0,0.545,G,SAC,1.019,True,False,SKIP,clears this line often: 6 of 10,cleared 2.5 AST in 6 of last 10
+2026-12-13,NO@SAC,SAC,Domantas Sabonis,AST,4.5,More,10,4.0,4.3,0.545,F,NO,1.141,True,True,,,cleared 4.5 AST in 4 of last 10
+2026-12-13,NO@SAC,SAC,Darius Acuff Jr.,AST,7.5,Less,10,3.0,6.7,0.304,G,NO,0.885,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 7.5 AST in 3 of last 10
+2026-12-13,NO@SAC,NO,Zion Williamson,AST,3.5,Less,10,5.0,3.6,0.409,F,SAC,0.969,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 3.5 AST in 5 of last 10
+2026-12-13,NO@SAC,NO,Jeremiah Fears,REB,3.5,Less,10,6.0,4.2,0.72,G,SAC,1.019,True,True,OK,SAC gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 6 of last 10
+2026-12-13,NO@SAC,NO,Derik Queen,REB,5.5,More,10,6.0,7.9,0.6,C,SAC,1.068,True,False,,,cleared 5.5 REB in 6 of last 10
+2026-12-13,NO@SAC,NO,Jalen Green,REB,3.5,Less,10,7.0,3.9,0.545,G,SAC,1.019,True,False,SKIP,clears this line often: 7 of 10; SAC gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 7 of last 10
+2026-12-13,NO@SAC,SAC,Zach LaVine,REB,2.5,More,10,10.0,4.3,0.875,G,NO,0.885,False,False,,,cleared 2.5 REB in 10 of last 10
+2026-12-13,NO@SAC,NO,Saddiq Bey,REB,3.5,More,10,8.0,5.0,0.76,F,SAC,0.969,False,False,,,cleared 3.5 REB in 8 of last 10
+2026-12-13,NO@SAC,SAC,Domantas Sabonis,REB,11.5,More,10,7.0,13.1,0.773,F,NO,1.141,True,True,,,cleared 11.5 REB in 7 of last 10
+2026-12-13,NO@SAC,NO,Yves Missi,REB,5.5,Less,10,6.0,8.5,0.615,C,SAC,1.068,True,False,OK,SAC gives up a lot of REB to Cs (lean against Under),cleared 5.5 REB in 6 of last 10
+2026-12-13,NO@SAC,SAC,De'Andre Hunter,REB,4.5,Less,10,5.0,4.7,0.524,F,NO,1.141,True,True,OK,NO gives up a lot of REB to Fs (lean against Under),cleared 4.5 REB in 5 of last 10
+2026-12-13,NO@SAC,NO,Zion Williamson,REB,5.5,Less,10,7.0,6.7,0.5,F,SAC,0.969,False,True,SKIP,clears this line often: 7 of 10,cleared 5.5 REB in 7 of last 10
+2026-12-13,NO@SAC,SAC,Darius Acuff Jr.,REB,3.5,Less,10,5.0,3.8,0.478,G,NO,0.885,False,True,OK,,cleared 3.5 REB in 5 of last 10
+2026-12-13,NO@SAC,NO,Jeremiah Fears,RA,9.5,Less,10,3.0,9.6,0.48,G,SAC,1.019,True,True,OK,SAC gives up a lot of REB to Gs (lean against Under); teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 9.5 RA in 3 of last 10
+2026-12-13,NO@SAC,NO,Jalen Green,RA,6.5,Less,10,6.0,6.9,0.455,G,SAC,1.019,True,False,SKIP,clears this line often: 6 of 10; SAC gives up a lot of REB to Gs (lean against Under),cleared 6.5 RA in 6 of last 10
+2026-12-13,NO@SAC,SAC,Domantas Sabonis,RA,17.5,Less,10,4.0,17.4,0.5,F,NO,1.141,True,True,OK,NO gives up a lot of REB to Fs (lean against Under); teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 17.5 RA in 4 of last 10
+2026-12-13,NO@SAC,NO,Zion Williamson,RA,9.5,Less,10,6.0,10.3,0.409,F,SAC,0.969,False,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 9.5 RA in 6 of last 10
+2026-12-13,NO@SAC,SAC,Darius Acuff Jr.,RA,11.5,Less,10,4.0,10.5,0.304,G,NO,0.885,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 11.5 RA in 4 of last 10
+2026-12-13,NO@SAC,SAC,Zach LaVine,AST,2.5,Less,10,3.0,2.3,0.438,G,NO,0.885,False,False,OK,,cleared 2.5 AST in 3 of last 10
+2026-12-13,NO@SAC,SAC,Precious Achiuwa,REB,6.5,Less,10,3.0,4.3,0.35,F,NO,1.141,True,True,OK,NO gives up a lot of REB to Fs (lean against Under),cleared 6.5 REB in 3 of last 10
+2026-12-13,NO@SAC,SAC,Zach LaVine,RA,4.5,More,10,9.0,6.6,0.875,G,NO,0.885,False,False,,,cleared 4.5 RA in 9 of last 10
+2026-12-13,NO@SAC,NO,Derik Queen,AST,2.5,Less,10,2.0,1.5,0.32,C,SAC,1.068,True,False,OK,,cleared 2.5 AST in 2 of last 10
+2026-12-13,NO@SAC,NO,Saddiq Bey,AST,2.5,Less,10,7.0,3.1,0.64,F,SAC,0.969,False,False,SKIP,clears this line often: 7 of 10,cleared 2.5 AST in 7 of last 10
+2026-12-13,NO@SAC,NO,Derik Queen,RA,8.5,Less,10,6.0,9.4,0.6,C,SAC,1.068,True,False,SKIP,clears this line often: 6 of 10; SAC gives up a lot of REB to Cs (lean against Under),cleared 8.5 RA in 6 of last 10
+2026-12-13,NO@SAC,SAC,De'Andre Hunter,AST,2.5,Less,10,5.0,3.0,0.238,F,NO,1.141,True,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 2.5 AST in 5 of last 10
+2026-12-13,NO@SAC,SAC,Precious Achiuwa,RA,8.0,Less,10,1.0,5.4,0.25,F,NO,1.141,True,True,OK,NO gives up a lot of REB to Fs (lean against Under); teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 8 RA in 1 of last 10
