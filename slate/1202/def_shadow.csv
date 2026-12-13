@@ -1,0 +1,879 @@
+game,player,stat,line,opp,ptype,factor,mean_live,p_over_live,mkt_over,mean_shadow,p_over_shadow
+DEN@PHI,Jamal Murray,AST,5.5,PHI,PnR handler,0.966,5.23,0.425,0.432,5.05,0.401
+DEN@PHI,VJ Edgecombe,AST,4.5,DEN,Shot creator,1.067,5.35,0.606,0.568,5.71,0.652
+DEN@PHI,Christian Braun,AST,2.5,PHI,Connector,0.973,2.36,0.408,0.457,2.3,0.395
+DEN@PHI,Tyrese Maxey,AST,6.5,DEN,Shot creator,1.067,6.61,0.488,0.461,7.05,0.542
+DEN@PHI,Cameron Johnson,AST,2.5,PHI,Spot-up shooter,1.036,2.09,0.346,0.406,2.17,0.361
+DEN@PHI,Aaron Gordon,AST,2.5,PHI,Connector,0.973,2.14,0.357,0.419,2.08,0.345
+DEN@PHI,Nikola Jokic,AST,9.5,PHI,Connector,0.973,8.68,0.376,0.469,8.45,0.352
+DEN@PHI,VJ Edgecombe,PTS,17.5,DEN,Shot creator,0.913,16.49,0.414,0.477,15.06,0.337
+DEN@PHI,Jamal Murray,PTS,23.5,PHI,PnR handler,1.026,24.1,0.501,0.505,24.73,0.53
+DEN@PHI,Nikola Jokic,PTS,24.5,PHI,Connector,1.058,25.06,0.5,0.503,26.51,0.567
+DEN@PHI,Tyrese Maxey,PTS,27.5,DEN,Shot creator,0.913,28.7,0.528,0.51,26.2,0.421
+DEN@PHI,Cameron Johnson,PTS,12.5,PHI,Spot-up shooter,0.927,12.06,0.43,0.504,11.18,0.373
+DEN@PHI,Christian Braun,PTS,11.5,PHI,Connector,1.058,12.33,0.515,0.499,13.05,0.562
+DEN@PHI,Aaron Gordon,PTS,12.5,PHI,Connector,1.058,12.79,0.474,0.492,13.53,0.522
+DEN@PHI,Jabari Walker,PTS,9.5,DEN,Rim/roll big,1.132,9.71,0.459,0.5,10.99,0.554
+DEN@PHI,VJ Edgecombe,PA,22.5,DEN,Shot creator,0.952,21.84,0.439,0.493,20.78,0.388
+DEN@PHI,Jamal Murray,PA,28.5,PHI,PnR handler,1.011,29.33,0.513,0.656,29.65,0.527
+DEN@PHI,Christian Braun,PA,14.5,PHI,Connector,1.037,14.69,0.474,0.119,15.23,0.506
+DEN@PHI,Cameron Johnson,PA,15.5,PHI,Spot-up shooter,0.954,14.15,0.383,0.47,13.5,0.346
+DEN@PHI,Aaron Gordon,PA,14.5,PHI,Connector,1.037,14.93,0.486,0.112,15.48,0.519
+DEN@PHI,Nikola Jokic,PA,34.5,PHI,Connector,1.037,33.74,0.448,0.482,34.98,0.497
+DEN@PHI,Tyrese Maxey,PA,34.5,DEN,Shot creator,0.952,35.31,0.51,0.502,33.6,0.444
+DEN@PHI,Jamal Murray,PR,28.5,PHI,PnR handler,1.03,28.72,0.484,0.489,29.57,0.521
+DEN@PHI,VJ Edgecombe,PR,23.5,DEN,Shot creator,0.935,23.8,0.489,0.507,22.25,0.417
+DEN@PHI,Christian Braun,PR,16.5,PHI,Connector,1.046,17.09,0.5,0.5,17.87,0.543
+DEN@PHI,Cameron Johnson,PR,16.5,PHI,Spot-up shooter,0.93,15.75,0.42,0.498,14.65,0.359
+DEN@PHI,Aaron Gordon,PR,18.5,PHI,Connector,1.046,18.02,0.438,0.505,18.84,0.482
+DEN@PHI,Tyrese Maxey,PR,31.5,DEN,Shot creator,0.935,32.68,0.528,0.496,30.56,0.443
+DEN@PHI,Nikola Jokic,PR,36.5,PHI,Connector,1.046,37.27,0.515,0.495,38.97,0.578
+DEN@PHI,Jabari Walker,PR,16.5,DEN,Rim/roll big,1.105,16.5,0.459,0.494,18.24,0.557
+DEN@PHI,Jamal Murray,PRA,33.5,PHI,PnR handler,1.017,33.94,0.5,0.495,34.52,0.523
+DEN@PHI,VJ Edgecombe,PRA,29.5,DEN,Shot creator,0.961,29.15,0.46,0.64,28.02,0.413
+DEN@PHI,Christian Braun,PRA,19.5,PHI,Connector,1.031,19.45,0.465,0.486,20.05,0.496
+DEN@PHI,Tyrese Maxey,PRA,37.5,DEN,Shot creator,0.961,39.29,0.545,0.506,37.77,0.489
+DEN@PHI,Cameron Johnson,PRA,18.5,PHI,Spot-up shooter,0.951,17.84,0.429,0.521,16.97,0.383
+DEN@PHI,Aaron Gordon,PRA,20.5,PHI,Connector,1.031,20.16,0.45,0.477,20.78,0.482
+DEN@PHI,Nikola Jokic,PRA,45.5,PHI,Connector,1.031,45.95,0.501,0.5,47.37,0.549
+DEN@PHI,VJ Edgecombe,REB,6.5,DEN,Shot creator,1.001,7.31,0.571,0.464,7.32,0.572
+DEN@PHI,Jamal Murray,REB,4.5,PHI,PnR handler,1.041,4.61,0.479,0.453,4.8,0.507
+DEN@PHI,Tyrese Maxey,REB,3.5,DEN,Shot creator,1.001,3.98,0.543,0.44,3.98,0.544
+DEN@PHI,Christian Braun,REB,4.5,PHI,Connector,1.008,4.75,0.504,0.495,4.79,0.509
+DEN@PHI,Cameron Johnson,REB,3.5,PHI,Spot-up shooter,0.939,3.69,0.488,0.52,3.46,0.451
+DEN@PHI,Aaron Gordon,REB,5.5,PHI,Connector,1.008,5.23,0.421,0.441,5.27,0.427
+DEN@PHI,Nikola Jokic,REB,11.5,PHI,Connector,1.008,12.21,0.555,0.511,12.31,0.564
+DEN@PHI,Jabari Walker,REB,6.5,DEN,Rim/roll big,1.025,6.79,0.496,0.487,6.96,0.517
+DEN@PHI,Jamal Murray,RA,9.5,PHI,PnR handler,1.003,9.84,0.515,0.493,9.87,0.518
+DEN@PHI,VJ Edgecombe,RA,11.5,DEN,Shot creator,1.034,12.66,0.591,0.506,13.09,0.628
+DEN@PHI,Tyrese Maxey,RA,9.5,DEN,Shot creator,1.034,10.59,0.595,0.51,10.95,0.629
+DEN@PHI,Christian Braun,RA,7.5,PHI,Connector,0.99,7.11,0.419,0.448,7.04,0.411
+DEN@PHI,Cameron Johnson,RA,6.5,PHI,Spot-up shooter,0.988,5.78,0.365,0.439,5.71,0.356
+DEN@PHI,Aaron Gordon,RA,7.5,PHI,Connector,0.99,7.37,0.453,0.493,7.3,0.445
+DEN@PHI,Nikola Jokic,RA,21.5,PHI,Connector,0.99,20.89,0.437,0.491,20.69,0.424
+DEN@PHI,Kentavious Caldwell-Pope,AST,2.5,DEN,Spot-up shooter,0.97,2.95,0.548,0.541,2.86,0.532
+DEN@PHI,Kentavious Caldwell-Pope,PTS,8.5,DEN,Spot-up shooter,1.02,9.75,0.533,0.476,9.95,0.547
+DEN@PHI,Kentavious Caldwell-Pope,PA,11.5,DEN,Spot-up shooter,1.008,12.7,0.527,0.473,12.8,0.533
+DEN@PHI,Jabari Walker,PA,11.5,DEN,Rim/roll big,1.086,11.09,0.421,0.51,12.04,0.486
+DEN@PHI,Kentavious Caldwell-Pope,PRA,14.5,DEN,Spot-up shooter,0.997,16.96,0.6,0.501,16.92,0.598
+DEN@PHI,Jabari Walker,PRA,17.5,DEN,Rim/roll big,1.074,17.88,0.478,0.514,19.2,0.55
+DEN@PHI,Kentavious Caldwell-Pope,RA,6.5,DEN,Spot-up shooter,0.964,7.21,0.558,0.44,6.95,0.527
+DEN@PHI,Jabari Walker,RA,7.5,DEN,Rim/roll big,0.986,8.17,0.543,0.5,8.06,0.531
+DEN@PHI,Kentavious Caldwell-Pope,PR,11.5,DEN,Spot-up shooter,1.004,14.02,0.61,0.511,14.08,0.614
+DEN@PHI,Kentavious Caldwell-Pope,REB,3.5,DEN,Spot-up shooter,0.957,4.27,0.586,0.443,4.09,0.558
+MEM@DET,Ausar Thompson,AST,5.5,MEM,Connector,0.945,5.5,0.464,0.454,5.2,0.424
+MEM@DET,Duncan Robinson,AST,1.5,MEM,Spot-up shooter,0.995,2.06,0.575,0.553,2.05,0.573
+MEM@DET,Cedric Coward,AST,3.5,DET,Connector,0.93,3.12,0.383,0.426,2.9,0.346
+MEM@DET,Cam Spencer,AST,4.5,DET,PnR handler,0.95,5.9,0.679,0.564,5.61,0.644
+MEM@DET,Daniss Jenkins,AST,5.5,MEM,Shot creator,0.978,5.43,0.456,0.421,5.31,0.44
+MEM@DET,Ty Jerome,AST,4.5,DET,PnR handler,0.95,4.56,0.476,0.636,4.33,0.443
+MEM@DET,John Collins,AST,1.5,MEM,Connector,0.945,1.0,0.265,0.341,0.94,0.251
+MEM@DET,Jaylen Wells,PTS,9.5,DET,Spot-up shooter,0.984,11.94,0.613,0.525,11.75,0.601
+MEM@DET,Ausar Thompson,PTS,11.5,MEM,Connector,1.024,13.17,0.569,0.477,13.49,0.589
+MEM@DET,Ty Jerome,PTS,19.5,DET,PnR handler,0.926,20.63,0.524,0.514,19.1,0.447
+MEM@DET,Taylor Hendricks,PTS,8.5,DET,Spot-up shooter,0.984,7.79,0.393,0.48,7.67,0.383
+MEM@DET,Cam Spencer,PTS,10.5,DET,PnR handler,0.926,11.92,0.545,0.507,11.04,0.486
+MEM@DET,Duncan Robinson,PTS,11.5,MEM,Spot-up shooter,1.014,12.37,0.503,0.486,12.54,0.514
+MEM@DET,Daniss Jenkins,PTS,13.5,MEM,Shot creator,1.003,14.61,0.524,0.518,14.65,0.527
+MEM@DET,Cedric Coward,PTS,15.5,DET,Connector,0.883,17.0,0.545,0.473,15.01,0.434
+MEM@DET,Kris Murray,PTS,7.5,DET,Spot-up shooter,0.984,6.15,0.331,0.476,6.05,0.323
+MEM@DET,John Collins,PTS,10.5,MEM,Connector,1.024,13.51,0.644,0.526,13.83,0.663
+MEM@DET,Daniss Jenkins,PA,18.5,MEM,Shot creator,0.997,20.04,0.545,0.521,19.97,0.542
+MEM@DET,Ausar Thompson,PA,16.5,MEM,Connector,1.004,18.67,0.591,0.496,18.75,0.595
+MEM@DET,Cedric Coward,PA,18.5,DET,Connector,0.895,20.12,0.552,0.501,18.0,0.444
+MEM@DET,Cam Spencer,PA,15.5,DET,PnR handler,0.932,17.82,0.596,0.515,16.61,0.531
+MEM@DET,Ty Jerome,PA,24.5,DET,PnR handler,0.932,25.19,0.504,0.494,23.48,0.426
+MEM@DET,Duncan Robinson,PA,13.5,MEM,Spot-up shooter,1.009,14.44,0.505,0.482,14.57,0.513
+MEM@DET,John Collins,PA,11.5,MEM,Connector,1.004,14.51,0.641,0.529,14.57,0.644
+MEM@DET,Jaylen Wells,PR,12.5,DET,Spot-up shooter,1.013,15.67,0.651,0.983,15.87,0.662
+MEM@DET,Kris Murray,PR,11.5,DET,Spot-up shooter,1.013,9.69,0.325,0.51,9.81,0.333
+MEM@DET,Duncan Robinson,PR,13.5,MEM,Spot-up shooter,1.018,14.84,0.527,0.48,15.1,0.542
+MEM@DET,Daniss Jenkins,PR,17.5,MEM,Shot creator,0.977,18.72,0.531,0.51,18.3,0.509
+MEM@DET,Cam Spencer,PR,13.5,DET,PnR handler,0.915,15.01,0.549,0.509,13.74,0.474
+MEM@DET,Ty Jerome,PR,22.5,DET,PnR handler,0.915,23.97,0.54,0.518,21.94,0.445
+MEM@DET,Taylor Hendricks,PR,12.5,DET,Spot-up shooter,1.013,11.45,0.384,0.507,11.6,0.394
+MEM@DET,Cedric Coward,PR,22.5,DET,Connector,0.935,24.78,0.585,0.505,23.18,0.512
+MEM@DET,Ausar Thompson,PR,19.5,MEM,Connector,1.024,21.23,0.566,0.482,21.73,0.591
+MEM@DET,John Collins,PR,16.5,MEM,Connector,1.024,19.81,0.65,0.49,20.28,0.672
+MEM@DET,Daniss Jenkins,PRA,23.5,MEM,Shot creator,0.978,24.15,0.5,0.48,23.61,0.475
+MEM@DET,Ausar Thompson,PRA,24.5,MEM,Connector,1.008,26.73,0.582,0.51,26.94,0.591
+MEM@DET,Duncan Robinson,PRA,15.5,MEM,Spot-up shooter,1.013,16.9,0.527,0.484,17.12,0.539
+MEM@DET,John Collins,PRA,17.5,MEM,Connector,1.008,20.81,0.648,0.501,20.98,0.656
+MEM@DET,Cam Spencer,PRA,18.5,DET,PnR handler,0.922,20.91,0.595,0.509,19.29,0.514
+MEM@DET,Ty Jerome,PRA,27.5,DET,PnR handler,0.922,28.53,0.518,0.498,26.32,0.423
+MEM@DET,Cedric Coward,PRA,25.5,DET,Connector,0.934,27.9,0.589,0.52,26.07,0.51
+MEM@DET,Kris Murray,REB,4.5,DET,Spot-up shooter,1.099,3.53,0.294,0.433,3.88,0.347
+MEM@DET,Cedric Coward,REB,7.5,DET,Connector,1.093,7.78,0.506,0.461,8.5,0.587
+MEM@DET,John Collins,REB,5.5,MEM,Connector,1.023,6.3,0.581,0.455,6.44,0.599
+MEM@DET,Cam Spencer,REB,2.5,DET,PnR handler,0.884,3.1,0.567,0.568,2.74,0.503
+MEM@DET,Ty Jerome,REB,2.5,DET,PnR handler,0.884,3.34,0.618,0.587,2.95,0.553
+MEM@DET,Taylor Hendricks,REB,4.5,DET,Spot-up shooter,1.099,3.66,0.315,0.429,4.02,0.37
+MEM@DET,Duncan Robinson,REB,1.5,MEM,Spot-up shooter,1.028,2.46,0.66,0.595,2.53,0.673
+MEM@DET,Jaylen Wells,REB,2.5,DET,Spot-up shooter,1.099,3.73,0.686,0.573,4.1,0.738
+MEM@DET,Ausar Thompson,REB,7.5,MEM,Connector,1.023,8.07,0.54,0.551,8.26,0.56
+MEM@DET,Daniss Jenkins,REB,3.5,MEM,Shot creator,0.901,4.11,0.565,0.53,3.7,0.502
+MEM@DET,Cedric Coward,RA,10.5,DET,Connector,1.012,10.91,0.516,0.501,11.04,0.528
+MEM@DET,Ausar Thompson,RA,13.5,MEM,Connector,0.984,13.57,0.481,0.49,13.35,0.462
+MEM@DET,Duncan Robinson,RA,3.5,MEM,Spot-up shooter,1.012,4.53,0.617,0.548,4.58,0.624
+MEM@DET,John Collins,RA,6.5,MEM,Connector,0.984,7.3,0.574,0.481,7.18,0.561
+MEM@DET,Ty Jerome,RA,7.5,DET,PnR handler,0.917,7.9,0.522,0.49,7.24,0.449
+MEM@DET,Daniss Jenkins,RA,8.5,MEM,Shot creator,0.94,9.53,0.588,0.552,8.95,0.53
+MEM@DET,Cam Spencer,RA,7.5,DET,PnR handler,0.917,9.0,0.648,0.554,8.25,0.573
+MEM@DET,Zach Edey,PTS,7.5,DET,Post big,1.009,9.18,0.577,0.523,9.26,0.583
+MEM@DET,Zach Edey,PRA,14.5,DET,Post big,0.986,17.84,0.658,0.523,17.6,0.646
+MEM@DET,Jaylen Wells,PRA,14.5,DET,Spot-up shooter,0.992,16.95,0.606,0.5,16.82,0.599
+MEM@DET,Kris Murray,PRA,12.5,DET,Spot-up shooter,0.992,11.16,0.361,0.822,11.08,0.356
+MEM@DET,Zach Edey,REB,6.5,DET,Post big,1.047,7.78,0.623,0.469,8.15,0.662
+MEM@DET,Zach Edey,RA,7.5,DET,Post big,0.952,8.66,0.601,0.458,8.25,0.558
+MEM@DET,Isaiah Stewart,PTS,8.5,DET,Connector,0.883,9.03,0.487,0.497,7.97,0.407
+MEM@DET,Isaiah Stewart,PR,12.5,DET,Connector,0.935,13.42,0.513,0.507,12.55,0.459
+MEM@DET,Isaiah Stewart,PRA,13.5,DET,Connector,0.934,14.29,0.504,0.5,13.35,0.447
+MEM@DET,Isaiah Stewart,REB,3.5,DET,Connector,1.093,4.39,0.606,0.573,4.8,0.664
+MEM@DET,Jaylen Wells,PA,11.5,DET,Spot-up shooter,0.966,13.23,0.564,0.504,12.78,0.536
+MEM@DET,Kris Murray,RA,5.5,DET,Spot-up shooter,1.005,5.01,0.388,0.558,5.04,0.391
+MEM@DET,Jaylen Wells,RA,4.5,DET,Spot-up shooter,1.005,5.02,0.545,0.416,5.05,0.549
+CHA@BOS,Jayson Tatum,AST,6.5,CHA,PnR handler,0.945,6.0,0.393,0.017,5.67,0.353
+CHA@BOS,Brandon Miller,AST,2.5,BOS,Shot creator,1.009,2.47,0.436,0.518,2.49,0.44
+CHA@BOS,Paul George,AST,3.5,CHA,Shot creator,0.971,3.4,0.435,0.494,3.3,0.418
+CHA@BOS,Neemias Queta,AST,1.5,CHA,Rim/roll big,1.15,1.76,0.492,0.601,2.02,0.555
+CHA@BOS,Naz Reid,AST,2.5,BOS,Spot-up shooter,0.927,2.04,0.33,0.422,1.89,0.301
+CHA@BOS,Coby White,AST,4.5,BOS,Shot creator,1.009,3.13,0.221,0.418,3.16,0.225
+CHA@BOS,Payton Pritchard,AST,4.5,CHA,Shot creator,0.971,4.31,0.431,0.436,4.19,0.412
+CHA@BOS,Derrick White,AST,4.5,CHA,Shot creator,0.971,4.74,0.504,0.485,4.6,0.484
+CHA@BOS,Christian Anderson,AST,2.5,BOS,Spot-up shooter,0.927,2.43,0.427,0.509,2.25,0.392
+CHA@BOS,Moussa Diabate,AST,1.5,BOS,Rim/roll big,1.114,1.77,0.511,0.605,1.97,0.559
+CHA@BOS,Grayson Allen,AST,2.5,BOS,Shot creator,1.009,2.64,0.479,0.547,2.66,0.484
+CHA@BOS,Hugo Gonzalez,PTS,4.5,CHA,Spot-up shooter,0.894,4.76,0.438,0.527,4.26,0.386
+CHA@BOS,Paul George,PTS,16.5,CHA,Shot creator,1.061,16.83,0.481,0.524,17.86,0.539
+CHA@BOS,Jayson Tatum,PTS,25.5,CHA,PnR handler,1.12,25.88,0.49,0.511,28.99,0.628
+CHA@BOS,Neemias Queta,PTS,8.5,CHA,Rim/roll big,0.941,10.09,0.559,0.514,9.49,0.516
+CHA@BOS,Brandon Miller,PTS,17.5,BOS,Shot creator,0.886,16.78,0.427,0.511,14.87,0.325
+CHA@BOS,Naz Reid,PTS,15.5,BOS,Spot-up shooter,1.012,14.85,0.427,0.508,15.03,0.437
+CHA@BOS,Derrick White,PTS,12.5,CHA,Shot creator,1.061,13.5,0.519,0.494,14.32,0.57
+CHA@BOS,Payton Pritchard,PTS,13.5,CHA,Shot creator,1.061,14.22,0.504,0.482,15.09,0.557
+CHA@BOS,Grant Williams,PTS,6.5,BOS,Spot-up shooter,1.012,5.95,0.381,0.516,6.02,0.387
+CHA@BOS,Coby White,PTS,16.5,BOS,Shot creator,0.886,13.9,0.317,0.518,12.32,0.235
+CHA@BOS,Grayson Allen,PTS,11.5,BOS,Shot creator,0.886,11.2,0.436,0.484,9.92,0.351
+CHA@BOS,Moussa Diabate,PTS,6.5,BOS,Rim/roll big,0.85,6.84,0.476,0.511,5.81,0.387
+CHA@BOS,Christian Anderson,PTS,6.5,BOS,Spot-up shooter,1.012,5.95,0.378,0.512,6.02,0.384
+CHA@BOS,Baylor Scheierman,PTS,5.5,CHA,Spot-up shooter,0.894,6.15,0.487,0.492,5.5,0.427
+CHA@BOS,Brandon Miller,PA,20.5,BOS,Shot creator,0.917,19.24,0.405,0.49,17.64,0.326
+CHA@BOS,Jayson Tatum,PA,32.5,CHA,PnR handler,1.076,31.88,0.448,0.499,34.31,0.547
+CHA@BOS,Neemias Queta,PA,10.5,CHA,Rim/roll big,0.993,11.85,0.54,0.921,11.77,0.535
+CHA@BOS,Naz Reid,PA,17.5,BOS,Spot-up shooter,0.991,16.88,0.433,0.525,16.72,0.424
+CHA@BOS,Payton Pritchard,PA,17.5,CHA,Shot creator,1.038,18.54,0.521,0.508,19.25,0.559
+CHA@BOS,Derrick White,PA,17.5,CHA,Shot creator,1.038,18.24,0.502,0.483,18.94,0.54
+CHA@BOS,Coby White,PA,21.5,BOS,Shot creator,0.917,17.03,0.249,0.488,15.61,0.191
+CHA@BOS,Christian Anderson,PA,9.5,BOS,Spot-up shooter,0.991,8.38,0.36,0.514,8.3,0.354
+CHA@BOS,Moussa Diabate,PA,8.5,BOS,Rim/roll big,0.916,8.61,0.462,0.523,7.89,0.406
+CHA@BOS,Paul George,PA,20.5,CHA,Shot creator,1.038,20.22,0.454,0.51,21.0,0.494
+CHA@BOS,Grayson Allen,PA,14.5,BOS,Shot creator,0.917,13.83,0.418,0.48,12.68,0.35
+CHA@BOS,Hugo Gonzalez,PR,8.5,CHA,Spot-up shooter,0.891,7.86,0.383,0.502,7.0,0.318
+CHA@BOS,Paul George,PR,21.5,CHA,Shot creator,1.027,21.6,0.474,0.51,22.19,0.503
+CHA@BOS,Jayson Tatum,PR,33.5,CHA,PnR handler,1.099,33.17,0.463,0.492,36.46,0.594
+CHA@BOS,Brandon Miller,PR,21.5,BOS,Shot creator,0.898,20.69,0.429,0.514,18.59,0.328
+CHA@BOS,Neemias Queta,PR,16.5,CHA,Rim/roll big,0.934,17.36,0.505,0.488,16.22,0.442
+CHA@BOS,Naz Reid,PR,23.5,BOS,Spot-up shooter,1.038,21.65,0.383,0.485,22.46,0.422
+CHA@BOS,Coby White,PR,20.5,BOS,Shot creator,0.898,16.46,0.263,0.493,14.79,0.192
+CHA@BOS,Derrick White,PR,15.5,CHA,Shot creator,1.027,16.97,0.545,0.523,17.43,0.571
+CHA@BOS,Payton Pritchard,PR,16.5,CHA,Shot creator,1.027,17.43,0.517,0.496,17.9,0.543
+CHA@BOS,Grant Williams,PR,10.5,BOS,Spot-up shooter,1.038,9.03,0.336,0.493,9.37,0.36
+CHA@BOS,Christian Anderson,PR,8.5,BOS,Spot-up shooter,1.038,7.54,0.368,0.514,7.82,0.391
+CHA@BOS,Grayson Allen,PR,14.5,BOS,Shot creator,0.898,13.68,0.409,0.481,12.29,0.327
+CHA@BOS,Moussa Diabate,PR,15.5,BOS,Rim/roll big,0.874,14.97,0.429,0.519,13.09,0.323
+CHA@BOS,Baylor Scheierman,PR,8.5,CHA,Spot-up shooter,0.891,9.51,0.507,0.508,8.47,0.43
+CHA@BOS,Brandon Miller,PRA,24.5,BOS,Shot creator,0.921,23.15,0.408,0.507,21.31,0.325
+CHA@BOS,Paul George,PRA,25.5,CHA,Shot creator,1.016,24.99,0.448,0.496,25.39,0.466
+CHA@BOS,Neemias Queta,PRA,18.5,CHA,Rim/roll big,0.978,19.11,0.49,0.492,18.68,0.467
+CHA@BOS,Naz Reid,PRA,25.5,BOS,Spot-up shooter,1.015,23.68,0.39,0.501,24.04,0.407
+CHA@BOS,Derrick White,PRA,20.5,CHA,Shot creator,1.016,21.71,0.526,0.501,22.06,0.543
+CHA@BOS,Payton Pritchard,PRA,20.5,CHA,Shot creator,1.016,21.74,0.531,0.505,22.09,0.548
+CHA@BOS,Jayson Tatum,PRA,39.5,CHA,PnR handler,1.068,39.16,0.467,0.497,41.84,0.565
+CHA@BOS,Coby White,PRA,24.5,BOS,Shot creator,0.921,19.59,0.245,0.495,18.03,0.186
+CHA@BOS,Christian Anderson,PRA,11.5,BOS,Spot-up shooter,1.015,9.97,0.345,0.51,10.12,0.355
+CHA@BOS,Moussa Diabate,PRA,18.5,BOS,Rim/roll big,0.922,16.74,0.355,0.482,15.44,0.289
+CHA@BOS,Grayson Allen,PRA,17.5,BOS,Shot creator,0.921,16.31,0.393,0.066,15.01,0.324
+CHA@BOS,Paul George,REB,4.5,CHA,Shot creator,0.926,4.77,0.505,0.508,4.42,0.454
+CHA@BOS,Neemias Queta,REB,6.5,CHA,Rim/roll big,0.915,7.26,0.56,0.554,6.64,0.488
+CHA@BOS,Brandon Miller,REB,3.5,BOS,Shot creator,0.936,3.91,0.524,0.575,3.66,0.484
+CHA@BOS,Naz Reid,REB,7.5,BOS,Spot-up shooter,1.114,6.8,0.376,0.483,7.58,0.468
+CHA@BOS,Payton Pritchard,REB,2.5,CHA,Shot creator,0.926,3.21,0.593,0.576,2.97,0.552
+CHA@BOS,Derrick White,REB,3.5,CHA,Shot creator,0.926,3.47,0.445,0.433,3.21,0.402
+CHA@BOS,Jayson Tatum,REB,7.5,CHA,PnR handler,1.037,7.29,0.442,0.452,7.56,0.473
+CHA@BOS,Moussa Diabate,REB,9.5,BOS,Rim/roll big,0.948,8.14,0.317,0.463,7.72,0.276
+CHA@BOS,Coby White,REB,3.5,BOS,Shot creator,0.936,2.56,0.264,0.414,2.4,0.238
+CHA@BOS,Baylor Scheierman,REB,3.5,CHA,Spot-up shooter,0.882,3.36,0.417,0.417,2.96,0.352
+CHA@BOS,Grayson Allen,REB,2.5,BOS,Shot creator,0.936,2.48,0.438,0.54,2.32,0.407
+CHA@BOS,Brandon Miller,RA,6.5,BOS,Shot creator,0.972,6.38,0.441,0.531,6.2,0.419
+CHA@BOS,Paul George,RA,8.5,CHA,Shot creator,0.949,8.16,0.431,0.466,7.74,0.386
+CHA@BOS,Neemias Queta,RA,9.5,CHA,Rim/roll big,1.032,9.02,0.411,0.469,9.31,0.441
+CHA@BOS,Naz Reid,RA,9.5,BOS,Spot-up shooter,1.021,8.84,0.396,0.51,9.02,0.415
+CHA@BOS,Payton Pritchard,RA,7.5,CHA,Shot creator,0.949,7.52,0.47,0.478,7.13,0.426
+CHA@BOS,Moussa Diabate,RA,11.5,BOS,Rim/roll big,1.031,9.9,0.31,0.471,10.21,0.338
+CHA@BOS,Christian Anderson,RA,4.5,BOS,Spot-up shooter,1.021,4.02,0.374,0.492,4.1,0.386
+CHA@BOS,Coby White,RA,7.5,BOS,Shot creator,0.972,5.69,0.237,0.469,5.53,0.221
+CHA@BOS,Derrick White,RA,7.5,CHA,Shot creator,0.949,8.21,0.558,0.532,7.79,0.512
+CHA@BOS,Grayson Allen,RA,5.5,BOS,Shot creator,0.972,5.12,0.4,0.511,4.98,0.381
+CHA@BOS,Jayson Tatum,RA,13.5,CHA,PnR handler,0.991,13.29,0.459,0.514,13.17,0.449
+CHA@BOS,Sam Hauser,PTS,6.5,CHA,Spot-up shooter,0.894,8.1,0.515,0.501,7.24,0.446
+CHA@BOS,Sam Hauser,PRA,11.5,CHA,Spot-up shooter,0.901,12.55,0.501,0.472,11.31,0.421
+CHA@BOS,Grant Williams,PRA,10.5,BOS,Spot-up shooter,1.015,10.03,0.409,0.856,10.18,0.42
+CHA@BOS,Baylor Scheierman,PRA,10.5,CHA,Spot-up shooter,0.901,11.0,0.469,0.834,9.91,0.394
+CHA@BOS,Hugo Gonzalez,PRA,9.5,CHA,Spot-up shooter,0.901,8.75,0.383,0.5,7.88,0.32
+CHA@BOS,Hugo Gonzalez,REB,3.5,CHA,Spot-up shooter,0.882,3.1,0.373,0.52,2.73,0.313
+CHA@BOS,Grant Williams,REB,3.5,BOS,Spot-up shooter,1.114,3.08,0.372,0.458,3.43,0.433
+CHA@BOS,Christian Anderson,REB,1.5,BOS,Spot-up shooter,1.114,1.59,0.447,0.582,1.77,0.492
+CHA@BOS,Grant Williams,RA,4.5,BOS,Spot-up shooter,1.021,4.07,0.385,0.426,4.15,0.398
+CHA@BOS,Hugo Gonzalez,RA,4.5,CHA,Spot-up shooter,0.911,3.98,0.37,0.472,3.63,0.318
+CHA@BOS,Baylor Scheierman,RA,4.5,CHA,Spot-up shooter,0.911,4.85,0.503,0.487,4.42,0.441
+CHA@BOS,Sion James,RA,4.5,BOS,Spot-up shooter,1.021,6.08,0.692,0.477,6.2,0.706
+IND@ATL,Kingston Flemings,AST,4.5,IND,PnR handler,0.983,4.33,0.422,0.492,4.26,0.411
+IND@ATL,Jalen Johnson,AST,6.5,IND,PnR handler,0.983,6.51,0.471,0.479,6.4,0.457
+IND@ATL,Andrew Nembhard,AST,7.5,ATL,PnR handler,1.046,7.82,0.515,0.454,8.18,0.555
+IND@ATL,Dyson Daniels,AST,5.5,IND,Connector,1.067,5.94,0.534,0.525,6.34,0.585
+IND@ATL,Nickeil Alexander-Walker,AST,2.5,IND,Spot-up shooter,1.098,3.16,0.591,0.509,3.47,0.644
+IND@ATL,Pascal Siakam,AST,3.5,ATL,Connector,0.957,3.87,0.525,0.52,3.7,0.498
+IND@ATL,Andrew Nembhard,PTS,14.5,ATL,PnR handler,0.872,13.89,0.422,0.508,12.11,0.318
+IND@ATL,Obi Toppin,PTS,10.5,ATL,Spot-up shooter,1.061,10.09,0.42,0.498,10.71,0.464
+IND@ATL,Luguentz Dort,PTS,9.5,IND,Spot-up shooter,1.016,10.34,0.503,0.499,10.51,0.515
+IND@ATL,Ivica Zubac,PTS,13.5,ATL,Post big,1.036,12.21,0.383,0.474,12.65,0.411
+IND@ATL,Kingston Flemings,PTS,9.5,IND,PnR handler,1.046,8.35,0.363,0.501,8.73,0.392
+IND@ATL,Aaron Nesmith,PTS,12.5,ATL,Spot-up shooter,1.061,11.7,0.406,0.467,12.41,0.453
+IND@ATL,Dyson Daniels,PTS,10.5,IND,Connector,1.092,11.33,0.513,0.483,12.37,0.584
+IND@ATL,Jalen Johnson,PTS,21.5,IND,PnR handler,1.046,21.72,0.483,0.492,22.72,0.532
+IND@ATL,Onyeka Okongwu,PTS,15.5,IND,Spot-up shooter,1.016,15.3,0.451,0.017,15.54,0.465
+IND@ATL,Nickeil Alexander-Walker,PTS,20.5,IND,Spot-up shooter,1.016,21.29,0.504,0.5,21.63,0.521
+IND@ATL,Pascal Siakam,PTS,22.5,ATL,Connector,0.998,23.06,0.499,0.511,23.01,0.497
+IND@ATL,Kelly Oubre Jr.,PTS,12.5,ATL,Connector,0.998,12.08,0.43,0.492,12.06,0.428
+IND@ATL,Onyeka Okongwu,PA,17.5,IND,Spot-up shooter,1.036,17.96,0.489,0.525,18.62,0.525
+IND@ATL,Obi Toppin,PA,12.5,ATL,Spot-up shooter,1.016,11.8,0.406,0.481,11.99,0.418
+IND@ATL,Luguentz Dort,PA,10.5,IND,Spot-up shooter,1.036,11.7,0.528,0.519,12.13,0.557
+IND@ATL,Kelly Oubre Jr.,PA,13.5,ATL,Connector,0.988,13.46,0.457,0.869,13.3,0.447
+IND@ATL,Ivica Zubac,PA,15.5,ATL,Post big,1.046,14.33,0.395,0.489,14.99,0.434
+IND@ATL,Kingston Flemings,PA,14.5,IND,PnR handler,1.03,12.68,0.341,0.482,13.06,0.364
+IND@ATL,Jalen Johnson,PA,28.5,IND,PnR handler,1.03,28.23,0.461,0.498,29.08,0.498
+IND@ATL,Nickeil Alexander-Walker,PA,23.5,IND,Spot-up shooter,1.036,24.45,0.511,0.49,25.34,0.552
+IND@ATL,Andrew Nembhard,PA,22.5,ATL,PnR handler,0.915,21.71,0.428,0.488,19.88,0.341
+IND@ATL,Pascal Siakam,PA,26.5,ATL,Connector,0.988,26.93,0.491,0.51,26.6,0.476
+IND@ATL,Dyson Daniels,PA,16.5,IND,Connector,1.086,17.27,0.509,0.48,18.75,0.59
+IND@ATL,Aaron Nesmith,PA,14.5,ATL,Spot-up shooter,1.016,13.89,0.424,0.486,14.11,0.438
+IND@ATL,Kelly Oubre Jr.,PR,16.5,ATL,Connector,1.007,16.05,0.437,0.834,16.16,0.443
+IND@ATL,Luguentz Dort,PR,12.5,IND,Spot-up shooter,1.03,13.64,0.527,0.511,14.05,0.552
+IND@ATL,Jalen Johnson,PR,31.5,IND,PnR handler,1.063,30.57,0.435,0.493,32.51,0.516
+IND@ATL,Andrew Nembhard,PR,17.5,ATL,PnR handler,0.895,16.47,0.408,0.499,14.74,0.316
+IND@ATL,Obi Toppin,PR,14.5,ATL,Spot-up shooter,1.048,13.97,0.422,0.51,14.65,0.463
+IND@ATL,Kingston Flemings,PR,13.5,IND,PnR handler,1.063,11.24,0.307,0.471,11.95,0.351
+IND@ATL,Ivica Zubac,PR,24.5,ATL,Post big,1.052,22.04,0.352,0.5,23.2,0.406
+IND@ATL,Onyeka Okongwu,PR,24.5,IND,Spot-up shooter,1.03,23.46,0.42,0.48,24.16,0.453
+IND@ATL,Dyson Daniels,PR,18.5,IND,Connector,1.072,18.71,0.48,0.497,20.05,0.551
+IND@ATL,Pascal Siakam,PR,29.5,ATL,Connector,1.007,28.96,0.455,0.5,29.16,0.464
+IND@ATL,Nickeil Alexander-Walker,PR,23.5,IND,Spot-up shooter,1.03,24.6,0.521,0.51,25.34,0.555
+IND@ATL,Aaron Nesmith,PR,16.5,ATL,Spot-up shooter,1.048,15.38,0.397,0.49,16.13,0.44
+IND@ATL,Andrew Nembhard,PRA,25.5,ATL,PnR handler,0.925,24.3,0.414,0.485,22.48,0.334
+IND@ATL,Jalen Johnson,PRA,37.5,IND,PnR handler,1.047,37.09,0.458,0.511,38.85,0.524
+IND@ATL,Dyson Daniels,PRA,24.5,IND,Connector,1.071,24.65,0.477,0.49,26.4,0.558
+IND@ATL,Ivica Zubac,PRA,26.5,ATL,Post big,1.057,24.16,0.362,0.507,25.54,0.424
+IND@ATL,Kelly Oubre Jr.,PRA,17.5,ATL,Connector,0.997,17.44,0.458,0.516,17.39,0.455
+IND@ATL,Luguentz Dort,PRA,14.5,IND,Spot-up shooter,1.044,15.0,0.486,0.484,15.65,0.525
+IND@ATL,Aaron Nesmith,PRA,18.5,ATL,Spot-up shooter,1.015,17.57,0.412,0.496,17.83,0.426
+IND@ATL,Obi Toppin,PRA,16.5,ATL,Spot-up shooter,1.015,15.68,0.407,0.48,15.92,0.42
+IND@ATL,Kingston Flemings,PRA,17.5,IND,PnR handler,1.047,15.57,0.342,0.5,16.31,0.382
+IND@ATL,Nickeil Alexander-Walker,PRA,26.5,IND,Spot-up shooter,1.044,27.76,0.527,0.499,28.97,0.579
+IND@ATL,Pascal Siakam,PRA,33.5,ATL,Connector,0.997,32.83,0.451,0.494,32.73,0.447
+IND@ATL,Onyeka Okongwu,PRA,26.5,IND,Spot-up shooter,1.044,26.12,0.452,0.52,27.26,0.503
+IND@ATL,Onyeka Okongwu,REB,8.5,IND,Spot-up shooter,1.072,8.16,0.43,0.512,8.75,0.495
+IND@ATL,Kingston Flemings,REB,3.5,IND,PnR handler,1.116,2.89,0.328,0.438,3.23,0.386
+IND@ATL,Obi Toppin,REB,3.5,ATL,Spot-up shooter,1.011,3.88,0.515,0.567,3.92,0.522
+IND@ATL,Aaron Nesmith,REB,3.5,ATL,Spot-up shooter,1.011,3.68,0.481,0.572,3.72,0.488
+IND@ATL,Ivica Zubac,REB,10.5,ATL,Post big,1.102,9.83,0.403,0.539,10.83,0.503
+IND@ATL,Luguentz Dort,REB,3.5,IND,Spot-up shooter,1.072,3.3,0.412,0.426,3.54,0.453
+IND@ATL,Jalen Johnson,REB,9.5,IND,PnR handler,1.116,8.86,0.396,0.52,9.89,0.504
+IND@ATL,Pascal Siakam,REB,6.5,ATL,Connector,1.034,5.9,0.381,0.468,6.1,0.406
+IND@ATL,Dyson Daniels,REB,7.5,IND,Connector,1.011,7.38,0.456,0.532,7.46,0.465
+IND@ATL,Kelly Oubre Jr.,REB,4.5,ATL,Connector,1.034,3.97,0.367,0.444,4.1,0.387
+IND@ATL,Obi Toppin,RA,5.5,ATL,Spot-up shooter,0.946,5.59,0.467,0.49,5.29,0.427
+IND@ATL,Ivica Zubac,RA,13.5,ATL,Post big,1.089,11.95,0.336,0.5,13.01,0.428
+IND@ATL,Jalen Johnson,RA,16.5,IND,PnR handler,1.05,15.37,0.382,0.475,16.13,0.442
+IND@ATL,Onyeka Okongwu,RA,11.5,IND,Spot-up shooter,1.085,10.82,0.403,0.509,11.74,0.49
+IND@ATL,Luguentz Dort,RA,4.5,IND,Spot-up shooter,1.085,4.65,0.483,0.496,5.05,0.541
+IND@ATL,Kingston Flemings,RA,7.5,IND,PnR handler,1.05,7.22,0.418,0.532,7.58,0.459
+IND@ATL,Dyson Daniels,RA,13.5,IND,Connector,1.039,13.32,0.461,0.522,13.84,0.506
+IND@ATL,Kelly Oubre Jr.,RA,5.5,ATL,Connector,0.996,5.35,0.436,0.469,5.33,0.433
+IND@ATL,Pascal Siakam,RA,10.5,ATL,Connector,0.996,9.77,0.395,0.469,9.73,0.391
+IND@ATL,Andrew Nembhard,RA,10.5,ATL,PnR handler,1.005,10.4,0.467,0.462,10.45,0.472
+IND@ATL,Nickeil Alexander-Walker,RA,5.5,IND,Spot-up shooter,1.085,6.48,0.603,0.527,7.03,0.667
+IND@ATL,Aaron Nesmith,RA,6.5,ATL,Spot-up shooter,0.946,5.87,0.377,0.447,5.55,0.338
+IND@ATL,Onyeka Okongwu,AST,2.5,IND,Spot-up shooter,1.098,2.66,0.481,0.522,2.92,0.531
+IND@ATL,Ivica Zubac,AST,2.5,ATL,Post big,1.075,2.12,0.358,0.397,2.28,0.391
+IND@ATL,Nickeil Alexander-Walker,REB,3.5,IND,Spot-up shooter,1.072,3.32,0.422,0.401,3.56,0.463
+IND@ATL,Andrew Nembhard,REB,2.5,ATL,PnR handler,0.964,2.58,0.459,0.56,2.49,0.441
+IND@ATL,Luguentz Dort,AST,1.5,IND,Spot-up shooter,1.098,1.36,0.378,0.393,1.49,0.413
+IND@ATL,Obi Toppin,AST,1.5,ATL,Spot-up shooter,0.881,1.71,0.482,0.412,1.51,0.433
+IND@ATL,Kelly Oubre Jr.,AST,1.5,ATL,Connector,0.957,1.38,0.384,0.347,1.32,0.369
+IND@ATL,Aaron Nesmith,AST,1.5,ATL,Spot-up shooter,0.881,2.19,0.612,0.587,1.93,0.558
+BKN@OKC,Julius Randle,AST,4.5,OKC,Shot creator,1.15,4.26,0.417,0.477,4.9,0.514
+BKN@OKC,Kenrich Williams,AST,1.5,BKN,Spot-up shooter,1.15,1.68,0.477,0.474,1.93,0.538
+BKN@OKC,Isaiah Hartenstein,AST,3.5,BKN,Rim/roll big,0.926,3.95,0.54,0.567,3.66,0.494
+BKN@OKC,Bennett Stirtz,AST,1.5,BKN,Shot creator,1.145,1.75,0.492,0.569,2.0,0.552
+BKN@OKC,Ajay Mitchell,AST,4.5,BKN,Shot creator,1.145,4.12,0.396,0.427,4.72,0.488
+BKN@OKC,Day'Ron Sharpe,AST,3.5,OKC,Rim/roll big,0.85,3.51,0.458,0.539,2.98,0.372
+BKN@OKC,Danny Wolf,AST,1.5,OKC,Spot-up shooter,1.07,1.68,0.479,0.551,1.8,0.508
+BKN@OKC,Shai Gilgeous-Alexander,AST,5.5,BKN,Shot creator,1.145,5.75,0.505,0.528,6.58,0.613
+BKN@OKC,Jared McCain,AST,1.5,BKN,Shot creator,1.145,1.58,0.45,0.479,1.81,0.507
+BKN@OKC,Egor Demin,AST,2.5,OKC,Shot creator,1.15,2.48,0.44,0.489,2.85,0.514
+BKN@OKC,Mikel Brown Jr.,AST,3.5,OKC,Shot creator,1.15,3.43,0.441,0.571,3.94,0.528
+BKN@OKC,Michael Porter Jr,AST,2.5,OKC,Spot-up shooter,1.07,2.04,0.332,0.393,2.18,0.361
+BKN@OKC,Mikel Brown Jr.,PTS,13.5,OKC,Shot creator,0.987,12.31,0.384,0.486,12.15,0.374
+BKN@OKC,Day'Ron Sharpe,PTS,9.5,OKC,Rim/roll big,1.013,9.9,0.491,0.518,10.03,0.5
+BKN@OKC,Danny Wolf,PTS,7.5,OKC,Spot-up shooter,1.095,7.27,0.42,0.474,7.96,0.478
+BKN@OKC,Noah Clowney,PTS,8.5,OKC,Spot-up shooter,1.095,9.03,0.482,0.033,9.89,0.548
+BKN@OKC,Bennett Stirtz,PTS,7.5,BKN,Shot creator,1.037,7.92,0.463,0.528,8.21,0.487
+BKN@OKC,Jared McCain,PTS,13.5,BKN,Shot creator,1.037,13.9,0.481,0.508,14.41,0.513
+BKN@OKC,Isaiah Hartenstein,PTS,8.5,BKN,Rim/roll big,1.095,9.21,0.5,0.511,10.08,0.566
+BKN@OKC,Kenrich Williams,PTS,8.5,BKN,Spot-up shooter,1.026,8.6,0.444,0.481,8.82,0.461
+BKN@OKC,Ajay Mitchell,PTS,18.5,BKN,Shot creator,1.037,17.45,0.409,0.476,18.1,0.444
+BKN@OKC,Aday Mara,PTS,8.5,BKN,Rim/roll big,1.095,9.54,0.517,0.5,10.45,0.584
+BKN@OKC,Egor Demin,PTS,9.5,OKC,Shot creator,0.987,9.83,0.467,0.966,9.7,0.458
+BKN@OKC,Michael Porter Jr,PTS,19.5,OKC,Spot-up shooter,1.095,19.62,0.472,0.491,21.48,0.569
+BKN@OKC,Julius Randle,PTS,19.5,OKC,Shot creator,0.987,20.5,0.515,0.484,20.23,0.501
+BKN@OKC,Shai Gilgeous-Alexander,PTS,30.5,BKN,Shot creator,1.037,33.56,0.611,0.495,34.8,0.658
+BKN@OKC,Danny Wolf,PA,8.5,OKC,Spot-up shooter,1.089,8.94,0.476,0.528,9.73,0.537
+BKN@OKC,Kenrich Williams,PA,9.5,BKN,Spot-up shooter,1.057,10.28,0.49,0.363,10.87,0.532
+BKN@OKC,Day'Ron Sharpe,PA,13.5,OKC,Rim/roll big,0.972,13.41,0.457,0.516,13.04,0.434
+BKN@OKC,Jared McCain,PA,15.5,BKN,Shot creator,1.064,15.48,0.462,0.495,16.47,0.52
+BKN@OKC,Julius Randle,PA,23.5,OKC,Shot creator,1.028,24.76,0.523,0.521,25.45,0.555
+BKN@OKC,Ajay Mitchell,PA,22.5,BKN,Shot creator,1.064,21.57,0.418,0.499,22.95,0.486
+BKN@OKC,Isaiah Hartenstein,PA,12.5,BKN,Rim/roll big,1.053,13.15,0.499,0.533,13.84,0.543
+BKN@OKC,Shai Gilgeous-Alexander,PA,36.5,BKN,Shot creator,1.064,39.31,0.592,0.49,41.83,0.679
+BKN@OKC,Bennett Stirtz,PA,9.5,BKN,Shot creator,1.064,9.67,0.447,0.523,10.29,0.493
+BKN@OKC,Mikel Brown Jr.,PA,17.5,OKC,Shot creator,1.028,15.74,0.364,0.49,16.18,0.388
+BKN@OKC,Michael Porter Jr,PA,21.5,OKC,Spot-up shooter,1.089,21.65,0.471,0.5,23.57,0.566
+BKN@OKC,Egor Demin,PA,12.5,OKC,Shot creator,1.028,12.31,0.439,0.51,12.65,0.461
+BKN@OKC,Danny Wolf,PR,11.5,OKC,Spot-up shooter,1.096,11.12,0.423,0.512,12.19,0.496
+BKN@OKC,Julius Randle,PR,25.5,OKC,Shot creator,0.983,26.27,0.51,0.506,25.84,0.491
+BKN@OKC,Day'Ron Sharpe,PR,18.5,OKC,Rim/roll big,0.999,17.76,0.423,0.511,17.75,0.423
+BKN@OKC,Mikel Brown Jr.,PR,15.5,OKC,Shot creator,0.983,14.16,0.38,0.51,13.93,0.366
+BKN@OKC,Egor Demin,PR,12.5,OKC,Shot creator,0.983,12.04,0.424,0.501,11.84,0.411
+BKN@OKC,Aday Mara,PR,14.5,BKN,Rim/roll big,1.059,16.57,0.573,0.951,17.54,0.626
+BKN@OKC,Ajay Mitchell,PR,22.5,BKN,Shot creator,1.013,21.41,0.413,0.481,21.68,0.426
+BKN@OKC,Noah Clowney,PR,11.5,OKC,Spot-up shooter,1.096,12.71,0.535,0.52,13.93,0.613
+BKN@OKC,Shai Gilgeous-Alexander,PR,35.5,BKN,Shot creator,1.013,37.7,0.573,0.093,38.18,0.591
+BKN@OKC,Jared McCain,PR,16.5,BKN,Shot creator,1.013,17.01,0.49,0.519,17.23,0.502
+BKN@OKC,Isaiah Hartenstein,PR,19.5,BKN,Rim/roll big,1.059,20.33,0.513,0.484,21.52,0.574
+BKN@OKC,Michael Porter Jr,PR,26.5,OKC,Spot-up shooter,1.096,25.94,0.447,0.481,28.44,0.56
+BKN@OKC,Kenrich Williams,PR,12.5,BKN,Spot-up shooter,0.993,12.77,0.46,0.496,12.68,0.454
+BKN@OKC,Bennett Stirtz,PR,9.5,BKN,Shot creator,1.013,9.82,0.455,0.531,9.95,0.464
+BKN@OKC,Julius Randle,PRA,30.5,OKC,Shot creator,1.017,30.53,0.475,0.49,31.04,0.496
+BKN@OKC,Egor Demin,PRA,15.5,OKC,Shot creator,1.017,14.52,0.401,0.481,14.76,0.415
+BKN@OKC,Ajay Mitchell,PRA,26.5,BKN,Shot creator,1.039,25.53,0.424,0.503,26.53,0.469
+BKN@OKC,Mikel Brown Jr.,PRA,19.5,OKC,Shot creator,1.017,17.58,0.36,0.519,17.88,0.375
+BKN@OKC,Kenrich Williams,PRA,14.5,BKN,Spot-up shooter,1.024,14.45,0.446,0.48,14.8,0.467
+BKN@OKC,Bennett Stirtz,PRA,11.5,BKN,Shot creator,1.039,11.57,0.446,0.526,12.02,0.477
+BKN@OKC,Jared McCain,PRA,18.5,BKN,Shot creator,1.039,18.59,0.466,0.5,19.32,0.505
+BKN@OKC,Isaiah Hartenstein,PRA,23.5,BKN,Rim/roll big,1.032,24.27,0.512,0.5,25.05,0.548
+BKN@OKC,Shai Gilgeous-Alexander,PRA,41.5,BKN,Shot creator,1.039,43.45,0.557,0.066,45.15,0.615
+BKN@OKC,Danny Wolf,PRA,13.5,OKC,Spot-up shooter,1.091,12.79,0.408,0.509,13.95,0.482
+BKN@OKC,Michael Porter Jr,PRA,28.5,OKC,Spot-up shooter,1.091,27.97,0.451,0.495,30.52,0.561
+BKN@OKC,Day'Ron Sharpe,PRA,22.5,OKC,Rim/roll big,0.97,21.27,0.398,0.507,20.62,0.367
+BKN@OKC,Michael Porter Jr,REB,6.5,OKC,Spot-up shooter,1.1,6.32,0.442,0.503,6.95,0.521
+BKN@OKC,Day'Ron Sharpe,REB,8.5,OKC,Rim/roll big,0.959,7.86,0.388,0.518,7.54,0.354
+BKN@OKC,Jared McCain,REB,2.5,BKN,Shot creator,0.94,3.11,0.575,0.584,2.92,0.542
+BKN@OKC,Ajay Mitchell,REB,3.5,BKN,Shot creator,0.94,3.97,0.537,0.571,3.73,0.499
+BKN@OKC,Kenrich Williams,REB,3.5,BKN,Spot-up shooter,0.893,4.17,0.562,0.568,3.72,0.493
+BKN@OKC,Bennett Stirtz,REB,1.5,BKN,Shot creator,0.94,1.9,0.527,0.589,1.79,0.501
+BKN@OKC,Shai Gilgeous-Alexander,REB,4.5,BKN,Shot creator,0.94,4.14,0.395,0.417,3.89,0.358
+BKN@OKC,Mikel Brown Jr.,REB,2.5,OKC,Shot creator,0.973,1.85,0.287,0.45,1.8,0.277
+BKN@OKC,Danny Wolf,REB,4.5,OKC,Spot-up shooter,1.1,3.85,0.344,0.505,4.24,0.403
+BKN@OKC,Julius Randle,REB,6.5,OKC,Shot creator,0.973,5.78,0.362,0.439,5.62,0.343
+BKN@OKC,Aday Mara,REB,6.5,BKN,Rim/roll big,0.95,7.03,0.529,0.443,6.68,0.487
+BKN@OKC,Isaiah Hartenstein,REB,10.5,BKN,Rim/roll big,0.95,11.12,0.537,0.489,10.56,0.484
+BKN@OKC,Michael Porter Jr,RA,8.5,OKC,Spot-up shooter,1.085,8.36,0.453,0.527,9.07,0.53
+BKN@OKC,Julius Randle,RA,10.5,OKC,Shot creator,1.061,10.03,0.423,0.501,10.65,0.484
+BKN@OKC,Kenrich Williams,RA,5.5,BKN,Spot-up shooter,1.022,5.85,0.503,0.51,5.98,0.519
+BKN@OKC,Jared McCain,RA,4.5,BKN,Shot creator,1.042,4.69,0.489,0.513,4.89,0.518
+BKN@OKC,Danny Wolf,RA,6.5,OKC,Spot-up shooter,1.085,5.53,0.33,0.482,6.0,0.389
+BKN@OKC,Egor Demin,RA,4.5,OKC,Shot creator,1.061,4.69,0.493,0.565,4.98,0.535
+BKN@OKC,Ajay Mitchell,RA,8.5,BKN,Shot creator,1.042,8.09,0.422,0.452,8.43,0.46
+BKN@OKC,Mikel Brown Jr.,RA,6.5,OKC,Shot creator,1.061,5.27,0.288,0.484,5.59,0.327
+BKN@OKC,Day'Ron Sharpe,RA,12.5,OKC,Rim/roll big,0.904,11.37,0.361,0.512,10.28,0.271
+BKN@OKC,Isaiah Hartenstein,RA,14.5,BKN,Rim/roll big,0.938,15.06,0.53,0.494,14.13,0.454
+BKN@OKC,Shai Gilgeous-Alexander,RA,9.5,BKN,Shot creator,1.042,9.89,0.517,0.541,10.31,0.559
+BKN@OKC,Bennett Stirtz,RA,3.5,BKN,Shot creator,1.042,3.65,0.469,0.542,3.81,0.495
+BKN@OKC,Alex Caruso,AST,2.5,BKN,Spot-up shooter,1.15,2.34,0.402,0.476,2.69,0.473
+BKN@OKC,Aday Mara,AST,1.5,BKN,Rim/roll big,0.926,1.86,0.524,0.502,1.72,0.492
+BKN@OKC,Alex Caruso,PTS,7.5,BKN,Spot-up shooter,1.026,7.49,0.431,0.527,7.68,0.447
+BKN@OKC,Keon Ellis,PTS,4.5,OKC,Spot-up shooter,1.095,4.85,0.449,0.493,5.31,0.497
+BKN@OKC,Aday Mara,PA,10.5,BKN,Rim/roll big,1.053,11.4,0.508,0.498,12.0,0.549
+BKN@OKC,Alex Caruso,PA,10.5,BKN,Spot-up shooter,1.057,9.84,0.396,0.502,10.4,0.436
+BKN@OKC,Noah Clowney,PA,9.5,OKC,Spot-up shooter,1.089,10.27,0.5,0.504,11.18,0.565
+BKN@OKC,Keon Ellis,PA,5.5,OKC,Spot-up shooter,1.089,6.12,0.479,0.49,6.66,0.53
+BKN@OKC,Alex Caruso,PR,11.5,BKN,Spot-up shooter,0.993,10.54,0.381,0.482,10.46,0.376
+BKN@OKC,Aday Mara,PRA,16.5,BKN,Rim/roll big,1.032,18.43,0.559,0.511,19.02,0.59
+BKN@OKC,Noah Clowney,PRA,13.5,OKC,Spot-up shooter,1.091,13.95,0.487,0.473,15.22,0.565
+BKN@OKC,Alex Caruso,PRA,13.5,BKN,Spot-up shooter,1.024,12.89,0.406,0.519,13.2,0.426
+BKN@OKC,Grant Nelson,PRA,10.5,OKC,,1.0,8.46,0.299,0.536,8.46,0.299
+BKN@OKC,Keon Ellis,PRA,7.5,OKC,Spot-up shooter,1.091,7.71,0.449,0.479,8.41,0.507
+BKN@OKC,Grant Nelson,REB,4.5,OKC,,1.0,3.0,0.214,0.516,3.0,0.214
+BKN@OKC,Noah Clowney,REB,3.5,OKC,Spot-up shooter,1.1,3.68,0.487,0.505,4.05,0.547
+BKN@OKC,Keon Ellis,REB,1.5,OKC,Spot-up shooter,1.1,1.6,0.447,0.52,1.76,0.487
+BKN@OKC,Aday Mara,RA,7.5,BKN,Rim/roll big,0.938,8.89,0.611,0.522,8.34,0.554
+BKN@OKC,Alex Caruso,RA,5.5,BKN,Spot-up shooter,1.022,5.39,0.436,0.518,5.51,0.452
+BKN@OKC,Alex Caruso,REB,3.5,BKN,Spot-up shooter,0.893,3.05,0.36,0.421,2.72,0.306
+BKN@OKC,Egor Demin,REB,2.5,OKC,Shot creator,0.973,2.21,0.377,0.457,2.15,0.365
+BKN@OKC,Keon Ellis,PR,6.5,OKC,Spot-up shooter,1.096,6.45,0.425,0.468,7.07,0.481
+BKN@OKC,Grant Nelson,PR,9.5,OKC,,1.0,7.01,0.254,0.477,7.01,0.254
+BKN@OKC,Noah Clowney,RA,4.5,OKC,Spot-up shooter,1.085,4.93,0.526,0.585,5.35,0.585
+BKN@OKC,Grant Nelson,RA,6.5,OKC,,1.0,4.45,0.203,0.467,4.45,0.203
+ORL@DAL,Desmond Bane,AST,3.5,DAL,Shot creator,1.016,3.37,0.433,0.436,3.42,0.442
+ORL@DAL,Tristan da Silva,AST,1.5,DAL,Spot-up shooter,1.111,1.52,0.434,0.439,1.69,0.477
+ORL@DAL,Jalen Suggs,AST,4.5,DAL,PnR handler,1.053,4.2,0.402,0.499,4.42,0.436
+ORL@DAL,Cooper Flagg,AST,6.5,ORL,Shot creator,0.929,6.05,0.405,0.457,5.62,0.353
+ORL@DAL,Daniel Gafford,AST,1.5,ORL,Rim/roll big,1.057,1.69,0.483,0.547,1.79,0.506
+ORL@DAL,Kyrie Irving,AST,4.5,ORL,Shot creator,0.929,4.4,0.444,0.54,4.09,0.398
+ORL@DAL,P.J. Washington,AST,1.5,ORL,Connector,0.984,1.27,0.355,0.387,1.25,0.35
+ORL@DAL,Naji Marshall,AST,2.5,ORL,Shot creator,0.929,2.92,0.539,0.572,2.71,0.501
+ORL@DAL,Anthony Black,AST,3.5,DAL,Shot creator,1.016,3.62,0.474,0.469,3.68,0.484
+ORL@DAL,Franz Wagner,AST,6.5,DAL,Shot creator,1.016,5.99,0.393,0.528,6.09,0.405
+ORL@DAL,Wendell Carter Jr,AST,1.5,DAL,Connector,1.15,1.61,0.459,0.584,1.85,0.519
+ORL@DAL,Anthony Black,PTS,11.5,DAL,Shot creator,0.991,12.31,0.505,0.524,12.2,0.498
+ORL@DAL,Desmond Bane,PTS,18.5,DAL,Shot creator,0.991,17.71,0.427,0.491,17.55,0.418
+ORL@DAL,Zaccharie Risacher,PTS,8.5,ORL,Spot-up shooter,1.043,8.57,0.447,0.487,8.94,0.476
+ORL@DAL,Max Christie,PTS,7.5,ORL,Spot-up shooter,1.043,7.63,0.446,0.473,7.96,0.473
+ORL@DAL,Cooper Flagg,PTS,24.5,ORL,Shot creator,0.972,23.14,0.409,0.503,22.49,0.379
+ORL@DAL,Naji Marshall,PTS,10.5,ORL,Shot creator,0.972,10.7,0.465,0.495,10.4,0.444
+ORL@DAL,Tristan da Silva,PTS,12.5,DAL,Spot-up shooter,1.15,10.97,0.362,0.475,12.62,0.474
+ORL@DAL,Kyrie Irving,PTS,21.5,ORL,Shot creator,0.972,19.75,0.387,0.51,19.2,0.36
+ORL@DAL,Franz Wagner,PTS,23.5,DAL,Shot creator,0.991,23.92,0.501,0.508,23.7,0.491
+ORL@DAL,P.J. Washington,PTS,10.5,ORL,Connector,1.058,11.53,0.516,0.526,12.2,0.561
+ORL@DAL,Goga Bitadze,PTS,5.5,DAL,Rim/roll big,1.013,5.6,0.437,0.536,5.67,0.444
+ORL@DAL,Daniel Gafford,PTS,7.5,ORL,Rim/roll big,0.899,7.98,0.488,0.983,7.17,0.423
+ORL@DAL,Jalen Suggs,PTS,11.5,DAL,PnR handler,0.963,10.1,0.363,0.474,9.73,0.338
+ORL@DAL,Wendell Carter Jr,PTS,11.5,DAL,Connector,1.022,11.27,0.441,0.484,11.52,0.458
+ORL@DAL,Tristan da Silva,PA,13.5,DAL,Spot-up shooter,1.14,12.49,0.397,0.51,14.24,0.51
+ORL@DAL,Desmond Bane,PA,21.5,DAL,Shot creator,0.997,21.09,0.447,0.52,21.03,0.444
+ORL@DAL,Naji Marshall,PA,13.5,ORL,Shot creator,0.961,13.62,0.463,0.5,13.09,0.43
+ORL@DAL,Kyrie Irving,PA,26.5,ORL,Shot creator,0.961,24.14,0.367,0.509,23.2,0.326
+ORL@DAL,P.J. Washington,PA,12.5,ORL,Connector,1.04,12.8,0.47,0.49,13.31,0.503
+ORL@DAL,Daniel Gafford,PA,9.5,ORL,Rim/roll big,0.939,9.67,0.465,0.52,9.08,0.421
+ORL@DAL,Wendell Carter Jr,PA,12.5,DAL,Connector,1.054,12.88,0.485,0.518,13.58,0.53
+ORL@DAL,Jalen Suggs,PA,15.5,DAL,PnR handler,0.985,14.3,0.382,0.527,14.09,0.37
+ORL@DAL,Anthony Black,PA,15.5,DAL,Shot creator,0.997,15.93,0.483,0.501,15.89,0.48
+ORL@DAL,Cooper Flagg,PA,31.5,ORL,Shot creator,0.961,29.2,0.378,0.48,28.07,0.333
+ORL@DAL,Franz Wagner,PA,30.5,DAL,Shot creator,0.997,29.92,0.455,0.507,29.84,0.452
+ORL@DAL,Jalen Suggs,PR,15.5,DAL,PnR handler,0.98,13.92,0.365,0.507,13.64,0.349
+ORL@DAL,Anthony Black,PR,15.5,DAL,Shot creator,1.01,15.95,0.489,0.496,16.11,0.498
+ORL@DAL,Kyrie Irving,PR,25.5,ORL,Shot creator,0.97,23.49,0.382,0.499,22.8,0.351
+ORL@DAL,Zaccharie Risacher,PR,12.5,ORL,Spot-up shooter,1.006,12.89,0.476,0.921,12.96,0.481
+ORL@DAL,Daniel Gafford,PR,13.5,ORL,Rim/roll big,0.901,13.45,0.453,0.526,12.12,0.372
+ORL@DAL,Naji Marshall,PR,13.5,ORL,Shot creator,0.97,13.69,0.472,0.48,13.29,0.447
+ORL@DAL,Cooper Flagg,PR,31.5,ORL,Shot creator,0.97,29.49,0.392,0.48,28.62,0.357
+ORL@DAL,Desmond Bane,PR,22.5,DAL,Shot creator,1.01,21.66,0.429,0.499,21.88,0.44
+ORL@DAL,Wendell Carter Jr,PR,19.5,DAL,Connector,1.046,19.49,0.467,0.48,20.38,0.513
+ORL@DAL,P.J. Washington,PR,16.5,ORL,Connector,1.019,17.15,0.497,0.49,17.47,0.515
+ORL@DAL,Tristan da Silva,PR,15.5,DAL,Spot-up shooter,1.119,14.75,0.42,0.52,16.51,0.525
+ORL@DAL,Franz Wagner,PR,29.5,DAL,Shot creator,1.01,30.02,0.503,0.519,30.32,0.516
+ORL@DAL,Goga Bitadze,PR,13.5,DAL,Rim/roll big,1.004,11.3,0.317,0.474,11.35,0.32
+ORL@DAL,Cooper Flagg,PRA,37.5,ORL,Shot creator,0.962,35.54,0.401,0.5,34.2,0.352
+ORL@DAL,P.J. Washington,PRA,17.5,ORL,Connector,1.012,18.42,0.512,0.51,18.64,0.524
+ORL@DAL,Kyrie Irving,PRA,30.5,ORL,Shot creator,0.962,27.89,0.366,0.496,26.84,0.324
+ORL@DAL,Desmond Bane,PRA,25.5,DAL,Shot creator,1.011,25.04,0.451,0.51,25.32,0.464
+ORL@DAL,Daniel Gafford,PRA,15.5,ORL,Rim/roll big,0.932,15.14,0.437,0.517,14.12,0.378
+ORL@DAL,Naji Marshall,PRA,16.5,ORL,Shot creator,0.962,16.62,0.466,0.488,15.99,0.431
+ORL@DAL,Franz Wagner,PRA,36.5,DAL,Shot creator,1.011,36.02,0.464,0.505,36.42,0.479
+ORL@DAL,Tristan da Silva,PRA,17.5,DAL,Spot-up shooter,1.118,16.27,0.394,0.497,18.19,0.502
+ORL@DAL,Anthony Black,PRA,19.5,DAL,Shot creator,1.011,19.57,0.466,0.475,19.79,0.477
+ORL@DAL,Jalen Suggs,PRA,20.5,DAL,PnR handler,0.994,18.11,0.336,0.477,18.01,0.331
+ORL@DAL,Wendell Carter Jr,PRA,21.5,DAL,Connector,1.067,21.1,0.448,0.483,22.51,0.518
+ORL@DAL,Jalen Suggs,REB,4.5,DAL,PnR handler,1.03,3.81,0.341,0.443,3.92,0.358
+ORL@DAL,Zaccharie Risacher,REB,4.5,ORL,Spot-up shooter,0.894,4.33,0.429,0.44,3.87,0.362
+ORL@DAL,P.J. Washington,REB,5.5,ORL,Connector,0.901,5.62,0.48,0.435,5.06,0.407
+ORL@DAL,Kyrie Irving,REB,3.5,ORL,Shot creator,0.966,3.75,0.497,0.505,3.62,0.476
+ORL@DAL,Tristan da Silva,REB,3.5,DAL,Spot-up shooter,1.028,3.78,0.5,0.52,3.89,0.517
+ORL@DAL,Wendell Carter Jr,REB,8.5,DAL,Connector,1.117,8.21,0.432,0.448,9.17,0.537
+ORL@DAL,Cooper Flagg,REB,6.5,ORL,Shot creator,0.966,6.35,0.443,0.447,6.13,0.416
+ORL@DAL,Daniel Gafford,REB,5.5,ORL,Rim/roll big,0.908,5.47,0.456,0.983,4.97,0.389
+ORL@DAL,Desmond Bane,REB,3.5,DAL,Shot creator,1.067,3.95,0.537,0.555,4.21,0.579
+ORL@DAL,Franz Wagner,REB,5.5,DAL,Shot creator,1.067,6.1,0.55,0.559,6.51,0.601
+ORL@DAL,Goga Bitadze,REB,6.5,DAL,Rim/roll big,0.978,5.7,0.358,0.361,5.57,0.343
+ORL@DAL,Anthony Black,REB,3.5,DAL,Shot creator,1.067,3.64,0.472,0.451,3.88,0.512
+ORL@DAL,Jalen Suggs,RA,8.5,DAL,PnR handler,1.042,8.01,0.403,0.54,8.34,0.439
+ORL@DAL,Anthony Black,RA,6.5,DAL,Shot creator,1.042,7.26,0.556,0.534,7.56,0.591
+ORL@DAL,Cooper Flagg,RA,12.5,ORL,Shot creator,0.948,12.4,0.467,0.5,11.75,0.409
+ORL@DAL,P.J. Washington,RA,6.5,ORL,Connector,0.943,6.89,0.513,0.484,6.49,0.465
+ORL@DAL,Franz Wagner,RA,12.5,DAL,Shot creator,1.042,12.09,0.437,0.54,12.59,0.482
+ORL@DAL,Naji Marshall,RA,5.5,ORL,Shot creator,0.948,5.92,0.523,0.504,5.61,0.483
+ORL@DAL,Daniel Gafford,RA,7.5,ORL,Rim/roll big,0.982,7.16,0.423,0.51,7.03,0.409
+ORL@DAL,Desmond Bane,RA,7.5,DAL,Shot creator,1.042,7.32,0.447,0.459,7.62,0.482
+ORL@DAL,Kyrie Irving,RA,8.5,ORL,Shot creator,0.948,8.14,0.427,0.499,7.71,0.381
+ORL@DAL,Wendell Carter Jr,RA,10.5,DAL,Connector,1.133,9.83,0.4,0.46,11.14,0.531
+ORL@DAL,Tristan da Silva,RA,5.5,DAL,Spot-up shooter,1.07,5.3,0.425,0.44,5.67,0.475
+ORL@DAL,Morez Johnson Jr.,PTS,6.5,ORL,Connector,1.058,7.18,0.494,0.509,7.6,0.53
+ORL@DAL,Max Christie,PR,10.5,ORL,Spot-up shooter,1.006,10.31,0.437,0.478,10.37,0.441
+ORL@DAL,Goga Bitadze,PRA,15.5,DAL,Rim/roll big,1.033,12.48,0.283,0.5,12.9,0.306
+ORL@DAL,Zaccharie Risacher,PRA,14.5,ORL,Spot-up shooter,1.032,13.98,0.423,0.471,14.43,0.451
+ORL@DAL,Morez Johnson Jr.,PRA,14.5,ORL,Connector,1.012,13.81,0.409,0.481,13.97,0.419
+ORL@DAL,Max Christie,PRA,12.5,ORL,Spot-up shooter,1.032,11.66,0.402,0.455,12.04,0.427
+ORL@DAL,Morez Johnson Jr.,REB,5.5,ORL,Connector,0.901,4.95,0.38,0.523,4.46,0.316
+ORL@DAL,Max Christie,REB,2.5,ORL,Spot-up shooter,0.894,2.67,0.473,0.5,2.39,0.419
+ORL@DAL,Naji Marshall,REB,2.5,ORL,Shot creator,0.966,2.99,0.55,0.499,2.89,0.532
+ORL@DAL,Goga Bitadze,RA,8.5,DAL,Rim/roll big,1.064,6.88,0.294,0.144,7.32,0.341
+ORL@DAL,Morez Johnson Jr.,RA,7.5,ORL,Connector,0.943,6.63,0.354,0.487,6.25,0.312
+ORL@DAL,Zaccharie Risacher,PA,9.5,ORL,Spot-up shooter,1.067,9.66,0.456,0.504,10.31,0.504
+ORL@DAL,Morez Johnson Jr.,PR,12.5,ORL,Connector,1.019,12.13,0.426,0.501,12.36,0.441
+ORL@DAL,Zaccharie Risacher,RA,5.5,ORL,Spot-up shooter,1.016,5.42,0.447,0.481,5.51,0.459
+LAL@NO,Jeremiah Fears,AST,5.5,LAL,Shot creator,0.956,5.68,0.492,0.472,5.43,0.459
+LAL@NO,Luka Doncic,AST,7.5,NO,PnR handler,1.061,7.62,0.49,0.497,8.08,0.543
+LAL@NO,Quentin Grimes,AST,2.5,NO,Shot creator,1.058,2.64,0.474,0.406,2.79,0.504
+LAL@NO,Trey Murphy III,AST,2.5,LAL,Spot-up shooter,1.15,2.99,0.551,0.529,3.44,0.631
+LAL@NO,Zion Williamson,AST,3.5,LAL,Shot creator,0.956,3.33,0.421,0.451,3.18,0.396
+LAL@NO,Saddiq Bey,AST,2.5,LAL,Spot-up shooter,1.15,2.71,0.494,0.449,3.12,0.571
+LAL@NO,Austin Reaves,AST,4.5,NO,Shot creator,1.058,4.5,0.464,0.542,4.76,0.503
+LAL@NO,Walker Kessler,PTS,12.5,NO,Rim/roll big,1.059,12.53,0.465,0.507,13.27,0.513
+LAL@NO,Jeremiah Fears,PTS,16.5,LAL,Shot creator,1.021,16.78,0.483,0.492,17.13,0.503
+LAL@NO,Jake LaRavia,PTS,5.5,NO,Spot-up shooter,0.999,6.57,0.529,0.531,6.56,0.528
+LAL@NO,Luka Doncic,PTS,33.5,NO,PnR handler,1.027,34.02,0.501,0.486,34.94,0.537
+LAL@NO,Yves Missi,PTS,4.5,LAL,Rim/roll big,0.941,5.18,0.48,0.511,4.87,0.449
+LAL@NO,Quentin Grimes,PTS,9.5,NO,Shot creator,1.068,10.73,0.528,0.475,11.46,0.579
+LAL@NO,Trey Murphy III,PTS,16.5,LAL,Spot-up shooter,1.075,15.45,0.408,0.498,16.61,0.475
+LAL@NO,Sandro Mamukelashvili,PTS,8.5,NO,Spot-up shooter,0.999,8.95,0.476,0.49,8.94,0.475
+LAL@NO,Zion Williamson,PTS,21.5,LAL,Shot creator,1.021,21.45,0.47,0.51,21.9,0.492
+LAL@NO,Austin Reaves,PTS,22.5,NO,Shot creator,1.068,20.87,0.394,0.488,22.29,0.464
+LAL@NO,Matisse Thybulle,PTS,5.5,NO,Spot-up shooter,0.999,6.3,0.508,0.517,6.29,0.507
+LAL@NO,Saddiq Bey,PTS,14.5,LAL,Spot-up shooter,1.075,15.87,0.538,0.48,17.06,0.606
+LAL@NO,Jeremiah Fears,PA,21.5,LAL,Shot creator,1.005,22.47,0.516,0.522,22.58,0.521
+LAL@NO,Luka Doncic,PA,40.5,NO,PnR handler,1.035,41.64,0.523,0.907,43.12,0.575
+LAL@NO,Trey Murphy III,PA,19.5,LAL,Spot-up shooter,1.094,18.44,0.414,0.485,20.17,0.506
+LAL@NO,Quentin Grimes,PA,11.5,NO,Shot creator,1.066,13.37,0.564,0.5,14.25,0.618
+LAL@NO,Zion Williamson,PA,25.5,LAL,Shot creator,1.005,24.78,0.442,0.5,24.9,0.447
+LAL@NO,Saddiq Bey,PA,16.5,LAL,Spot-up shooter,1.094,18.58,0.574,0.51,20.32,0.663
+LAL@NO,Austin Reaves,PA,27.5,NO,Shot creator,1.066,25.37,0.378,0.486,27.03,0.452
+LAL@NO,Sandro Mamukelashvili,PR,12.5,NO,Spot-up shooter,1.014,13.12,0.489,0.512,13.31,0.501
+LAL@NO,Jake LaRavia,PR,10.5,NO,Spot-up shooter,1.014,10.81,0.47,0.492,10.96,0.481
+LAL@NO,Luka Doncic,PR,39.5,NO,PnR handler,0.983,39.98,0.498,0.894,39.29,0.473
+LAL@NO,Jeremiah Fears,PR,20.5,LAL,Shot creator,0.991,20.94,0.491,0.51,20.75,0.481
+LAL@NO,Quentin Grimes,PR,11.5,NO,Shot creator,1.036,13.48,0.569,0.52,13.96,0.598
+LAL@NO,Walker Kessler,PR,24.5,NO,Rim/roll big,1.054,23.51,0.425,0.51,24.79,0.485
+LAL@NO,Yves Missi,PR,12.5,LAL,Rim/roll big,0.951,10.75,0.337,0.139,10.22,0.304
+LAL@NO,Trey Murphy III,PR,21.5,LAL,Spot-up shooter,1.057,19.59,0.374,0.485,20.71,0.431
+LAL@NO,Zion Williamson,PR,27.5,LAL,Shot creator,0.991,27.05,0.456,0.508,26.8,0.445
+LAL@NO,Saddiq Bey,PR,18.5,LAL,Spot-up shooter,1.057,20.45,0.564,0.519,21.62,0.622
+LAL@NO,Matisse Thybulle,PR,8.5,NO,Spot-up shooter,1.014,8.52,0.441,0.474,8.64,0.45
+LAL@NO,Austin Reaves,PR,26.5,NO,Shot creator,1.036,24.52,0.384,0.49,25.39,0.423
+LAL@NO,Sandro Mamukelashvili,PRA,14.5,NO,Spot-up shooter,1.029,14.71,0.465,0.517,15.14,0.491
+LAL@NO,Jeremiah Fears,PRA,26.5,LAL,Shot creator,0.984,26.62,0.477,0.493,26.19,0.458
+LAL@NO,Trey Murphy III,PRA,23.5,LAL,Spot-up shooter,1.076,22.58,0.426,0.511,24.29,0.509
+LAL@NO,Quentin Grimes,PRA,14.5,NO,Shot creator,1.04,16.12,0.543,0.481,16.76,0.58
+LAL@NO,Luka Doncic,PRA,47.5,NO,PnR handler,0.998,47.61,0.485,0.496,47.53,0.482
+LAL@NO,Zion Williamson,PRA,31.5,LAL,Shot creator,0.984,30.38,0.431,0.491,29.89,0.411
+LAL@NO,Saddiq Bey,PRA,21.5,LAL,Spot-up shooter,1.076,23.16,0.549,0.492,24.92,0.631
+LAL@NO,Austin Reaves,PRA,31.5,NO,Shot creator,1.04,29.03,0.37,0.492,30.19,0.418
+LAL@NO,Walker Kessler,REB,11.5,NO,Rim/roll big,1.041,10.98,0.422,0.507,11.43,0.464
+LAL@NO,Jake LaRavia,REB,4.5,NO,Spot-up shooter,1.06,4.24,0.409,0.463,4.49,0.447
+LAL@NO,Jeremiah Fears,REB,4.5,LAL,Shot creator,0.9,4.16,0.401,0.434,3.74,0.34
+LAL@NO,Quentin Grimes,REB,2.5,NO,Shot creator,0.938,2.74,0.491,0.491,2.57,0.459
+LAL@NO,Trey Murphy III,REB,4.5,LAL,Spot-up shooter,1.004,4.14,0.394,0.496,4.16,0.396
+LAL@NO,Yves Missi,REB,7.5,LAL,Rim/roll big,0.98,5.57,0.24,0.445,5.46,0.229
+LAL@NO,Luka Doncic,REB,6.5,NO,PnR handler,0.85,5.97,0.387,0.476,5.07,0.282
+LAL@NO,Zion Williamson,REB,5.5,LAL,Shot creator,0.9,5.6,0.477,0.506,5.04,0.403
+LAL@NO,Austin Reaves,REB,3.5,NO,Shot creator,0.938,3.66,0.484,0.572,3.43,0.447
+LAL@NO,Matisse Thybulle,REB,2.5,NO,Spot-up shooter,1.06,2.22,0.378,0.441,2.35,0.405
+LAL@NO,Saddiq Bey,REB,4.5,LAL,Spot-up shooter,1.004,4.58,0.474,0.476,4.6,0.477
+LAL@NO,Jeremiah Fears,RA,9.5,LAL,Shot creator,0.928,9.84,0.51,0.506,9.13,0.439
+LAL@NO,Trey Murphy III,RA,7.5,LAL,Spot-up shooter,1.077,7.14,0.42,0.48,7.69,0.484
+LAL@NO,Quentin Grimes,RA,4.5,NO,Shot creator,0.998,5.38,0.589,0.534,5.37,0.588
+LAL@NO,Austin Reaves,RA,8.5,NO,Shot creator,0.998,8.16,0.429,0.532,8.14,0.427
+LAL@NO,Luka Doncic,RA,14.5,NO,PnR handler,0.956,13.59,0.39,0.475,12.99,0.341
+LAL@NO,Zion Williamson,RA,8.5,LAL,Shot creator,0.928,8.93,0.52,0.539,8.29,0.452
+LAL@NO,Saddiq Bey,RA,6.5,LAL,Spot-up shooter,1.077,7.29,0.571,0.537,7.85,0.634
+LAL@NO,Yves Missi,AST,2.5,LAL,Rim/roll big,0.85,1.19,0.137,0.463,1.01,0.111
+LAL@NO,Collin Sexton,PTS,7.5,NO,Shot creator,1.068,9.64,0.592,0.48,10.3,0.639
+LAL@NO,Ziaire Williams,PTS,6.5,NO,Spot-up shooter,0.999,7.27,0.495,0.28,7.26,0.494
+LAL@NO,Walker Kessler,PA,14.5,NO,Rim/roll big,1.007,14.31,0.453,0.475,14.41,0.459
+LAL@NO,Walker Kessler,PRA,25.5,NO,Rim/roll big,1.014,25.29,0.465,0.506,25.63,0.481
+LAL@NO,Ziaire Williams,PRA,10.5,NO,Spot-up shooter,1.029,10.8,0.467,0.5,11.11,0.489
+LAL@NO,Collin Sexton,PRA,10.5,NO,Shot creator,1.04,13.29,0.617,0.5,13.82,0.649
+LAL@NO,Matisse Thybulle,PRA,9.5,NO,Spot-up shooter,1.029,9.54,0.445,0.5,9.82,0.465
+LAL@NO,Sandro Mamukelashvili,REB,4.5,NO,Spot-up shooter,1.06,4.17,0.4,0.48,4.42,0.438
+LAL@NO,Walker Kessler,RA,12.5,NO,Rim/roll big,0.946,12.76,0.504,0.538,12.06,0.443
+LAL@NO,Yves Missi,RA,8.5,LAL,Rim/roll big,0.915,6.76,0.279,0.48,6.19,0.223
+LAL@NO,Derik Queen,PTS,10.5,LAL,Shot creator,1.021,11.37,0.507,0.036,11.61,0.523
+LAL@NO,Jordan Poole,PTS,10.5,LAL,Shot creator,1.021,11.4,0.506,0.344,11.64,0.522
+LAL@NO,Derik Queen,REB,5.5,LAL,Shot creator,0.9,6.49,0.599,0.567,5.84,0.52
+LAL@NO,Collin Sexton,PA,9.5,NO,Shot creator,1.066,11.68,0.584,0.477,12.45,0.634
+LAL@NO,Derik Queen,PA,12.5,LAL,Shot creator,1.005,13.92,0.54,0.489,13.99,0.544
+LAL@NO,Sandro Mamukelashvili,PA,9.5,NO,Spot-up shooter,1.021,10.55,0.515,0.466,10.77,0.531
+LAL@NO,Jordan Poole,PA,13.5,LAL,Shot creator,1.005,14.13,0.492,0.473,14.2,0.496
+LAL@NO,Jordan Poole,PRA,14.5,LAL,Shot creator,0.984,15.75,0.524,0.506,15.49,0.509
+LAL@NO,Derik Queen,PRA,18.5,LAL,Shot creator,0.984,20.41,0.564,0.477,20.08,0.547
+LAL@NO,Yves Missi,PRA,14.5,LAL,Rim/roll big,0.931,11.94,0.3,0.487,11.11,0.254
+LAL@NO,Jake LaRavia,PRA,12.5,NO,Spot-up shooter,1.029,12.55,0.454,0.48,12.91,0.478
+LAL@NO,Jake LaRavia,RA,5.5,NO,Spot-up shooter,1.074,5.98,0.524,0.473,6.42,0.581
+LAL@NO,Sandro Mamukelashvili,RA,5.5,NO,Spot-up shooter,1.074,5.77,0.494,0.545,6.2,0.55
+LAL@NO,Derik Queen,RA,7.5,LAL,Shot creator,0.928,9.04,0.635,0.517,8.39,0.569
+NY@MIL,Jaime Jaquez Jr,AST,2.5,NY,Connector,0.912,3.41,0.633,0.551,3.11,0.584
+NY@MIL,Landry Shamet,AST,1.5,MIL,Spot-up shooter,1.15,1.75,0.5,0.5,2.01,0.562
+NY@MIL,OG Anunoby,AST,1.5,MIL,Spot-up shooter,1.15,1.79,0.511,0.571,2.06,0.574
+NY@MIL,Kyle Kuzma,AST,2.5,NY,Connector,0.912,2.52,0.449,0.435,2.3,0.406
+NY@MIL,Mikal Bridges,AST,2.5,MIL,Connector,1.006,3.16,0.584,0.558,3.18,0.587
+NY@MIL,Jalen Brunson,AST,6.5,MIL,PnR handler,0.981,6.44,0.463,0.516,6.32,0.448
+NY@MIL,Ryan Rollins,AST,5.5,NY,Shot creator,0.85,5.19,0.416,0.443,4.41,0.315
+NY@MIL,Josh Hart,AST,4.5,MIL,Spot-up shooter,1.15,4.7,0.494,0.525,5.4,0.596
+NY@MIL,Tyler Herro,AST,4.5,NY,Shot creator,0.85,4.97,0.54,0.503,4.22,0.435
+NY@MIL,Jalen Brunson,PTS,26.5,MIL,PnR handler,1.09,31.61,0.691,0.509,34.45,0.785
+NY@MIL,Jaime Jaquez Jr,PTS,12.5,NY,Connector,0.899,12.88,0.48,0.5,11.58,0.398
+NY@MIL,Landry Shamet,PTS,9.5,MIL,Spot-up shooter,1.034,11.31,0.563,0.462,11.69,0.589
+NY@MIL,OG Anunoby,PTS,16.5,MIL,Spot-up shooter,1.034,18.82,0.589,0.491,19.46,0.622
+NY@MIL,Mikal Bridges,PTS,11.5,MIL,Connector,1.107,13.81,0.595,0.494,15.29,0.681
+NY@MIL,Ryan Rollins,PTS,14.5,NY,Shot creator,0.94,13.59,0.409,0.479,12.77,0.36
+NY@MIL,Kyle Kuzma,PTS,12.5,NY,Connector,0.899,12.61,0.466,0.51,11.34,0.385
+NY@MIL,Kel'el Ware,PTS,13.5,NY,Rim/roll big,0.85,11.71,0.354,0.489,9.95,0.251
+NY@MIL,Tyler Herro,PTS,20.5,NY,Shot creator,0.94,20.6,0.474,0.495,19.36,0.412
+NY@MIL,Josh Hart,PTS,9.5,MIL,Spot-up shooter,1.034,11.01,0.553,0.493,11.38,0.579
+NY@MIL,Jaime Jaquez Jr,PA,15.5,NY,Connector,0.902,16.29,0.506,0.51,14.7,0.416
+NY@MIL,Landry Shamet,PA,10.5,MIL,Spot-up shooter,1.063,13.06,0.604,0.528,13.88,0.654
+NY@MIL,OG Anunoby,PA,18.5,MIL,Spot-up shooter,1.063,20.61,0.577,0.49,21.91,0.64
+NY@MIL,Kyle Kuzma,PA,15.5,NY,Connector,0.902,15.13,0.444,0.484,13.65,0.359
+NY@MIL,Jalen Brunson,PA,33.5,MIL,PnR handler,1.063,38.05,0.657,0.51,40.44,0.735
+NY@MIL,Mikal Bridges,PA,14.5,MIL,Connector,1.082,16.98,0.596,0.907,18.37,0.669
+NY@MIL,Ryan Rollins,PA,19.5,NY,Shot creator,0.917,18.78,0.425,0.494,17.23,0.346
+NY@MIL,Josh Hart,PA,14.5,MIL,Spot-up shooter,1.063,15.71,0.532,0.504,16.7,0.589
+NY@MIL,Kel'el Ware,PA,15.5,NY,Rim/roll big,0.877,13.12,0.327,0.064,11.51,0.24
+NY@MIL,Tyler Herro,PA,25.5,NY,Shot creator,0.917,25.56,0.474,0.485,23.45,0.38
+NY@MIL,Jaime Jaquez Jr,PR,16.5,NY,Connector,0.907,17.71,0.534,0.966,16.06,0.444
+NY@MIL,Landry Shamet,PR,11.5,MIL,Spot-up shooter,1.048,14.49,0.633,0.481,15.18,0.672
+NY@MIL,Kyle Kuzma,PR,17.5,NY,Connector,0.907,17.71,0.478,0.494,16.06,0.389
+NY@MIL,OG Anunoby,PR,21.5,MIL,Spot-up shooter,1.048,26.46,0.704,0.509,27.72,0.751
+NY@MIL,Mikal Bridges,PR,15.5,MIL,Connector,1.1,19.79,0.689,0.905,21.77,0.773
+NY@MIL,Jalen Brunson,PR,30.5,MIL,PnR handler,1.084,36.51,0.717,0.49,39.57,0.807
+NY@MIL,Kel'el Ware,PR,23.5,NY,Rim/roll big,0.863,21.11,0.353,0.5,18.22,0.229
+NY@MIL,Josh Hart,PR,17.5,MIL,Spot-up shooter,1.048,21.22,0.675,0.488,22.23,0.719
+NY@MIL,Ryan Rollins,PR,18.5,NY,Shot creator,0.953,18.46,0.459,0.501,17.59,0.413
+NY@MIL,Tyler Herro,PR,24.5,NY,Shot creator,0.953,25.21,0.503,0.48,24.02,0.449
+NY@MIL,Landry Shamet,PRA,12.5,MIL,Spot-up shooter,1.068,16.24,0.672,0.532,17.34,0.727
+NY@MIL,Josh Hart,PRA,21.5,MIL,Spot-up shooter,1.068,25.92,0.693,0.919,27.68,0.759
+NY@MIL,Jaime Jaquez Jr,PRA,19.5,NY,Connector,0.908,21.12,0.552,0.51,19.17,0.455
+NY@MIL,OG Anunoby,PRA,23.5,MIL,Spot-up shooter,1.068,28.25,0.691,0.509,30.17,0.76
+NY@MIL,Mikal Bridges,PRA,18.5,MIL,Connector,1.081,22.96,0.683,0.501,24.82,0.758
+NY@MIL,Jalen Brunson,PRA,36.5,MIL,PnR handler,1.063,42.96,0.72,0.51,45.68,0.794
+NY@MIL,Kyle Kuzma,PRA,19.5,NY,Connector,0.908,20.23,0.507,0.516,18.36,0.412
+NY@MIL,Ryan Rollins,PRA,23.5,NY,Shot creator,0.932,23.65,0.473,0.52,22.05,0.398
+NY@MIL,Kel'el Ware,PRA,24.5,NY,Rim/roll big,0.882,22.51,0.375,0.509,19.86,0.261
+NY@MIL,Tyler Herro,PRA,29.5,NY,Shot creator,0.932,30.18,0.502,0.051,28.13,0.417
+NY@MIL,Jaime Jaquez Jr,REB,4.5,NY,Connector,0.93,4.83,0.513,0.428,4.49,0.465
+NY@MIL,Landry Shamet,REB,1.5,MIL,Spot-up shooter,1.088,3.18,0.784,0.608,3.46,0.819
+NY@MIL,Jalen Brunson,REB,3.5,MIL,PnR handler,1.065,4.91,0.688,0.449,5.23,0.727
+NY@MIL,OG Anunoby,REB,5.5,MIL,Spot-up shooter,1.088,7.63,0.74,0.45,8.3,0.798
+NY@MIL,Kyle Kuzma,REB,4.5,NY,Connector,0.93,5.1,0.556,0.493,4.74,0.506
+NY@MIL,Mikal Bridges,REB,3.5,MIL,Connector,1.079,5.98,0.806,0.535,6.45,0.845
+NY@MIL,Ryan Rollins,REB,4.5,NY,Shot creator,0.991,4.87,0.516,0.446,4.83,0.51
+NY@MIL,Tyler Herro,REB,3.5,NY,Shot creator,0.991,4.62,0.644,0.549,4.58,0.638
+NY@MIL,Kel'el Ware,REB,9.5,NY,Rim/roll big,0.902,9.39,0.457,0.517,8.47,0.365
+NY@MIL,Josh Hart,REB,7.5,MIL,Spot-up shooter,1.088,10.22,0.767,0.472,11.12,0.829
+NY@MIL,Jaime Jaquez Jr,RA,6.5,NY,Connector,0.921,8.24,0.676,0.554,7.59,0.609
+NY@MIL,Landry Shamet,RA,3.5,MIL,Spot-up shooter,1.119,4.93,0.69,0.524,5.52,0.76
+NY@MIL,Jalen Brunson,RA,10.5,MIL,PnR handler,1.023,11.35,0.568,0.46,11.61,0.592
+NY@MIL,Kyle Kuzma,RA,6.5,NY,Connector,0.921,7.62,0.612,0.551,7.02,0.545
+NY@MIL,OG Anunoby,RA,7.5,MIL,Spot-up shooter,1.119,9.43,0.692,0.452,10.55,0.785
+NY@MIL,Josh Hart,RA,12.5,MIL,Spot-up shooter,1.119,14.92,0.696,0.484,16.7,0.81
+NY@MIL,Mikal Bridges,RA,6.5,MIL,Connector,1.042,9.14,0.761,0.514,9.53,0.791
+NY@MIL,Ryan Rollins,RA,9.5,NY,Shot creator,0.92,10.05,0.53,0.516,9.25,0.451
+NY@MIL,Tyler Herro,RA,8.5,NY,Shot creator,0.92,9.58,0.592,0.493,8.82,0.515
+NY@MIL,Kel'el Ware,RA,11.5,NY,Rim/roll big,0.93,10.8,0.402,0.485,10.05,0.334
+NY@MIL,Brayden Burries,AST,2.5,NY,Shot creator,0.85,2.74,0.492,0.477,2.33,0.414
+NY@MIL,Brayden Burries,PTS,9.5,NY,Shot creator,0.94,11.22,0.554,0.499,10.55,0.508
+NY@MIL,Brayden Burries,PRA,16.5,NY,Shot creator,0.932,19.3,0.593,0.501,17.99,0.525
+NY@MIL,Brayden Burries,PA,12.5,NY,Shot creator,0.917,13.95,0.532,0.477,12.8,0.461
+NY@MIL,Brayden Burries,PR,13.5,NY,Shot creator,0.953,16.57,0.62,0.517,15.79,0.577
+NY@MIL,Brayden Burries,REB,4.5,NY,Shot creator,0.991,5.35,0.577,0.436,5.3,0.571
+NY@MIL,Brayden Burries,RA,6.5,NY,Shot creator,0.92,8.09,0.637,0.527,7.45,0.568
+TOR@SA,Julian Champagnie,AST,1.5,TOR,Spot-up shooter,0.85,1.88,0.535,0.495,1.6,0.47
+TOR@SA,Ja'Kobe Walter,AST,2.5,SA,Spot-up shooter,1.05,2.43,0.424,0.444,2.55,0.448
+TOR@SA,De'Aaron Fox,AST,5.5,TOR,PnR handler,0.972,6.22,0.575,0.523,6.05,0.553
+TOR@SA,Dylan Harper,AST,4.5,TOR,Shot creator,1.035,4.83,0.524,0.527,5.0,0.548
+TOR@SA,Devin Vassell,AST,2.5,TOR,Spot-up shooter,0.85,3.22,0.598,0.498,2.74,0.514
+TOR@SA,Allen Graves,AST,1.5,SA,Spot-up shooter,1.05,1.2,0.329,0.479,1.26,0.345
+TOR@SA,Victor Wembanyama,AST,2.5,TOR,Connector,0.927,3.41,0.636,0.894,3.16,0.595
+TOR@SA,De'Aaron Fox,PTS,14.5,TOR,PnR handler,0.924,14.58,0.467,0.471,13.47,0.401
+TOR@SA,Julian Champagnie,PTS,10.5,TOR,Spot-up shooter,1.087,11.37,0.511,0.526,12.36,0.578
+TOR@SA,Ja'Kobe Walter,PTS,13.5,SA,Spot-up shooter,0.878,16.0,0.594,0.509,14.05,0.482
+TOR@SA,Devin Vassell,PTS,11.5,TOR,Spot-up shooter,1.087,12.43,0.514,0.522,13.51,0.584
+TOR@SA,Dylan Harper,PTS,17.5,TOR,Shot creator,0.996,15.75,0.372,0.494,15.69,0.369
+TOR@SA,Jakob Poeltl,PTS,11.5,SA,Rim/roll big,1.034,16.53,0.739,0.983,17.09,0.764
+TOR@SA,Allen Graves,PTS,10.5,SA,Spot-up shooter,0.878,11.18,0.487,0.497,9.82,0.394
+TOR@SA,Jamal Shead,PTS,11.5,SA,PnR handler,0.91,14.08,0.608,0.521,12.81,0.532
+TOR@SA,Victor Wembanyama,PTS,29.5,TOR,Connector,0.987,29.95,0.496,0.49,29.56,0.48
+TOR@SA,Julian Champagnie,PA,12.5,TOR,Spot-up shooter,1.028,13.26,0.508,0.493,13.63,0.531
+TOR@SA,De'Aaron Fox,PA,20.5,TOR,PnR handler,0.936,20.8,0.484,0.482,19.47,0.417
+TOR@SA,Ja'Kobe Walter,PA,16.5,SA,Spot-up shooter,0.921,18.43,0.558,0.49,16.97,0.48
+TOR@SA,Dylan Harper,PA,22.5,TOR,Shot creator,1.006,20.58,0.373,0.491,20.7,0.379
+TOR@SA,Devin Vassell,PA,14.5,TOR,Spot-up shooter,1.028,15.65,0.528,0.507,16.08,0.553
+TOR@SA,Victor Wembanyama,PA,32.5,TOR,Connector,0.972,33.36,0.511,0.488,32.43,0.474
+TOR@SA,Allen Graves,PA,12.5,SA,Spot-up shooter,0.921,12.38,0.442,0.499,11.4,0.38
+TOR@SA,Julian Champagnie,PR,16.5,TOR,Spot-up shooter,1.049,16.65,0.472,0.475,17.46,0.518
+TOR@SA,De'Aaron Fox,PR,18.5,TOR,PnR handler,0.951,18.22,0.452,0.482,17.33,0.405
+TOR@SA,Ja'Kobe Walter,PR,18.5,SA,Spot-up shooter,0.904,20.86,0.583,0.497,18.85,0.482
+TOR@SA,Victor Wembanyama,PR,41.5,TOR,Connector,0.97,41.6,0.484,0.492,40.35,0.44
+TOR@SA,Dylan Harper,PR,22.5,TOR,Shot creator,0.972,20.24,0.356,0.482,19.67,0.329
+TOR@SA,Devin Vassell,PR,16.5,TOR,Spot-up shooter,1.049,16.43,0.457,0.475,17.23,0.502
+TOR@SA,Jakob Poeltl,PR,20.5,SA,Rim/roll big,0.994,26.32,0.73,0.488,26.17,0.724
+TOR@SA,Allen Graves,PR,16.5,SA,Spot-up shooter,0.904,17.0,0.479,0.48,15.36,0.389
+TOR@SA,De'Aaron Fox,PRA,23.5,TOR,PnR handler,0.955,24.45,0.519,0.519,23.35,0.468
+TOR@SA,Ja'Kobe Walter,PRA,20.5,SA,Spot-up shooter,0.933,23.29,0.593,0.95,21.73,0.519
+TOR@SA,Victor Wembanyama,PRA,43.5,TOR,Connector,0.961,45.02,0.536,0.509,43.28,0.476
+TOR@SA,Devin Vassell,PRA,18.5,TOR,Spot-up shooter,1.009,19.65,0.528,0.519,19.83,0.537
+TOR@SA,Dylan Harper,PRA,27.5,TOR,Shot creator,0.985,25.07,0.358,0.489,24.68,0.342
+TOR@SA,Julian Champagnie,PRA,17.5,TOR,Spot-up shooter,1.009,18.53,0.524,0.513,18.7,0.533
+TOR@SA,Allen Graves,PRA,17.5,SA,Spot-up shooter,0.933,18.2,0.49,0.518,16.98,0.425
+TOR@SA,Julian Champagnie,REB,5.5,TOR,Spot-up shooter,0.934,5.28,0.428,0.437,4.93,0.382
+TOR@SA,De'Aaron Fox,REB,3.5,TOR,PnR handler,1.032,3.65,0.476,0.526,3.77,0.495
+TOR@SA,Ja'Kobe Walter,REB,4.5,SA,Spot-up shooter,0.981,4.86,0.516,0.473,4.77,0.503
+TOR@SA,Dylan Harper,REB,4.5,TOR,Shot creator,0.9,4.49,0.456,0.517,4.04,0.39
+TOR@SA,Devin Vassell,REB,4.5,TOR,Spot-up shooter,0.934,4.0,0.37,0.42,3.74,0.331
+TOR@SA,Jakob Poeltl,REB,8.5,SA,Rim/roll big,0.875,9.79,0.61,0.448,8.57,0.488
+TOR@SA,Allen Graves,REB,5.5,SA,Spot-up shooter,0.981,5.81,0.497,0.456,5.7,0.483
+TOR@SA,Victor Wembanyama,REB,11.5,TOR,Connector,0.919,11.66,0.491,0.497,10.72,0.405
+TOR@SA,De'Aaron Fox,RA,9.5,TOR,PnR handler,1.002,9.87,0.51,0.499,9.89,0.512
+TOR@SA,Julian Champagnie,RA,6.5,TOR,Spot-up shooter,0.892,7.16,0.553,0.538,6.39,0.462
+TOR@SA,Ja'Kobe Walter,RA,6.5,SA,Spot-up shooter,1.016,7.29,0.562,0.536,7.4,0.575
+TOR@SA,Victor Wembanyama,RA,14.5,TOR,Connector,0.923,15.07,0.528,0.478,13.91,0.434
+TOR@SA,Devin Vassell,RA,6.5,TOR,Spot-up shooter,0.892,7.21,0.558,0.531,6.43,0.467
+TOR@SA,Dylan Harper,RA,9.5,TOR,Shot creator,0.968,9.32,0.453,0.501,9.02,0.422
+TOR@SA,Allen Graves,RA,6.5,SA,Spot-up shooter,1.016,7.02,0.521,0.544,7.13,0.534
+TOR@SA,Keldon Johnson,PTS,9.5,TOR,Connector,0.987,11.09,0.535,0.083,10.95,0.525
+TOR@SA,Keldon Johnson,PRA,16.5,TOR,Connector,0.961,18.5,0.537,0.12,17.79,0.499
+TOR@SA,Keldon Johnson,REB,4.5,TOR,Connector,0.919,5.19,0.544,0.138,4.77,0.486
+TOR@SA,Jakob Poeltl,PA,14.5,SA,Rim/roll big,1.051,19.0,0.694,0.506,19.97,0.738
+TOR@SA,Jakob Poeltl,PRA,21.5,SA,Rim/roll big,1.016,28.8,0.769,0.5,29.26,0.784
+TOR@SA,Jakob Poeltl,RA,10.5,SA,Rim/roll big,0.989,12.27,0.631,0.473,12.14,0.619
+TOR@SA,Keldon Johnson,PA,11.5,TOR,Connector,0.972,13.32,0.537,0.487,12.95,0.514
+TOR@SA,Keldon Johnson,RA,6.5,TOR,Connector,0.923,7.41,0.549,0.504,6.84,0.483
+SAC@PHX,Miles Bridges,AST,2.5,SAC,Connector,1.115,3.15,0.584,0.539,3.51,0.646
+SAC@PHX,Keegan Murray,AST,1.5,PHX,Connector,0.95,1.39,0.391,0.494,1.32,0.373
+SAC@PHX,Devin Booker,AST,5.5,SAC,Shot creator,1.05,6.0,0.546,0.472,6.3,0.584
+SAC@PHX,Darius Acuff Jr.,AST,7.5,PHX,PnR handler,0.938,6.93,0.393,0.459,6.5,0.344
+SAC@PHX,Dillon Brooks,AST,2.5,SAC,Shot creator,1.05,2.19,0.37,0.398,2.3,0.392
+SAC@PHX,Oso Ighodaro,AST,2.5,SAC,Rim/roll big,0.888,2.99,0.545,0.49,2.66,0.484
+SAC@PHX,Domantas Sabonis,AST,4.5,PHX,Rim/roll big,0.917,5.01,0.538,0.518,4.59,0.479
+SAC@PHX,De'Andre Hunter,AST,1.5,PHX,Spot-up shooter,1.079,2.0,0.57,0.578,2.16,0.604
+SAC@PHX,Collin Gillespie,AST,3.5,SAC,Shot creator,1.05,3.97,0.545,0.51,4.17,0.576
+SAC@PHX,Keegan Murray,PTS,12.5,PHX,Connector,1.021,11.37,0.387,0.512,11.61,0.403
+SAC@PHX,Devin Booker,PTS,26.5,SAC,Shot creator,1.064,28.63,0.572,0.508,30.46,0.648
+SAC@PHX,Oso Ighodaro,PTS,7.5,SAC,Rim/roll big,1.139,7.53,0.447,0.499,8.58,0.535
+SAC@PHX,Maxime Raynaud,PTS,7.5,PHX,Rim/roll big,0.987,8.9,0.551,0.636,8.78,0.542
+SAC@PHX,Miles Bridges,PTS,14.5,SAC,Connector,1.057,16.5,0.576,0.508,17.44,0.628
+SAC@PHX,Dillon Brooks,PTS,15.5,SAC,Shot creator,1.064,17.89,0.593,0.5,19.03,0.652
+SAC@PHX,Precious Achiuwa,PTS,9.5,PHX,Connector,1.021,9.49,0.449,0.512,9.69,0.464
+SAC@PHX,Domantas Sabonis,PTS,13.5,PHX,Rim/roll big,0.987,14.51,0.52,0.51,14.32,0.509
+SAC@PHX,Collin Gillespie,PTS,10.5,SAC,Shot creator,1.064,11.8,0.536,0.505,12.56,0.586
+SAC@PHX,Darius Acuff Jr.,PTS,25.5,PHX,PnR handler,1.022,24.25,0.42,0.495,24.78,0.445
+SAC@PHX,De'Andre Hunter,PTS,15.5,PHX,Spot-up shooter,0.96,14.29,0.394,0.481,13.72,0.361
+SAC@PHX,Keegan Murray,PA,14.5,PHX,Connector,1.003,12.76,0.361,0.508,12.8,0.364
+SAC@PHX,Devin Booker,PA,32.5,SAC,Shot creator,1.06,34.63,0.564,0.484,36.73,0.643
+SAC@PHX,Dillon Brooks,PA,17.5,SAC,Shot creator,1.06,20.08,0.598,0.502,21.29,0.657
+SAC@PHX,Oso Ighodaro,PA,10.5,SAC,Rim/roll big,1.076,10.52,0.447,0.47,11.32,0.504
+SAC@PHX,Miles Bridges,PA,17.5,SAC,Connector,1.071,19.65,0.582,0.509,21.05,0.652
+SAC@PHX,Darius Acuff Jr.,PA,33.5,PHX,PnR handler,1.001,31.18,0.388,0.509,31.21,0.389
+SAC@PHX,Domantas Sabonis,PA,18.5,PHX,Rim/roll big,0.97,19.52,0.521,0.519,18.92,0.49
+SAC@PHX,Collin Gillespie,PA,14.5,SAC,Shot creator,1.06,15.78,0.534,0.499,16.73,0.589
+SAC@PHX,De'Andre Hunter,PA,17.5,PHX,Spot-up shooter,0.99,16.29,0.399,0.501,16.12,0.39
+SAC@PHX,Keegan Murray,PR,17.5,PHX,Connector,1.023,15.8,0.374,0.893,16.16,0.394
+SAC@PHX,Maxime Raynaud,PR,11.5,PHX,Rim/roll big,1.007,13.77,0.597,0.51,13.87,0.603
+SAC@PHX,Devin Booker,PR,30.5,SAC,Shot creator,1.036,32.12,0.546,0.482,33.28,0.593
+SAC@PHX,Oso Ighodaro,PR,13.5,SAC,Rim/roll big,1.112,13.1,0.424,0.494,14.57,0.517
+SAC@PHX,Miles Bridges,PR,21.5,SAC,Connector,1.025,23.47,0.569,0.491,24.06,0.596
+SAC@PHX,Dillon Brooks,PR,19.5,SAC,Shot creator,1.036,21.81,0.584,0.48,22.6,0.622
+SAC@PHX,Darius Acuff Jr.,PR,29.5,PHX,PnR handler,1.004,27.23,0.381,0.502,27.35,0.386
+SAC@PHX,Precious Achiuwa,PR,15.5,PHX,Connector,1.023,14.55,0.408,0.493,14.88,0.428
+SAC@PHX,Domantas Sabonis,PR,25.5,PHX,Rim/roll big,1.007,25.28,0.466,0.5,25.47,0.475
+SAC@PHX,Collin Gillespie,PR,14.5,SAC,Shot creator,1.036,15.42,0.513,0.472,15.98,0.546
+SAC@PHX,De'Andre Hunter,PR,19.5,PHX,Spot-up shooter,0.964,18.23,0.402,0.857,17.56,0.368
+SAC@PHX,Miles Bridges,PRA,24.5,SAC,Connector,1.043,26.62,0.574,0.486,27.76,0.623
+SAC@PHX,Keegan Murray,PRA,19.5,PHX,Connector,1.008,17.19,0.352,0.5,17.33,0.359
+SAC@PHX,Devin Booker,PRA,35.5,SAC,Shot creator,1.039,38.11,0.582,0.507,39.6,0.635
+SAC@PHX,Oso Ighodaro,PRA,16.5,SAC,Rim/roll big,1.068,16.09,0.427,0.475,17.18,0.489
+SAC@PHX,Dillon Brooks,PRA,21.5,SAC,Shot creator,1.039,24.0,0.591,0.5,24.94,0.633
+SAC@PHX,Darius Acuff Jr.,PRA,36.5,PHX,PnR handler,0.991,34.16,0.392,0.489,33.85,0.38
+SAC@PHX,Domantas Sabonis,PRA,30.5,PHX,Rim/roll big,0.989,30.3,0.471,0.5,29.98,0.458
+SAC@PHX,De'Andre Hunter,PRA,21.5,PHX,Spot-up shooter,0.987,20.24,0.409,0.489,19.97,0.396
+SAC@PHX,Collin Gillespie,PRA,17.5,SAC,Shot creator,1.039,19.39,0.567,0.52,20.15,0.606
+SAC@PHX,Miles Bridges,REB,6.5,SAC,Connector,0.929,6.97,0.527,0.481,6.48,0.468
+SAC@PHX,Devin Booker,REB,3.5,SAC,Shot creator,0.953,3.48,0.45,0.449,3.32,0.423
+SAC@PHX,Maxime Raynaud,REB,4.5,PHX,Rim/roll big,1.069,4.88,0.508,0.482,5.22,0.556
+SAC@PHX,Oso Ighodaro,REB,5.5,SAC,Rim/roll big,1.033,5.57,0.469,0.542,5.75,0.494
+SAC@PHX,Keegan Murray,REB,4.5,PHX,Connector,1.028,4.43,0.441,0.546,4.55,0.459
+SAC@PHX,Dillon Brooks,REB,3.5,SAC,Shot creator,0.953,3.92,0.535,0.502,3.74,0.506
+SAC@PHX,Darius Acuff Jr.,REB,3.5,PHX,PnR handler,0.951,2.98,0.348,0.482,2.83,0.324
+SAC@PHX,Precious Achiuwa,REB,5.5,PHX,Connector,1.028,5.06,0.394,0.361,5.2,0.413
+SAC@PHX,Domantas Sabonis,REB,11.5,PHX,Rim/roll big,1.069,10.78,0.404,0.487,11.52,0.475
+SAC@PHX,De'Andre Hunter,REB,4.5,PHX,Spot-up shooter,0.974,3.95,0.362,0.033,3.85,0.347
+SAC@PHX,Collin Gillespie,REB,3.5,SAC,Shot creator,0.953,3.61,0.471,0.445,3.44,0.443
+SAC@PHX,Miles Bridges,RA,9.5,SAC,Connector,1.022,10.12,0.54,0.049,10.34,0.562
+SAC@PHX,Keegan Murray,RA,6.5,PHX,Connector,0.989,5.82,0.38,0.515,5.76,0.372
+SAC@PHX,Oso Ighodaro,RA,8.5,SAC,Rim/roll big,0.96,8.56,0.465,0.491,8.22,0.429
+SAC@PHX,Dillon Brooks,RA,5.5,SAC,Shot creator,1.002,6.11,0.553,0.531,6.12,0.554
+SAC@PHX,Darius Acuff Jr.,RA,10.5,PHX,PnR handler,0.944,9.91,0.406,0.534,9.36,0.353
+SAC@PHX,Domantas Sabonis,RA,16.5,PHX,Rim/roll big,0.993,15.79,0.424,0.491,15.68,0.415
+SAC@PHX,Collin Gillespie,RA,6.5,SAC,Shot creator,1.002,7.59,0.603,0.551,7.6,0.604
+SAC@PHX,De'Andre Hunter,RA,6.5,PHX,Spot-up shooter,1.026,5.95,0.389,0.497,6.11,0.409
+SAC@PHX,Devin Booker,RA,8.5,SAC,Shot creator,1.002,9.48,0.589,0.527,9.49,0.59
+SAC@PHX,Khaman Maluach,PTS,7.5,SAC,Rim/roll big,1.139,8.11,0.491,0.48,9.24,0.582
+SAC@PHX,Precious Achiuwa,PRA,16.5,PHX,Connector,1.008,15.75,0.42,0.519,15.88,0.427
+SAC@PHX,Khaman Maluach,PRA,14.5,SAC,Rim/roll big,1.068,15.15,0.492,0.513,16.17,0.552
+SAC@PHX,Khaman Maluach,REB,6.5,SAC,Rim/roll big,1.033,6.3,0.433,0.509,6.51,0.459
+SAC@PHX,Precious Achiuwa,RA,7.5,PHX,Connector,0.989,6.26,0.322,0.472,6.19,0.314
+SAC@PHX,Khaman Maluach,RA,7.5,SAC,Rim/roll big,0.96,7.04,0.41,0.477,6.76,0.378
+SAC@PHX,Precious Achiuwa,PA,11.5,PHX,Connector,1.003,10.69,0.4,0.468,10.72,0.402
+MIN@LAC,Darius Garland,AST,6.5,MIN,PnR handler,0.899,6.79,0.511,0.492,6.1,0.428
+MIN@LAC,Jonathan Kuminga,AST,2.5,LAC,Connector,1.052,3.03,0.564,0.443,3.19,0.592
+MIN@LAC,Bones Hyland,AST,3.5,LAC,Shot creator,1.052,4.74,0.642,0.553,4.99,0.675
+MIN@LAC,Ayo Dosunmu,AST,4.5,LAC,Shot creator,1.052,4.6,0.479,0.511,4.84,0.514
+MIN@LAC,Jaden McDaniels,AST,3.5,LAC,Shot creator,1.052,3.55,0.465,0.396,3.73,0.496
+MIN@LAC,Terrence Shannon Jr.,AST,3.5,LAC,Shot creator,1.052,3.43,0.441,0.505,3.61,0.471
+MIN@LAC,Brook Lopez,AST,1.5,MIN,Spot-up shooter,0.94,1.5,0.427,0.507,1.41,0.404
+MIN@LAC,Jaden McDaniels,PTS,17.5,LAC,Shot creator,1.028,18.47,0.516,0.49,18.99,0.544
+MIN@LAC,Darius Garland,PTS,19.5,MIN,PnR handler,0.976,22.91,0.624,0.516,22.36,0.599
+MIN@LAC,Brook Lopez,PTS,9.5,MIN,Spot-up shooter,0.93,12.37,0.633,0.51,11.5,0.578
+MIN@LAC,Ayo Dosunmu,PTS,18.5,LAC,Shot creator,1.028,19.75,0.531,0.505,20.3,0.559
+MIN@LAC,Jonathan Kuminga,PTS,15.5,LAC,Connector,1.018,17.19,0.562,0.479,17.5,0.579
+MIN@LAC,Bones Hyland,PTS,13.5,LAC,Shot creator,1.028,14.76,0.504,0.514,15.17,0.529
+MIN@LAC,Trey Lyles,PTS,7.5,LAC,Spot-up shooter,1.1,8.61,0.528,0.513,9.47,0.595
+MIN@LAC,Terrence Shannon Jr.,PTS,15.5,LAC,Shot creator,1.028,14.74,0.42,0.513,15.15,0.444
+MIN@LAC,Darius Garland,PA,26.5,MIN,PnR handler,0.957,29.7,0.608,0.49,28.42,0.555
+MIN@LAC,Brook Lopez,PA,11.5,MIN,Spot-up shooter,0.932,13.87,0.597,0.493,12.93,0.54
+MIN@LAC,Jonathan Kuminga,PA,17.5,LAC,Connector,1.026,20.22,0.612,0.51,20.76,0.638
+MIN@LAC,Ayo Dosunmu,PA,23.5,LAC,Shot creator,1.034,24.35,0.512,0.494,25.18,0.551
+MIN@LAC,Jaden McDaniels,PA,20.5,LAC,Shot creator,1.034,22.01,0.544,0.506,22.76,0.58
+MIN@LAC,Bones Hyland,PA,17.5,LAC,Shot creator,1.034,19.49,0.532,0.52,20.15,0.566
+MIN@LAC,Terrence Shannon Jr.,PA,19.5,LAC,Shot creator,1.034,18.17,0.396,0.508,18.79,0.429
+MIN@LAC,Darius Garland,PR,22.5,MIN,PnR handler,1.018,25.93,0.623,0.49,26.39,0.643
+MIN@LAC,Jonathan Kuminga,PR,21.5,LAC,Connector,1.008,24.24,0.607,0.488,24.43,0.616
+MIN@LAC,Bones Hyland,PR,16.5,LAC,Shot creator,1.026,17.75,0.502,0.506,18.21,0.527
+MIN@LAC,Ayo Dosunmu,PR,23.5,LAC,Shot creator,1.026,25.06,0.545,0.491,25.71,0.575
+MIN@LAC,Jaden McDaniels,PR,23.5,LAC,Shot creator,1.026,25.46,0.567,0.5,26.12,0.597
+MIN@LAC,Trey Lyles,PR,12.5,LAC,Spot-up shooter,1.083,15.03,0.622,0.51,16.27,0.69
+MIN@LAC,Terrence Shannon Jr.,PR,20.5,LAC,Shot creator,1.026,18.64,0.371,0.472,19.12,0.396
+MIN@LAC,Brook Lopez,PR,14.5,MIN,Spot-up shooter,0.942,17.98,0.652,0.506,16.94,0.598
+MIN@LAC,Jaden McDaniels,PRA,26.5,LAC,Shot creator,1.031,29.0,0.586,0.509,29.9,0.623
+MIN@LAC,Darius Garland,PRA,29.5,MIN,PnR handler,0.994,32.72,0.607,0.493,32.52,0.599
+MIN@LAC,Jonathan Kuminga,PRA,23.5,LAC,Connector,1.017,27.27,0.65,0.509,27.73,0.669
+MIN@LAC,Bones Hyland,PRA,20.5,LAC,Shot creator,1.031,22.49,0.525,0.502,23.19,0.559
+MIN@LAC,Ayo Dosunmu,PRA,28.5,LAC,Shot creator,1.031,29.66,0.526,0.479,30.59,0.565
+MIN@LAC,Terrence Shannon Jr.,PRA,23.5,LAC,Shot creator,1.031,22.07,0.399,0.502,22.76,0.432
+MIN@LAC,Brook Lopez,PRA,16.5,MIN,Spot-up shooter,0.942,19.48,0.617,0.496,18.35,0.559
+MIN@LAC,Darius Garland,REB,2.5,MIN,PnR handler,1.143,3.02,0.556,0.498,3.45,0.632
+MIN@LAC,Brook Lopez,REB,4.5,MIN,Spot-up shooter,0.979,5.61,0.628,0.967,5.49,0.613
+MIN@LAC,Jonathan Kuminga,REB,5.5,LAC,Connector,0.978,7.05,0.676,0.531,6.89,0.659
+MIN@LAC,Jaden McDaniels,REB,5.5,LAC,Shot creator,1.02,6.99,0.67,0.542,7.13,0.685
+MIN@LAC,Bones Hyland,REB,2.5,LAC,Shot creator,1.02,3.0,0.539,0.507,3.06,0.55
+MIN@LAC,Ayo Dosunmu,REB,4.5,LAC,Shot creator,1.02,5.31,0.587,0.463,5.42,0.601
+MIN@LAC,Trey Lyles,REB,4.5,LAC,Spot-up shooter,1.031,6.43,0.729,0.52,6.63,0.749
+MIN@LAC,Terrence Shannon Jr.,REB,3.5,LAC,Shot creator,1.02,3.9,0.526,0.562,3.98,0.538
+MIN@LAC,Darius Garland,RA,9.5,MIN,PnR handler,1.021,9.81,0.507,0.453,10.02,0.528
+MIN@LAC,Ayo Dosunmu,RA,9.5,LAC,Shot creator,1.036,9.91,0.516,0.452,10.27,0.552
+MIN@LAC,Jonathan Kuminga,RA,8.5,LAC,Connector,1.015,10.07,0.646,0.459,10.22,0.66
+MIN@LAC,Bones Hyland,RA,6.5,LAC,Shot creator,1.036,7.74,0.594,0.502,8.02,0.624
+MIN@LAC,Jaden McDaniels,RA,8.5,LAC,Shot creator,1.036,10.53,0.695,0.553,10.91,0.727
+MIN@LAC,Terrence Shannon Jr.,RA,7.5,LAC,Shot creator,1.036,7.33,0.447,0.511,7.59,0.478
+MIN@LAC,Brook Lopez,RA,6.5,MIN,Spot-up shooter,0.96,7.11,0.543,0.488,6.82,0.509
+MIN@LAC,Trey Lyles,PRA,14.5,LAC,Spot-up shooter,1.078,16.81,0.603,0.483,18.12,0.672
+MIN@LAC,Trey Lyles,RA,6.5,LAC,Spot-up shooter,1.045,8.2,0.674,0.509,8.57,0.71
