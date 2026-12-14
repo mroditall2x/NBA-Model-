@@ -7,9 +7,9 @@ Head-to-head 2026-11-14 to 2026-12-13. Shadow rule: market + k*(model - market),
 | live | Less | 160 | 78-82 | 48.8% | -25.2 | -15.7% |
 | live | More | 45 | 27-18 | 60.0% | +0.3 | +0.6% |
 | shadow | Less | 169 | 83-86 | 49.1% | -12.1 | -7.1% |
-| shadow | More | 53 | 26-27 | 49.1% | -5.0 | -9.4% |
+| shadow | More | 56 | 28-28 | 50.0% | -4.4 | -7.9% |
 | live | all | 205 | 105-100 | 51.2% | -24.9 | -12.2% |
-| shadow | all | 222 | 109-113 | 49.1% | -17.0 | -7.7% |
+| shadow | all | 225 | 111-114 | 49.3% | -16.5 | -7.3% |
 
 ## Live card picks tagged by the shadow check (tag only, nothing skipped for real)
 
