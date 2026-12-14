@@ -56,6 +56,9 @@ prop_games, prop_players = {r[0] for r in prop_rows}, {norm(r[1]) for r in prop_
 rp = f'slate/{DATE}_rotations.json'
 rot = {norm(n): m for t in json.load(open(rp)).values() for n, m in t.items()} if os.path.exists(rp) else {}
 MAX_REFRESH = 4                                       # per day, ~16 credits per game
+try:   # 12/13 free-plan AUTO mode: 1 refresh a day
+    _ptj = json.load(open('props_teams.json')); MAX_REFRESH = 1 if 'AUTO' in (_ptj.get(DATE) or _ptj.get('default') or '') else MAX_REFRESH
+except Exception: pass
 rf = f'{D}/prop_refresh.json'
 done = json.load(open(rf)) if os.path.exists(rf) else []
 # books pull a ruled-out player's props and rotations drop him, so season minutes are what show he matters

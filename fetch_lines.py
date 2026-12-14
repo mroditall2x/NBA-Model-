@@ -83,6 +83,45 @@ if MERGE and os.path.exists(f'{D}/lines.json'):      # finished games drop off t
 json.dump({'games': out}, open(f'{D}/lines.json', 'w'), indent=1)
 print(f'{len(out)} games ->', f'{D}/lines.json')
 
+# 12/13 free-plan mode: props_teams.json "AUTO" = Rockets + the 2 games most likely to have soft prop lines, ~50 credits/pull.
+# Edge pick (free data only): minutes vacated by Out/Doubtful rotation players (books are slowest on role changes, and
+# the minutes fixes target exactly that), games with a spread over 12 skipped (blowout = minutes guess). Chosen once per
+# day (props_games.json) so every later pull and injury refresh stays on the same games; the 11:00 snapshot skips props.
+_auto_src = (_pt.get(DATE) or _pt.get('default') or '').split(',')
+if 'AUTO' in _auto_src and '--props-all' not in args:
+    _pg = f'{D}/props_games.json'
+    if os.path.exists(_pg): _ch = json.load(open(_pg))
+    else:
+        from slate_names import norm as _n
+        _out = {}
+        try:
+            _j = json.load(urllib.request.urlopen(urllib.request.Request('https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries', headers={'User-Agent': 'Mozilla/5.0'}), timeout=30))
+            for _t in _j.get('injuries', []):
+                _tm = ABB.get(_t.get('displayName'), _t.get('displayName'))
+                for _i in _t.get('injuries', []):
+                    if _i.get('status') in ('Out', 'Doubtful'): _out.setdefault(_tm, []).append(_i['athlete']['displayName'])
+        except Exception as e: print('ESPN injuries unavailable for AUTO pick:', e)
+        try:
+            import pandas as _pd
+            _pb = _pd.read_parquet(f"{os.environ.get('NBA_DATA', 'repo/nba')}/player_box/parquet/player_box_2027.parquet")
+            _pb['m'] = _pd.to_numeric(_pb.minutes, errors='coerce'); _pb = _pb[_pb.m > 0]
+            _smin = {_n(k): v for k, v in _pb.groupby('athlete_display_name').m.mean().items()}
+        except Exception as e: print('season minutes unavailable for AUTO pick:', e); _smin = {}
+        _sc = []
+        for g in out:
+            gk = f"{g['away']}@{g['home']}"
+            who = [(p, round(_smin.get(_n(p), 0), 1)) for t in (g['away'], g['home']) for p in _out.get(t, []) if _smin.get(_n(p), 0) >= 15]
+            _sc.append(dict(game=gk, vacated_min=round(sum(m for _, m in who), 1), spread=g['home_spread'], out=who, hou='HOU' in (g['away'], g['home'])))
+        _h = [x for x in _sc if x['hou']]
+        _rest = sorted([x for x in _sc if not x['hou'] and abs(x['spread'] or 0) <= 12], key=lambda x: (-x['vacated_min'], abs(x['spread'] or 0)))
+        _ch = {'games': [x['game'] for x in (_h + _rest)[:3]], 'why': (_h + _rest)[:3], 'all': _sc}
+        json.dump(_ch, open(_pg, 'w'), indent=1)
+    _tms = {t for gk in _ch['games'] for t in gk.split('@')}
+    PROPS_ALL = False
+    PROPS_TEAMS = (PROPS_TEAMS & _tms) if '--props-teams' in args else _tms
+    if '--snap' in args and '--props-teams' not in args: PROPS_TEAMS = set()   # opening snapshot: game lines only
+    print('AUTO props games:', ', '.join(_ch['games']) if PROPS_TEAMS else '(none this pull)')
+
 props_txt, compact, alt_rows, fb = [], [], [], {}
 for g in out:
     if not (PROPS_ALL or {g['home'], g['away']} & PROPS_TEAMS): continue
