@@ -4,23 +4,23 @@ Head-to-head 2026-11-14 to 2026-12-13. Shadow rule: market + k*(model - market),
 
 | card | side | bets | W-L | win % | units | ROI |
 |---|---|---|---|---|---|---|
-| live | Less | 160 | 78-82 | 48.8% | -25.2 | -15.7% |
-| live | More | 45 | 27-18 | 60.0% | +0.3 | +0.6% |
-| shadow | Less | 169 | 83-86 | 49.1% | -12.1 | -7.1% |
+| live | Less | 163 | 80-83 | 49.1% | -24.6 | -15.1% |
+| live | More | 46 | 27-19 | 58.7% | -0.7 | -1.6% |
+| shadow | Less | 171 | 85-86 | 49.7% | -10.3 | -6.0% |
 | shadow | More | 56 | 28-28 | 50.0% | -4.4 | -7.9% |
-| live | all | 205 | 105-100 | 51.2% | -24.9 | -12.2% |
-| shadow | all | 225 | 111-114 | 49.3% | -16.5 | -7.3% |
+| live | all | 209 | 107-102 | 51.2% | -25.4 | -12.1% |
+| shadow | all | 227 | 113-114 | 49.8% | -14.7 | -6.5% |
 
 ## Live card picks tagged by the shadow check (tag only, nothing skipped for real)
 
 | tag | side | bets | W-L | win % | units | ROI |
 |---|---|---|---|---|---|---|
-| pass | Less | 129 | 61-68 | 47.3% | -25.6 | -19.8% |
+| pass | Less | 132 | 63-69 | 47.7% | -25.0 | -18.9% |
 | pass | More | 9 | 6-3 | 66.7% | +0.9 | +10.4% |
 | skip | Less | 106 | 51-55 | 48.1% | -20.6 | -19.4% |
-| skip | More | 45 | 27-18 | 60.0% | +0.3 | +0.6% |
-| pass | all | 138 | 67-71 | 48.6% | -24.6 | -17.8% |
-| skip | all | 151 | 78-73 | 51.7% | -20.3 | -13.4% |
+| skip | More | 46 | 27-19 | 58.7% | -0.7 | -1.6% |
+| pass | all | 141 | 69-72 | 48.9% | -24.1 | -17.1% |
+| skip | all | 152 | 78-74 | 51.3% | -21.3 | -14.0% |
 
 If "skip" keeps doing clearly worse than "pass" (several weeks, 150+ picks each), turn the tag into a real filter.
 
