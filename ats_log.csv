@@ -277,3 +277,14 @@ date,game,home,away,home_score,away_score,open_spread,home_spread,cover_home,ats
 2026-12-13,LAC@SA,SA,LAC,111.0,106.0,-7.5,-6.0,-1.0,away,221.0,220.5,217.0,under,1,2,home,10.6,L,skip: model >6 off market,espn
 2026-12-13,NO@SAC,SAC,NO,110.0,122.0,4.5,4.5,-7.5,away,231.5,230.5,232.0,over,2,2,home,3.4,L,,espn
 2026-12-13,TOR@OKC,OKC,TOR,116.0,110.0,-5.0,-5.5,0.5,home,221.5,223.75,226.0,over,2,2,home,0.6,W,,espn
+2026-12-14,ATL@PHX,PHX,ATL,124.0,106.0,-1.5,-1.5,16.5,home,223.0,221.5,230.0,over,1,1,away,-5.1,L,,espn
+2026-12-14,BKN@DET,DET,BKN,106.0,108.0,-8.5,-5.5,-7.5,away,212.5,206.5,214.0,over,0,0,home,11.7,L,skip: model >6 off market,espn
+2026-12-14,GS@MEM,MEM,GS,135.0,129.0,1.5,-2.5,3.5,home,223.5,236.5,264.0,over,1,1,home,3.0,W,skip: model >6 off market,espn
+2026-12-14,MIA@CHI,CHI,MIA,120.0,125.0,8.0,4.25,-0.8,away,234.5,234.5,245.0,over,0,1,home,1.8,L,follow market: spread +8 -> +4.25 vs model,espn
+2026-12-14,MIL@DAL,DAL,MIL,119.0,104.0,-7.5,-4.5,10.5,home,231.5,225.5,223.0,under,3,1,home,5.7,W,follow market: spread -7.5 -> -4.5 vs model,espn
+2026-12-14,MIN@UTAH,UTAH,MIN,115.0,119.0,4.5,5.5,1.5,home,225.0,228.5,234.0,over,1,1,away,-2.8,L,skip: model >6 off market,espn
+2026-12-14,NO@LAL,LAL,NO,111.0,103.0,-7.0,-7.5,0.5,home,228.0,225.5,214.0,under,3,0,home,4.4,W,,espn
+2026-12-14,NY@HOU,HOU,NY,107.0,113.0,-4.5,-1.0,-7.0,away,212.5,214.5,220.0,over,0,1,home,6.4,L,skip: model >6 off market,espn
+2026-12-14,PHI@ORL,ORL,PHI,133.0,101.0,2.0,-8.0,24.0,home,210.5,222.0,234.0,over,1,1,away,-4.0,L,follow market: spread +2 -> -8 vs model,espn
+2026-12-14,TOR@CHA,CHA,TOR,110.0,99.0,1.0,-3.5,7.5,home,211.0,204.5,209.0,over,1,0,away,-6.7,L,skip: model >6 off market,espn
+2026-12-14,WSH@BOS,BOS,WSH,134.0,103.0,-9.5,-23.5,7.5,home,214.0,219.5,237.0,over,0,1,away,-5.4,L,follow market: spread -9.5 -> -23.5 vs model,espn

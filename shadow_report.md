@@ -1,26 +1,26 @@
 # Shadow card vs live card (standard lines, 1u flat at the posted price; DFS-only lines graded at -119)
 
-Head-to-head 2026-11-14 to 2026-12-13. Shadow rule: market + k*(model - market), k Under 0.25 / Over 0.35 (backfilled days used k fit only on earlier days). Test only.
+Head-to-head 2026-11-14 to 2026-12-14. Shadow rule: market + k*(model - market), k Under 0.25 / Over 0.35 (backfilled days used k fit only on earlier days). Test only.
 
 | card | side | bets | W-L | win % | units | ROI |
 |---|---|---|---|---|---|---|
-| live | Less | 163 | 80-83 | 49.1% | -24.6 | -15.1% |
+| live | Less | 165 | 80-85 | 48.5% | -26.6 | -16.1% |
 | live | More | 46 | 27-19 | 58.7% | -0.7 | -1.6% |
-| shadow | Less | 171 | 85-86 | 49.7% | -10.3 | -6.0% |
-| shadow | More | 56 | 28-28 | 50.0% | -4.4 | -7.9% |
-| live | all | 209 | 107-102 | 51.2% | -25.4 | -12.1% |
-| shadow | all | 227 | 113-114 | 49.8% | -14.7 | -6.5% |
+| shadow | Less | 172 | 85-87 | 49.4% | -11.3 | -6.6% |
+| shadow | More | 58 | 29-29 | 50.0% | -4.6 | -7.9% |
+| live | all | 211 | 107-104 | 50.7% | -27.4 | -13.0% |
+| shadow | all | 230 | 114-116 | 49.6% | -15.9 | -6.9% |
 
 ## Live card picks tagged by the shadow check (tag only, nothing skipped for real)
 
 | tag | side | bets | W-L | win % | units | ROI |
 |---|---|---|---|---|---|---|
-| pass | Less | 132 | 63-69 | 47.7% | -25.0 | -18.9% |
+| pass | Less | 133 | 63-70 | 47.4% | -26.0 | -19.5% |
 | pass | More | 9 | 6-3 | 66.7% | +0.9 | +10.4% |
-| skip | Less | 106 | 51-55 | 48.1% | -20.6 | -19.4% |
+| skip | Less | 107 | 51-56 | 47.7% | -21.6 | -20.1% |
 | skip | More | 46 | 27-19 | 58.7% | -0.7 | -1.6% |
-| pass | all | 141 | 69-72 | 48.9% | -24.1 | -17.1% |
-| skip | all | 152 | 78-74 | 51.3% | -21.3 | -14.0% |
+| pass | all | 142 | 69-73 | 48.6% | -25.1 | -17.6% |
+| skip | all | 153 | 78-75 | 51.0% | -22.3 | -14.6% |
 
 If "skip" keeps doing clearly worse than "pass" (several weeks, 150+ picks each), turn the tag into a real filter.
 
