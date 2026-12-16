@@ -19,6 +19,7 @@ jobs:
           git clone --depth 1 --filter=blob:none --no-checkout https://github.com/sportsdataverse/hoopr-nba-data repo
           cd repo && git checkout HEAD -- nba/player_box/parquet/player_box_2026.parquet nba/player_box/parquet/player_box_2027.parquet
       - run: python3 main_out.py slate/1216 2026-12-16
+      - run: python3 main_out.py backfill
       - run: |
           git config user.name "nba-bot"; git config user.email "nba-bot@users.noreply.github.com"
-          git add slate/1216/main_out.csv && git commit -m "main_out 1216" && git push
+          git add slate/1216/main_out*.csv main_out_log.csv main_out_report.md && git commit -m "main_out 1216" && git push
