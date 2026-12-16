@@ -62,7 +62,7 @@ def tag(df, ku=None, ko=None):
     mo = imp(o) / (imp(o) + imp(u)); ps = mo + np.where(q < mo, ku, ko) * (q - mo)
     more = (df.side == 'More').values
     good = clean_odds(o, u) & (np.where(more, ps - mo, mo - ps) >= MIN_EDGE)
-    std = (df['tier'] == 'standard').values if 'tier' in df else np.ones(len(df), bool)
+    std = df['tier'].isin(['standard', 'value']).values if 'tier' in df else np.ones(len(df), bool)
     return pd.Series(np.where(~std | q.isna().values | o.isna().values, '', np.where(good, 'pass', 'skip')), index=df.index)
 
 
@@ -106,7 +106,7 @@ def grade(DATE, quiet=False):
     for src, f in (('shadow', f'{D}/shadow_card.csv'), ('live', f'{D}/card.csv')):
         if not os.path.exists(f): continue
         C = pd.read_csv(f)
-        if 'tier' in C: C = C[C.tier == 'standard']                         # compare like with like: standard lines only
+        if 'tier' in C: C = C[C.tier.isin(['standard', 'value'])]                         # compare like with like: standard lines only
         if C.empty: continue
         C = C.merge(A, on=['player', 'stat'], how='left')
         C['result'] = np.where(C.actual.isna(), 'DNP', np.where(C.actual == C.line, 'Push',

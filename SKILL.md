@@ -810,3 +810,10 @@ if __name__ == '__main__':
 - Information only: it does not touch the card, the projections or the star-out rule (without_star.py).
 - Graded every morning into `main_out_log.csv` / `main_out_report.md` (each teammate prop graded as an Over).
 - Backfill 10/31-12/15, 40 slates: rate up 15%+ Overs 1587-1607 (-169.6u), so a usage jump alone is already in the line. Rate up 15%+ AND model on the Over 703-621 (-30.1u); PTS 115-80 (+20.2u) was the best stat, but it was picked after looking. No units until it holds live.
+
+## 12/17/26: fair-price regular picks (tier `value`)
+- Deon: Unders are likelier but expensive; for the same work he wants the better payout. Keep Unders, but only at a fair price.
+- Regular picks from the 12/17 card: price -119 to +125 and raw model chance 6+ points over that price's break-even, same bar for Overs and Unders, ranked by that edge, up to 5. Replaces cal >= .56 + market >= .50 + price -134, which needed a raw 74% on an Over (3 in 38 slates) but 60% on an Under. 3PM volume Overs now also need -119 or better. Even, star and goblin picks unchanged.
+- New card.csv columns: model, need (break-even), edge_be.
+- Replay through the live code, saved boards 11/04-12/15 (no star picks): old 170-143 +19.7u (264 Unders / 49 Overs) -> new 167-140 +27.9u (244 / 63). Regular half: old 76-71 -8.5u -> new 73-68 -0.4u. Even picks 94-72 +28.3u in both. The 6-point edge was chosen after looking; 95% ROI range on the new card about -3% to +16%. Same edge at -120 to -150 lost.
+- Revisit after ~40 live picks: the `value` row in performance.md.

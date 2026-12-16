@@ -117,7 +117,7 @@ async function render(){
     let h='';
     for(const [g,list] of group(rows,'game')){
       h+=`<div class="game"><div class="ghead">${esc(g)}<small>${list.length} plays</small></div>`+list.map(r=>{
-        const x=res[r.player+r.stat]; const tg=(r.top===true||r.top==='True'?'<span class="tag card">⭐ TOP</span>':'')+(r.tier==='goblin'?'<span class="tag gob">GOBLIN</span>':'')+(r.tier==='even'?'<span class="tag gob">EVEN $</span>':'')+(r.tier==='star'?'<span class="tag gob">STAR OUT</span>':'')+(+r.ev>=0.05?'<span class="tag card">EV+</span>':'');
+        const x=res[r.player+r.stat]; const tg=(r.top===true||r.top==='True'?'<span class="tag card">⭐ TOP</span>':'')+(r.tier==='goblin'?'<span class="tag gob">GOBLIN</span>':'')+(r.tier==='even'?'<span class="tag gob">EVEN $</span>':'')+(r.tier==='star'?'<span class="tag gob">STAR OUT</span>':'')+(r.tier==='value'?'<span class="tag gob">FAIR PRICE</span>':'')+(+r.ev>=0.05?'<span class="tag card">EV+</span>':'');
         const out=x?` <span class="tag ${x.result==='Win'?'card':'lean'}" style="${x.result==='Loss'?'color:#f87171;background:#f8717122':''}">${x.result} · ${x.actual}</span>`:'';
         return pickRow(r,tg+out)}).join('')+'</div>';
     }

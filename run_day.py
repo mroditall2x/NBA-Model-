@@ -96,7 +96,16 @@ even=even.assign(tier='even',p=even.q.round(4),where='Kalshi / Novig / books')
 STAR_N=2
 star=std[(std.side=='More')&(std.lift>=0.15)&(std.px>=MAX_JUICE)&(std.px<=EVEN_HI)].sort_values('model',ascending=False).drop_duplicates('player')
 star=star.assign(tier='star',p=star.q.round(4))
-std=std[(std.cal>=0.56)&(std.market>=0.50)&(std.px>=MAX_JUICE)]   # 12/16: was -150; with the even picks, replay +0.9u at -150 vs +12.2u at -134
+# 12/17 FAIR-PRICE regular picks (Deon 12/16: same chance for a better payout; Unders stay, but only at a fair price): price -119 to
+#  +125 and the model's chance at least VAL_EDGE above that price's break-even, SAME bar for Overs and Unders, ranked by that edge.
+#  Replaces the fixed bar (cal >= .56), which needed a raw 60% on Unders but 74% on Overs: 3 Overs passed in 38 slates.
+#  Replay 38 saved boards: one per player, no cap 196-167 +26.6u; even 5 + fair-price 5 = 166-146 +20.4u vs old card 169-150 +10.6u
+#  (95% ROI range -3% to +16%; the 6-point edge was chosen after looking). -120 to -150 with the same edge lost, so stop at -119.
+VAL_FROM,VAL_LO,VAL_EDGE='2026-12-17',-119,0.06
+VALUE=DATE>=VAL_FROM
+std['need']=np.where(std.px>0,100/(std.px+100),std.px.abs()/(std.px.abs()+100)); std['edge_be']=(std.model-std.need).round(4)
+if VALUE: std=std[(std.px>=VAL_LO)&(std.px<=EVEN_HI)&(std.edge_be>=VAL_EDGE)]
+else: std=std[(std.cal>=0.56)&(std.market>=0.50)&(std.px>=MAX_JUICE)]   # 12/16: was -150; with the even picks, replay +0.9u at -150 vs +12.2u at -134
 gob=B[ok&(B.type=='goblin')&(B.model>=0.84)]
 # volume Overs (11/14): 3PM Over 1.5 when vol3>=5.5 and the market prices the Over at 60% or less.
 # Backtest: 63% hit vs 54% market (68 props, 11 slates). In-sample, so p is set to 0.60 and max 2 a night.
@@ -105,10 +114,11 @@ _v=B[(B.stat=='3PM')&(B.line==1.5)&(B.vol3>=5.5)&B.type.isin(['PP standard','boo
 if len(_v):
     _v['mkt_over']=[_imp(int(o))/(_imp(int(o))+_imp(int(u))) for o,u in zip(_v.o,_v.u)]
     _v=_v[_v.mkt_over<=0.60].sort_values('vol3',ascending=False).head(2).assign(side='More',tier='standard',p=0.60)
-card=pd.concat([std.assign(tier='standard',p=std.q.round(4)),gob.assign(tier='goblin',p=gob.model),_v.drop(columns=['mkt_over'],errors='ignore')])
+card=pd.concat([std.assign(tier='value' if VALUE else 'standard',p=std.q.round(4)),gob.assign(tier='goblin',p=gob.model),_v.drop(columns=['mkt_over'],errors='ignore')])
 # 11/23: one prop per player (keep the highest-p one). Two props on one player are correlated,
 # so they tend to split (cash one, lose the other); the open spots fill from the next-best players.
-card=card.sort_values('p',ascending=False).drop_duplicates('player')
+card['rank_']=np.where(card.tier=='value',0.5+card.edge_be,card.p)          # fair-price picks rank by edge over break-even, the rest by p
+card=card.sort_values('rank_',ascending=False).drop_duplicates('player')
 card=pd.concat([even,star[~star.player.isin(even.player)&~star.player.isin(card.player)],card[~card.player.isin(even.player)]])   # 12/16: a player in an even-money pick keeps only that one
 # ---- price + EV for each play (book odds of that side, from the props pull) ----
 _AB={'Points':'PTS','Rebounds':'REB','Assists':'AST','Points + Assists':'PA','Points + Rebounds':'PR','Rebounds + Assists':'RA','Pts + Reb + Ast':'PRA','Three Pointers':'3PM','Steals':'STL','Blocks':'BLK','Steals + Blocks':'Stl+Blk'}
@@ -124,14 +134,14 @@ def _price(r):
     return v if abs(v)>=100 and not (o[0]==-119 and o[1]==-119) else None
 def _ev(p,a): return None if a is None or pd.isna(a) else round(p*((a/100+1) if a>0 else (100/-a+1))-1,3)
 card['price']=[_price(r) for r in card.itertuples()]
-card['ev']=[_ev(p,a) if t in ('standard','even','star') else None for p,a,t in zip(card.p,card.price,card.tier)]
+card['ev']=[_ev(p,a) if t in ('standard','value','even','star') else None for p,a,t in zip(card.p,card.price,card.tier)]
 # rank: EV when a price exists, otherwise edge over a ~54.5% break-even (DFS); keep the 10 best
-card['score']=card.p   # standard p = q (side-calibrated chance blended 50/50 with the market, 11/15); goblins = model
-_jc=(card.tier=='standard')&card.price.notna()&(pd.to_numeric(card.price,errors='coerce')<MAX_JUICE)   # also catches the 3PM volume Overs
+card['score']=card['rank_'].where(card['rank_'].notna(),card.p)   # standard p = q (side-calibrated chance blended 50/50 with the market, 11/15); goblins = model
+_jc=(card.tier=='standard')&card.price.notna()&(pd.to_numeric(card.price,errors='coerce')<(VAL_LO if VALUE else MAX_JUICE))   # also catches the 3PM volume Overs
 card=card[~_jc]
 card=pd.concat([card[card.tier=='even'].sort_values('model',ascending=False),                          # 12/16: even-money picks lead the card (starred)
                 card[card.tier=='star'].sort_values('model',ascending=False).head(STAR_N),          # then up to 2 star-out Overs
-                card[~card.tier.isin(['even','star'])].sort_values('score',ascending=False).head(10-EVEN_N)])         # then up to 5 regular picks at -134 or better
+                card[~card.tier.isin(['even','star'])].sort_values('score',ascending=False).head(10-EVEN_N)])         # then up to 5 regular picks (fair price from 12/17)
 card['top']=[i<5 for i in range(len(card))]
 # EV+ props (any side the model likes at a price that pays more than its real chance), incl. plus-money sides like 1+ threes
 _r=[]
@@ -154,7 +164,7 @@ except Exception: pass
 try:
     from shadow import tag as _stag; card['shadow']=_stag(card).values
 except Exception as e: print('shadow tag skipped:',e); card['shadow']=''
-_cols=['game','team','player','stat','tier','line','side','p','price','ev','top','shadow','mean','lo','hi','min','gap','where','vol3','star_note']
+_cols=['game','team','player','stat','tier','line','side','p','price','ev','top','shadow','mean','lo','hi','min','gap','where','vol3','star_note','model','need','edge_be']
 card=card[~card.game.isin(_started)][[c for c in _cols if c in card]]
 if _started and os.path.exists(f'{D}/card.csv'):          # games already tipped keep the card that was posted before tip
     _old=pd.read_csv(f'{D}/card.csv'); card=pd.concat([_old[_old.game.isin(_started)][[c for c in _cols if c in _old]],card])
