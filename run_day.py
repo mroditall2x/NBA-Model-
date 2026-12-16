@@ -91,7 +91,7 @@ EVEN_LO,EVEN_HI,EVEN_N,MAX_JUICE=100,125,5,-134
 even=std[(std.px>=EVEN_LO)&(std.px<=EVEN_HI)].sort_values('model',ascending=False).drop_duplicates('player').head(EVEN_N)
 even=even.assign(tier='even',p=even.q.round(4),where='Kalshi / Novig / books')
 # 12/16 STAR-OUT OVERS (Deon: the card was ~85% Unders): star ruled out, model on the Over, his per-minute rate on that stat up
-#  15%+ without the star, price -134 to +125. Best STAR_N by model chance, players not already on the card; they take regular spots.
+#  15%+ without the star, price -134 to +125. Best STAR_N by model chance, players not already on the card; added ON TOP (12 picks max).
 #  Replay 37 boards: best 2 a night 16-10, +3.4u (all that pass the filters, any price: 50-43, -3.5u -> keep it to the best 2).
 STAR_N=2
 star=std[(std.side=='More')&(std.lift>=0.15)&(std.px>=MAX_JUICE)&(std.px<=EVEN_HI)].sort_values('model',ascending=False).drop_duplicates('player')
@@ -130,8 +130,8 @@ card['score']=card.p   # standard p = q (side-calibrated chance blended 50/50 wi
 _jc=(card.tier=='standard')&card.price.notna()&(pd.to_numeric(card.price,errors='coerce')<MAX_JUICE)   # also catches the 3PM volume Overs
 card=card[~_jc]
 card=pd.concat([card[card.tier=='even'].sort_values('model',ascending=False),                          # 12/16: even-money picks lead the card (starred)
-                _st:=card[card.tier=='star'].sort_values('model',ascending=False).head(STAR_N),          # then up to 2 star-out Overs
-                card[~card.tier.isin(['even','star'])].sort_values('score',ascending=False).head(10-EVEN_N-len(_st))])         # then up to 5 regular picks at -134 or better
+                card[card.tier=='star'].sort_values('model',ascending=False).head(STAR_N),          # then up to 2 star-out Overs
+                card[~card.tier.isin(['even','star'])].sort_values('score',ascending=False).head(10-EVEN_N)])         # then up to 5 regular picks at -134 or better
 card['top']=[i<5 for i in range(len(card))]
 # EV+ props (any side the model likes at a price that pays more than its real chance), incl. plus-money sides like 1+ threes
 _r=[]
