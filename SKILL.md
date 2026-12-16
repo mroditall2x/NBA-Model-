@@ -803,3 +803,10 @@ if __name__ == '__main__':
 - Tier `star`: star ruled out, model on the Over, his per-minute rate on that stat up 15%+ without the star, passes the usual filters, price -134 to +125. Best 2 a night by model chance, players not already on the card. They are added on top: 12 max (up to 5 even + 2 star + 5 regular).
 - Why: with the 12/16 rules the card was 272 Unders / 49 Overs on 37 replayed boards (regular half 137-10).
 - Full-card replay: star 15-10 (+2.6u) on top of 169-150 (+10.2u) = 184-160, +12.8u. Swapping them for regular picks instead was +5.5u (the regular picks pushed out had gone 15-5), so Deon chose on top. Small sample: watch the `star` row in performance.md 'By tier' and revisit after ~30 picks.
+
+## 12/16/26: main starter out, all teams (main_out.py)
+- Deon: do the Sengun with/without check for every team when a main starter is out; show only the big movers, track all starters in the background.
+- Main starter = 3+ games, 24+ min, starts half his games. `slate/MMDD/main_out.csv` = every starter (out, questionable, active); `main_out_big.csv` = big movers only (top 3 per absent starter). `missed` = games in a row already missed.
+- Information only: it does not touch the card, the projections or the star-out rule (without_star.py).
+- Graded every morning into `main_out_log.csv` / `main_out_report.md` (each teammate prop graded as an Over).
+- Backfill 10/31-12/15, 40 slates: rate up 15%+ Overs 1587-1607 (-169.6u), so a usage jump alone is already in the line. Rate up 15%+ AND model on the Over 703-621 (-30.1u); PTS 115-80 (+20.2u) was the best stat, but it was picked after looking. No units until it holds live.
