@@ -62,14 +62,14 @@ if 'vol3' not in B: B['vol3']=float('nan')
 ok&=~((B.stat=='3PM')&(B.side=='Less')&(((B.line==1.5)&(B.vol3>=4.5))|((B.line==2.5)&(B.vol3>=6.5))))
 # 12/16 star out (without_star.py): no Under on a stat where his per-minute rate in games WITHOUT the missing star is up 15%+
 #  (model Unders there: 300-287, -40.4u at flat 1u on 11/01-12/15 boards; research/without_star.md). Note shown on the card.
-B['star_note']=''
+B['star_note']=''; B['lift']=np.nan
 try:
     import without_star as _ws
     _W=_ws.lookup(pd.read_csv(f'{D}/without_star.csv')) if os.path.exists(f'{D}/without_star.csv') else {}
     _h=[_W.get((r.team,_ws.norm(str(r.player)))) for r in B.itertuples()]
     B['star_note']=[_ws.note(h,st) if h else '' for h,st in zip(_h,B.stat)]
     _lf=np.array([float(h.get(f'lift_{st}',np.nan)) if h else np.nan for h,st in zip(_h,B.stat)])
-    ok&=~((B.side=='Less')&(_lf>=_ws.LIFT))
+    B['lift']=_lf; ok&=~((B.side=='Less')&(_lf>=_ws.LIFT))
 except Exception as e: print('star-out check skipped:',e)
 std=B[ok&B.type.isin(['PP standard','book line'])&~B.stat.isin(['STL','BLK','STL+BLK'])].copy()
 # 11/15 side-specific calibration + market-agreement ranking (from 11/12 branch card-calibration-market):
@@ -90,6 +90,12 @@ std=std[(std.o.abs()>=100)&(std.u.abs()>=100)]                   # junk feed odd
 EVEN_LO,EVEN_HI,EVEN_N,MAX_JUICE=100,125,5,-134
 even=std[(std.px>=EVEN_LO)&(std.px<=EVEN_HI)].sort_values('model',ascending=False).drop_duplicates('player').head(EVEN_N)
 even=even.assign(tier='even',p=even.q.round(4),where='Kalshi / Novig / books')
+# 12/16 STAR-OUT OVERS (Deon: the card was ~85% Unders): star ruled out, model on the Over, his per-minute rate on that stat up
+#  15%+ without the star, price -134 to +125. Best STAR_N by model chance, players not already on the card; they take regular spots.
+#  Replay 37 boards: best 2 a night 16-10, +3.4u (all that pass the filters, any price: 50-43, -3.5u -> keep it to the best 2).
+STAR_N=2
+star=std[(std.side=='More')&(std.lift>=0.15)&(std.px>=MAX_JUICE)&(std.px<=EVEN_HI)].sort_values('model',ascending=False).drop_duplicates('player')
+star=star.assign(tier='star',p=star.q.round(4))
 std=std[(std.cal>=0.56)&(std.market>=0.50)&(std.px>=MAX_JUICE)]   # 12/16: was -150; with the even picks, replay +0.9u at -150 vs +12.2u at -134
 gob=B[ok&(B.type=='goblin')&(B.model>=0.84)]
 # volume Overs (11/14): 3PM Over 1.5 when vol3>=5.5 and the market prices the Over at 60% or less.
@@ -103,7 +109,7 @@ card=pd.concat([std.assign(tier='standard',p=std.q.round(4)),gob.assign(tier='go
 # 11/23: one prop per player (keep the highest-p one). Two props on one player are correlated,
 # so they tend to split (cash one, lose the other); the open spots fill from the next-best players.
 card=card.sort_values('p',ascending=False).drop_duplicates('player')
-card=pd.concat([even,card[~card.player.isin(even.player)]])   # 12/16: a player in an even-money pick keeps only that one
+card=pd.concat([even,star[~star.player.isin(even.player)&~star.player.isin(card.player)],card[~card.player.isin(even.player)]])   # 12/16: a player in an even-money pick keeps only that one
 # ---- price + EV for each play (book odds of that side, from the props pull) ----
 _AB={'Points':'PTS','Rebounds':'REB','Assists':'AST','Points + Assists':'PA','Points + Rebounds':'PR','Rebounds + Assists':'RA','Pts + Reb + Ast':'PRA','Three Pointers':'3PM','Steals':'STL','Blocks':'BLK','Steals + Blocks':'Stl+Blk'}
 _px={}
@@ -118,13 +124,14 @@ def _price(r):
     return v if abs(v)>=100 and not (o[0]==-119 and o[1]==-119) else None
 def _ev(p,a): return None if a is None or pd.isna(a) else round(p*((a/100+1) if a>0 else (100/-a+1))-1,3)
 card['price']=[_price(r) for r in card.itertuples()]
-card['ev']=[_ev(p,a) if t in ('standard','even') else None for p,a,t in zip(card.p,card.price,card.tier)]
+card['ev']=[_ev(p,a) if t in ('standard','even','star') else None for p,a,t in zip(card.p,card.price,card.tier)]
 # rank: EV when a price exists, otherwise edge over a ~54.5% break-even (DFS); keep the 10 best
 card['score']=card.p   # standard p = q (side-calibrated chance blended 50/50 with the market, 11/15); goblins = model
 _jc=(card.tier=='standard')&card.price.notna()&(pd.to_numeric(card.price,errors='coerce')<MAX_JUICE)   # also catches the 3PM volume Overs
 card=card[~_jc]
 card=pd.concat([card[card.tier=='even'].sort_values('model',ascending=False),                          # 12/16: even-money picks lead the card (starred)
-                card[card.tier!='even'].sort_values('score',ascending=False).head(10-EVEN_N)])         # then up to 5 regular picks at -134 or better
+                _st:=card[card.tier=='star'].sort_values('model',ascending=False).head(STAR_N),          # then up to 2 star-out Overs
+                card[~card.tier.isin(['even','star'])].sort_values('score',ascending=False).head(10-EVEN_N-len(_st))])         # then up to 5 regular picks at -134 or better
 card['top']=[i<5 for i in range(len(card))]
 # EV+ props (any side the model likes at a price that pays more than its real chance), incl. plus-money sides like 1+ threes
 _r=[]

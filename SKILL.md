@@ -798,3 +798,8 @@ if __name__ == '__main__':
 ## 12/16/26: star out = with/without splits (without_star.py)
 - When a star is out, `slate/MMDD/without_star.csv` shows each teammate's minutes, usage, PTS/REB/AST/STL/BLK/FGA with vs without him (this + last season, same team).
 - Card: no Under on a stat where his per-minute rate without the star is up 15%+. `star_note` column in card.csv shows the split for each pick. Projections are not changed (history made them worse). Study: research/without_star.md.
+
+## 12/16/26: star-out Overs on the card (Deon: "everything can't be an under")
+- Tier `star`: star ruled out, model on the Over, his per-minute rate on that stat up 15%+ without the star, passes the usual filters, price -134 to +125. Best 2 a night by model chance, players not already on the card. They take regular spots, so the card stays at 10 max (5 even + up to 2 star + the rest regular).
+- Why: with the 12/16 rules the card was 272 Unders / 49 Overs on 37 replayed boards (regular half 137-10).
+- Full-card replay: star 15-10 (+2.6u), but the 20 regular picks they pushed out had gone 15-5, so the whole card went 169-155 +5.5u vs 169-150 +10.2u without them. Small samples: watch the `star` row in performance.md 'By tier' and revisit after ~30 picks (option: add them on top, 12 max, instead of swapping).

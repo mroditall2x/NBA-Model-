@@ -32,7 +32,7 @@ def day(DATE):
     for src, f in (('live', f'{D}/card.csv'), ('shadow', f'{D}/shadow_card.csv')):
         if not os.path.exists(f): continue
         C = pd.read_csv(f)
-        if 'tier' in C: C = C[C.tier.isin(['standard', 'even'])]
+        if 'tier' in C: C = C[C.tier.isin(['standard', 'even', 'star'])]
         C = C[['player', 'stat', 'line', 'side']].merge(O[['player', 'stat', 'line', 'nv_over']].rename(columns={'line': 'line_open', 'nv_over': 'nv_open'}), on=['player', 'stat'], how='left')
         C = C.merge(N[['player', 'stat', 'line', 'nv_over']].rename(columns={'line': 'line_close', 'nv_over': 'nv_close'}), on=['player', 'stat'], how='left')
         sg = np.where(C.side == 'More', 1, -1)

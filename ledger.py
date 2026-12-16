@@ -34,7 +34,7 @@ def payout(a):  # profit on a 1-unit win at American odds a
 
 def price_info(tier, price):
     if price == price and price is not None and abs(float(price)) >= 100: return float(price), 'book'
-    if tier == 'standard': return float(DFS_PRICE), 'assumed_dfs'
+    if tier in ('standard', 'star'): return float(DFS_PRICE), 'assumed_dfs'
     return None, 'none'
 
 
