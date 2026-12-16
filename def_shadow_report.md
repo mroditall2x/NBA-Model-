@@ -9,7 +9,7 @@ Shadow: live mean x factor (opponent vs the player's type, per 36 vs his own nor
 | right side, adjusted props | 0.527 | 0.5237 |
 | right side, factor 3%+ (n=12836) | 0.5235 | 0.5196 |
 | avg P(over)  (actual 0.480) | 0.4705 | 0.473 |
-| stat bias, proj - actual | 0.02325 | 0.06548 |
+| stat bias, proj - actual | 0.0232 | 0.06543 |
 
 Shadow minus live Brier: +0.0027 (95% by day +0.0017 to +0.0038; below 0 = shadow better)
 Sides flipped by the factor: 3390; shadow side won 49.0%
