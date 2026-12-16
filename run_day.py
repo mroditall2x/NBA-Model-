@@ -70,7 +70,15 @@ std['cal']=np.where(std.side=='Less',np.where(std.adj>0.62,0.62-(std.adj-0.62),s
 std['px']=np.where((std.o==-119)&(std.u==-119),-119,np.where(std.side=='More',std.o,std.u))
 std['q']=0.5*std.cal+0.5*std.market
 std=std[(std.o.abs()>=100)&(std.u.abs()>=100)]                   # junk feed odds (e.g. -1) give a fake market chance
-std=std[(std.cal>=0.56)&(std.market>=0.50)&(std.px>=-150)]
+# 12/16 EVEN-MONEY picks (Deon: stop paying -135 to -175, play near-even prices): model's side pays +100 to +125, same
+#  injury/minutes/role filters (ok), best 5 by model chance, one per player. Replay of 37 saved boards 11/03-12/15 vs ESPN
+#  box (in-play pulls removed), flat 1u at the median book price: 94-79, +21.3u, +12.3% ROI (95% range -5% to +27%; both
+#  halves up). All qualifying picks without the top-5 cut were 221-255, -18.8u: never widen past the best 5.
+#  Only worth it at the plus price (Kalshi / Novig / book), NOT at PrizePicks/Underdog's flat -119.
+EVEN_LO,EVEN_HI,EVEN_N,MAX_JUICE=100,125,5,-134
+even=std[(std.px>=EVEN_LO)&(std.px<=EVEN_HI)].sort_values('model',ascending=False).drop_duplicates('player').head(EVEN_N)
+even=even.assign(tier='even',p=even.q.round(4),where='Kalshi / Novig / books')
+std=std[(std.cal>=0.56)&(std.market>=0.50)&(std.px>=MAX_JUICE)]   # 12/16: was -150; with the even picks, replay +0.9u at -150 vs +12.2u at -134
 gob=B[ok&(B.type=='goblin')&(B.model>=0.84)]
 # volume Overs (11/14): 3PM Over 1.5 when vol3>=5.5 and the market prices the Over at 60% or less.
 # Backtest: 63% hit vs 54% market (68 props, 11 slates). In-sample, so p is set to 0.60 and max 2 a night.
@@ -83,6 +91,7 @@ card=pd.concat([std.assign(tier='standard',p=std.q.round(4)),gob.assign(tier='go
 # 11/23: one prop per player (keep the highest-p one). Two props on one player are correlated,
 # so they tend to split (cash one, lose the other); the open spots fill from the next-best players.
 card=card.sort_values('p',ascending=False).drop_duplicates('player')
+card=pd.concat([even,card[~card.player.isin(even.player)]])   # 12/16: a player in an even-money pick keeps only that one
 # ---- price + EV for each play (book odds of that side, from the props pull) ----
 _AB={'Points':'PTS','Rebounds':'REB','Assists':'AST','Points + Assists':'PA','Points + Rebounds':'PR','Rebounds + Assists':'RA','Pts + Reb + Ast':'PRA','Three Pointers':'3PM','Steals':'STL','Blocks':'BLK','Steals + Blocks':'Stl+Blk'}
 _px={}
@@ -97,11 +106,14 @@ def _price(r):
     return v if abs(v)>=100 and not (o[0]==-119 and o[1]==-119) else None
 def _ev(p,a): return None if a is None or pd.isna(a) else round(p*((a/100+1) if a>0 else (100/-a+1))-1,3)
 card['price']=[_price(r) for r in card.itertuples()]
-card['ev']=[_ev(p,a) if t=='standard' else None for p,a,t in zip(card.p,card.price,card.tier)]
+card['ev']=[_ev(p,a) if t in ('standard','even') else None for p,a,t in zip(card.p,card.price,card.tier)]
 # rank: EV when a price exists, otherwise edge over a ~54.5% break-even (DFS); keep the 10 best
 card['score']=card.p   # standard p = q (side-calibrated chance blended 50/50 with the market, 11/15); goblins = model
-card=card.sort_values('score',ascending=False).head(10)
-card['top']=False; card.loc[card.index[:5],'top']=True
+_jc=(card.tier=='standard')&card.price.notna()&(pd.to_numeric(card.price,errors='coerce')<MAX_JUICE)   # also catches the 3PM volume Overs
+card=card[~_jc]
+card=pd.concat([card[card.tier=='even'].sort_values('model',ascending=False),                          # 12/16: even-money picks lead the card (starred)
+                card[card.tier!='even'].sort_values('score',ascending=False).head(10-EVEN_N)])         # then up to 5 regular picks at -134 or better
+card['top']=[i<5 for i in range(len(card))]
 # EV+ props (any side the model likes at a price that pays more than its real chance), incl. plus-money sides like 1+ threes
 _r=[]
 for r in B[ok&B.type.isin(['PP standard','book line'])&B.p_over.notna()].itertuples():

@@ -786,3 +786,11 @@ if __name__ == '__main__':
 - clv.py tracks closing-line value for live + shadow picks (clv_log.csv / clv_report.md); the old line_moves.py columns in card.csv were wiped by rebuilds.
 - Switch live only if shadow leads on units AND CLV after 2+ weeks.
 - 12/13/26 minutes study (research/minutes/minutes_study.md): model's own minutes lag role changes (role up -2.5, role down +3.0, new starter -4.8). Shadow (min_shadow.py): pull model minutes 60% toward last 5 games, keep 50/50 market blend. Backfill 11/04-12/10: minutes MAE 4.23 -> 4.13, Brier 0.2509 -> 0.2497 (beats market .2504). Runs daily as a shadow; switch only if it stays ahead 2+ weeks live.
+
+## 12/16/26: even-money picks on the card (Deon's call: near-even prices instead of -135 to -175)
+- Card = up to 5 EVEN-MONEY picks first (tier `even`, starred) + up to 5 regular picks. Was: 10 regular picks at -150 or better.
+- Even pick = model's side pays +100 to +125 at the median book price, passes the usual injury/minutes/role filters, best 5 by model chance, one per player. Card p is the calibrated/market blend (~.50-.55), so do not apply the .555 bar to them.
+- Regular standard picks now need -134 or better (was -150), 3PM volume Overs included. Goblins unchanged.
+- Replay, 37 saved boards 11/03-12/15, flat 1u, in-play pulls removed: even 94-79 (+21.3u, +12.3%, 95% range -5% to +27%); whole new card through the live code 170-152 (+9.5u, regular half 76-73, -11.8u); old rules 149-133 (-21.1u). Cuts were chosen on the same data, so expect less live. Qualifying picks beyond the top 5 made it a loser (221-255, -18.8u): do not widen.
+- Play them only at the plus price (Kalshi / Novig / book). At PrizePicks/Underdog's flat -119 they need ~54.3% and the edge is gone.
+- performance.md 'By tier' shows the `even` record.
