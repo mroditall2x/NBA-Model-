@@ -1,0 +1,24 @@
+name: main-out-test
+# One-off (12/16/26): run main_out.py on tonight's slate. Branch only; no odds credits; never touches the card.
+on:
+  push:
+    branches: [main-starter-out]
+    paths: ["main_out.py", ".github/workflows/main_out_test.yml"]
+permissions: {contents: write}
+env: {NBA_DATA: "${{ github.workspace }}/repo/nba", TZ: America/Chicago}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pandas pyarrow numpy scipy
+      - run: |
+          git clone --depth 1 --filter=blob:none --no-checkout https://github.com/sportsdataverse/hoopr-nba-data repo
+          cd repo && git checkout HEAD -- nba/player_box/parquet/player_box_2026.parquet nba/player_box/parquet/player_box_2027.parquet
+      - run: python3 main_out.py slate/1216 2026-12-16
+      - run: |
+          git config user.name "nba-bot"; git config user.email "nba-bot@users.noreply.github.com"
+          git add slate/1216/main_out.csv && git commit -m "main_out 1216" && git push
