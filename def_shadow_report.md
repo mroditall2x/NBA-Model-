@@ -1,5 +1,7 @@
 # Defense-by-player-type shadow vs live (2026-10-31 to 2026-12-15, 41 slates)
 
+**Stopped 2026-12-16.** Predictions were worse than the live model (Brier +0.0027, flipped sides won 49.0%). No longer run or graded; `defense_profile.py` and the log are kept for reference.
+
 Shadow: live mean x factor (opponent vs the player's type, per 36 vs his own norm). Test only; card unchanged.
 
 | measure | live | shadow |

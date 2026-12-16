@@ -34,7 +34,6 @@ os.environ['NO_OUTGUESS']='1'; os.environ['SAVE_SIM']='1'
 sh(f'python3 slate1021.py {DATE} {D} > {D}/p1.log'); sh(f'python3 blend_minutes.py {D}')
 sh(f'python3 slate1021.py {DATE} {D} --blend > {D}/p2.log'); sh(f'python3 dvp.py {D}'); sh(f'python3 card_slate.py {D} > /dev/null')
 subprocess.run(f'python3 min_shadow.py run {DATE} {D} > {D}/min_shadow.log 2>&1', shell=True)   # minutes shadow test (12/13; never changes the card)
-subprocess.run(f'python3 defense_profile.py run {DATE} {D} > {D}/def_shadow.log 2>&1', shell=True)   # defense-by-player-type shadow (12/13; never changes the card)
 subprocess.run(f'python3 boom.py {D}', shell=True)
 subprocess.run(f'python3 longshot.py {D} > {D}/longshot.log', shell=True)   # separate long-shot section (same-player alt combos)
 subprocess.run(f'python3 style.py {D} {DATE} > {D}/style.log 2>&1', shell=True)   # play-style tracking (notes + log only, never changes the card)
