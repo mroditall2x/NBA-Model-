@@ -97,6 +97,7 @@ def grade(X, D, DATE, src):
     bx = f'{D}/espn_box.csv'
     if not len(X) or not (os.path.exists(bx) and os.path.exists(f'{D}/board_all.csv')): return pd.DataFrame()
     Y = big(X); Y = Y[Y.status == 'out'].assign(k=lambda z: z.player.map(norm)); B = pd.read_csv(f'{D}/board_all.csv')
+    if not {'model', 'side', 'line', 'stat', 'player', 'team'} <= set(B.columns): return pd.DataFrame()
     A = pd.read_csv(bx); A = A[A.minutes > 0].assign(k=lambda z: z.player.map(norm)).drop_duplicates('k').set_index('k'); rows = []
     for b in B.itertuples():
         k = norm(str(b.player)); m = Y[(Y.k == k) & (Y.team == b.team)]
@@ -107,7 +108,7 @@ def grade(X, D, DATE, src):
         o = pd.to_numeric(getattr(b, 'o', np.nan), errors='coerce'); o = o if pd.notna(o) and abs(o) >= 100 else np.nan
         res = 'Push' if v == ln else 'Win' if v > ln else 'Loss'; pay = (o / 100 if o > 0 else 100 / -o) if pd.notna(o) else np.nan
         rows.append(dict(date=DATE, src=src, game=b.game, team=b.team, out=m.out, out_pts=m.out_pts, missed=m.missed, player=b.player, stat=b.stat, line=ln, lift=m[f'lift_{b.stat}'], g_wo=m.g_wo,
-                         big=bool(m.big), model_side=b.side, p_over=b.p_over, over_price=o, actual=v, over=res, units=0 if res == 'Push' else pay if res == 'Win' else -1 if pd.notna(o) else np.nan))
+                         big=bool(m.big), model_side=b.side, p_over=round(float(b.model) if b.side == 'More' else 1 - float(b.model), 3), over_price=o, actual=v, over=res, units=0 if res == 'Push' else pay if res == 'Win' else -1 if pd.notna(o) else np.nan))
     return pd.DataFrame(rows)
 
 
