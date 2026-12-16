@@ -1,6 +1,6 @@
 # Review calls: did AGREE / SKIP help?
 
-_Built by `review_grade.py` from `review_log.csv` (logging started 2026-11-30). 166 graded calls, 1 pending. AGREE units use the recommended size; SKIP and LEAN rows are a hypothetical flat 1u on the same price basis (book price on Kalshi/Novig/moneyline, -120 on PrizePicks/Underdog)._
+_Built by `review_grade.py` from `review_log.csv` (logging started 2026-11-30). 167 graded calls, 0 pending. AGREE units use the recommended size; SKIP and LEAN rows are a hypothetical flat 1u on the same price basis (book price on Kalshi/Novig/moneyline, -120 on PrizePicks/Underdog)._
 
 ## The question
 
@@ -44,7 +44,7 @@ If SKIP keeps hitting as often as AGREE, the skip rules are not adding anything.
 | longshot LEAN | 5-17 | 22.7% | +0.00 |
 | ml AGREE | 2-3 | 40.0% | -0.77 |
 | ml SKIP | 0-1 | 0.0% | -1.00 |
-| total LEAN | 7-6 | 53.8% | -0.09 |
+| total LEAN | 8-6 | 57.1% | +0.74 |
 
 ### By day (props, AGREE + SKIP + LEAN together)
 

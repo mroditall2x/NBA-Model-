@@ -1,22 +1,22 @@
-# Minutes shadow vs live (2026-11-04 to 2026-12-14, 37 slates)
+# Minutes shadow vs live (2026-11-04 to 2026-12-15, 38 slates)
 
 Shadow: model minutes pulled 60% toward last 5 games played, then the same 50/50 market blend. Test only; card unchanged.
 
 | measure | live | shadow |
 |---|---|---|
-| players graded (minutes) | 3155 | 3155 |
-| minutes MAE | 4.233 | 4.129 |
-| minutes bias (proj - actual) | 0.1917 | 0.1666 |
-| props graded | 1.962e+04 | 1.962e+04 |
-| Brier vs result (lower = better; market 0.2504) | 0.2512 | 0.2499 |
-| avg P(over)  (actual 0.480) | 0.4708 | 0.4703 |
-| stat bias, proj - actual | 0.019 | 0.00861 |
+| players graded (minutes) | 3181 | 3181 |
+| minutes MAE | 4.226 | 4.121 |
+| minutes bias (proj - actual) | 0.1864 | 0.1611 |
+| props graded | 1.976e+04 | 1.976e+04 |
+| Brier vs result (lower = better; market 0.2503) | 0.2513 | 0.2499 |
+| avg P(over)  (actual 0.480) | 0.4706 | 0.4701 |
+| stat bias, proj - actual | 0.02067 | 0.01012 |
 
-Shadow minus live Brier: -0.0013 (95% by day -0.0022 to -0.0004; below 0 = shadow better)
+Shadow minus live Brier: -0.0014 (95% by day -0.0022 to -0.0005; below 0 = shadow better)
 
 | props | n | live Brier | shadow Brier |
 |---|---|---|---|
-| live leans Over | 7199 | 0.2505 | 0.2494 |
-| live leans Under | 12417 | 0.2516 | 0.2502 |
+| live leans Over | 7247 | 0.2507 | 0.2496 |
+| live leans Under | 12514 | 0.2516 | 0.2501 |
 
 Switch live only if minutes MAE AND Brier both stay better over 2+ more weeks of live (not backfilled) slates.
