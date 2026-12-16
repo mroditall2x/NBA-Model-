@@ -46,6 +46,7 @@ if os.path.exists(f'{D}/fb_odds.json'):
         import datetime as _d2; _now=_d2.datetime.now(_d2.timezone.utc)
         _st={f"{g['away']}@{g['home']}" for g in json.load(open(f'{D}/lines.json'))['games'] if _d2.datetime.fromisoformat(g['commence'].replace('Z','+00:00'))<_now}
         _new=pd.read_csv(f'{D}/fb_priced.csv'); pd.concat([_fbold[_fbold.game.isin(_st)],_new[~_new.game.isin(_st)]]).to_csv(f'{D}/fb_priced.csv',index=False)
+subprocess.run(f'python3 without_star.py {D} {DATE} > {D}/without_star.log 2>&1', shell=True)   # 12/16: teammates' splits when a star is out
 # ---- card rules (from graded history)
 B=pd.read_csv(f'{D}/board_all.csv'); B['flags']=B['flags'].fillna('')
 B['adj']=0.5+0.6*(B.model-0.5)                       # calibration shrink (k=0.6)
@@ -59,6 +60,17 @@ ok&=~((B.side=='More')&B['flags'].str.contains('teammate back'))
 # Model 3PM Unders at 1.5 hit 45% when vol3>=4.5 (64% below); at 2.5 hit 46% when vol3>=6.5 (58% below).
 if 'vol3' not in B: B['vol3']=float('nan')
 ok&=~((B.stat=='3PM')&(B.side=='Less')&(((B.line==1.5)&(B.vol3>=4.5))|((B.line==2.5)&(B.vol3>=6.5))))
+# 12/16 star out (without_star.py): no Under on a stat where his per-minute rate in games WITHOUT the missing star is up 15%+
+#  (model Unders there: 300-287, -40.4u at flat 1u on 11/01-12/15 boards; research/without_star.md). Note shown on the card.
+B['star_note']=''
+try:
+    import without_star as _ws
+    _W=_ws.lookup(pd.read_csv(f'{D}/without_star.csv')) if os.path.exists(f'{D}/without_star.csv') else {}
+    _h=[_W.get((r.team,_ws.norm(str(r.player)))) for r in B.itertuples()]
+    B['star_note']=[_ws.note(h,st) if h else '' for h,st in zip(_h,B.stat)]
+    _lf=np.array([float(h.get(f'lift_{st}',np.nan)) if h else np.nan for h,st in zip(_h,B.stat)])
+    ok&=~((B.side=='Less')&(_lf>=_ws.LIFT))
+except Exception as e: print('star-out check skipped:',e)
 std=B[ok&B.type.isin(['PP standard','book line'])&~B.stat.isin(['STL','BLK','STL+BLK'])].copy()
 # 11/15 side-specific calibration + market-agreement ranking (from 11/12 branch card-calibration-market):
 #  Unders: calibrated fine up to adj .62, but .62-.66 hit 52.6% and .66+ 40.5% -> fold anything above .62 back down.
@@ -135,7 +147,7 @@ except Exception: pass
 try:
     from shadow import tag as _stag; card['shadow']=_stag(card).values
 except Exception as e: print('shadow tag skipped:',e); card['shadow']=''
-_cols=['game','team','player','stat','tier','line','side','p','price','ev','top','shadow','mean','lo','hi','min','gap','where','vol3']
+_cols=['game','team','player','stat','tier','line','side','p','price','ev','top','shadow','mean','lo','hi','min','gap','where','vol3','star_note']
 card=card[~card.game.isin(_started)][[c for c in _cols if c in card]]
 if _started and os.path.exists(f'{D}/card.csv'):          # games already tipped keep the card that was posted before tip
     _old=pd.read_csv(f'{D}/card.csv'); card=pd.concat([_old[_old.game.isin(_started)][[c for c in _cols if c in _old]],card])

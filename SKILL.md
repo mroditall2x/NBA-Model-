@@ -794,3 +794,7 @@ if __name__ == '__main__':
 - Replay, 37 saved boards 11/03-12/15, flat 1u, in-play pulls removed: even 94-79 (+21.3u, +12.3%, 95% range -5% to +27%); whole new card through the live code 170-152 (+9.5u, regular half 76-73, -11.8u); old rules 149-133 (-21.1u). Cuts were chosen on the same data, so expect less live. Qualifying picks beyond the top 5 made it a loser (221-255, -18.8u): do not widen.
 - Play them only at the plus price (Kalshi / Novig / book). At PrizePicks/Underdog's flat -119 they need ~54.3% and the edge is gone.
 - performance.md 'By tier' shows the `even` record.
+
+## 12/16/26: star out = with/without splits (without_star.py)
+- When a star is out, `slate/MMDD/without_star.csv` shows each teammate's minutes, usage, PTS/REB/AST/STL/BLK/FGA with vs without him (this + last season, same team).
+- Card: no Under on a stat where his per-minute rate without the star is up 15%+. `star_note` column in card.csv shows the split for each pick. Projections are not changed (history made them worse). Study: research/without_star.md.
