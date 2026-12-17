@@ -9,10 +9,10 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-17,DAL@PHI,DAL,Caleb Martin,REB,4.5,Less,10,4,4.4,0.278,F,PHI,0.949,False,False,OK,,cleared 4.5 REB in 4 of last 10
 2026-12-17,DAL@PHI,PHI,Joel Embiid,REB,8.5,More,10,5,8.9,0.5,C,DAL,0.989,False,False,,,cleared 8.5 REB in 5 of last 10
 2026-12-17,DAL@PHI,PHI,Tyrese Maxey,REB,3.5,More,10,4,3.4,0.538,G,DAL,1.054,True,True,,,cleared 3.5 REB in 4 of last 10
-2026-12-17,DAL@PHI,DAL,Santi Aldama,REB,3.5,Less,10,3,2.9,0.312,F,PHI,0.949,False,False,OK,,cleared 3.5 REB in 3 of last 10
+2026-12-17,DAL@PHI,DAL,Santi Aldama,REB,3.5,More,10,3,2.9,0.312,F,PHI,0.949,False,False,,,cleared 3.5 REB in 3 of last 10
 2026-12-17,DAL@PHI,DAL,Zaccharie Risacher,REB,4.5,More,10,4,4.1,0.52,F,PHI,0.949,False,False,,,cleared 4.5 REB in 4 of last 10
 2026-12-17,DAL@PHI,DAL,Morez Johnson Jr.,REB,6.5,Less,10,4,5.5,0.25,F,PHI,0.949,False,False,OK,,cleared 6.5 REB in 4 of last 10
-2026-12-17,DAL@PHI,PHI,LeBron James,REB,6.5,Less,10,4,5.6,0.571,F,DAL,1.001,False,True,OK,,cleared 6.5 REB in 4 of last 10
+2026-12-17,DAL@PHI,PHI,LeBron James,REB,6.5,More,10,4,5.6,0.571,F,DAL,1.001,False,True,,,cleared 6.5 REB in 4 of last 10
 2026-12-17,DAL@PHI,PHI,VJ Edgecombe,REB,5.5,More,10,4,4.8,0.538,G,DAL,1.054,True,True,,,cleared 5.5 REB in 4 of last 10
 2026-12-17,DAL@PHI,DAL,Cooper Flagg,REB,6.5,More,10,7,6.6,0.542,F,PHI,0.949,False,False,,,cleared 6.5 REB in 7 of last 10
 2026-12-17,DAL@PHI,DAL,Naji Marshall,REB,2.5,More,10,3,1.7,0.409,F,PHI,0.949,False,False,,,cleared 2.5 REB in 3 of last 10
@@ -81,20 +81,20 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-17,ATL@DEN,DEN,Cameron Johnson,AST,2.5,Less,10,6,3.0,0.429,F,ATL,1.034,False,False,SKIP,clears this line often: 6 of 10,cleared 2.5 AST in 6 of last 10
 2026-12-17,ATL@DEN,DEN,Jamal Murray,AST,5.5,Less,10,4,4.4,0.522,G,ATL,0.914,False,False,OK,,cleared 5.5 AST in 4 of last 10
 2026-12-17,ATL@DEN,DEN,Nikola Jokic,AST,8.5,More,10,5,8.4,0.583,C,ATL,1.024,False,False,,,cleared 8.5 AST in 5 of last 10
-2026-12-17,ATL@DEN,DEN,Nikola Jokic,REB,11.5,Less,10,4,10.4,0.375,C,ATL,1.024,False,False,OK,,cleared 11.5 REB in 4 of last 10
-2026-12-17,ATL@DEN,DEN,Christian Braun,REB,4.5,Less,10,6,4.8,0.522,G,ATL,0.914,False,False,OK,,cleared 4.5 REB in 6 of last 10
+2026-12-17,ATL@DEN,DEN,Nikola Jokic,REB,11.5,More,10,4,10.4,0.375,C,ATL,1.024,False,False,,,cleared 11.5 REB in 4 of last 10
+2026-12-17,ATL@DEN,DEN,Christian Braun,REB,4.5,More,10,6,4.8,0.522,G,ATL,0.914,False,False,,,cleared 4.5 REB in 6 of last 10
 2026-12-17,ATL@DEN,DEN,Jamal Murray,REB,4.5,Less,10,3,3.2,0.478,G,ATL,0.914,False,False,OK,,cleared 4.5 REB in 3 of last 10
 2026-12-17,ATL@DEN,ATL,Nickeil Alexander-Walker,REB,3.5,Less,10,3,2.9,0.44,G,DEN,1.027,True,True,OK,DEN gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 3 of last 10
 2026-12-17,ATL@DEN,ATL,Onyeka Okongwu,REB,7.5,More,10,5,7.4,0.56,F,DEN,0.91,False,True,,,cleared 7.5 REB in 5 of last 10
 2026-12-17,ATL@DEN,DEN,Trevon Brazile,REB,6.5,Less,10,1,3.2,0.208,F,ATL,1.034,False,False,OK,,cleared 6.5 REB in 1 of last 10
 2026-12-17,ATL@DEN,ATL,Kingston Flemings,REB,3.5,Less,10,5,3.2,0.381,G,DEN,1.027,True,True,OK,DEN gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 5 of last 10
 2026-12-17,ATL@DEN,ATL,Luguentz Dort,REB,3.5,Less,10,4,3.0,0.304,G,DEN,1.027,True,False,OK,DEN gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 4 of last 10
-2026-12-17,ATL@DEN,DEN,Cameron Johnson,REB,3.5,Less,10,2,3.0,0.381,F,ATL,1.034,False,False,OK,,cleared 3.5 REB in 2 of last 10
+2026-12-17,ATL@DEN,DEN,Cameron Johnson,REB,3.5,More,10,2,3.0,0.381,F,ATL,1.034,False,False,,,cleared 3.5 REB in 2 of last 10
 2026-12-17,ATL@DEN,ATL,Aaron Wiggins,REB,3.5,More,10,4,3.1,0.48,G,DEN,1.027,True,False,,,cleared 3.5 REB in 4 of last 10
 2026-12-17,ATL@DEN,ATL,Dyson Daniels,REB,8.5,Less,10,6,9.2,0.56,G,DEN,1.027,True,True,OK,DEN gives up a lot of REB to Gs (lean against Under),cleared 8.5 REB in 6 of last 10
 2026-12-17,ATL@DEN,ATL,Onyeka Okongwu,RA,10.5,More,10,5,10.2,0.56,F,DEN,0.91,False,True,,,cleared 10.5 RA in 5 of last 10
-2026-12-17,ATL@DEN,DEN,Nikola Jokic,RA,20.5,Less,10,5,18.8,0.458,C,ATL,1.024,False,False,OK,,cleared 20.5 RA in 5 of last 10
-2026-12-17,ATL@DEN,DEN,Jamal Murray,RA,9.5,Less,10,1,7.6,0.391,G,ATL,0.914,False,False,OK,,cleared 9.5 RA in 1 of last 10
+2026-12-17,ATL@DEN,DEN,Nikola Jokic,RA,20.5,More,10,5,18.8,0.458,C,ATL,1.024,False,False,,,cleared 20.5 RA in 5 of last 10
+2026-12-17,ATL@DEN,DEN,Jamal Murray,RA,9.5,More,10,1,7.6,0.391,G,ATL,0.914,False,False,,,cleared 9.5 RA in 1 of last 10
 2026-12-17,ATL@DEN,ATL,Aaron Wiggins,RA,6.5,Less,10,3,5.1,0.4,G,DEN,1.027,True,False,OK,DEN gives up a lot of REB to Gs (lean against Under),cleared 6.5 RA in 3 of last 10
 2026-12-17,ATL@DEN,ATL,Dyson Daniels,RA,15.5,Less,10,3,15.3,0.24,G,DEN,1.027,True,True,OK,DEN gives up a lot of REB to Gs (lean against Under); teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 15.5 RA in 3 of last 10
 2026-12-17,ATL@DEN,DEN,Christian Braun,RA,7.5,Less,10,6,7.6,0.478,G,ATL,0.914,False,False,SKIP,clears this line often: 6 of 10,cleared 7.5 RA in 6 of last 10
@@ -105,7 +105,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-17,ATL@DEN,DEN,Trevon Brazile,RA,7.5,Less,10,1,3.4,0.208,F,ATL,1.034,False,False,OK,,cleared 7.5 RA in 1 of last 10
 2026-12-17,ATL@DEN,DEN,DeMar DeRozan,AST,2.5,Less,10,2,1.6,0.318,G,ATL,0.914,False,False,OK,,cleared 2.5 AST in 2 of last 10
 2026-12-17,ATL@DEN,ATL,Zuby Ejiofor,REB,4.5,Less,10,4,3.9,0.368,F,DEN,0.91,False,False,OK,,cleared 4.5 REB in 4 of last 10
-2026-12-17,ATL@DEN,DEN,DeMar DeRozan,RA,4.5,Less,10,5,3.9,0.591,G,ATL,0.914,False,False,OK,,cleared 4.5 RA in 5 of last 10
+2026-12-17,ATL@DEN,DEN,DeMar DeRozan,RA,4.5,More,10,5,3.9,0.591,G,ATL,0.914,False,False,,,cleared 4.5 RA in 5 of last 10
 2026-12-17,ATL@DEN,ATL,Luguentz Dort,RA,5.5,Less,10,2,3.6,0.261,G,DEN,1.027,True,False,OK,DEN gives up a lot of REB to Gs (lean against Under),cleared 5.5 RA in 2 of last 10
 2026-12-17,ATL@DEN,ATL,Corey Kispert,RA,4.5,Less,10,5,5.4,0.278,F,DEN,0.91,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 4.5 RA in 5 of last 10
 2026-12-17,ATL@DEN,ATL,Zuby Ejiofor,RA,5.5,Less,10,5,5.3,0.421,F,DEN,0.91,False,False,OK,,cleared 5.5 RA in 5 of last 10
