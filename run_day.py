@@ -47,6 +47,7 @@ if os.path.exists(f'{D}/fb_odds.json'):
         _new=pd.read_csv(f'{D}/fb_priced.csv'); pd.concat([_fbold[_fbold.game.isin(_st)],_new[~_new.game.isin(_st)]]).to_csv(f'{D}/fb_priced.csv',index=False)
 subprocess.run(f'python3 without_star.py {D} {DATE} > {D}/without_star.log 2>&1', shell=True)   # 12/16: teammates' splits when a star is out
 subprocess.run(f'python3 main_out.py {D} {DATE} > {D}/main_out.log 2>&1', shell=True)   # 12/16: every main starter's with/without splits + big movers; from 12/17 feeds the star tier below
+subprocess.run(f'python3 soft_plus.py {D} {DATE} > {D}/soft_plus.log 2>&1', shell=True)   # 12/16: soft matchup + plus money + model agrees (tracking only, never changes the card)
 # ---- card rules (from graded history)
 B=pd.read_csv(f'{D}/board_all.csv'); B['flags']=B['flags'].fillna('')
 B['adj']=0.5+0.6*(B.model-0.5)                       # calibration shrink (k=0.6)

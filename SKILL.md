@@ -828,3 +828,8 @@ if __name__ == '__main__':
 ## 12/17/26 (3): limit back to -134 (Deon), for regular and star picks
 - Replaces the -145 limit above. -119 or better still ranks first among regular picks; -120 to -134 only fill empty spots.
 - Replay, same 38 slates: 191-165 +22.0u (star 28-16 +7.6u, value 66-70 -10.3u, 245 Unders / 111 Overs). At -145 it was 191-167 +19.5u; with regular picks stopped at -119 it was 189-160 +25.3u.
+
+## 12/16/26: soft matchup + plus money + model agrees (soft_plus.py, tracking only)
+- Deon's idea (Cooper Flagg assists vs BKN). `slate/MMDD/soft_plus.csv`, graded every morning into `soft_plus_log.csv` / `soft_plus_report.md`.
+- Backfill 11/03-12/15: one per player 44-44 +2.8u, all matches 52-49 +6.4u (AST 8-5). About 3 a night at most, many nights none. Plus-money Overs on a soft matchup without the model: 312-355 -13.1u; assists only 76-77 +7.6u.
+- No units until 30+ live picks with a positive ROI and Deon's OK.
