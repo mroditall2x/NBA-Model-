@@ -834,3 +834,6 @@ if __name__ == '__main__':
 - Backfill 11/03-12/15: one per player 44-44 +2.8u, all matches 52-49 +6.4u (AST 8-5). About 3 a night at most, many nights none. Plus-money Overs on a soft matchup without the model: 312-355 -13.1u; assists only 76-77 +7.6u.
 - Steals and blocks added 12/16 (Deon): fetch_lines.py now pulls player_steals + player_blocks, about 24 credits a game instead of 20. They are in board_all.csv and soft_plus only; run_day keeps them off the card and by_team.
 - No units until 30+ live picks with a positive ROI and Deon's OK.
+
+## 12/17/26 (4): regular picks stop at -119 (Deon)
+- Unders at -120 to -134 with a 6+ point edge went 163-170, -38.6u on 38 slates (-100 to -119: 415-320 +55.8u; +100 to +125: 163-159 +18.4u). Star / starter-out Overs stay at -134. Replay of this card: 189-160 +25.3u.
