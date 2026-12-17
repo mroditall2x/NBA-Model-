@@ -50,3 +50,50 @@ _Built by `main_out.py`. Every board prop on a teammate of a main starter who wa
 | RA | 78-73 | 51.7% | -5.6 | -4.0% |
 | REB | 102-82 | 55.4% | +5.7 | +3.2% |
 
+## Live (from 12/16/26)
+
+1 slates, 126 props
+
+### By change in his per-minute rate without the starter
+
+| lift_band | record | over % | units | ROI |
+|---|---|---|---|---|
+| 0-15% up | 21-17 | 55.3% | +1.3 | +3.5% |
+| 15-30% up | 16-8 | 66.7% | +5.1 | +21.3% |
+| 30%+ up | 23-11 | 67.6% | +9.5 | +28.6% |
+| down | 15-15 | 50.0% | -2.4 | -8.2% |
+
+### Rate up 15%+: by what the model said
+
+| model_side | record | over % | units | ROI |
+|---|---|---|---|---|
+| Less | 13-13 | 50.0% | -0.6 | -2.3% |
+| More | 26-6 | 81.2% | +15.1 | +47.3% |
+
+### Rate up 15%+: big movers vs background
+
+| shown | record | over % | units | ROI |
+|---|---|---|---|---|
+| background | 25-8 | 75.8% | +13.8 | +41.8% |
+| big mover | 14-11 | 56.0% | +0.8 | +3.3% |
+
+### Rate up 15%+: new absence vs old
+
+| absence | record | over % | units | ROI |
+|---|---|---|---|---|
+| missed 1-3 | 17-6 | 73.9% | +9.7 | +42.4% |
+| missed 4+ | 22-13 | 62.9% | +4.8 | +14.2% |
+
+### Rate up 15%+ and model on the Over: by stat
+
+| stat | record | over % | units | ROI |
+|---|---|---|---|---|
+| 3PM | 1-1 | 50.0% | -0.5 | -22.8% |
+| AST | 5-1 | 83.3% | +2.5 | +42.2% |
+| PA | 4-0 | 100.0% | +3.7 | +93.6% |
+| PR | 4-1 | 80.0% | +2.4 | +47.5% |
+| PRA | 5-1 | 83.3% | +3.3 | +55.3% |
+| PTS | 4-0 | 100.0% | +3.3 | +83.6% |
+| RA | 2-1 | 66.7% | +0.5 | +16.6% |
+| REB | 1-1 | 50.0% | -0.2 | -11.5% |
+
