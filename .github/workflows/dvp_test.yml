@@ -1,0 +1,16 @@
+name: dvp-season-test
+on: {push: {branches: [dvp-season-test]}}
+permissions: {contents: read}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pandas pyarrow numpy
+      - run: |
+          git clone --depth 1 --filter=blob:none --no-checkout https://github.com/sportsdataverse/hoopr-nba-data repo
+          cd repo && git checkout HEAD -- nba/player_box/parquet/player_box_2026.parquet nba/player_box/parquet/player_box_2027.parquet
+      - run: python3 research/dvp_season_test.py
