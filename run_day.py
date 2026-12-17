@@ -110,15 +110,15 @@ even=even.assign(tier='even',p=even.q.round(4),where='Kalshi / Novig / books')
 #  15%+ without the star, price -134 to +125. Best STAR_N by model chance, players not already on the card; added ON TOP (12 picks max).
 #  Replay 37 boards: best 2 a night 16-10, +3.4u (all that pass the filters, any price: 50-43, -3.5u -> keep it to the best 2).
 STAR_N=2
-STAR_LO=-145 if VALUE else MAX_JUICE     # 12/17: Deon wants prices up to -145
+STAR_LO=MAX_JUICE     # -134 (Deon tried -145 on 12/16, switched back the same night)
 star=std[(std.side=='More')&((std.lift>=0.15)|(std.lift2>=0.15))&(std.px>=STAR_LO)&(std.px<=EVEN_HI)].sort_values('model',ascending=False).drop_duplicates('player')
 star=star.assign(tier='star',p=star.q.round(4))
-# 12/17 FAIR-PRICE regular picks (Deon 12/16: same chance for a better payout; Unders stay, but only at a fair price): price -145 to
+# 12/17 FAIR-PRICE regular picks (Deon 12/16: same chance for a better payout; Unders stay, but only at a fair price): price -134 to
 #  +125 and the model's chance at least VAL_EDGE above that price's break-even, SAME bar for Overs and Unders, ranked by that edge.
 #  Replaces the fixed bar (cal >= .56), which needed a raw 60% on Unders but 74% on Overs: 3 Overs passed in 38 slates.
 #  Replay 38 saved boards: one per player, no cap 196-167 +26.6u; even 5 + fair-price 5 = 166-146 +20.4u vs old card 169-150 +10.6u
 #  (95% ROI range -3% to +16%; the 6-point edge was chosen after looking). -120 to -150 with the same edge lost, so they only fill empty spots.
-VAL_LO,VAL_CHEAP,VAL_EDGE=-145,-119,0.06     # 12/17: up to -145 (Deon), but -119 or better always goes first; pricier ones only fill empty spots
+VAL_LO,VAL_CHEAP,VAL_EDGE=-134,-119,0.06     # 12/17: up to -134 (Deon), but -119 or better always goes first; pricier ones only fill empty spots
 std['need']=np.where(std.px>0,100/(std.px+100),std.px.abs()/(std.px.abs()+100)); std['edge_be']=(std.model-std.need).round(4)
 if VALUE: std=std[(std.px>=VAL_LO)&(std.px<=EVEN_HI)&(std.edge_be>=VAL_EDGE)]
 else: std=std[(std.cal>=0.56)&(std.market>=0.50)&(std.px>=MAX_JUICE)]   # 12/16: was -150; with the even picks, replay +0.9u at -150 vs +12.2u at -134

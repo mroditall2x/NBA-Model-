@@ -824,3 +824,7 @@ if __name__ == '__main__':
 - Regular picks go to -145, but -119 or better ranks first and pricier ones only fill empty spots.
 - Does the model already count the usage? Mostly: for teammates with a rate up 15-30%, results landed within 0.2% of our projection, and book lines were only 2-3% low (less than the vig). So a usage jump alone loses; it needs the model on the Over plus a real sample (10+ games: 81-60 +9.1u at -134 or better; under 10 games: 30-36 -9.6u).
 - Replay, same 38 slates through the card code (splits rebuilt from main_out_log.csv): fair-price rule 176-156 +18.5u, star 15-14 -> with starters, -134 cap 189-160 +25.3u, star 28-18 -> as shipped with -145 191-167 +19.5u, star 27-19, 243 Unders / 115 Overs. Going from -134/-119 to -145 cost about 6u in the replay.
+
+## 12/17/26 (3): limit back to -134 (Deon), for regular and star picks
+- Replaces the -145 limit above. -119 or better still ranks first among regular picks; -120 to -134 only fill empty spots.
+- Replay, same 38 slates: 191-165 +22.0u (star 28-16 +7.6u, value 66-70 -10.3u, 245 Unders / 111 Overs). At -145 it was 191-167 +19.5u; with regular picks stopped at -119 it was 189-160 +25.3u.
