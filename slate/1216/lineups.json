@@ -1,6 +1,6 @@
 {
  "WSH": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Trae Young",
    "Kyshawn George",
@@ -18,15 +18,17 @@
   "prob": []
  },
  "BOS": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
-   "Payton Pritchard",
+   "Devin Carter",
    "Jordan Walsh",
    "Jayson Tatum",
-   "Paul George",
+   "Sam Hauser",
    "Neemias Queta"
   ],
   "out": [
+   "Paul George",
+   "Payton Pritchard",
    "Derrick White"
   ],
   "ques": [],
@@ -34,7 +36,7 @@
   "prob": []
  },
  "PHX": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Dejounte Murray",
    "Devin Booker",
@@ -53,12 +55,12 @@
   "prob": []
  },
  "DET": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Daniss Jenkins",
-   "Kevin Huerter",
    "Duncan Robinson",
    "Ausar Thompson",
+   "John Collins",
    "Jalen Duren"
   ],
   "out": [
@@ -73,29 +75,27 @@
   "prob": []
  },
  "GS": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
-   "De'Anthony Melton",
    "Brandin Podziemski",
    "Gui Santos",
    "Yaxel Lendeborg",
-   "Draymond Green"
+   "Draymond Green",
+   "Charles Bassey"
   ],
   "out": [
    "Jimmy Butler",
    "Stephen Curry",
+   "De'Anthony Melton",
    "Moses Moody",
    "Kristaps Porzingis"
   ],
-  "ques": [
-   "Draymond Green",
-   "De'Anthony Melton"
-  ],
+  "ques": [],
   "doubt": [],
   "prob": []
  },
  "IND": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Tyrese Haliburton",
    "Andrew Nembhard",
@@ -110,9 +110,7 @@
   ],
   "ques": [],
   "doubt": [],
-  "prob": [
-   "Tyrese Haliburton"
-  ]
+  "prob": []
  },
  "CLE": {
   "status": "confirmed",
@@ -131,7 +129,7 @@
   "prob": []
  },
  "ORL": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Jalen Suggs",
    "Desmond Bane",
@@ -151,7 +149,7 @@
   "prob": []
  },
  "LAC": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Darius Garland",
    "Brandon Ingram",
@@ -169,7 +167,7 @@
   "prob": []
  },
  "CHA": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Coby White",
    "Grayson Allen",
@@ -185,12 +183,12 @@
   "prob": []
  },
  "DAL": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Kyrie Irving",
    "Caleb Martin",
    "Cooper Flagg",
-   "Santi Aldama",
+   "Morez Johnson",
    "Daniel Gafford"
   ],
   "out": [
@@ -206,7 +204,7 @@
   "prob": []
  },
  "BKN": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Mikel Brown",
    "Trey Murphy",
@@ -223,7 +221,7 @@
   "prob": []
  },
  "SA": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Dylan Harper",
    "Stephon Castle",
@@ -238,19 +236,16 @@
    "Luke Kornet",
    "Jayden Quaintance"
   ],
-  "ques": [
-   "Dylan Harper",
-   "Victor Wembanyama"
-  ],
+  "ques": [],
   "doubt": [],
   "prob": []
  },
  "TOR": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Immanuel Quickley",
-   "Ja'Kobe Walter",
    "RJ Barrett",
+   "Allen Graves",
    "Scottie Barnes",
    "Jakob Poeltl"
   ],
@@ -355,17 +350,16 @@
    "Jared McCain",
    "Ajay Mitchell",
    "Alex Caruso",
-   "Isaiah Hartenstein"
+   "Aday Mara"
   ],
   "out": [
+   "Isaiah Hartenstein",
    "Chet Holmgren",
    "Thomas Sorber",
    "Cason Wallace",
    "Jalen Williams"
   ],
-  "ques": [
-   "Isaiah Hartenstein"
-  ],
+  "ques": [],
   "doubt": [],
   "prob": []
  },
@@ -396,11 +390,10 @@
    "Cameron Boozer",
    "GG Jackson",
    "Ty Jerome",
-   "Karim Lopez"
-  ],
-  "ques": [
+   "Karim Lopez",
    "Quinten Post"
   ],
+  "ques": [],
   "doubt": [],
   "prob": []
  },
