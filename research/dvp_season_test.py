@@ -14,7 +14,7 @@ for yr in (2026,2027):
 b=pd.concat(fr); ok=b[b.yr==2026].opp.value_counts(); ok=set(ok[ok>300].index); b=b[b.opp.isin(ok)]
 L,C=b[b.yr==2026],b[b.yr==2027]; dates=sorted(C.date.unique()); print('games per team so far',C.groupby('opp').game_id.nunique().mean())
 def idx(x,s):
-    g=x.groupby(['opp','pos']).agg(s=(s,'sum'),m=('m','sum'),gm=('game_id','nunique')); lg=x.groupby('pos')[s].sum()/x.groupby('pos').m.sum(); g['i']=(g.s/g.m)/g.index.get_level_values(1).map(lg); return g
+    g=x.groupby(['opp','pos']).agg(s=(s,'sum'),m=('m','sum'),gm=('game_id','nunique')); lg=x.groupby('pos')[s].sum()/x.groupby('pos').m.sum(); g['i']=(g.s/g.m).values/lg.reindex(g.index.get_level_values(1)).values.astype(float); return g
 V=['blend (live: 10-game prior)','last season only','this season only','this season only, shrunk to average (10)','this season only, shrunk to average (25)','blend (5-game prior)','blend (20-game prior)']
 out=[]
 for s in S:
