@@ -46,7 +46,7 @@ if os.path.exists(f'{D}/fb_odds.json'):
         _st={f"{g['away']}@{g['home']}" for g in json.load(open(f'{D}/lines.json'))['games'] if _d2.datetime.fromisoformat(g['commence'].replace('Z','+00:00'))<_now}
         _new=pd.read_csv(f'{D}/fb_priced.csv'); pd.concat([_fbold[_fbold.game.isin(_st)],_new[~_new.game.isin(_st)]]).to_csv(f'{D}/fb_priced.csv',index=False)
 subprocess.run(f'python3 without_star.py {D} {DATE} > {D}/without_star.log 2>&1', shell=True)   # 12/16: teammates' splits when a star is out
-subprocess.run(f'python3 main_out.py {D} {DATE} > {D}/main_out.log 2>&1', shell=True)   # 12/16: every main starter's with/without splits + big movers (information only, never changes the card)
+subprocess.run(f'python3 main_out.py {D} {DATE} > {D}/main_out.log 2>&1', shell=True)   # 12/16: every main starter's with/without splits + big movers; from 12/17 feeds the star tier below
 # ---- card rules (from graded history)
 B=pd.read_csv(f'{D}/board_all.csv'); B['flags']=B['flags'].fillna('')
 B['adj']=0.5+0.6*(B.model-0.5)                       # calibration shrink (k=0.6)
@@ -71,6 +71,22 @@ try:
     _lf=np.array([float(h.get(f'lift_{st}',np.nan)) if h else np.nan for h,st in zip(_h,B.stat)])
     B['lift']=_lf; ok&=~((B.side=='Less')&(_lf>=_ws.LIFT))
 except Exception as e: print('star-out check skipped:',e)
+# 12/17 STARTER-OUT OVERS (Deon 12/16: starter out -> his usage goes to a teammate -> play that teammate's Over): same 15%+ rate test for
+#  EVERY main starter who is out (main_out.csv: 24+ min, starts half his games), but only with STARTER_G+ games without him.
+VALUE=DATE>='2026-12-17'; STARTER_G,BLOCK_U=10,False; B['lift2']=np.nan
+try:
+    if VALUE and os.path.exists(f'{D}/main_out.csv'):
+        from slate_names import norm as _nm
+        _M=pd.read_csv(f'{D}/main_out.csv'); _M=_M[(_M.status=='out')&(_M.g_wo>=STARTER_G)]; _M['k']=[_nm(str(x)) for x in _M.player]
+        _M={k:x for k,x in _M.groupby(['team','k'])}; _l2,_n2=[],[]
+        for r in B.itertuples():
+            x=_M.get((r.team,_nm(str(r.player)))); c=f'lift_{r.stat}'
+            x=x[x[c].notna()] if x is not None and c in x else None
+            if x is None or not len(x): _l2.append(np.nan); _n2.append(''); continue
+            x=x.loc[x[c].idxmax()]; _l2.append(x[c]); _n2.append(f"{r.stat} rate {x[c]:+.0%} without {x['out']} ({int(x.g_wo)} gp; min {x.min_with:.0f}->{x.min_wo:.0f}, usage {x.usg_with:.0f}->{x.usg_wo:.0f}%)")
+        B['lift2']=_l2; B['star_note']=[a or b for a,b in zip(B.star_note,_n2)]
+        if BLOCK_U: ok&=~((B.side=='Less')&(B.lift2>=0.15))
+except Exception as e: print('starter-out check skipped:',e)
 std=B[ok&B.type.isin(['PP standard','book line'])&~B.stat.isin(['STL','BLK','STL+BLK'])].copy()
 # 11/15 side-specific calibration + market-agreement ranking (from 11/12 branch card-calibration-market):
 #  Unders: calibrated fine up to adj .62, but .62-.66 hit 52.6% and .66+ 40.5% -> fold anything above .62 back down.
@@ -94,15 +110,15 @@ even=even.assign(tier='even',p=even.q.round(4),where='Kalshi / Novig / books')
 #  15%+ without the star, price -134 to +125. Best STAR_N by model chance, players not already on the card; added ON TOP (12 picks max).
 #  Replay 37 boards: best 2 a night 16-10, +3.4u (all that pass the filters, any price: 50-43, -3.5u -> keep it to the best 2).
 STAR_N=2
-star=std[(std.side=='More')&(std.lift>=0.15)&(std.px>=MAX_JUICE)&(std.px<=EVEN_HI)].sort_values('model',ascending=False).drop_duplicates('player')
+STAR_LO=-145 if VALUE else MAX_JUICE     # 12/17: Deon wants prices up to -145
+star=std[(std.side=='More')&((std.lift>=0.15)|(std.lift2>=0.15))&(std.px>=STAR_LO)&(std.px<=EVEN_HI)].sort_values('model',ascending=False).drop_duplicates('player')
 star=star.assign(tier='star',p=star.q.round(4))
-# 12/17 FAIR-PRICE regular picks (Deon 12/16: same chance for a better payout; Unders stay, but only at a fair price): price -119 to
+# 12/17 FAIR-PRICE regular picks (Deon 12/16: same chance for a better payout; Unders stay, but only at a fair price): price -145 to
 #  +125 and the model's chance at least VAL_EDGE above that price's break-even, SAME bar for Overs and Unders, ranked by that edge.
 #  Replaces the fixed bar (cal >= .56), which needed a raw 60% on Unders but 74% on Overs: 3 Overs passed in 38 slates.
 #  Replay 38 saved boards: one per player, no cap 196-167 +26.6u; even 5 + fair-price 5 = 166-146 +20.4u vs old card 169-150 +10.6u
-#  (95% ROI range -3% to +16%; the 6-point edge was chosen after looking). -120 to -150 with the same edge lost, so stop at -119.
-VAL_FROM,VAL_LO,VAL_EDGE='2026-12-17',-119,0.06
-VALUE=DATE>=VAL_FROM
+#  (95% ROI range -3% to +16%; the 6-point edge was chosen after looking). -120 to -150 with the same edge lost, so they only fill empty spots.
+VAL_LO,VAL_CHEAP,VAL_EDGE=-145,-119,0.06     # 12/17: up to -145 (Deon), but -119 or better always goes first; pricier ones only fill empty spots
 std['need']=np.where(std.px>0,100/(std.px+100),std.px.abs()/(std.px.abs()+100)); std['edge_be']=(std.model-std.need).round(4)
 if VALUE: std=std[(std.px>=VAL_LO)&(std.px<=EVEN_HI)&(std.edge_be>=VAL_EDGE)]
 else: std=std[(std.cal>=0.56)&(std.market>=0.50)&(std.px>=MAX_JUICE)]   # 12/16: was -150; with the even picks, replay +0.9u at -150 vs +12.2u at -134
@@ -117,7 +133,7 @@ if len(_v):
 card=pd.concat([std.assign(tier='value' if VALUE else 'standard',p=std.q.round(4)),gob.assign(tier='goblin',p=gob.model),_v.drop(columns=['mkt_over'],errors='ignore')])
 # 11/23: one prop per player (keep the highest-p one). Two props on one player are correlated,
 # so they tend to split (cash one, lose the other); the open spots fill from the next-best players.
-card['rank_']=np.where(card.tier=='value',0.5+card.edge_be,card.p)          # fair-price picks rank by edge over break-even, the rest by p
+card['rank_']=np.where(card.tier=='value',0.5+card.edge_be-np.where(card.px<VAL_CHEAP,1,0),card.p)          # fair-price picks rank by edge over break-even, the rest by p
 card=card.sort_values('rank_',ascending=False).drop_duplicates('player')
 card=pd.concat([even,star[~star.player.isin(even.player)&~star.player.isin(card.player)],card[~card.player.isin(even.player)]])   # 12/16: a player in an even-money pick keeps only that one
 # ---- price + EV for each play (book odds of that side, from the props pull) ----

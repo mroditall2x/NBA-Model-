@@ -817,3 +817,10 @@ if __name__ == '__main__':
 - New card.csv columns: model, need (break-even), edge_be.
 - Replay through the live code, saved boards 11/04-12/15 (no star picks): old 170-143 +19.7u (264 Unders / 49 Overs) -> new 167-140 +27.9u (244 / 63). Regular half: old 76-71 -8.5u -> new 73-68 -0.4u. Even picks 94-72 +28.3u in both. The 6-point edge was chosen after looking; 95% ROI range on the new card about -3% to +16%. Same edge at -120 to -150 lost.
 - Revisit after ~40 live picks: the `value` row in performance.md.
+
+## 12/17/26 (2): prices to -145 and starter-out Overs for every main starter
+- Deon wants prices up to -145 and Overs on teammates whenever a star or starter is out. Both start with the 12/17 card.
+- Star tier now also takes teammates of any main starter who is out (main_out.csv), rate up 15%+, model on the Over, 10+ games without him, -145 to +125, best 2 a night.
+- Regular picks go to -145, but -119 or better ranks first and pricier ones only fill empty spots.
+- Does the model already count the usage? Mostly: for teammates with a rate up 15-30%, results landed within 0.2% of our projection, and book lines were only 2-3% low (less than the vig). So a usage jump alone loses; it needs the model on the Over plus a real sample (10+ games: 81-60 +9.1u at -134 or better; under 10 games: 30-36 -9.6u).
+- Replay, same 38 slates through the card code (splits rebuilt from main_out_log.csv): fair-price rule 176-156 +18.5u, star 15-14 -> with starters, -134 cap 189-160 +25.3u, star 28-18 -> as shipped with -145 191-167 +19.5u, star 27-19, 243 Unders / 115 Overs. Going from -134/-119 to -145 cost about 6u in the replay.

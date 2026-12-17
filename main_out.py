@@ -2,8 +2,8 @@
   python3 main_out.py slate/MMDD YYYY-MM-DD   -> slate/MMDD/main_out.csv (every starter, background) + main_out_big.csv (big movers only, shown)
   python3 main_out.py grade YYYY-MM-DD        -> main_out_log.csv + main_out_report.md (needs that slate's espn_box.csv)
   python3 main_out.py backfill                -> same log for every past slate (src = backfill)
-without_star.py covers one true star per team (20+ pts or 6+ ast) and feeds the card. This file is wider and INFORMATION ONLY:
-it never changes the card, projections or any rule.
+without_star.py covers one true star per team (20+ pts or 6+ ast) and feeds the card. This file is wider. From 12/17 run_day.py also uses it
+for the star tier (Overs on teammates with 10+ games without the starter); it never changes projections.
   main starter = 3+ games this season, 24+ min a game, started at least half of them.
   status = out | questionable | active (active rows are kept so a late scratch can be looked up at once).
   missed = team games in a row he has already missed (0 = new absence: the lines have had the least time to adjust).
