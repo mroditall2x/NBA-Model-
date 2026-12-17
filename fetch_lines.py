@@ -2,7 +2,7 @@
   python3 fetch_lines.py YYYY-MM-DD [--props-teams HOU,BOS [--merge-props] | --props-all] [--snap]
 Writes slate/MMDD/lines.json (consensus spread/total/ML per game), props_p1.txt + pp_compact.json (player props),
 odds_raw.json (everything pulled, for line-movement history). --snap also saves *.open copies for line_moves.py.
-Credits: game lines ~3 per pull (all games) + ~3 for Pinnacle (12/3); props = markets x regions per game (~16). 30k plan since 11/06: props_teams.json default = ALL.
+Credits: game lines ~3 per pull (all games) + ~3 for Pinnacle (12/3); props = markets x regions per game (~24 since 12/16: steals + blocks added). 30k plan since 11/06: props_teams.json default = ALL.
 Key comes from env ODDS_API_KEY (GitHub secret) - never hard-code it."""
 import os, sys, json, statistics, urllib.request, shutil, datetime as dt
 from zoneinfo import ZoneInfo
@@ -27,6 +27,7 @@ PROP = {'player_points': ('PTS', 'Points'), 'player_rebounds': ('REB', 'Rebounds
         'player_points_rebounds_assists': ('PRA', 'Pts + Reb + Ast'), 'player_points_assists': ('PA', 'Points + Assists'),
         'player_points_rebounds': ('PR', 'Points + Rebounds'), 'player_rebounds_assists': ('RA', 'Rebounds + Assists'),
         'player_threes': ('3PM', 'Three Pointers'), 'player_points_alternate': ('PTS_ALT', 'Points Alt'),
+        'player_steals': ('STL', 'Steals'), 'player_blocks': ('BLK', 'Blocks'),          # 12/16: for soft_plus.py tracking; kept off the card
         'player_first_basket': ('FB', 'First Basket')}
 DFS = {'prizepicks', 'underdog'}
 
@@ -164,7 +165,7 @@ for g in out:
         if pairs:   # main line = the one most books hang, ties -> closest to even
             L = max(pairs, key=lambda l: (len(pairs[l]), -abs(med([imp(a) - imp(b) for a, b in pairs[l]]))))
             o_, u_ = round(med([a for a, _ in pairs[L]])), round(med([b for _, b in pairs[L]]))
-            if code != '3PM': props_txt.append(f'{gk}|{player}|{code}|{L}|{o_}|{u_}')
+            if code not in ('3PM', 'STL', 'BLK'): props_txt.append(f'{gk}|{player}|{code}|{L}|{o_}|{u_}')
             compact.append([gk, player, label, str(L), str(o_), str(u_), str(pp), '', ''])
         elif pp != '':
             compact.append([gk, player, label, str(pp), '-119', '-119', str(pp), '', ''])

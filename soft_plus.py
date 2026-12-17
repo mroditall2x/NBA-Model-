@@ -6,6 +6,8 @@ A match is an OVER where all three hold:
   soft   = the opponent is a top-10 softest defense for that stat AND his position (dvp files; combos = average rank of their parts, 10 or less)
   plus   = the Over pays +100 to +125 (2.00x to 2.25x) at the median book price
   model  = the model gives the Over more than 50%
+Stats: points, rebounds, assists, threes, combos, and steals / blocks (odds pulled from 12/17, so no backfill for those two).
+For steals and blocks, soft = the opponent gives up the most of them to his position (turnovers / blocked shots).
 plus the usual filters: model and market minutes within 4, no 'new team' / 'small sample' / 'unclear minutes' flag.
 best = the one with the highest model chance per player (use this for the record: props on one player move together)."""
 import sys, os, json, glob, datetime as dt
@@ -13,8 +15,8 @@ import numpy as np, pandas as pd
 from slate_names import norm
 
 LOG, REP = 'soft_plus_log.csv', 'soft_plus_report.md'
-PARTS = {'PTS': ['PTS'], 'REB': ['REB'], 'AST': ['AST'], 'RA': ['REB', 'AST'], 'PR': ['PTS', 'REB'], 'PA': ['PTS', 'AST'], 'PRA': ['PTS', 'REB', 'AST'], '3PM': ['3PM']}
-FN = {'PTS': 'pts', 'REB': 'reb', 'AST': 'ast', '3PM': 'fg3m'}
+PARTS = {'PTS': ['PTS'], 'REB': ['REB'], 'AST': ['AST'], 'RA': ['REB', 'AST'], 'PR': ['PTS', 'REB'], 'PA': ['PTS', 'AST'], 'PRA': ['PTS', 'REB', 'AST'], '3PM': ['3PM'], 'STL': ['STL'], 'BLK': ['BLK'], 'Stl+Blk': ['STL', 'BLK']}
+FN = {'PTS': 'pts', 'REB': 'reb', 'AST': 'ast', '3PM': 'fg3m', 'STL': 'stl', 'BLK': 'blk'}
 COLS = ['game', 'team', 'opp', 'player', 'pos', 'stat', 'line', 'price', 'model', 'matchup_rank', 'mean', 'min', 'best']
 
 

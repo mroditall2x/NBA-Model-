@@ -88,7 +88,7 @@ try:
         B['lift2']=_l2; B['star_note']=[a or b for a,b in zip(B.star_note,_n2)]
         if BLOCK_U: ok&=~((B.side=='Less')&(B.lift2>=0.15))
 except Exception as e: print('starter-out check skipped:',e)
-std=B[ok&B.type.isin(['PP standard','book line'])&~B.stat.isin(['STL','BLK','STL+BLK'])].copy()
+std=B[ok&B.type.isin(['PP standard','book line'])&~B.stat.isin(['STL','BLK','STL+BLK','Stl+Blk'])].copy()
 # 11/15 side-specific calibration + market-agreement ranking (from 11/12 branch card-calibration-market):
 #  Unders: calibrated fine up to adj .62, but .62-.66 hit 52.6% and .66+ 40.5% -> fold anything above .62 back down.
 #  Overs:  overconfident at every level -> shrink with k=.25 instead of .6.
@@ -222,7 +222,7 @@ G.to_csv(f'{D}/games.csv',index=False)
 print(card.head(30).to_string(index=False))
 # ---- best 3 per team (incl. a points slot when one is close) for games with props; leans marked below the card bar
 ok_bt=ok|((B['gap'].abs()<=4)&(B['flags']=='new team'))   # traded players still count here (graded lean at most)
-pool=B[ok_bt&B.type.isin(['PP standard','book line'])&~B.stat.isin(['STL','BLK','STL+BLK'])&(B.edge>=0.02)].copy()
+pool=B[ok_bt&B.type.isin(['PP standard','book line'])&~B.stat.isin(['STL','BLK','STL+BLK','Stl+Blk'])&(B.edge>=0.02)].copy()
 pool=pool[~((pool['min']>=35)&(pool.side=='Less')&(pool.adj<0.62))].sort_values('adj',ascending=False).drop_duplicates(['player','stat'])
 rows=[]
 for t,x in pool.groupby('team'):   # 4 per team, one prop per player, always an Over and a points prop when one is close

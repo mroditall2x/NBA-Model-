@@ -832,4 +832,5 @@ if __name__ == '__main__':
 ## 12/16/26: soft matchup + plus money + model agrees (soft_plus.py, tracking only)
 - Deon's idea (Cooper Flagg assists vs BKN). `slate/MMDD/soft_plus.csv`, graded every morning into `soft_plus_log.csv` / `soft_plus_report.md`.
 - Backfill 11/03-12/15: one per player 44-44 +2.8u, all matches 52-49 +6.4u (AST 8-5). About 3 a night at most, many nights none. Plus-money Overs on a soft matchup without the model: 312-355 -13.1u; assists only 76-77 +7.6u.
+- Steals and blocks added 12/16 (Deon): fetch_lines.py now pulls player_steals + player_blocks, about 24 credits a game instead of 20. They are in board_all.csv and soft_plus only; run_day keeps them off the card and by_team.
 - No units until 30+ live picks with a positive ROI and Deon's OK.

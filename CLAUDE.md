@@ -24,7 +24,7 @@ Adds to the message; it does not replace any rule.
 - Once `main_out_report.md` has a Live section, the tracker line can include its "rate up 15%+, model More" record.
 
 ## Soft matchup + plus money + model agrees (TRACKING ONLY, Deon 12/16)
-- Read `slate/MMDD/soft_plus.csv`: Overs at +100 to +125 against a top-10 softest defense for that stat and position, with the model over 50%. Show up to 3 rows with best = True under "🎯 TRACKING: soft matchup + plus money": player, stat, line, price as multiplier then American odds, matchup_rank, model chance, lineup status. Say "tracking, no units". Leave the section out if there are none.
+- Read `slate/MMDD/soft_plus.csv`: Overs at +100 to +125 against a top-10 softest defense for that stat and position, with the model over 50%. Includes steals and blocks (odds pulled from 12/17; tracking only, never on the card). Show up to 3 rows with best = True under "🎯 TRACKING: soft matchup + plus money": player, stat, line, price as multiplier then American odds, matchup_rank, model chance, lineup status. Say "tracking, no units". Leave the section out if there are none.
 - Never AGREE, SKIP or add units because of it. If a match is also a card pick, the card rules decide and you can mention the matchup.
 - It is graded by soft_plus.py: do not log these rows in review_log.csv. Once `soft_plus_report.md` has a Live section, add its "one per player" record to the tracker line.
 - Suggest units only after 30+ graded live picks with a positive ROI, and only if Deon says yes.
