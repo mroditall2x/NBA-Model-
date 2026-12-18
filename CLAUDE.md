@@ -16,6 +16,12 @@ Deon: when a star or starter is out, his usage goes to a teammate, so play that 
 - Confirm the absent starter is still OUT. If he plays, SKIP. For the split use main_out.csv when the player is not in without_star.csv.
 - Replay: 28-16 (+7.6u) on past slates, rule chosen after looking. Never call them locks.
 
+## Starter out: protect the teammate's Under, stop skipping Overs on minutes (Deon, 12/18)
+Applies to EVERY tier (even, value, star, standard). Overrides the "unclear minutes" and "bench or limit vs an Over" SKIP reasons above where they conflict.
+- UNDER BLOCK: for any Under, check `slate/MMDD/without_star.csv`, then `main_out.csv`, for each teammate starter who is OUT tonight (or questionable: then "if he sits"). SKIP the Under (reason_code `starter_out`) if, without that starter, his minutes go up 4+ (`min_wo` - `min_with`) OR his per-game average on that stat goes up 5%+ (combo stats: add the parts, e.g. PRA = PTS+REB+AST `_wo` vs `_with`). Applies even when g_wo is small; say the g_wo count. 12/17: Dort PRA Under 16.5 with Jalen Johnson out (min 23 -> 31) went 20, a loss.
+- OVERS ON MINUTES: do NOT skip an Over because of low projected minutes or because teammates are questionable. Teammates sitting helps an Over. SKIP an Over for minutes only on hard news about HIM: he is out/questionable/doubtful, confirmed coming off the bench when the model has him starting, or a reported minutes limit. Overs skipped for minutes were 2-0 through 12/17 (Barlow REB O2.5 went 4).
+- Track it: reason_code `starter_out` rows in review_log.csv show whether the block helps.
+
 ## Main starter out
 Adds to the message; it does not replace any rule.
 - MAIN STARTER OUT: read `slate/MMDD/main_out_big.csv` (big movers when a main starter is out or questionable). Show only the few that matter tonight, new absences (`missed` 0-3) first: who is out, who jumps, usage with -> without, and the stat that moves. Confirm the starter's status first; label questionable ones "if he sits". Say so when g_wo is under 10. Leave the section out if the file is missing or empty.
