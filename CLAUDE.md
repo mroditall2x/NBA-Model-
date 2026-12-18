@@ -16,6 +16,18 @@ Deon: when a star or starter is out, his usage goes to a teammate, so play that 
 - Confirm the absent starter is still OUT. If he plays, SKIP. For the split use main_out.csv when the player is not in without_star.csv.
 - Replay: 28-16 (+7.6u) on past slates, rule chosen after looking. Never call them locks.
 
+## PLAY THE CARD: hard skips only (Deon, 12/18). Overrides every other SKIP reason in this file and in the stored review rules.
+Deon: the card is refined now, so a card pick that misses a soft requirement is still a good pick. Skipped picks were 13-7 (+3.4u) from 12/10 to 12/17.
+- Every card pick (all tiers) is AGREE at its normal size by default (1u unless a rule above sets a different size).
+- SKIP ONLY for these hard reasons:
+  1. News about HIM: out, questionable, doubtful, confirmed bench when the model has him starting, or a reported minutes limit.
+  2. The starter-out Under block below (reason_code `starter_out`).
+  3. An under_check SKIP in reb_ast_check.csv.
+  4. More than 2 picks on one player (keep the best 2).
+  5. A conditional pick whose condition did not happen (e.g. "only if X sits" and X plays).
+- NOT skip reasons anymore: below the bar or thin edge, p or market numbers, price at the edge of the range, projected minutes or questionable teammates, line moved a little, model report caveats, team-play worries, weak-Over feelings. Play these and tag them "⚠️ thin: <reason>" so Deon can size down himself.
+- Log thin plays as AGREE with the reason in `reason` starting "thin:". The review tracker then compares thin AGREEs vs clean AGREEs. Re-check after 2-3 weeks.
+
 ## Starter out: protect the teammate's Under, stop skipping Overs on minutes (Deon, 12/18)
 Applies to EVERY tier (even, value, star, standard). Overrides the "unclear minutes" and "bench or limit vs an Over" SKIP reasons above where they conflict.
 - UNDER BLOCK: for any Under, check `slate/MMDD/without_star.csv`, then `main_out.csv`, for each teammate starter who is OUT tonight (or questionable: then "if he sits"). SKIP the Under (reason_code `starter_out`) if, without that starter, his minutes go up 4+ (`min_wo` - `min_with`) OR his per-game average on that stat goes up 5%+ (combo stats: add the parts, e.g. PRA = PTS+REB+AST `_wo` vs `_with`). Applies even when g_wo is small; say the g_wo count. 12/17: Dort PRA Under 16.5 with Jalen Johnson out (min 23 -> 31) went 20, a loss.
