@@ -9,6 +9,14 @@ Deon: for the same chance he wants the better payout. Unders stay, but only when
 - Show for each: price, what that price needs, and the model's chance, e.g. "1.91x (-110), needs 52%, model 59%".
 - Log them with kind card, tier value. Live record = the "value" row under "By tier" in performance.md. In the replay this group was about break-even (67-67, -5.9u) and the even-money picks made the profit, so never call them locks.
 
+## OVERS FIRST (Deon, 12/18: "I want Overs"; card builder change in run_day.py, from the 12/18 card)
+Deon does not want a card of mostly Unders. The card now fills with Overs first, in the even and value tiers:
+- Overs need the model 6+ points above the price's break-even (`edge_be` >= .06).
+- Unders need `edge_be` from .10 up to .16 (16+ usually means the model has his minutes wrong), and the whole card holds at most 3 Unders (even + value). Star-out picks are Overs anyway.
+- So a card with fewer than 10 picks is normal. Never add Unders back to fill it.
+- Replay of 40 saved boards (11/04-12/17, no injury filter): 185-170, +9.2u, about 9 a night, positive in both halves, vs -13.6u for the old rule on the same test. The rule was chosen after looking: never call it proven.
+- In the review, the "value" section's "same bar for Overs and Unders" line no longer applies; the hard-skip rules still do.
+
 ## STARTER-OUT OVERS (tier = star, widened from the 12/17 card)
 Deon: when a star or starter is out, his usage goes to a teammate, so play that teammate's Over. Tier star now covers EVERY main starter who is out (24+ min, starts half his games), not only 20+ point stars. Follow the stored STAR-OUT OVERS section with these changes:
 - The teammate's rate on that stat is up 15%+ without the starter; for non-stars he also needs 10+ games without him. The absent player is named in star_note.

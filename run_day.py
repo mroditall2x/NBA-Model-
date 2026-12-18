@@ -105,7 +105,17 @@ std=std[(std.o.abs()>=100)&(std.u.abs()>=100)]                   # junk feed odd
 #  halves up). All qualifying picks without the top-5 cut were 221-255, -18.8u: never widen past the best 5.
 #  Only worth it at the plus price (Kalshi / Novig / book), NOT at PrizePicks/Underdog's flat -119.
 EVEN_LO,EVEN_HI,EVEN_N,MAX_JUICE=100,125,5,-134
-even=std[(std.px>=EVEN_LO)&(std.px<=EVEN_HI)].sort_values('model',ascending=False).drop_duplicates('player').head(EVEN_N)
+# 12/18 OVERS FIRST (Deon: stop a card of mostly Unders). Overs need the model 6+ points over the price's break-even; Unders only
+#  10-16 points (16+ usually means the minutes are wrong), Overs fill the card first, max U_MAX Unders on even + regular picks.
+#  Replay 40 saved boards 11/04-12/17 (every prop -119..+125, no injury filter): 185-170 +9.2u, ~9 a night, + in both halves,
+#  vs 193-205 -13.6u for the old rule on the same test. Rule picked after looking: never call it proven.
+OVERS_FIRST=DATE>='2026-12-18'; U_LO,U_HI,U_MAX=0.10,0.16,3
+std['need']=np.where(std.px>0,100/(std.px+100),std.px.abs()/(std.px.abs()+100)); std['edge_be']=(std.model-std.need).round(4)
+_side_ok=lambda x:((x.side=='More')&(x.edge_be>=0.06))|((x.side=='Less')&(x.edge_be>=U_LO)&(x.edge_be<U_HI))
+if OVERS_FIRST:
+    even=std[_side_ok(std)&(std.px>=EVEN_LO)&(std.px<=EVEN_HI)].assign(_u=lambda x:x.side=='Less').sort_values(['_u','model'],ascending=[True,False]).drop_duplicates('player')
+    even=pd.concat([even[~even._u],even[even._u].head(U_MAX)]).head(EVEN_N).drop(columns='_u')
+else: even=std[(std.px>=EVEN_LO)&(std.px<=EVEN_HI)].sort_values('model',ascending=False).drop_duplicates('player').head(EVEN_N)
 even=even.assign(tier='even',p=even.q.round(4),where='Kalshi / Novig / books')
 # 12/16 STAR-OUT OVERS (Deon: the card was ~85% Unders): star ruled out, model on the Over, his per-minute rate on that stat up
 #  15%+ without the star, price -134 to +125. Best STAR_N by model chance, players not already on the card; added ON TOP (12 picks max).
@@ -122,6 +132,7 @@ star=star.assign(tier='star',p=star.q.round(4))
 VAL_LO,VAL_CHEAP,VAL_EDGE=-119,-119,0.06     # 12/17: regular picks stop at -119 (Deon); Unders at -120 to -134 with the same edge went 163-170, -38.6u
 std['need']=np.where(std.px>0,100/(std.px+100),std.px.abs()/(std.px.abs()+100)); std['edge_be']=(std.model-std.need).round(4)
 if VALUE: std=std[(std.px>=VAL_LO)&(std.px<=EVEN_HI)&(std.edge_be>=VAL_EDGE)]
+if OVERS_FIRST: std=std[_side_ok(std)]
 else: std=std[(std.cal>=0.56)&(std.market>=0.50)&(std.px>=MAX_JUICE)]   # 12/16: was -150; with the even picks, replay +0.9u at -150 vs +12.2u at -134
 gob=B[ok&(B.type=='goblin')&(B.model>=0.84)]
 # volume Overs (11/14): 3PM Over 1.5 when vol3>=5.5 and the market prices the Over at 60% or less.
@@ -156,9 +167,13 @@ card['ev']=[_ev(p,a) if t in ('standard','value','even','star') else None for p,
 card['score']=card['rank_'].where(card['rank_'].notna(),card.p)   # standard p = q (side-calibrated chance blended 50/50 with the market, 11/15); goblins = model
 _jc=(card.tier=='standard')&card.price.notna()&(pd.to_numeric(card.price,errors='coerce')<(VAL_LO if VALUE else MAX_JUICE))   # also catches the 3PM volume Overs
 card=card[~_jc]
+_reg=card[~card.tier.isin(['even','star'])].sort_values('score',ascending=False)
+if OVERS_FIRST:                                                                                     # 12/18: regular picks take Overs first, Unders only up to U_MAX on the whole card
+    _nu=int(((card.tier=='even')&(card.side=='Less')).sum())
+    _reg=pd.concat([_reg[_reg.side!='Less'],_reg[_reg.side=='Less'].head(max(U_MAX-_nu,0))])
 card=pd.concat([card[card.tier=='even'].sort_values('model',ascending=False),                          # 12/16: even-money picks lead the card (starred)
                 card[card.tier=='star'].sort_values('model',ascending=False).head(STAR_N),          # then up to 2 star-out Overs
-                card[~card.tier.isin(['even','star'])].sort_values('score',ascending=False).head(10-EVEN_N)])         # then up to 5 regular picks (fair price from 12/17)
+                _reg.head(10-EVEN_N)])         # then up to 5 regular picks (fair price from 12/17)
 card['top']=[i<5 for i in range(len(card))]
 # EV+ props (any side the model likes at a price that pays more than its real chance), incl. plus-money sides like 1+ threes
 _r=[]
