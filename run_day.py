@@ -32,6 +32,15 @@ sh(f'python3 auto_minutes.py {DATE} slate/{DATE}_rot_last.json > /dev/null')
 sh(f'python3 rot_blend.py {DATE} 0.6')
 os.environ['NO_OUTGUESS']='1'; os.environ['SAVE_SIM']='1'
 sh(f'python3 slate1021.py {DATE} {D} > {D}/p1.log'); sh(f'python3 blend_minutes.py {D}')
+# 12/18 RECENT MINUTES LIVE (Deon): the minutes shadow (model minutes pulled 60% toward his last 5 games, then the same 50/50
+#  market blend) beat live on 40 slates: minutes MAE 4.24 -> 4.13, Brier 0.2513 -> 0.2499 (market 0.2503), 95% range below 0.
+#  The old minutes are kept in min_override_old.json and rerun on the side by min_shadow.py so the comparison keeps going.
+if DATE>='2026-12-18':
+    try:
+        from min_shadow import shadow_override as _so
+        _new=_so(D,DATE); os.replace(f'{D}/min_override.json',f'{D}/min_override_old.json'); json.dump(_new,open(f'{D}/min_override.json','w'))
+        print('recent-minutes pull applied to',len(_new),'players')
+    except Exception as e: print('recent-minutes pull skipped (old minutes used):',e)
 sh(f'python3 slate1021.py {DATE} {D} --blend > {D}/p2.log'); sh(f'python3 dvp.py {D}'); sh(f'python3 card_slate.py {D} > /dev/null')
 subprocess.run(f'python3 min_shadow.py run {DATE} {D} > {D}/min_shadow.log 2>&1', shell=True)   # minutes shadow test (12/13; never changes the card)
 subprocess.run(f'python3 boom.py {D}', shell=True)

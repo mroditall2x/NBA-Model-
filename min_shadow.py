@@ -65,6 +65,12 @@ def compare(live, shad, D):
 
 
 def run(date, D):
+    if os.path.exists(f'{D}/min_override_old.json'):   # 12/18+: the card uses recent minutes; rerun the OLD minutes on the side
+        shad = pd.read_csv(f'{D}/board.csv')            # columns keep their meaning: _live = old minutes, _shadow = recent minutes
+        live = sim(date, D, f'{D}/shadow_min', json.load(open(f'{D}/min_override_old.json')))
+        m = compare(live, shad, D)
+        print(f'min shadow (old minutes on the side): {len(m)} props; avg |minutes change| {(m.exp_min_shadow - m.exp_min_live).abs().mean():.2f}')
+        return
     live = pd.read_csv(f'{D}/board.csv')
     shad = sim(date, D, f'{D}/shadow_min', shadow_override(D, date))
     m = compare(live, shad, D)
@@ -110,7 +116,7 @@ def report():
         side.append(f'| {s} | {len(g)} | {((g.p_over_live - g.over) ** 2).mean():.4f} | {((g.p_over_shadow - g.over) ** 2).mean():.4f} |')
     open(REPORT, 'w').write(f"""# Minutes shadow vs live ({L.date.min()} to {L.date.max()}, {L.date.nunique()} slates)
 
-Shadow: model minutes pulled {PULL:.0%} toward last {RECENT} games played, then the same 50/50 market blend. Test only; card unchanged.
+Shadow: model minutes pulled {PULL:.0%} toward last {RECENT} games played, then the same 50/50 market blend. Since 2026-12-18 the CARD uses the shadow minutes (Deon); the "live" column is the old minutes, rerun on the side.
 
 | measure | live | shadow |
 |---|---|---|
