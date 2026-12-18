@@ -2,6 +2,17 @@
 
 _Built by `soft_plus.py`. Tracking only, no units. Flat 1u at the median book price, which Kalshi / Novig may not match._
 
+## Live (from 12/16/26)
+
+1 nights with a match
+
+| group | record | win % | units | ROI |
+|---|---|---|---|---|
+| **one per player (the record)** | 0-1 | 0.0% | -1.0 | -100.0% |
+| all matches | 0-2 | 0.0% | -2.0 | -100.0% |
+| RA | 0-1 | 0.0% | -1.0 | -100.0% |
+| REB | 0-1 | 0.0% | -1.0 | -100.0% |
+
 ## Backfill (past slates; the idea was picked after looking at these)
 
 28 nights with a match
