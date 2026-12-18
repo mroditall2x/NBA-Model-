@@ -1,9 +1,9 @@
-game,team,player,stat,tier,line,side,p,price,ev,top,shadow,mean,lo,hi,min,gap,where,vol3,star_note,model,need,edge_be,flags,streak
-LAL@MIN,LAL,Jake LaRavia,PRA,even,12.5,Less,0.5357,100,0.071,True,,11.47,7,16,24.1,0.8,Kalshi / Novig / books,,,0.619,0.5,0.119,lineup: starter (expected),
-OKC@CHA,CHA,Ryan Kalkbrenner,RA,even,5.5,More,0.5034,109,0.052,True,,6.62,4,9,19.6,0.0,Kalshi / Novig / books,,"RA rate +14% without Coby White (17 gp; min 18->19, usage 10->11%)",0.607,0.4784688995215311,0.1285,,
-LAL@MIN,LAL,Sandro Mamukelashvili,REB,even,3.5,Less,0.512,116,0.106,True,,3.24,1,5,17.3,-2.9,Kalshi / Novig / books,,,0.6,0.46296296296296297,0.137,,
-SAC@NO,SAC,Maxime Raynaud,REB,even,5.5,Less,0.5024,107,0.04,True,,5.19,3,7,20.9,0.7,Kalshi / Novig / books,,"REB rate -7% without Keegan Murray (52 gp; min 25->27, usage 18->18%)",0.588,0.4830917874396135,0.1049,,
-HOU@MEM,MEM,Cam Spencer,AST,even,7.5,More,0.4744,115,0.02,True,,8.08,5,11,33.5,1.0,Kalshi / Novig / books,,"AST rate +27% without Ty Jerome (68 gp; min 23->25, usage 19->18%)",0.547,0.46511627906976744,0.0819,lineup: starter (expected),
-HOU@MEM,MEM,Isaiah Stewart,PA,star,9.5,More,0.5242,-111,-0.004,False,,11.38,6,16,21.1,-1.7,Kalshi / Underdog,,"PA rate +24% without Ty Jerome (7 gp; min 19->19, usage 21->24%)",0.586,0.5260663507109005,0.0599,,
-HOU@MEM,MEM,Taylor Hendricks,PTS,star,6.5,More,0.524,-112,-0.008,False,,8.16,4,12,19.0,-0.3,PrizePicks / Underdog,,"PTS rate +21% without Ty Jerome (23 gp; min 21->21, usage 18->19%)",0.568,0.5283018867924528,0.0397,,
-UTAH@BOS,BOS,Jayson Tatum,AST,value,6.5,More,0.5135,-115,-0.04,False,pass,7.47,5,10,37.1,-1.9,PrizePicks / Underdog,,,0.608,0.5348837209302325,0.0731,lineup: starter (expected),
+game,team,player,stat,tier,line,side,p,price,ev,top,shadow,mean,lo,hi,min,gap,where,vol3,star_note,model,need,edge_be,flags,streak,line_open,line_now,move,line_move,keep
+LAL@MIN,LAL,Jake LaRavia,PRA,even,12.5,Less,0.5363,100,0.073,True,,11.51,7,16,24.1,0.5,Kalshi / Novig / books,,,0.621,0.5,0.121,lineup: starter (expected),,12.5,12.5,0.0,,True
+OKC@CHA,CHA,Ryan Kalkbrenner,RA,even,5.5,More,0.5035,109,0.052,True,,6.62,4,9,19.6,0.0,Kalshi / Novig / books,,"RA rate +14% without Coby White (17 gp; min 18->19, usage 10->11%)",0.608,0.4784688995215311,0.1295,,,5.5,5.5,0.0,,True
+LAL@MIN,LAL,Sandro Mamukelashvili,REB,even,3.5,Less,0.5141,116,0.11,True,,3.22,1,5,17.3,-3.2,Kalshi / Novig / books,,,0.607,0.46296296296296297,0.144,,,3.5,3.5,0.0,,True
+SAC@NO,SAC,Maxime Raynaud,REB,even,5.5,Less,0.5024,107,0.04,True,,5.19,3,7,20.9,0.7,Kalshi / Novig / books,,"REB rate -7% without Keegan Murray (52 gp; min 25->27, usage 18->18%)",0.588,0.4830917874396135,0.1049,,,5.5,5.5,0.0,,True
+HOU@MEM,MEM,Cam Spencer,AST,even,7.5,More,0.4744,115,0.02,True,,8.1,5,11,33.3,0.7,Kalshi / Novig / books,,"AST rate +27% without Ty Jerome (68 gp; min 23->25, usage 19->18%)",0.547,0.46511627906976744,0.0819,lineup: starter (expected),,7.5,7.5,0.0,,True
+LAL@MIN,MIN,Jaden McDaniels,REB,star,5.5,More,0.5231,-127,-0.065,False,,6.39,4,9,35.9,-1.9,PrizePicks / Underdog,,"REB rate +29% without Anthony Edwards (33 gp; min 32->34, usage 17->21%)",0.593,0.5594713656387665,0.0335,lineup: starter (expected),,5.5,5.5,0.0,,True
+HOU@MEM,MEM,Isaiah Stewart,PA,star,9.5,More,0.5242,-111,-0.004,False,,11.4,6,16,21.0,-1.9,Kalshi / Underdog,,"PA rate +24% without Ty Jerome (7 gp; min 19->19, usage 21->24%)",0.586,0.5260663507109005,0.0599,,,9.5,9.5,0.0,,True
+UTAH@BOS,BOS,Jayson Tatum,AST,value,6.5,More,0.5124,-115,-0.042,False,pass,7.41,5,10,37.1,-1.9,PrizePicks / Underdog,,,0.599,0.5348837209302325,0.0641,lineup: starter (expected),,6.5,6.5,0.0,,True
