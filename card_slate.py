@@ -7,6 +7,16 @@ AB={'Points':'PTS','Rebounds':'REB','Assists':'AST','Points + Assists':'PA','Poi
 import glob,os; sims={os.path.basename(f)[4:-8]:pd.read_parquet(f) for f in glob.glob(f'{D}/sim_*.parquet')}
 p,t=S.load((2025,2026,2027)); last=p.sort_values('game_date').groupby('pid').tail(1)
 lt={norm(n):tm for n,tm in zip(last.name,last.team)}; ng=p.groupby('name').size(); ngk={norm(k):v for k,v in ng.items()}
+# 12/18 TRADED PLAYERS (Deon: he can still produce, so play him but go light): fewer than NEW_G games with his current team
+#  -> flag 'traded: N gp with team' (the review sizes these 0.5u). Teammates of a traded rotation player (15+ projected min)
+#  get 'rotation settling' (the review tags them thin). 'new team' (0 games with the team yet) is still set as before.
+NEW_G=5; _pk=p.name.map(norm); GW=p.groupby([_pk,p.team]).size().to_dict(); MOVED={k for k,c in p.groupby(_pk).team.nunique().items() if c>1}
+def _traded(k,tm): return bool(tm) and ((lt.get(k) and lt[k]!=tm) or (k in MOVED and GW.get((k,tm),0)<NEW_G))
+SETTLE={}
+for _x in sims.values():
+    if 'team' not in _x: continue
+    for (_tm,_k),_m in _x.groupby(['team','key'])['min'].mean().items():
+        if _m>=15 and _traded(_k,_tm): SETTLE.setdefault(_tm,[]).append(_k)
 imp=lambda o:(-o)/(-o+100) if o<0 else 100/(o+100)
 # matchup (defense vs position) at the strength the 2-season backtest supported (research/dvp: pts .5 reb .25 ast .5 3pm .25 stl .5 blk .5)
 W={'pts':.5,'reb':.25,'ast':.5,'fg3m':.25,'stl':.5,'blk':.5}
@@ -66,6 +76,8 @@ for g,pl,st,l,o,u,pp,gob,dem in rows:
     gp=gap.get(k,0)
     if abs(gp)>4: flags.append(f'minutes unclear ({gp:+.0f})')
     if lt.get(k) and lt[k]!=team: flags.append('new team')
+    if _traded(k,team): flags.append(f'traded: {GW.get((k,team),0)} gp with team')
+    elif team in SETTLE: flags.append(f"rotation settling (new: {', '.join(n.title() for n in SETTLE[team])})")
     if ngk.get(k,0)<60: flags.append('small sample')
     rv=recent_avg(k,STAT[st]); mv=float(v.mean())
     lt_,ls_=lineup_tag(team,k); mn_=float(x['min'].mean())

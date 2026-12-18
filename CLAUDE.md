@@ -17,6 +17,12 @@ Deon does not want a card of mostly Unders. The card now fills with Overs first,
 - Replay of 40 saved boards (11/04-12/17, no injury filter): 185-170, +9.2u, about 9 a night, positive in both halves, vs -13.6u for the old rule on the same test. The rule was chosen after looking: never call it proven.
 - In the review, the "value" section's "same bar for Overs and Unders" line no longer applies; the hard-skip rules still do.
 
+## TRADED PLAYERS: play them, but light (Deon, 12/18)
+Deon: a traded player can still produce, so do not drop him, just size down. card.csv now has a `flags` column (from card_slate.py):
+- `traded: N gp with team` (fewer than 5 games with his new team, including 0): AGREE at **0.5u**, tagged "⚠️ light: traded, N games with <team>". Still SKIP on hard news about him (out, questionable, doubtful, a reported minutes limit). Log with units 0.5 and reason starting "light: traded".
+- `rotation settling (new: X, Y)` (a teammate of a traded rotation player): AGREE at 1u, tagged "⚠️ thin: rotation still settling (new: X)", so Deon can size down himself.
+- The model still keeps a traded player off the card when its minutes and the market's disagree by more than 4 (`gap`), so the ones that reach the card have minutes the market agrees with.
+
 ## STARTER-OUT OVERS (tier = star, widened from the 12/17 card)
 Deon: when a star or starter is out, his usage goes to a teammate, so play that teammate's Over. Tier star now covers EVERY main starter who is out (24+ min, starts half his games), not only 20+ point stars. Follow the stored STAR-OUT OVERS section with these changes:
 - The teammate's rate on that stat is up 15%+ without the starter; for non-stars he also needs 10+ games without him. The absent player is named in star_note.

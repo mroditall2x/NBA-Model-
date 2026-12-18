@@ -60,7 +60,7 @@ subprocess.run(f'python3 soft_plus.py {D} {DATE} > {D}/soft_plus.log 2>&1', shel
 # ---- card rules (from graded history)
 B=pd.read_csv(f'{D}/board_all.csv'); B['flags']=B['flags'].fillna('')
 B['adj']=0.5+0.6*(B.model-0.5)                       # calibration shrink (k=0.6)
-ok=(B['gap'].abs()<=4)&~B['flags'].str.contains('new team|small|unclear')
+ok=(B['gap'].abs()<=4)&~B['flags'].str.contains('small|unclear')   # 12/18: traded / 'new team' players allowed (Deon: play them light; review sizes 'traded:' 0.5u)
 ok&=~((B.side=='Less')&(B['gap']>2))&~((B.side=='More')&(B['gap']<-2))
 # role change (card_slate flag, added 11/10): no Unders when this season's last 8 run 25%+ above the model, no Overs when 25%+ below
 ok&=~((B.side=='Less')&B['flags'].str.contains('role up'))&~((B.side=='More')&B['flags'].str.contains('role down'))
@@ -205,7 +205,7 @@ except Exception: pass
 try:
     from shadow import tag as _stag; card['shadow']=_stag(card).values
 except Exception as e: print('shadow tag skipped:',e); card['shadow']=''
-_cols=['game','team','player','stat','tier','line','side','p','price','ev','top','shadow','mean','lo','hi','min','gap','where','vol3','star_note','model','need','edge_be']
+_cols=['game','team','player','stat','tier','line','side','p','price','ev','top','shadow','mean','lo','hi','min','gap','where','vol3','star_note','model','need','edge_be','flags']   # 12/18: flags on the card so the review sees 'traded' / 'rotation settling'
 card=card[~card.game.isin(_started)][[c for c in _cols if c in card]]
 if _started and os.path.exists(f'{D}/card.csv'):          # games already tipped keep the card that was posted before tip
     _old=pd.read_csv(f'{D}/card.csv'); card=pd.concat([_old[_old.game.isin(_started)][[c for c in _cols if c in _old]],card])
