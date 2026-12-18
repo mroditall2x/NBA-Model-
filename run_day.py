@@ -205,7 +205,7 @@ except Exception: pass
 try:
     from shadow import tag as _stag; card['shadow']=_stag(card).values
 except Exception as e: print('shadow tag skipped:',e); card['shadow']=''
-_cols=['game','team','player','stat','tier','line','side','p','price','ev','top','shadow','mean','lo','hi','min','gap','where','vol3','star_note','model','need','edge_be','flags']   # 12/18: flags on the card so the review sees 'traded' / 'rotation settling'
+_cols=['game','team','player','stat','tier','line','side','p','price','ev','top','shadow','mean','lo','hi','min','gap','where','vol3','star_note','model','need','edge_be','flags','streak']   # 12/18: flags on the card so the review sees 'traded' / 'rotation settling'
 card=card[~card.game.isin(_started)][[c for c in _cols if c in card]]
 if _started and os.path.exists(f'{D}/card.csv'):          # games already tipped keep the card that was posted before tip
     _old=pd.read_csv(f'{D}/card.csv'); card=pd.concat([_old[_old.game.isin(_started)][[c for c in _cols if c in _old]],card])
@@ -262,7 +262,7 @@ for t,x in pool.groupby('team'):   # 4 per team, one prop per player, always an 
     rows.append(x.loc[sel].sort_values('adj',ascending=False))
 if rows:
     BT=pd.concat(rows); BT['grade']=['card' if a>=0.58 and f=='' else 'lean' for a,f in zip(BT.adj,BT['flags'])]; BT['adj']=BT.adj.round(3)
-    BT=BT[['game','team','player','stat','line','side','adj','mean','min','grade','where']].rename(columns={'adj':'p'})
+    BT=BT[['game','team','player','stat','line','side','adj','mean','min','grade','where']+(['streak'] if 'streak' in BT else [])].rename(columns={'adj':'p'})
     BT=BT[~BT.game.isin(_started)]
     if _started and os.path.exists(f'{D}/by_team.csv'):
         _o=pd.read_csv(f'{D}/by_team.csv'); BT=pd.concat([_o[_o.game.isin(_started)],BT])

@@ -78,6 +78,7 @@ main{max-width:900px;margin:0 auto;padding:16px}
 .t-gob{background:#4ea1ff1f;color:var(--blue);border:1px solid #4ea1ff55}
 .t-top{background:var(--brand);color:var(--on-brand)}
 .t-ev{background:#a3e63522;color:var(--lime)}
+.t-cold{background:#60cffa26;color:#0b7fb3;border:1px solid #60cffa77}.t-hot{background:#ea580c1c;color:var(--orange);border:1px solid #ea580c44}
 .t-warn{background:#ffc2331c;color:var(--amber);border:1px solid #ffc23344}
 .t-win{background:#21d07a;color:#04140b}.t-loss{background:#ff3b5c;color:#fff}.t-push{background:var(--panel3);color:var(--muted)}
 .card{background:#21d07a22;color:var(--green)}.lean{background:#ffc23322;color:var(--amber)}.gob{background:#4ea1ff22;color:var(--blue)}
@@ -150,6 +151,7 @@ async function days(){
 }
 const label=d=>new Date(2026,+d.slice(0,2)-1,+d.slice(2)).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
 function group(rows,k){const m=new Map();rows.forEach(r=>{if(!m.has(r[k]))m.set(r[k],[]);m.get(r[k]).push(r)});return m}
+const streakTag=s=>{s=String(s||'');return s.startsWith('cold')?`<span class="tag t-cold">🧊 ${esc(s.slice(6))}</span>`:s.startsWith('hot')?`<span class="tag t-hot">🔥 ${esc(s.slice(5))}</span>`:''};
 function flagTags(f){
   f=String(f||''); let h='';
   const t=f.match(/traded: (\d+) gp/); if(t) h+=`<span class="tag t-warn">⚠️ light · traded ${t[1]} gp</span>`;
@@ -161,7 +163,7 @@ function cardPick(r,extra=''){
   const m=num(r.model)?+r.model:+r.p, nd=num(r.need)?+r.need:need(r.price), e=m-nd, c=edgeCol(e);
   const mk=num(r.market)?+r.market:null;
   return `<div class="pick" style="--tc:${TC[r.team]||'var(--line)'}">
-    <div class="who">${esc(r.player)} <span class="sub">${esc(r.team||'')}</span>${extra}${flagTags(r.flags)}</div>
+    <div class="who">${esc(r.player)} <span class="sub">${esc(r.team||'')}</span>${extra}${streakTag(r.streak)}${flagTags(r.flags)}</div>
     ${ring(m,c,'model')}
     <div class="line">${side(r.side)} <span class="ln">${r.line}</span> ${STAT[r.stat]||r.stat} ${pxChip(r.price)}</div>
     <div><div class="meter"><i style="width:${Math.round(m*100)}%;--c:${c}"></i><u style="left:${(nd*100).toFixed(1)}%"></u>${mk!=null?`<s style="left:${(mk*100).toFixed(1)}%"></s>`:''}</div>
@@ -172,7 +174,7 @@ function cardPick(r,extra=''){
 // simple pick (by-team, EV list): one chance number
 function pickRow(r,extra=''){
   return `<div class="pick" style="--tc:${TC[r.team]||'var(--line)'}">
-  <div class="who">${esc(r.player)}${extra}</div>${ring(+r.p,pCol(+r.p))}
+  <div class="who">${esc(r.player)}${extra}${streakTag(r.streak)}</div>${ring(+r.p,pCol(+r.p))}
   <div class="line">${side(r.side)} <span class="ln">${r.line}</span> ${STAT[r.stat]||r.stat}${num(r.price)?' '+pxChip(r.price):''}</div>
   <div class="what">avg ${r.mean}${num(r.lo)?` · typical ${r.lo}–${r.hi}`:''}${num(r.ev)?` · EV ${r.ev>0?'+':''}${Math.round(r.ev*100)}%`:''} · ${esc(r.where)}</div></div>`;
 }

@@ -61,6 +61,13 @@ def lineup_tag(team,k):
         full,ini=t[c]
         if k in full or _ini(k) in ini: return c,t['status']
     return 'bench',t['status']
+# 12/18 STREAKS (Deon: show who is hot / cold): tonight's line vs his last 5 games this season. Display only, never a filter.
+STREAK_N=5
+def streak(k,stn,L):
+    x=_byk.get(k)
+    if x is None or len(x)<STREAK_N or stn not in x: return ''
+    v=x[stn].tail(STREAK_N); un,ov=int((v<L).sum()),int((v>L).sum())
+    return f'cold: under {STREAK_N} straight' if un==STREAK_N else f'hot: over {STREAK_N} straight' if ov==STREAK_N else ''   # all 5: ~9% of props, so the emoji means something
 def recent_avg(k,stn):
     x=_byk.get(k)
     if x is None or len(x)<5 or stn not in x: return None
@@ -98,7 +105,7 @@ for g,pl,st,l,o,u,pp,gob,dem in rows:
     if l:
         L=float(l); q=pov(L); side='More' if q>.5 else 'Less'; P=max(q,1-q)
         mk=imp(int(o))/(imp(int(o))+imp(int(u))); mk=mk if side=='More' else 1-mk
-        out.append({**base,'type':'PP standard' if pp else 'book line','line':L,'side':side,'model':round(P,3),'market':round(mk,3),'edge':round(P-mk,3),'p_over':round(q,3),'o':int(o),'u':int(u)})
+        out.append({**base,'type':'PP standard' if pp else 'book line','line':L,'side':side,'model':round(P,3),'market':round(mk,3),'edge':round(P-mk,3),'p_over':round(q,3),'o':int(o),'u':int(u),'streak':streak(k,STAT[st],L)})
     for L in [float(z) for z in gob.split(',') if z]:
         out.append({**base,'type':'goblin','line':L,'side':'More','model':round(pov(L),3),'market':None,'edge':round(pov(L)-.70,3)})
     for L in [float(z) for z in dem.split(',') if z]:
