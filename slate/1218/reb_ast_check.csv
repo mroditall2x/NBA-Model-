@@ -227,7 +227,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-18,CHI@SA,SA,Dylan Harper,REB,5.5,Less,10,1.0,4.1,0.318,G,CHI,1.001,False,False,OK,,cleared 5.5 REB in 1 of last 10
 2026-12-18,CHI@SA,SA,Devin Vassell,REB,3.5,More,10,4.0,3.4,0.556,G,CHI,1.001,False,True,,,cleared 3.5 REB in 4 of last 10
 2026-12-18,CHI@SA,CHI,Patrick Williams,REB,2.5,Less,10,5.0,2.7,0.526,F,SA,0.971,False,False,OK,,cleared 2.5 REB in 5 of last 10
-2026-12-18,CHI@SA,CHI,Josh Giddey,REB,6.5,More,10,6.0,7.3,0.542,G,SA,1.126,True,False,,,cleared 6.5 REB in 6 of last 10
+2026-12-18,CHI@SA,CHI,Josh Giddey,REB,6.5,Less,10,6.0,7.3,0.542,G,SA,1.126,True,False,OK,SA gives up a lot of REB to Gs (lean against Under),cleared 6.5 REB in 6 of last 10
 2026-12-18,CHI@SA,CHI,Matas Buzelis,REB,4.5,More,10,6.0,4.9,0.692,F,SA,0.971,False,False,,,cleared 4.5 REB in 6 of last 10
 2026-12-18,CHI@SA,CHI,Jalen Smith,REB,7.5,Less,10,5.0,7.2,0.522,F,SA,0.971,False,False,OK,,cleared 7.5 REB in 5 of last 10
 2026-12-18,CHI@SA,SA,Carter Bryant,REB,3.5,Less,10,4.0,3.8,0.214,F,CHI,1.019,False,False,OK,,cleared 3.5 REB in 4 of last 10
@@ -333,37 +333,6 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-18,LAL@MIN,LAL,Quentin Grimes,RA,5.5,More,10,4.0,6.2,0.458,G,MIN,1.024,False,False,,,cleared 5.5 RA in 4 of last 10
 2026-12-18,LAL@MIN,MIN,Trey Lyles,RA,7.5,Less,10,6.0,7.6,0.393,F,LAL,0.97,False,False,SKIP,clears this line often: 6 of 10,cleared 7.5 RA in 6 of last 10
 2026-12-18,LAL@MIN,LAL,Jake LaRavia,RA,5.5,Less,10,7.0,6.9,0.64,F,MIN,0.95,False,False,SKIP,clears this line often: 7 of 10,cleared 5.5 RA in 7 of last 10
-2026-12-18,PHX@MIL,MIL,Tyler Herro,AST,4.5,Less,10,6.0,5.0,0.423,G,PHX,1.068,True,False,SKIP,clears this line often: 6 of 10,cleared 4.5 AST in 6 of last 10
-2026-12-18,PHX@MIL,PHX,Dejounte Murray,AST,4.5,Less,10,1.0,2.9,0.308,G,MIL,1.047,True,False,OK,,cleared 4.5 AST in 1 of last 10
-2026-12-18,PHX@MIL,PHX,Miles Bridges,AST,2.5,More,10,4.0,2.4,0.577,F,MIL,1.074,True,False,,,cleared 2.5 AST in 4 of last 10
-2026-12-18,PHX@MIL,PHX,Dillon Brooks,AST,2.5,Less,10,3.0,1.8,0.385,F,MIL,1.074,True,False,OK,,cleared 2.5 AST in 3 of last 10
-2026-12-18,PHX@MIL,PHX,Jordan Goodwin,AST,2.5,Less,10,5.0,2.9,0.455,G,MIL,1.047,True,False,OK,,cleared 2.5 AST in 5 of last 10
-2026-12-18,PHX@MIL,PHX,Devin Booker,AST,5.5,Less,10,2.0,4.3,0.385,G,MIL,1.047,True,False,OK,,cleared 5.5 AST in 2 of last 10
-2026-12-18,PHX@MIL,MIL,Ryan Rollins,AST,4.5,Less,10,6.0,4.7,0.462,G,PHX,1.068,True,False,SKIP,clears this line often: 6 of 10,cleared 4.5 AST in 6 of last 10
-2026-12-18,PHX@MIL,PHX,Oso Ighodaro,AST,2.5,Less,10,5.0,3.1,0.542,F,MIL,1.074,True,False,OK,,cleared 2.5 AST in 5 of last 10
-2026-12-18,PHX@MIL,MIL,Tyler Herro,REB,3.5,More,10,5.0,3.4,0.538,G,PHX,1.068,True,False,,,cleared 3.5 REB in 5 of last 10
-2026-12-18,PHX@MIL,PHX,Devin Booker,REB,3.5,Less,10,4.0,2.4,0.346,G,MIL,1.047,True,False,OK,MIL gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 4 of last 10
-2026-12-18,PHX@MIL,PHX,Dillon Brooks,REB,3.5,More,10,3.0,3.2,0.462,F,MIL,1.074,True,False,,,cleared 3.5 REB in 3 of last 10
-2026-12-18,PHX@MIL,PHX,Jordan Goodwin,REB,5.5,Less,10,3.0,4.7,0.273,G,MIL,1.047,True,False,OK,MIL gives up a lot of REB to Gs (lean against Under),cleared 5.5 REB in 3 of last 10
-2026-12-18,PHX@MIL,PHX,Khaman Maluach,REB,7.5,Less,10,4.0,7.5,0.231,C,MIL,1.128,True,False,OK,MIL gives up a lot of REB to Cs (lean against Under),cleared 7.5 REB in 4 of last 10
-2026-12-18,PHX@MIL,MIL,Ryan Rollins,REB,4.5,Less,10,2.0,3.2,0.346,G,PHX,1.068,True,False,OK,PHX gives up a lot of REB to Gs (lean against Under),cleared 4.5 REB in 2 of last 10
-2026-12-18,PHX@MIL,PHX,Miles Bridges,REB,6.5,Less,10,4.0,6.0,0.5,F,MIL,1.074,True,False,OK,MIL gives up a lot of REB to Fs (lean against Under),cleared 6.5 REB in 4 of last 10
-2026-12-18,PHX@MIL,MIL,Kel'el Ware,REB,9.5,Less,10,5.0,10.3,0.321,C,PHX,1.152,True,False,OK,PHX gives up a lot of REB to Cs (lean against Under),cleared 9.5 REB in 5 of last 10
-2026-12-18,PHX@MIL,PHX,Oso Ighodaro,REB,4.5,Less,10,4.0,4.2,0.458,F,MIL,1.074,True,False,OK,MIL gives up a lot of REB to Fs (lean against Under),cleared 4.5 REB in 4 of last 10
-2026-12-18,PHX@MIL,PHX,Dejounte Murray,REB,4.5,Less,10,3.0,4.0,0.385,G,MIL,1.047,True,False,OK,MIL gives up a lot of REB to Gs (lean against Under),cleared 4.5 REB in 3 of last 10
-2026-12-18,PHX@MIL,MIL,Tyler Herro,RA,8.5,More,10,4.0,8.4,0.462,G,PHX,1.068,True,False,,,cleared 8.5 RA in 4 of last 10
-2026-12-18,PHX@MIL,PHX,Miles Bridges,RA,8.5,More,10,4.0,8.4,0.615,F,MIL,1.074,True,False,,,cleared 8.5 RA in 4 of last 10
-2026-12-18,PHX@MIL,PHX,Dejounte Murray,RA,8.5,Less,10,3.0,6.9,0.462,G,MIL,1.047,True,False,OK,MIL gives up a lot of REB to Gs (lean against Under),cleared 8.5 RA in 3 of last 10
-2026-12-18,PHX@MIL,PHX,Oso Ighodaro,RA,7.5,Less,10,5.0,7.3,0.5,F,MIL,1.074,True,False,OK,MIL gives up a lot of REB to Fs (lean against Under),cleared 7.5 RA in 5 of last 10
-2026-12-18,PHX@MIL,PHX,Devin Booker,RA,8.5,Less,10,3.0,6.7,0.346,G,MIL,1.047,True,False,OK,MIL gives up a lot of REB to Gs (lean against Under),cleared 8.5 RA in 3 of last 10
-2026-12-18,PHX@MIL,MIL,Ryan Rollins,RA,8.5,Less,10,4.0,7.9,0.5,G,PHX,1.068,True,False,OK,PHX gives up a lot of REB to Gs (lean against Under),cleared 8.5 RA in 4 of last 10
-2026-12-18,PHX@MIL,PHX,Jordan Goodwin,RA,8.5,Less,10,3.0,7.6,0.273,G,MIL,1.047,True,False,OK,MIL gives up a lot of REB to Gs (lean against Under),cleared 8.5 RA in 3 of last 10
-2026-12-18,PHX@MIL,PHX,Dillon Brooks,RA,5.5,More,10,3.0,5.0,0.462,F,MIL,1.074,True,False,,,cleared 5.5 RA in 3 of last 10
-2026-12-18,PHX@MIL,MIL,Caris LeVert,AST,2.5,Less,10,0.0,0.8,0.0,G,PHX,1.068,True,False,OK,,cleared 2.5 AST in 0 of last 10
-2026-12-18,PHX@MIL,PHX,Khaman Maluach,RA,8.5,Less,10,5.0,8.1,0.308,C,MIL,1.128,True,False,OK,MIL gives up a lot of REB to Cs (lean against Under),cleared 8.5 RA in 5 of last 10
-2026-12-18,PHX@MIL,MIL,Kel'el Ware,RA,11.5,Less,10,5.0,12.3,0.321,C,PHX,1.152,True,False,OK,PHX gives up a lot of REB to Cs (lean against Under),cleared 11.5 RA in 5 of last 10
-2026-12-18,PHX@MIL,MIL,Caris LeVert,RA,4.5,Less,10,1.0,2.1,0.182,G,PHX,1.068,True,False,OK,PHX gives up a lot of REB to Gs (lean against Under),cleared 4.5 RA in 1 of last 10
-2026-12-18,PHX@MIL,MIL,Caris LeVert,REB,2.5,Less,10,3.0,1.3,0.364,G,PHX,1.068,True,False,OK,PHX gives up a lot of REB to Gs (lean against Under),cleared 2.5 REB in 3 of last 10
 2026-12-18,SAC@NO,NO,Derik Queen,AST,2.5,Less,10,3.0,2.1,0.357,C,SAC,1.086,True,False,OK,,cleared 2.5 AST in 3 of last 10
 2026-12-18,SAC@NO,SAC,Darius Acuff Jr.,AST,7.5,Less,10,2.0,6.1,0.28,G,NO,0.883,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 7.5 AST in 2 of last 10
 2026-12-18,SAC@NO,NO,Jeremiah Fears,AST,4.5,Less,10,6.0,5.5,0.607,G,SAC,1.032,True,False,SKIP,clears this line often: 6 of 10,cleared 4.5 AST in 6 of last 10
@@ -460,3 +429,37 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-18,LAC@MIA,MIA,Bam Adebayo,RA,13.5,Less,10,5.0,11.9,0.308,C,LAC,1.029,False,False,OK,,cleared 13.5 RA in 5 of last 10
 2026-12-18,LAC@MIA,LAC,Isaiah Jackson,RA,6.5,Less,10,4.0,6.0,0.375,F,MIA,1.103,True,True,OK,MIA gives up a lot of REB to Fs (lean against Under); teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 6.5 RA in 4 of last 10
 2026-12-18,LAC@MIA,MIA,Pelle Larsson,RA,6.5,Less,10,4.0,5.7,0.409,G,LAC,0.978,False,False,OK,,cleared 6.5 RA in 4 of last 10
+2026-12-18,PHX@MIL,MIL,Tyler Herro,AST,4.5,Less,10,6.0,5.0,0.423,G,PHX,1.068,True,False,SKIP,clears this line often: 6 of 10,cleared 4.5 AST in 6 of last 10
+2026-12-18,PHX@MIL,PHX,Dejounte Murray,AST,4.5,Less,10,1.0,2.9,0.308,G,MIL,1.047,True,False,OK,,cleared 4.5 AST in 1 of last 10
+2026-12-18,PHX@MIL,MIL,Kyle Kuzma,AST,2.5,Less,10,3.0,2.0,0.522,F,PHX,0.917,False,False,OK,,cleared 2.5 AST in 3 of last 10
+2026-12-18,PHX@MIL,PHX,Miles Bridges,AST,2.5,More,10,4.0,2.4,0.577,F,MIL,1.074,True,False,,,cleared 2.5 AST in 4 of last 10
+2026-12-18,PHX@MIL,PHX,Dillon Brooks,AST,2.5,Less,10,3.0,1.8,0.385,F,MIL,1.074,True,False,OK,,cleared 2.5 AST in 3 of last 10
+2026-12-18,PHX@MIL,PHX,Jordan Goodwin,AST,2.5,Less,10,5.0,2.9,0.455,G,MIL,1.047,True,False,OK,,cleared 2.5 AST in 5 of last 10
+2026-12-18,PHX@MIL,PHX,Devin Booker,AST,5.5,Less,10,2.0,4.3,0.385,G,MIL,1.047,True,False,OK,,cleared 5.5 AST in 2 of last 10
+2026-12-18,PHX@MIL,MIL,Ryan Rollins,AST,4.5,Less,10,6.0,4.7,0.462,G,PHX,1.068,True,False,SKIP,clears this line often: 6 of 10,cleared 4.5 AST in 6 of last 10
+2026-12-18,PHX@MIL,PHX,Oso Ighodaro,AST,2.5,Less,10,5.0,3.1,0.542,F,MIL,1.074,True,False,OK,,cleared 2.5 AST in 5 of last 10
+2026-12-18,PHX@MIL,MIL,Tyler Herro,REB,3.5,More,10,5.0,3.4,0.538,G,PHX,1.068,True,False,,,cleared 3.5 REB in 5 of last 10
+2026-12-18,PHX@MIL,MIL,Kyle Kuzma,REB,4.5,Less,10,6.0,4.6,0.565,F,PHX,0.917,False,False,OK,,cleared 4.5 REB in 6 of last 10
+2026-12-18,PHX@MIL,PHX,Devin Booker,REB,3.5,Less,10,4.0,2.4,0.346,G,MIL,1.047,True,False,OK,MIL gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 4 of last 10
+2026-12-18,PHX@MIL,PHX,Dillon Brooks,REB,3.5,More,10,3.0,3.2,0.462,F,MIL,1.074,True,False,,,cleared 3.5 REB in 3 of last 10
+2026-12-18,PHX@MIL,PHX,Jordan Goodwin,REB,5.5,Less,10,3.0,4.7,0.273,G,MIL,1.047,True,False,OK,MIL gives up a lot of REB to Gs (lean against Under),cleared 5.5 REB in 3 of last 10
+2026-12-18,PHX@MIL,PHX,Khaman Maluach,REB,7.5,Less,10,4.0,7.5,0.231,C,MIL,1.128,True,False,OK,MIL gives up a lot of REB to Cs (lean against Under),cleared 7.5 REB in 4 of last 10
+2026-12-18,PHX@MIL,MIL,Ryan Rollins,REB,4.5,Less,10,2.0,3.2,0.346,G,PHX,1.068,True,False,OK,PHX gives up a lot of REB to Gs (lean against Under),cleared 4.5 REB in 2 of last 10
+2026-12-18,PHX@MIL,PHX,Miles Bridges,REB,6.5,Less,10,4.0,6.0,0.5,F,MIL,1.074,True,False,OK,MIL gives up a lot of REB to Fs (lean against Under),cleared 6.5 REB in 4 of last 10
+2026-12-18,PHX@MIL,MIL,Kel'el Ware,REB,10.5,Less,10,4.0,10.3,0.25,C,PHX,1.152,True,False,OK,PHX gives up a lot of REB to Cs (lean against Under),cleared 10.5 REB in 4 of last 10
+2026-12-18,PHX@MIL,PHX,Oso Ighodaro,REB,4.5,Less,10,4.0,4.2,0.458,F,MIL,1.074,True,False,OK,MIL gives up a lot of REB to Fs (lean against Under),cleared 4.5 REB in 4 of last 10
+2026-12-18,PHX@MIL,PHX,Dejounte Murray,REB,4.5,Less,10,3.0,4.0,0.385,G,MIL,1.047,True,False,OK,MIL gives up a lot of REB to Gs (lean against Under),cleared 4.5 REB in 3 of last 10
+2026-12-18,PHX@MIL,MIL,Tyler Herro,RA,8.5,Less,10,4.0,8.4,0.462,G,PHX,1.068,True,False,OK,PHX gives up a lot of REB to Gs (lean against Under),cleared 8.5 RA in 4 of last 10
+2026-12-18,PHX@MIL,PHX,Miles Bridges,RA,8.5,More,10,4.0,8.4,0.615,F,MIL,1.074,True,False,,,cleared 8.5 RA in 4 of last 10
+2026-12-18,PHX@MIL,PHX,Dejounte Murray,RA,8.5,Less,10,3.0,6.9,0.462,G,MIL,1.047,True,False,OK,MIL gives up a lot of REB to Gs (lean against Under),cleared 8.5 RA in 3 of last 10
+2026-12-18,PHX@MIL,MIL,Kyle Kuzma,RA,6.5,Less,10,4.0,6.6,0.522,F,PHX,0.917,False,False,OK,,cleared 6.5 RA in 4 of last 10
+2026-12-18,PHX@MIL,PHX,Oso Ighodaro,RA,7.5,Less,10,5.0,7.3,0.5,F,MIL,1.074,True,False,OK,MIL gives up a lot of REB to Fs (lean against Under),cleared 7.5 RA in 5 of last 10
+2026-12-18,PHX@MIL,PHX,Devin Booker,RA,8.5,Less,10,3.0,6.7,0.346,G,MIL,1.047,True,False,OK,MIL gives up a lot of REB to Gs (lean against Under),cleared 8.5 RA in 3 of last 10
+2026-12-18,PHX@MIL,MIL,Ryan Rollins,RA,8.5,Less,10,4.0,7.9,0.5,G,PHX,1.068,True,False,OK,PHX gives up a lot of REB to Gs (lean against Under),cleared 8.5 RA in 4 of last 10
+2026-12-18,PHX@MIL,PHX,Jordan Goodwin,RA,8.5,Less,10,3.0,7.6,0.273,G,MIL,1.047,True,False,OK,MIL gives up a lot of REB to Gs (lean against Under),cleared 8.5 RA in 3 of last 10
+2026-12-18,PHX@MIL,PHX,Dillon Brooks,RA,5.5,More,10,3.0,5.0,0.462,F,MIL,1.074,True,False,,,cleared 5.5 RA in 3 of last 10
+2026-12-18,PHX@MIL,MIL,Caris LeVert,AST,2.5,Less,10,0.0,0.8,0.0,G,PHX,1.068,True,False,OK,,cleared 2.5 AST in 0 of last 10
+2026-12-18,PHX@MIL,PHX,Khaman Maluach,RA,8.5,Less,10,5.0,8.1,0.308,C,MIL,1.128,True,False,OK,MIL gives up a lot of REB to Cs (lean against Under),cleared 8.5 RA in 5 of last 10
+2026-12-18,PHX@MIL,MIL,Caris LeVert,RA,4.5,Less,10,1.0,2.1,0.182,G,PHX,1.068,True,False,OK,PHX gives up a lot of REB to Gs (lean against Under),cleared 4.5 RA in 1 of last 10
+2026-12-18,PHX@MIL,MIL,Kel'el Ware,RA,11.5,Less,10,5.0,12.3,0.321,C,PHX,1.152,True,False,OK,PHX gives up a lot of REB to Cs (lean against Under),cleared 11.5 RA in 5 of last 10
+2026-12-18,PHX@MIL,MIL,Caris LeVert,REB,2.5,Less,10,3.0,1.3,0.364,G,PHX,1.068,True,False,OK,PHX gives up a lot of REB to Gs (lean against Under),cleared 2.5 REB in 3 of last 10
