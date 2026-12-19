@@ -16,7 +16,7 @@ import numpy as np, pandas as pd
 
 H = 'research/lines/history.csv.gz'
 DFS = {'prizepicks': 'PP', 'underdog': 'UD'}
-NOT_BOOK = {'prizepicks', 'underdog', 'dabble_us_dfs', 'parlayplay', 'pick6', 'betr_us_dfs', 'pinnacle'}
+NOT_BOOK = {'prizepicks', 'underdog', 'dabble_us_dfs', 'parlayplay', 'pick6', 'betr_us_dfs', 'pinnacle', 'kalshi', 'novig'}
 PARTS = {'PTS': ['PTS'], 'REB': ['REB'], 'AST': ['AST'], '3PM': ['3PM'], 'STL': ['STL'], 'BLK': ['BLK'],
          'PRA': ['PTS', 'REB', 'AST'], 'PR': ['PTS', 'REB'], 'PA': ['PTS', 'AST'], 'RA': ['REB', 'AST']}
 

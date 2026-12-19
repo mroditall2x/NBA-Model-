@@ -148,11 +148,28 @@ if 'AUTO' in _auto_src and '--props-all' not in args:
     print('AUTO props games:', ', '.join(_ch['games']) if PROPS_TEAMS else '(none this pull)')
 
 props_txt, compact, alt_rows, fb = [], [], [], {}
+# 12/19 (Deon): Kalshi / Novig props (Odds API region us_ex) on ONE pull a day: the first props pull at or after
+# 12:00 Central. +1 region = +50% on that pull only (~30-50 credits). Never used for the consensus line; saved to
+# slate/MMDD/app_props.csv for comparing his apps' prices with the books.
+EXCH = {'kalshi', 'novig'}
+_xmark = f'{D}/app_props.done'
+_xprops = dt.datetime.now(ct).hour >= 12 and not os.path.exists(_xmark)
+_xrows = []
 for g in out:
     if not (PROPS_ALL or {g['home'], g['away']} & PROPS_TEAMS): continue
     gk = f"{g['away']}@{g['home']}"
-    ev = get(f"{BASE}/events/{g['id']}/odds?apiKey={KEY}&regions=us,us_dfs&markets={','.join(PROP)}&oddsFormat=american")
+    ev = get(f"{BASE}/events/{g['id']}/odds?apiKey={KEY}&regions=us,us_dfs{',us_ex' if _xprops else ''}&markets={','.join(PROP)}&oddsFormat=american")
     raw['props'][gk] = ev
+    for b in ev.get('bookmakers', []):
+        if b['key'] not in EXCH: continue
+        for m in b['markets']:
+            _p = {}
+            for o in m['outcomes']:
+                if o.get('description') and o.get('point') is not None:
+                    _p.setdefault((o['description'], o['point']), {})[o['name']] = o['price']
+            for (pl, L), pr in _p.items():
+                _xrows.append([gk, pl, PROP.get(m['key'], (m['key'],))[0], L, b['key'], pr.get('Over'), pr.get('Under'), raw['pulled_at']])
+    ev = dict(ev, bookmakers=[b for b in ev.get('bookmakers', []) if b['key'] not in EXCH])   # consensus below: books + DFS only
     lines = {}   # (player, market) -> {line: [(over, under)], 'dfs': [lines]}
     for b in ev.get('bookmakers', []):
         for m in b['markets']:
@@ -193,6 +210,12 @@ for g in out:
             compact.append([gk, player, label, str(L), str(o_), str(u_), str(pp), '', ''])
         elif pp != '':
             compact.append([gk, player, label, str(pp), '-119', '-119', str(pp), '', ''])
+if _xprops and raw['props']:
+    import csv
+    with open(f'{D}/app_props.csv', 'w', newline='') as _f:
+        csv.writer(_f).writerows([['game', 'player', 'stat', 'line', 'app', 'over', 'under', 'pulled_at']] + _xrows)
+    open(_xmark, 'w').write(raw['pulled_at'])
+    print(f'Kalshi/Novig props: {len(_xrows)} lines -> {D}/app_props.csv')
 if not raw['props']: print('game lines only - keeping the props already pulled')
 else:
   if MERGE:
