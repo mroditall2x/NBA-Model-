@@ -58,13 +58,33 @@ def grade(date):
                 model_side = 'home' if model_edge > 0 else 'away'
                 model_res = 'push' if res == 'push' else ('W' if res == model_side else 'L')
         o = O.get(gk, {})
+        # 12/19: spread and total leans graded as a pretend flat 1u at the book price (no units are bet), plus
+        # line value: points the line moved toward the model's side from the morning pull to the last pull before tip
+        so, to = g.get('spread_odds') or [-110, -110], g.get('total_odds') or [-110, -110]
+        pay = lambda pr: 100 / abs(pr) if pr < 0 else pr / 100
+        model_price = so[0] if model_side == 'home' else so[1] if model_side == 'away' else None
+        model_u = None if not model_res else 0.0 if model_res == 'push' else round(pay(model_price), 3) if model_res == 'W' else -1.0
+        model_clv = None
+        if model_side and o.get('home_spread') is not None:
+            model_clv = round((float(o['home_spread']) - sp) * (1 if model_side == 'home' else -1), 1)
+        t_side = t_res = t_price = t_u = t_clv = None
+        if m is not None and pd.notna(m.get('model_total')) and float(m['model_total']) != tot:
+            t_side = 'over' if float(m['model_total']) > tot else 'under'
+            fin = hs + as_
+            t_res = 'push' if fin == tot else ('W' if (fin > tot) == (t_side == 'over') else 'L')
+            t_price = to[0] if t_side == 'over' else to[1]
+            t_u = 0.0 if t_res == 'push' else round(pay(t_price), 3) if t_res == 'W' else -1.0
+            if o.get('total') is not None:
+                t_clv = round((tot - float(o['total'])) * (1 if t_side == 'over' else -1), 1)
         rows.append(dict(date=date, game=gk, home=g['home'], away=g['away'], home_score=hs, away_score=as_,
                          open_spread=o.get('home_spread'), home_spread=sp, cover_home=round(cover, 1), ats=res,
                          open_total=o.get('total'), total=tot, final_total=hs + as_,
                          ou='push' if hs + as_ == tot else ('over' if hs + as_ > tot else 'under'),
                          home_rest=rest.get(g['home']), away_rest=rest.get(g['away']),
                          model_side=model_side, model_edge=model_edge, model_ats=model_res,
-                         skip_note=(m.get('full_game_note') if m is not None and pd.notna(m.get('full_game_note')) else ''), src=src))
+                         skip_note=(m.get('full_game_note') if m is not None and pd.notna(m.get('full_game_note')) else ''), src=src,
+                         model_price=model_price, model_u=model_u, model_clv=model_clv,
+                         total_side=t_side, total_res=t_res, total_price=t_price, total_u=t_u, total_clv=t_clv))
     print(date, len(rows), 'games graded', f'({src})' if src else '')
     return rows
 
@@ -103,4 +123,11 @@ if __name__ == '__main__':
               f"fav picks {(M[~dog].model_ats=='W').sum()}-{(M[~dog].model_ats=='L').sum()} | dog picks {(M[dog].model_ats=='W').sum()}-{(M[dog].model_ats=='L').sum()}")
         for lab, x in (('model side, all', M), ('model side, 3+ pts off', M[M.model_edge.abs() >= 3]), ('model side, not skipped', M[M.skip_note.fillna('') == ''])):
             print(f"{lab}: {(x.model_ats=='W').sum()}-{(x.model_ats=='L').sum()}" + (f" ({(x.model_ats=='W').mean():.0%})" if len(x) else ''))
+        if 'model_u' in A:   # 12/19: pretend flat 1u at the book price + line value (morning pull -> last pull)
+            for lab, x, r, u, c in (('spread leans (not skipped)', M[M.skip_note.fillna('') == ''], 'model_ats', 'model_u', 'model_clv'),
+                                    ('total leans (not skipped)', A[A.skip_note.fillna('') == ''], 'total_res', 'total_u', 'total_clv')):
+                x = x[x[r].isin(['W', 'L'])]
+                if len(x):
+                    print(f"{lab}: {(x[r]=='W').sum()}-{(x[r]=='L').sum()}, {x[u].sum():+.2f}u ({x[u].sum()/len(x):+.1%} ROI), "
+                          f"line value {x[c].mean():+.2f} pts/game, moved our way {(x[c]>0).sum()} / against {(x[c]<0).sum()}")
         print('\n' + T.to_string(index=False))

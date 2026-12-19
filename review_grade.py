@@ -26,7 +26,7 @@ Units: AGREE rows pay their units at the book price when the app is Kalshi / Nov
 and at -120 on PrizePicks / Underdog (same DFS assumption as ledger.py). SKIP and LEAN rows are graded as a
 hypothetical flat 1 unit on the same basis, so 'what the skips would have done' is comparable.
 """
-import os, re
+import os, re, json
 import pandas as pd
 from slate_names import norm
 
@@ -80,6 +80,20 @@ def grade_row(x, B, done):
     return a, 'Push' if a == x.line else 'Win' if ((a > x.line) if x.side == 'More' else (a < x.line)) else 'Loss'
 
 
+def total_price(x):
+    """12/19: total leans were logged without a price and graded at -120. Use the book price for that total from the
+    day's lines (last pull, else morning pull) when the line matches; otherwise -110."""
+    D = f'slate/{str(x.date)[5:7]}{str(x.date)[8:10]}'
+    for f in ('lines.json', 'lines.json.open'):
+        try:
+            for g in json.load(open(f'{D}/{f}'))['games']:
+                if f"{g['away']}@{g['home']}" == x.game and float(g['total']) == float(x.line):
+                    return g['total_odds'][0 if x.side == 'More' else 1]
+        except Exception:
+            pass
+    return -110
+
+
 def units(x):
     if x.result not in ('Win', 'Loss'): return 0.0
     size = x.units if x.call == 'AGREE' and x.units > 0 else 1.0
@@ -115,6 +129,7 @@ def main():
             a, res = grade_row(x, B, done)
             out.append({**x.to_dict(), 'actual': a, 'result': res})
     G = pd.DataFrame(out)
+    G['price'] = [total_price(x) if x.stat == 'TOTAL' and pd.isna(x.price) else x.price for x in G.itertuples()]
     G['u'] = G.apply(units, axis=1)
     G.to_csv(OUT, index=False)
 

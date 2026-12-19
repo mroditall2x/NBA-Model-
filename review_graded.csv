@@ -33,7 +33,7 @@ date,game,kind,player,stat,side,line,tier,call,units,app,p,market,price,reason_c
 2026-12-01,MIN@POR,card,Jrue Holiday,PTS,Less,16.5,standard,SKIP,0.0,,0.5481,0.529,-130.0,below_bar,p .548 below .555,UNVERIFIED (not in RotoWire expected five),2026-12-01 16:58,10.0,Win,0.833
 2026-12-01,TOR@HOU,card,Collin Murray-Boyles,REB,Less,5.5,standard,SKIP,0.0,,0.5431,0.519,-125.0,below_bar,p .543 below .555,UNVERIFIED (not in RotoWire expected five),2026-12-01 16:58,5.0,Win,0.833
 2026-12-01,UTAH@GS,card,Keyonte George,PRA,Less,31.5,standard,SKIP,0.0,,0.5397,0.508,-118.0,below_bar,p .540 below .555,projected starter (RotoWire expected),2026-12-01 16:58,27.0,Win,0.833
-2026-12-01,TOR@HOU,total,TOR@HOU,TOTAL,More,214.5,,LEAN,0.0,,0.632,0.5,,,model total 220.4 vs 214.5,,2026-12-01 16:58,233.0,Win,0.833
+2026-12-01,TOR@HOU,total,TOR@HOU,TOTAL,More,214.5,,LEAN,0.0,,0.632,0.5,-110.0,,model total 220.4 vs 214.5,,2026-12-01 16:58,233.0,Win,0.909
 2026-12-01,ATL@MIA,boom,Giannis Antetokounmpo,PTS,More,29.5,,LEAN,0.0,,0.42,,,,fast game; fair +138,"probable, expected starter (RotoWire)",2026-12-01 16:58,27.0,Loss,
 2026-12-01,MEM@PHI,boom,Tyrese Maxey,PTS,More,29.5,,LEAN,0.0,,0.34,,,,teammate out (+shots); fair +194,projected starter (RotoWire expected),2026-12-01 16:58,29.0,Loss,
 2026-12-01,NY@CHI,longshot,Jalen Smith,PTS>=15&REB>=8,More,,,LEAN,0.0,,0.157,,,,"Caleb Wilson, Norman Powell out; fair +539",projected starter (RotoWire expected),2026-12-01 16:58,26 PTS / 1 REB,Loss,
@@ -59,7 +59,7 @@ date,game,kind,player,stat,side,line,tier,call,units,app,p,market,price,reason_c
 2026-12-02,IND@ATL,ml,ATL,ML,,,,AGREE,0.5,,0.743,0.676,,,EV+ ATL ML 71% vs mkt 68%,,2026-12-02 17:10,119.0,Loss,-0.5
 2026-12-02,BKN@OKC,ml,OKC,ML,,,,AGREE,0.5,,0.909,0.817,,,EV+ OKC ML 86% vs mkt 82%,,2026-12-02 17:10,111.0,Loss,-0.5
 2026-12-02,SAC@PHX,ml,PHX,ML,,,,AGREE,0.5,,0.81,0.747,,,EV+ PHX ML 78% vs mkt 75%,,2026-12-02 17:10,116.0,Win,0.417
-2026-12-02,MEM@DET,total,MEM@DET,TOTAL,Over,215.5,,LEAN,0.0,,0.614,0.5,,,model total 221 vs 215.5,,2026-12-02 17:10,186.0,Win,0.833
+2026-12-02,MEM@DET,total,MEM@DET,TOTAL,Over,215.5,,LEAN,0.0,,0.614,0.5,-110.0,,model total 221 vs 215.5,,2026-12-02 17:10,186.0,Win,0.909
 2026-12-03,UTAH@POR,card,Ace Bailey,3PM,More,1.5,standard,AGREE,1.0,Underdog,0.6,0.566,-154.0,,Over w/ market .566 p .60; Underdog not Kalshi (-154 needs 60.6%); POR tough 3PM D,expected starter (RotoWire Expected),2026-12-03 17:05,1.0,Loss,-1.0
 2026-12-03,WSH@MIA,card,Kyshawn George,AST,Less,4.5,standard,AGREE,1.0,PrizePicks/Underdog,0.573,0.556,-147.0,,cleared 3/10; lower conf: teammates cold + MIA #1 soft AST vs F,expected starter (RotoWire Expected),2026-12-03 17:05,7.0,Loss,-1.0
 2026-12-03,CLE@CHI,card,James Harden,AST,Less,7.5,standard,SKIP,0.0,,0.5645,0.551,-140.0,injury,Harden questionable (illness),"questionable, expected starter (RotoWire Expected)",2026-12-03 17:05,9.0,Loss,-1.0
@@ -67,7 +67,7 @@ date,game,kind,player,stat,side,line,tier,call,units,app,p,market,price,reason_c
 2026-12-03,UTAH@POR,card,Jaxson Hayes,PR,Less,14.5,standard,AGREE,1.0,PrizePicks/Underdog,0.5551,0.51,-120.0,,UNVERIFIED - check before tip; at the bar; POR soft PTS vs C,UNVERIFIED (not on RotoWire; Nurkic expected C),2026-12-03 17:05,26.0,Loss,-1.0
 2026-12-03,CLE@CHI,card,Sam Merrill,PTS,Less,9.5,standard,SKIP,0.0,,0.5545,0.525,-129.0,below_bar,p .5545 under .555 bar; more min if Harden sits,UNVERIFIED (not on RotoWire),2026-12-03 17:05,14.0,Loss,-1.0
 2026-12-03,WSH@MIA,card,Giannis Antetokounmpo,RA,Less,18.5,standard,SKIP,0.0,,0.5482,0.522,-126.0,below_bar,p .548 under bar; cleared 4/10,expected starter (RotoWire Expected),2026-12-03 17:05,16.0,Win,0.833
-2026-12-03,UTAH@POR,total,UTAH@POR,TOTAL,Less,226.5,,LEAN,0.0,,0.585,0.5,,,sim 223 vs 226.5; line moved up against,,2026-12-03 17:05,227.0,Loss,-1.0
+2026-12-03,UTAH@POR,total,UTAH@POR,TOTAL,Less,226.5,,LEAN,0.0,,0.585,0.5,-110.0,,sim 223 vs 226.5; line moved up against,,2026-12-03 17:05,227.0,Loss,-1.0
 2026-12-03,WSH@MIA,boom,Giannis Antetokounmpo,PTS,More,29.5,,LEAN,0.0,,0.482,,,,"soft D for his position, fair +107",expected starter (RotoWire Expected),2026-12-03 17:05,29.0,Loss,
 2026-12-03,UTAH@POR,boom,Deni Avdija,PTS,More,29.5,,LEAN,0.0,,0.408,,,,"teammate out (+shots), fair +145",expected starter (RotoWire Expected),2026-12-03 17:05,27.0,Loss,
 2026-12-03,CLE@CHI,longshot,Jalen Smith,PTS>=15&REB>=9,More,,,LEAN,0.0,,0.169,,,,"Powell/Wilson out +5 min, fair +492",expected starter (RotoWire Expected),2026-12-03 17:05,13 PTS / 10 REB,Loss,
@@ -84,7 +84,7 @@ date,game,kind,player,stat,side,line,tier,call,units,app,p,market,price,reason_c
 2026-12-04,SA@DAL,longshot,Victor Wembanyama,PTS>=30&REB>=13,More,,,LEAN,0.0,,0.154,,,,"+4 min, fair +549","projected starter (RotoWire Expected, lineups.json 4:45pm; live recheck failed)",2026-12-04 17:01,40 PTS / 6 REB,Loss,
 2026-12-04,SA@DAL,longshot,Kyrie Irving,PTS>=25&AST>=5,More,,,LEAN,0.0,,0.139,,,,"+6 min, fair +622","projected starter (RotoWire Expected, lineups.json 4:45pm; live recheck failed)",2026-12-04 17:01,16 PTS / 8 AST,Loss,
 2026-12-04,PHI@ATL,offcard,ATL,ML,More,,,LEAN,0.0,Novig,0.625,0.498,101.0,,"SGP leg (ATL ML + O225.5 at 3.75x, placed 5:46pm): model 62.5% vs Pinnacle fair 49.8%; model sides unproven",ATL expected (RotoWire 4:45pm); McCollum out,2026-12-04 18:27,107.0,Win,1.01
-2026-12-04,PHI@ATL,offcard,,TOTAL,More,225.5,,LEAN,0.0,Novig,0.52,0.51,,,"SGP leg: model total 226.7, ~52% over 225.5; market ~51%",both Expected (RotoWire 4:45pm),2026-12-04 18:27,205.0,Loss,-1.0
+2026-12-04,PHI@ATL,offcard,,TOTAL,More,225.5,,LEAN,0.0,Novig,0.52,0.51,-110.0,,"SGP leg: model total 226.7, ~52% over 225.5; market ~51%",both Expected (RotoWire 4:45pm),2026-12-04 18:27,205.0,Loss,-1.0
 2026-12-05,BOS@DET,card,Derrick White,3PM,More,1.5,standard,AGREE,1.0,Underdog,0.6,0.586,-170.0,,Top pick; market agrees 59%; Kalshi -170 too pricey -> Underdog; DET tough vs G 3s,projected starter (RotoWire expected via lineups.json 4:46pm; live check failed),2026-12-05 17:02,2.0,Win,0.833
 2026-12-05,MEM@POR,card,Deni Avdija,3PM,More,1.5,standard,AGREE,1.0,Underdog,0.6,0.575,-159.0,,Top pick; market agrees 58%; Kalshi -159 too pricey -> Underdog; MEM tough vs F 3s,projected starter (RotoWire expected via lineups.json 4:46pm; live check failed),2026-12-05 17:02,4.0,Win,0.833
 2026-12-05,MEM@POR,card,Isaiah Stewart,RA,Less,5.5,standard,AGREE,1.0,Underdog,0.5649,0.562,-128.0,,Top pick; cleared 5.5 RA in 3 of last 10; Kalshi -128 edge too thin -> Underdog; UNVERIFIED could start,UNVERIFIED (not in RotoWire expected five or injury list),2026-12-05 17:02,9.0,Loss,-1.0
@@ -93,7 +93,7 @@ date,game,kind,player,stat,side,line,tier,call,units,app,p,market,price,reason_c
 2026-12-05,MEM@POR,boom,Deni Avdija,PTS,More,29.5,,LEAN,0.0,,0.456,,,,"30+ spot: Lillard out (+shots), fast game; fair +119",projected starter (RotoWire expected),2026-12-05 17:02,23.0,Loss,
 2026-12-05,MEM@POR,longshot,Cedric Coward,PTS>=20&REB>=9,More,,,LEAN,0.0,,0.151,,,,Boozer out; fair +562,projected starter (RotoWire expected),2026-12-05 17:02,9 PTS / 8 REB,Loss,
 2026-12-05,MEM@POR,longshot,Donovan Clingan,PTS>=15&REB>=15,More,,,LEAN,0.0,,0.142,,,,Lillard out; fair +605,projected starter (RotoWire expected),2026-12-05 17:02,12 PTS / 6 REB,Loss,
-2026-12-05,MEM@POR,total,,TOTAL,More,223.5,,LEAN,0.0,,0.529,0.5,,,Model total 225 vs 223.5; lean only,both Expected (RotoWire via lineups.json),2026-12-05 17:02,190.0,Loss,-1.0
+2026-12-05,MEM@POR,total,,TOTAL,More,223.5,,LEAN,0.0,,0.529,0.5,-110.0,,Model total 225 vs 223.5; lean only,both Expected (RotoWire via lineups.json),2026-12-05 17:02,190.0,Loss,-1.0
 2026-12-06,MIL@UTAH,card,Kyle Kuzma,3PM,More,1.5,standard,SKIP,0.0,PrizePicks / Underdog,0.6,0.483,-130.0,below_bar,Early Drop: model now 48%; game already tipped,starter (RotoWire confirmed via lineups.json),2026-12-06 17:10,0.0,Loss,-1.0
 2026-12-06,LAL@OKC,card,Quentin Grimes,3PM,More,1.5,standard,SKIP,0.0,PrizePicks / Underdog,0.6,0.461,-105.0,below_bar,Early Drop: model now 46%; UNVERIFIED lineup,"UNVERIFIED (not in LAL expected five, lineups.json)",2026-12-06 17:10,2.0,Win,0.833
 2026-12-06,LAL@OKC,card,Shai Gilgeous-Alexander,AST,Less,6.5,standard,AGREE,0.5,Underdog,0.5692,0.546,-140.0,,"Low confidence: AST Less model-report flag, teammates cold, LAL soft AST vs G (3rd); Kalshi -140 too pricey",projected starter (RotoWire expected via lineups.json),2026-12-06 17:10,13.0,Loss,-0.5
@@ -110,8 +110,8 @@ date,game,kind,player,stat,side,line,tier,call,units,app,p,market,price,reason_c
 2026-12-06,SAC@DEN,boom,Darius Acuff Jr.,PTS,More,29.5,,LEAN,0.0,,0.332,,,,30+ spot: LaVine out (+shots); fair +201,projected starter (RotoWire expected),2026-12-06 17:10,22.0,Loss,
 2026-12-06,LAC@MIN,longshot,Trey Lyles,PTS>=10&REB>=7,More,,,LEAN,0.0,,0.135,,,,Edwards/McDaniels/Ball out; fair +639,not in MIN expected five,2026-12-06 17:10,17 PTS / 10 REB,Win,
 2026-12-06,SAC@DEN,longshot,Cameron Johnson,PTS>=15&REB>=4,More,,,LEAN,0.0,,0.134,,,,+4 min; fair +647,projected starter (RotoWire expected),2026-12-06 17:10,3 PTS / 3 REB,Loss,
-2026-12-06,SAC@DEN,total,,TOTAL,Less,230.5,,LEAN,0.0,,0.57,0.499,,,Model total 227.6 vs 230.5; lean only,both Expected (RotoWire via lineups.json),2026-12-06 17:10,217.0,Win,0.833
-2026-12-06,ORL@CLE,total,,TOTAL,More,220.5,,LEAN,0.0,,0.576,0.5,,,Model total 224.1 vs 220.5; lean only,both Confirmed (RotoWire via lineups.json),2026-12-06 17:10,223.0,Win,0.833
+2026-12-06,SAC@DEN,total,,TOTAL,Less,230.5,,LEAN,0.0,,0.57,0.499,-109.0,,Model total 227.6 vs 230.5; lean only,both Expected (RotoWire via lineups.json),2026-12-06 17:10,217.0,Win,0.917
+2026-12-06,ORL@CLE,total,,TOTAL,More,220.5,,LEAN,0.0,,0.576,0.5,-110.0,,Model total 224.1 vs 220.5; lean only,both Confirmed (RotoWire via lineups.json),2026-12-06 17:10,223.0,Win,0.909
 2026-12-07,BKN@CHI,card,Julius Randle,3PM,More,1.5,standard,SKIP,0.0,PrizePicks / Underdog,0.6,0.488,-108.0,line_move,"Model now 45% (early Drop), market leans Under",projected starter (RotoWire expected via lineups.json),2026-12-07 17:12,2.0,Win,0.833
 2026-12-07,BKN@CHI,card,Egor Demin,3PM,More,1.5,standard,SKIP,0.0,Kalshi / Underdog,0.6,0.569,-156.0,below_bar,"Model now 49%, under bar","UNVERIFIED (not in BKN expected five, lineups.json)",2026-12-07 17:12,0.0,Loss,-1.0
 2026-12-07,MIA@IND,card,Kelly Oubre Jr.,RA,Less,5.5,standard,AGREE,1.0,PrizePicks / Underdog,0.5631,0.538,-134.0,,Top pick; cleared 5.5 RA in 4 of 10; MIA soft vs G; UNVERIFIED check before tip,"UNVERIFIED (not in IND expected five, lineups.json)",2026-12-07 17:12,6.0,Loss,-1.0
@@ -130,7 +130,7 @@ date,game,kind,player,stat,side,line,tier,call,units,app,p,market,price,reason_c
 2026-12-08,BOS@ATL,card,Onyeka Okongwu,3PM,More,1.5,standard,SKIP,0.0,Kalshi / Underdog,0.6,0.58,-161.0,below_bar,"model fell to .52 (blend .55 < .555, early Drop); -161 Kalshi needs 62%",projected starter (RotoWire expected via lineups.json; live check failed),2026-12-08 17:01,5.0,Win,0.621
 2026-12-08,SA@MEM,card,Devin Vassell,3PM,More,1.5,standard,SKIP,0.0,Kalshi / Underdog,0.6,0.565,-154.0,below_bar,"model fell to .49 (blend .53, early Drop)",projected starter (RotoWire expected via lineups.json; live check failed),2026-12-08 17:01,3.0,Win,0.649
 2026-12-08,BOS@ATL,card,Jalen Johnson,REB,Less,9.5,standard,SKIP,0.0,PrizePicks / Underdog,0.5341,0.504,-118.0,below_bar,p .534 < .555; market .50; cleared 9.5 in 6 of 10; BOS soft on F REB,projected starter (RotoWire expected via lineups.json; live check failed),2026-12-08 17:01,7.0,Win,0.833
-2026-12-08,BOS@ATL,total,BOS@ATL,TOTAL,Less,217.0,,LEAN,0.0,,0.56,0.5,,,"model 215.2 vs 217, lean Under no units",,2026-12-08 17:01,208.0,Win,0.833
+2026-12-08,BOS@ATL,total,BOS@ATL,TOTAL,Less,217.0,,LEAN,0.0,,0.56,0.5,-110.0,,"model 215.2 vs 217, lean Under no units",,2026-12-08 17:01,208.0,Win,0.909
 2026-12-08,SA@MEM,longshot,Cedric Coward,PTS>=20&REB>=9,More,,,LEAN,0.0,,0.159,,,,Boozer/Jerome out; fair +531; only if he plays,questionable (RotoWire via lineups.json),2026-12-08 17:01,17 PTS / 8 REB,Loss,
 2026-12-08,BOS@ATL,longshot,Kingston Flemings,PTS>=10&AST>=5,More,,,LEAN,0.0,,0.139,,,,"McCollum out, +5 min; fair +619",projected starter (RotoWire expected via lineups.json; live check failed),2026-12-08 17:01,5 PTS / 3 AST,Loss,
 2026-12-10,NY@CHA,card,Naz Reid,3PM,More,1.5,standard,SKIP,0.0,Kalshi / Underdog,0.6,0.59,-170.0,below_bar,model fell to .53 (early Drop); -170 Kalshi needs 63%,projected starter (RotoWire expected via lineups.json; live check failed),2026-12-10 17:12,4.0,Win,0.588
@@ -146,8 +146,8 @@ date,game,kind,player,stat,side,line,tier,call,units,app,p,market,price,reason_c
 2026-12-10,HOU@LAC,offcard,Tari Eason,RA,More,5.5,,LEAN,0.0,PrizePicks / Underdog,0.609,0.559,,,"off-card Rockets look, no units",bench (RotoWire expected),2026-12-10 17:12,6.0,Win,0.833
 2026-12-10,UTAH@LAL,ml,LAL,ML,More,,,AGREE,0.5,,0.81,0.681,-235.0,,EV+ LAL ML 75% vs mkt 68%; only at -216 or better,,2026-12-10 17:12,119.0,Loss,-0.5
 2026-12-10,MIN@SAC,ml,MIN,ML,More,,,SKIP,0.0,,0.868,0.783,-420.0,other,price -420 too steep; sharp fair -397,,2026-12-10 17:12,106.0,Loss,-1.0
-2026-12-10,IND@WSH,total,IND@WSH,TOTAL,Less,233.0,,LEAN,0.0,,0.63,0.5,,,"model 227.9 vs 233, lean Under no units",,2026-12-10 17:12,211.0,Win,0.833
-2026-12-10,MIN@SAC,total,MIN@SAC,TOTAL,More,216.5,,LEAN,0.0,,0.611,0.5,,,"model 221.3 vs 216.5, lean Over no units",,2026-12-10 17:12,215.0,Loss,-1.0
+2026-12-10,IND@WSH,total,IND@WSH,TOTAL,Less,233.0,,LEAN,0.0,,0.63,0.5,-110.0,,"model 227.9 vs 233, lean Under no units",,2026-12-10 17:12,211.0,Win,0.909
+2026-12-10,MIN@SAC,total,MIN@SAC,TOTAL,More,216.5,,LEAN,0.0,,0.611,0.5,-110.0,,"model 221.3 vs 216.5, lean Over no units",,2026-12-10 17:12,215.0,Loss,-1.0
 2026-12-10,OKC@PHX,boom,Shai Gilgeous-Alexander,PTS,More,29.5,,LEAN,0.0,,0.624,,,,30+ spot: teammate out; fair -166,,2026-12-10 17:12,25.0,Loss,
 2026-12-10,TOR@MIL,boom,Scottie Barnes,PTS,More,29.5,,LEAN,0.0,,0.512,,,,"30+ spot: teammate out, soft D; fair -105",,2026-12-10 17:12,27.0,Loss,
 2026-12-10,UTAH@LAL,boom,Austin Reaves,PTS,More,29.5,,LEAN,0.0,,0.509,,,,"30+ spot: teammate out, soft D; fair -104",,2026-12-10 17:12,34.0,Win,
@@ -167,15 +167,15 @@ date,game,kind,player,stat,side,line,tier,call,units,app,p,market,price,reason_c
 2026-12-13,NO@SAC,boom,Darius Acuff Jr.,PTS,More,29.5,,LEAN,0.0,,0.374,,,,30+ spot: soft D for his position; fair +167,,2026-12-13 17:00,36.0,Win,
 2026-12-13,HOU@CHI,longshot,Jalen Smith,PTS>=15&REB>=8,More,,,LEAN,0.0,,0.14,,,,"Wilson, Powell out; fair +616",,2026-12-13 17:00,4 PTS / 10 REB,Loss,
 2026-12-13,HOU@CHI,longshot,Tre Jones,PTS>=20&REB>=3,More,,,LEAN,0.0,,0.113,,,,"Wilson, Powell out; fair +788",,2026-12-13 17:00,11 PTS / 0 REB,Loss,
-2026-12-13,NO@SAC,total,,TOTAL,Less,230.5,,LEAN,0.0,,0.542,0.5,,,model total 229.0 vs 230.5,,2026-12-13 17:00,232.0,Loss,-1.0
-2026-12-15,SA@CLE,total,,TOTAL,More,223.5,,LEAN,0.0,,0.559,0.497,,,"model total 226.3 vs 223.5, lean Over no units (side run of the sim, no props card tonight)",,2026-12-15 17:02,230.0,Win,0.833
+2026-12-13,NO@SAC,total,,TOTAL,Less,230.5,,LEAN,0.0,,0.542,0.5,-110.0,,model total 229.0 vs 230.5,,2026-12-13 17:00,232.0,Loss,-1.0
+2026-12-15,SA@CLE,total,,TOTAL,More,223.5,,LEAN,0.0,,0.559,0.497,-110.0,,"model total 226.3 vs 223.5, lean Over no units (side run of the sim, no props card tonight)",,2026-12-15 17:02,230.0,Win,0.909
 2026-12-16,UTAH@CHI,card,Svi Mykhailiuk,3PM,More,1.5,standard,SKIP,0.0,PrizePicks / Underdog,0.6,0.5,,weak_over,no sportsbook market behind the Over; model itself now 48%; early status Drop,UNVERIFIED (not in RotoWire expected five or injury list),2026-12-16 17:04,1.0,Loss,-1.0
 2026-12-16,MIL@HOU,card,Fred VanVleet,RA,Less,8.5,standard,SKIP,0.0,PrizePicks / Underdog,0.5445,0.505,-120.0,team_play,cleared 8.5 RA in 6 of last 10; MIL soft on G rebounds; p under .555,expected starter (RotoWire),2026-12-16 17:04,8.0,Win,0.833
 2026-12-16,MIL@HOU,card,Marcus Smart,PA,Less,11.5,standard,SKIP,0.0,PrizePicks / Underdog,0.5443,0.51,-120.0,below_bar,54.4% is under the 55.5% bar; minutes could rise if Sengun sits,UNVERIFIED (not in RotoWire expected five or injury list),2026-12-16 17:04,12.0,Loss,-1.0
 2026-12-16,PHX@DET,card,Ryan Dunn,PRA,Less,10.5,standard,SKIP,0.0,PrizePicks / Underdog,0.5351,0.5,,below_bar,53.5% is under the 55.5% bar; DET gives up rebounds to forwards,UNVERIFIED (not in RotoWire expected five or injury list),2026-12-16 17:04,8.0,Win,0.833
 2026-12-16,SAC@OKC,ml,OKC,ML,,,,SKIP,0.0,,0.88,0.84,-700.0,kalshi_price,price far worse than the -134 limit; Hartenstein questionable,expected (RotoWire),2026-12-16 17:04,113.0,Win,0.143
-2026-12-16,UTAH@CHI,total,,TOTAL,Less,237.0,,LEAN,0.0,,0.628,0.5,,,model total 232.0 vs 237,,2026-12-16 17:04,227.0,Win,0.833
-2026-12-16,MIL@HOU,total,,TOTAL,Less,231.0,,LEAN,0.0,,0.642,0.499,,,model total 225.4 vs 231,,2026-12-16 17:04,233.0,Loss,-1.0
+2026-12-16,UTAH@CHI,total,,TOTAL,Less,237.0,,LEAN,0.0,,0.628,0.5,-110.0,,model total 232.0 vs 237,,2026-12-16 17:04,227.0,Win,0.909
+2026-12-16,MIL@HOU,total,,TOTAL,Less,231.0,,LEAN,0.0,,0.642,0.499,-109.0,,model total 225.4 vs 231,,2026-12-16 17:04,233.0,Loss,-1.0
 2026-12-16,SAC@OKC,boom,Shai Gilgeous-Alexander,PTS,More,29.5,,LEAN,0.0,,0.778,,,,"teammates out, soft D; fair -350",expected starter (RotoWire),2026-12-16 17:04,27.0,Loss,
 2026-12-16,WSH@BOS,boom,Jayson Tatum,PTS,More,29.5,,LEAN,0.0,,0.522,,,,soft D; fair -109,expected starter (RotoWire),2026-12-16 17:04,36.0,Win,
 2026-12-16,NY@NO,boom,Jalen Brunson,PTS,More,29.5,,LEAN,0.0,,0.48,,,,soft D; fair +108,expected starter (RotoWire),2026-12-16 17:04,25.0,Loss,
@@ -198,8 +198,8 @@ date,game,kind,player,stat,side,line,tier,call,units,app,p,market,price,reason_c
 2026-12-17,DAL@PHI,card,LeBron James,PTS,More,16.5,star,AGREE,1.0,PrizePicks / Underdog,0.4994,0.486,-108.0,,only if Jaylen Brown (questionable) is ruled out; PTS rate +18% without him (9 gp),expected starter (RotoWire),2026-12-17 15:20,21.0,Win,0.833
 2026-12-17,POR@IND,card,Andrew Nembhard,RA,More,9.5,value,AGREE,1.0,PrizePicks / Underdog,0.5082,0.487,-110.0,,Haliburton out; RA rate +24% without him (15 gp); model 62% vs 52% needed,expected starter (RotoWire),2026-12-17 15:20,14.0,Win,0.833
 2026-12-17,DAL@PHI,card,Dominick Barlow,REB,More,2.5,value,SKIP,0.0,PrizePicks / Underdog,0.5131,0.5,,minutes,"15 projected minutes; Brown, Wade and Walker all questionable",UNVERIFIED (not on RotoWire page),2026-12-17 15:20,4.0,Win,0.833
-2026-12-17,ATL@DEN,total,,TOTAL,Less,234.5,,LEAN,0.0,,0.605,0.5,,,model total 229.8 vs 234.5,,2026-12-17 15:20,237.0,Loss,-1.0
-2026-12-17,POR@IND,total,,TOTAL,Less,227.25,,LEAN,0.0,,0.574,0.5,,,model total 224.5 vs 227.25,,2026-12-17 15:20,208.0,Win,0.833
+2026-12-17,ATL@DEN,total,,TOTAL,Less,234.5,,LEAN,0.0,,0.605,0.5,-110.0,,model total 229.8 vs 234.5,,2026-12-17 15:20,237.0,Loss,-1.0
+2026-12-17,POR@IND,total,,TOTAL,Less,227.25,,LEAN,0.0,,0.574,0.5,-110.0,,model total 224.5 vs 227.25,,2026-12-17 15:20,208.0,Win,0.909
 2026-12-17,POR@IND,longshot,Ivica Zubac,PTS>=15&REB>=11,More,,,LEAN,0.0,,0.169,,,,Haliburton out; fair +491,expected starter (RotoWire),2026-12-17 15:20,16 PTS / 10 REB,Loss,
 2026-12-17,DAL@PHI,longshot,Morez Johnson Jr.,PTS>=10&REB>=8,More,,,LEAN,0.0,,0.147,,,,Irving out; fair +582,expected starter (RotoWire),2026-12-17 15:20,3 PTS / 2 REB,Loss,
 2026-12-17,DAL@PHI,boom,Cooper Flagg,PTS,More,29.5,,LEAN,0.0,,0.546,,,,teammate out (+shots); fair -120,expected starter (RotoWire),2026-12-17 15:20,19.0,Loss,
@@ -216,7 +216,7 @@ date,game,kind,player,stat,side,line,tier,call,units,app,p,market,price,reason_c
 2026-12-18,LAL@MIN,card,Jaden McDaniels,REB,More,5.5,star,AGREE,1.0,PrizePicks / Underdog,0.5231,0.523,-127.0,,star out: Edwards OUT confirmed; REB 4.3->6.1 w/o him (33 gp),expected starter (RotoWire),2026-12-18 17:10,8.0,Win,0.833
 2026-12-18,HOU@MEM,card,Isaiah Stewart,PA,More,9.5,star,AGREE,1.0,PrizePicks / Underdog,0.5242,0.527,-111.0,,thin: only 7 gp without Ty Jerome (OUT confirmed); PA 10.5->13.1,bench (not in RotoWire starting five),2026-12-18 17:10,3.0,Loss,-1.0
 2026-12-18,UTAH@BOS,card,Jayson Tatum,AST,More,6.5,value,AGREE,1.0,Kalshi / Novig,0.5124,0.5,-115.0,,"value: 1.87x needs 53%, model 60%; floor 1.86x (PP/UD 1.84x just under); Pritchard out",expected starter (RotoWire),2026-12-18 17:10,11.0,Win,0.87
-2026-12-18,ORL@BKN,total,,TOTAL,More,213.5,,LEAN,0.0,,0.617,0.5,,,model total 218.8 vs 213.5,,2026-12-18 17:10,198.0,Loss,-1.0
+2026-12-18,ORL@BKN,total,,TOTAL,More,213.5,,LEAN,0.0,,0.617,0.5,-110.0,,model total 218.8 vs 213.5,,2026-12-18 17:10,198.0,Loss,-1.0
 2026-12-18,CHI@SA,boom,Victor Wembanyama,PTS,More,29.5,,LEAN,0.0,,0.627,,,,"soft D for his position, fast game; fair -168",,2026-12-18 17:10,28.0,Loss,
 2026-12-18,OKC@CHA,boom,Shai Gilgeous-Alexander,PTS,More,29.5,,LEAN,0.0,,0.504,,,,teammate out (+shots); fair -102,expected starter (RotoWire),2026-12-18 17:10,20.0,Loss,
 2026-12-18,LAL@MIN,boom,Luka Doncic,PTS,More,29.5,,LEAN,0.0,,0.486,,,,fast game; fair +106; only if he plays,questionable (RotoWire),2026-12-18 17:10,42.0,Win,

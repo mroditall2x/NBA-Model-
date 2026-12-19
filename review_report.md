@@ -44,7 +44,7 @@ If SKIP keeps hitting as often as AGREE, the skip rules are not adding anything.
 | longshot LEAN | 5-24 | 17.2% | +0.00 |
 | ml AGREE | 2-3 | 40.0% | -0.77 |
 | ml SKIP | 1-1 | 50.0% | -0.86 |
-| total LEAN | 10-9 | 52.6% | -0.59 |
+| total LEAN | 10-9 | 52.6% | +0.10 |
 
 ### By day (props, AGREE + SKIP + LEAN together)
 
