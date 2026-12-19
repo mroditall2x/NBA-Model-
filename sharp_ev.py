@@ -27,7 +27,7 @@ ABB = {'Dallas Mavericks': 'DAL', 'Minnesota Timberwolves': 'MIN', 'San Antonio 
        'Orlando Magic': 'ORL', 'Milwaukee Bucks': 'MIL', 'Portland Trail Blazers': 'POR', 'Memphis Grizzlies': 'MEM', 'Toronto Raptors': 'TOR',
        'Detroit Pistons': 'DET'}
 SHARPS = ('pinnacle', 'circasports')
-NOT_SOFT = set(SHARPS) | {'betfair_ex_eu', 'betfair_ex_uk', 'betfair_ex_au', 'matchbook'}
+NOT_SOFT = set(SHARPS) | {'kalshi', 'novig', 'betfair_ex_eu', 'betfair_ex_uk', 'betfair_ex_au', 'matchbook'}
 EV_MIN, LOG, REPORT = 0.02, 'sharp_ev_log.csv', 'sharp_ev_report.md'
 N = NormalDist()
 
@@ -105,6 +105,12 @@ def price_slate(raw, date):
                         r[f'p_{m}'] = round(fair[m], 4)
                         r[f'ev_{m}'] = round(fair[m] * dec(best) - 1, 4) if best is not None else None
                     r['kelly_avg'] = round(r['ev_avg'] / (dec(best) - 1), 4) if best is not None else None
+                    # 12/19 (Deon): Kalshi / Novig price for the same side and number (pulled with Pinnacle), EV vs this sharp's fair
+                    for app in ('kalshi', 'novig'):
+                        s = two_way(sharp_by_id.get(g['id'], {}), app, mkey)
+                        ap = s[side][0] if s and side in s and s[side][1] == pt else None
+                        r[f'{app}_price'] = ap
+                        r[f'ev_{app}'] = round(fair['avg'] * dec(ap) - 1, 4) if ap is not None else None
                     r['tag'] = 'EV+' if best is not None and r['ev_avg'] >= EV_MIN and r['ev_power'] >= 0 else ''
                     rows.append(r)
     return pd.DataFrame(rows)
@@ -127,6 +133,12 @@ def build(date):
     print(f"sharp EV: {len(new)} sides priced, {len(t)} EV+ ({', '.join(sorted(set(new.sharp)))}) -> {out}")
     for r in t.itertuples():
         print(f"  EV+ [{r.sharp}] {r.game} {r.market} {r.side} {'' if pd.isna(r.point) else r.point} best {r.best_price:+g} ({r.best_book}) fair {r.fair_avg} ev {r.ev_avg:+.1%}")
+    for app in ('kalshi', 'novig'):   # 12/19: sides where Deon's app itself beats the sharp fair price
+        c = f'ev_{app}'
+        if c not in new: continue
+        a = new[(new[c] >= EV_MIN) & (new.sharp == 'pinnacle')]
+        for r in a.itertuples():
+            print(f"  {app.title()} EV+ {r.game} {r.market} {r.side} {'' if pd.isna(r.point) else r.point} {getattr(r, app + '_price'):+g} fair {r.fair_avg} ev {getattr(r, c):+.1%}")
 
 
 def scores(date):

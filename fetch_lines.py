@@ -55,10 +55,33 @@ games = get(f'{BASE}/odds?apiKey={KEY}&regions=us&markets=h2h,spreads,totals&odd
 games = [g for g in games if dt.datetime.fromisoformat(g['commence_time'].replace('Z', '+00:00')).astimezone(ct).date().isoformat() == DATE]
 raw = {'pulled_at': dt.datetime.now(ct).isoformat(), 'games': games, 'props': {}}
 try:   # 12/3: Pinnacle (sharpest book, EU region) for sharp_ev.py - bookmakers= costs the same as 1 region (~3 credits)
+    # 12/19 (Deon): + Kalshi and Novig (Odds API region us_ex), the apps he bets full games on. Up to 10 bookmakers
+    # count as one region, so this costs the same ~3 credits as Pinnacle alone. Saved in raw['sharp'] next to Pinnacle.
     _ids = {g['id'] for g in games}
-    raw['sharp'] = [g for g in get(f'{BASE}/odds?apiKey={KEY}&bookmakers=pinnacle&markets=h2h,spreads,totals&oddsFormat=american') if g['id'] in _ids]
-    print(len(raw['sharp']), 'games with Pinnacle lines')
-except Exception as e: print('Pinnacle pull failed (sharp_ev uses Circa only):', e)
+    try:
+        raw['sharp'] = [g for g in get(f'{BASE}/odds?apiKey={KEY}&bookmakers=pinnacle,kalshi,novig&markets=h2h,spreads,totals&oddsFormat=american') if g['id'] in _ids]
+    except Exception as e:   # exchanges refused -> keep Pinnacle as before
+        print('Kalshi/Novig not served, Pinnacle only:', e)
+        raw['sharp'] = [g for g in get(f'{BASE}/odds?apiKey={KEY}&bookmakers=pinnacle&markets=h2h,spreads,totals&oddsFormat=american') if g['id'] in _ids]
+    _cnt = {}
+    for _g in raw['sharp']:
+        for _b in _g['bookmakers']: _cnt[_b['key']] = _cnt.get(_b['key'], 0) + 1
+    print('sharp/app game lines:', _cnt or 'none')
+except Exception as e: print('Pinnacle/Kalshi/Novig pull failed (sharp_ev uses Circa only):', e)
+_apps = {}   # game id -> {kalshi|novig: {'spread': [home pt, home price, away price], 'total': [pt, over, under], 'ml': [home, away]}}
+for _g in raw.get('sharp', []):
+    for _b in _g['bookmakers']:
+        if _b['key'] not in ('kalshi', 'novig'): continue
+        _d = {}
+        for _m in _b['markets']:
+            _oc = {o['name']: o for o in _m['outcomes']}
+            if _m['key'] == 'spreads' and _g['home_team'] in _oc and _g['away_team'] in _oc:
+                _d['spread'] = [_oc[_g['home_team']].get('point'), _oc[_g['home_team']]['price'], _oc[_g['away_team']]['price']]
+            if _m['key'] == 'totals' and 'Over' in _oc and 'Under' in _oc:
+                _d['total'] = [_oc['Over'].get('point'), _oc['Over']['price'], _oc['Under']['price']]
+            if _m['key'] == 'h2h' and _g['home_team'] in _oc and _g['away_team'] in _oc:
+                _d['ml'] = [_oc[_g['home_team']]['price'], _oc[_g['away_team']]['price']]
+        if _d: _apps.setdefault(_g['id'], {})[_b['key']] = _d
 out = []
 for g in games:
     home, away = ABB.get(g['home_team'], g['home_team']), ABB.get(g['away_team'], g['away_team'])
@@ -77,7 +100,8 @@ for g in games:
     so_m = [x for x, s in zip(so, sp) if s == hs] or so; to_m = [x for x, s in zip(to, tot) if s == t] or to
     out.append(dict(away=away, home=home, id=g['id'], commence=g['commence_time'], home_spread=hs,
                     spread_odds=[round(med([a for a, _ in so_m])), round(med([b for _, b in so_m]))], ml_home=round(med(mlh)), ml_away=round(med(mla)),
-                    total=t, total_odds=[round(med([a for a, _ in to_m])), round(med([b for _, b in to_m]))]))
+                    total=t, total_odds=[round(med([a for a, _ in to_m])), round(med([b for _, b in to_m]))],
+                    apps=_apps.get(g['id'], {})))
 if MERGE and os.path.exists(f'{D}/lines.json'):      # finished games drop off the feed; keep them so their picks stay locked and graded
     have = {(g['away'], g['home']) for g in out}
     out += [g for g in json.load(open(f'{D}/lines.json'))['games'] if (g['away'], g['home']) not in have]

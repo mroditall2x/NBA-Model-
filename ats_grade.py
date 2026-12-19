@@ -76,6 +76,17 @@ def grade(date):
             t_u = 0.0 if t_res == 'push' else round(pay(t_price), 3) if t_res == 'W' else -1.0
             if o.get('total') is not None:
                 t_clv = round((tot - float(o['total'])) * (1 if t_side == 'over' else -1), 1)
+        # 12/19: best Kalshi / Novig price for the model's side at the same number (lines.json 'apps'), when pulled
+        app_price = app_book = t_app_price = t_app_book = None
+        for ap, d in (g.get('apps') or {}).items():
+            s_ = d.get('spread')
+            if model_side and s_ and s_[0] == sp:
+                pr = s_[1] if model_side == 'home' else s_[2]
+                if app_price is None or pay(pr) > pay(app_price): app_price, app_book = pr, ap
+            t_ = d.get('total')
+            if t_side and t_ and t_[0] == tot:
+                pr = t_[1] if t_side == 'over' else t_[2]
+                if t_app_price is None or pay(pr) > pay(t_app_price): t_app_price, t_app_book = pr, ap
         rows.append(dict(date=date, game=gk, home=g['home'], away=g['away'], home_score=hs, away_score=as_,
                          open_spread=o.get('home_spread'), home_spread=sp, cover_home=round(cover, 1), ats=res,
                          open_total=o.get('total'), total=tot, final_total=hs + as_,
@@ -84,7 +95,8 @@ def grade(date):
                          model_side=model_side, model_edge=model_edge, model_ats=model_res,
                          skip_note=(m.get('full_game_note') if m is not None and pd.notna(m.get('full_game_note')) else ''), src=src,
                          model_price=model_price, model_u=model_u, model_clv=model_clv,
-                         total_side=t_side, total_res=t_res, total_price=t_price, total_u=t_u, total_clv=t_clv))
+                         total_side=t_side, total_res=t_res, total_price=t_price, total_u=t_u, total_clv=t_clv,
+                         app_price=app_price, app_book=app_book, total_app_price=t_app_price, total_app_book=t_app_book))
     print(date, len(rows), 'games graded', f'({src})' if src else '')
     return rows
 
