@@ -172,8 +172,8 @@ class Model:
 
 
 def slate_date(D):
-    md = os.path.basename(D.rstrip('/'))
-    return pd.Timestamp(f'2026-{md[:2]}-{md[2:]}')
+    md = os.path.basename(D.rstrip('/'))   # 2026-27 season: Aug-Dec = 2026, Jan-Jul = 2027
+    return pd.Timestamp(f"{2026 if int(md[:2]) >= 8 else 2027}-{md[:2]}-{md[2:]}")
 
 
 def run_slate(D, M=None):
@@ -192,7 +192,6 @@ def replay():
     for D in sorted(glob.glob('slate/[0-9][0-9][0-9][0-9]')):
         if not os.path.exists(f'{D}/lines.json'): continue
         asof = slate_date(D)
-        if asof.month < 10: continue
         try:
             S = run_slate(D, M)
         except Exception as e:

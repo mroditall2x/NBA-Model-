@@ -215,6 +215,24 @@ subprocess.run(f'python3 shadow.py card {D}', shell=True)   # 12/11 shadow card 
 if not os.path.exists(f'{D}/card_early.csv'):            # first build of the day = early card (stricter bar so it survives line moves)
     card[(card.p>=0.60)|(card.tier=='goblin')].to_csv(f'{D}/card_early.csv',index=False)
 G=pd.read_csv(f'{D}/games.csv')
+# 12/19 (Deon: yes): full-game leans use the team-strength number from fullgame_shadow.py, not the sim.
+# Replay 316 games 10/28-12/18: sim spread 44.6% ATS (corr -0.10), sim total 43.4% O/U; team strength 51.9% ATS,
+# its total 48.1%. Neither beats the market: leans stay 0 units. Old sim numbers kept as old_model_*.
+try:
+    from scipy.stats import norm as _N
+    import fullgame_shadow as _FG
+    _S=_FG.run_slate(D); _S.to_csv(f'{D}/fullgame_shadow.csv',index=False)
+    _S=_S.set_index('game')
+    if 'old_model_spread_home' not in G:
+        G['old_model_spread_home']=G.model_spread_home; G['old_model_total']=G.model_total
+    for i,r in G.iterrows():
+        if r.game not in _S.index: continue
+        s=_S.loc[r.game]; sp,tt=float(s.base_spread_home),float(s.shadow_total)
+        G.loc[i,'model_spread_home']=sp; G.loc[i,'model_total']=tt
+        G.loc[i,'p_home_cover']=round(float(_N.cdf((-sp+r.mkt_spread_home)/12.0)),3)   # margin sd ~12
+        G.loc[i,'p_home_win']=round(float(_N.cdf(-sp/12.0)),3)
+        G.loc[i,'p_over']=round(float(_N.cdf((tt-r.mkt_total)/18.0)),3)                 # total sd ~18
+except Exception as e: print('fullgame_shadow skipped, sim numbers kept:',e)
 G['full_game_note']=['skip: model >6 off market' if abs(r.model_total-r.mkt_total)>6 or abs(r.model_spread_home-r.mkt_spread_home)>6 else '' for r in G.itertuples()]
 # 11/10 (NO@GS 11/09: model NO +11.5 / NO ML EV+ while the spread went GS -9.5 -> -11.5 and GS won by 51):
 # when the spread moved 1+ pt or the moneyline 3+ pts of win% since the morning line AGAINST the model's side,
