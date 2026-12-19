@@ -1,5 +1,5 @@
-game,model_spread_home,mkt_spread_home,p_home_cover,mkt_home_cover,model_total,mkt_total,p_over,mkt_over,p_home_win,mkt_home_win,poss,full_game_note,ev_tag
-POR@CHA,0.9,4.5,0.605,0.5,214.1,212.0,0.529,0.5,0.483,0.381,97.5,,
-ORL@ATL,-3.9,-4.5,0.484,0.5,220.4,215.5,0.602,0.5,0.61,0.622,100.3,,
-CHI@DAL,-5.8,-6.25,0.49,0.5,230.0,227.5,0.548,0.498,0.65,0.669,102.1,,
-LAL@DEN,0.6,-5.5,0.33,0.495,230.1,233.5,0.413,0.5,0.482,0.645,100.1,skip: model >6 off market,
+game,model_spread_home,mkt_spread_home,p_home_cover,mkt_home_cover,model_total,mkt_total,p_over,mkt_over,p_home_win,mkt_home_win,poss,old_model_spread_home,old_model_total,full_game_note,ev_tag
+POR@CHA,2.1,4.5,0.579,0.5,215.2,212.0,0.571,0.5,0.431,0.381,97.5,0.9,214.1,,
+ORL@ATL,-2.5,-4.5,0.434,0.5,220.4,215.5,0.607,0.5,0.583,0.622,100.3,-3.9,220.4,,
+CHI@DAL,-3.8,-6.25,0.419,0.5,229.8,227.5,0.551,0.498,0.624,0.669,102.1,-5.8,230.0,,
+LAL@DEN,2.4,-5.5,0.255,0.495,232.3,233.5,0.473,0.5,0.421,0.645,100.1,0.6,230.1,skip: model >6 off market,
