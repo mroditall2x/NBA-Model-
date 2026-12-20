@@ -194,7 +194,8 @@ for r in B[ok&B.type.isin(['PP standard','book line'])&B.p_over.notna()].itertup
         e=_ev(c,pr)
         if e is not None and e>=(0.08 if pr>0 else 0.05) and c>=0.25: _r.append(dict(game=r.game,team=r.team,player=r.player,stat=r.stat,line=r.line,side=sd,adj=round(c,3),price=pr,ev=e,mean=r.mean,where='Kalshi / Novig / books' if pr>0 else r.where))
 EVP=pd.DataFrame(_r,columns=['game','team','player','stat','line','side','adj','price','ev','mean','where']).sort_values('ev',ascending=False).drop_duplicates(['player','stat']).head(8)
-EVP[['game','team','player','stat','line','side','adj','price','ev','mean','where']].rename(columns={'adj':'p'}).to_csv(f'{D}/ev_props.csv',index=False)   # TRACKING ONLY: replay lost -10% ROI; graded quietly, not bet
+EVP=EVP.rename(columns={'adj':'p'})
+import ev_sticky; ev_sticky.merge(D,EVP,B)   # 12/19 Deon: STICKY EV+ - once tagged it stays all day with first price + move (toward/flat/against); TRACKING ONLY, graded by ev_sticky.py
 import datetime as _dt
 _started=set()
 try:

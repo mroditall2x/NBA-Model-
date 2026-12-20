@@ -240,7 +240,11 @@ async function render(){
         return cardPick(r,tg+resTag(res[r.player+r.stat]))}).join('')+'</div>';
     }
     const evp=(await csv(D+'ev_props.csv'))||[];
-    const evh=evp.length?`<div class="sec"><span class="dot" style="background:var(--lime)"></span>EV+ props<small>tracking only, not a bet</small></div><div class="game">`+evp.map(r=>pickRow(r,'<span class="tag t-ev">EV+</span>')).join('')+'</div>':'';
+    const evTag=r=>{const fp=+r.first_price, m=r.move||'flat', mx=a=>a>0?(1+a/100).toFixed(2)+'x':(1+100/-a).toFixed(2)+'x';
+      const first=r.first_price&&r.first_price!==''?` first ${mx(fp)}${r.first_seen?' @'+esc(r.first_seen):''}`:'';
+      const mv=m==='toward'?'<span class="tag t-even">🟢 price moved our way</span>':m==='against'?'<span class="tag t-loss">🔴 moved against: skip</span>':m==='off'?'<span class="tag t-warn">line changed / pulled</span>':'<span class="tag">⚪ flat</span>';
+      return `<span class="tag t-ev">${r.status==='kept'?'was EV+':'EV+'}</span>`+mv+`<span class="tag">${first}</span>`};
+    const evh=evp.length?`<div class="sec"><span class="dot" style="background:var(--lime)"></span>EV+ props<small>tracking only, not a bet · stays all day once tagged</small></div><div class="game">`+evp.map(r=>pickRow(r,evTag(r))).join('')+'</div>':'';
     V.innerHTML=h+early+evh;
   }
   if(tab==='games'){

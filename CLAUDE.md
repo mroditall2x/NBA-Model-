@@ -60,3 +60,8 @@ Adds to the message; it does not replace any rule.
 - Never AGREE, SKIP or add units because of it. If a match is also a card pick, the card rules decide and you can mention the matchup.
 - It is graded by soft_plus.py: do not log these rows in review_log.csv. Once `soft_plus_report.md` has a Live section, add its "one per player" record to the tracker line.
 - Suggest units only after 30+ graded live picks with a positive ROI, and only if Deon says yes.
+
+## Sticky EV+ props (TRACKING ONLY, Deon 12/19)
+- `slate/MMDD/ev_props.csv` now keeps every prop tagged EV+ in any run that day: `first_price` / `first_seen` = when first tagged, `price` = now, `move` = toward (price shortened: market agrees) / flat / against / off, `status` = EV+ now / kept.
+- In the review you may show up to 3 under "📈 TRACKING: EV+ props" (toward first): player, stat, side, line, first price -> now as multipliers, move. Say "tracking, no units". Call any `against` row "🔴 moved against: skip" (replay: 13-29).
+- Never AGREE, SKIP or add units because of it, and do not log these rows in review_log.csv: ev_sticky.py grades them at first_price into `ev_sticky_report.md`. Suggest units only after 30+ graded live picks with a positive ROI, and only if Deon says yes.

@@ -1,9 +1,68 @@
-game,team,player,stat,line,side,p,price,ev,mean,where
-ORL@ATL,ATL,Jock Landale,3PM,0.5,Less,0.525,161,0.369,0.77,Kalshi / Novig / books
-CHI@DAL,DAL,Zaccharie Risacher,BLK,0.5,Less,0.535,132,0.241,0.6,Kalshi / Novig / books
-POR@CHA,POR,Sidy Cissoko,RA,5.5,Less,0.599,100,0.198,4.7,Kalshi / Novig / books
-CHI@DAL,CHI,Matas Buzelis,PA,18.5,Less,0.537,120,0.182,18.0,Kalshi / Novig / books
-POR@CHA,CHA,Naz Reid,STL,0.5,Less,0.385,199,0.15,0.94,Kalshi / Novig / books
-CHI@DAL,DAL,Zaccharie Risacher,STL,0.5,Less,0.393,187,0.129,0.92,Kalshi / Novig / books
-POR@CHA,POR,Toumani Camara,AST,1.5,Less,0.537,110,0.128,1.54,Kalshi / Novig / books
-POR@CHA,POR,Donovan Clingan,REB,10.5,Less,0.563,100,0.126,9.79,Kalshi / Novig / books
+game,team,player,stat,line,side,p,price,ev,mean,where,first_price,first_seen,first_ev,move,status
+CHI@DAL,DAL,Cooper Flagg,BLK,0.5,Less,0.417,153,0.055,0.84,Kalshi / Novig / books,179,22:50,0.187,toward,kept
+CHI@DAL,CHI,Isaac Okoro,RA,4.5,More,0.558,-102,0.104,5.46,Kalshi / Novig / books,115,22:50,0.16,toward,EV+ now
+CHI@DAL,CHI,Matas Buzelis,BLK,1.5,More,0.39,164,0.031,1.42,Kalshi / Novig / books,208,22:50,0.138,toward,kept
+ORL@ATL,ATL,Jock Landale,3PM,0.5,Less,0.536,161,0.399,"<bound method Series.mean of game                     ORL@ATL
+team                         ATL
+player              Jock Landale
+stat                         3PM
+line                         0.5
+side                        Less
+p                          0.536
+price                        161
+ev                         0.399
+mean                        0.71
+where     Kalshi / Novig / books
+Name: 0, dtype: object>",Kalshi / Novig / books,161,22:50,0.363,flat,EV+ now
+POR@CHA,CHA,Naz Reid,STL,0.5,Less,0.393,199,0.176,"<bound method Series.mean of game                     POR@CHA
+team                         CHA
+player                  Naz Reid
+stat                         STL
+line                         0.5
+side                        Less
+p                          0.393
+price                        199
+ev                         0.176
+mean                         0.9
+where     Kalshi / Novig / books
+Name: 2, dtype: object>",Kalshi / Novig / books,199,22:50,0.162,flat,EV+ now
+POR@CHA,CHA,Brandon Miller,PA,23.5,Less,0.625,-118,0.154,"<bound method Series.mean of game                    POR@CHA
+team                        CHA
+player           Brandon Miller
+stat                         PA
+line                       23.5
+side                       Less
+p                         0.625
+price                      -118
+ev                        0.154
+mean                       19.5
+where     PrizePicks / Underdog
+Name: 3, dtype: object>",PrizePicks / Underdog,-118,22:50,0.155,flat,EV+ now
+POR@CHA,POR,Donovan Clingan,PRA,23.5,Less,0.589,-105,0.151,21.26,PrizePicks / Underdog,-105,22:50,0.151,flat,EV+ now
+POR@CHA,CHA,Ryan Kalkbrenner,PTS,5.5,Less,0.58,-104,0.137,"<bound method Series.mean of game                    POR@CHA
+team                        CHA
+player         Ryan Kalkbrenner
+stat                        PTS
+line                        5.5
+side                       Less
+p                          0.58
+price                      -104
+ev                        0.137
+mean                       4.79
+where     PrizePicks / Underdog
+Name: 5, dtype: object>",PrizePicks / Underdog,-104,22:50,0.143,flat,EV+ now
+POR@CHA,POR,Sidy Cissoko,RA,5.5,Less,0.608,100,0.216,4.58,Kalshi / Novig / books,100,22:50,0.137,flat,EV+ now
+ORL@ATL,ATL,Jock Landale,PRA,13.5,Less,0.559,103,0.136,12.77,Kalshi / Novig / books,103,22:50,0.136,flat,EV+ now
+ORL@ATL,ATL,Jock Landale,REB,4.5,Less,0.556,103,0.128,4.25,Kalshi / Novig / books,103,22:50,0.128,flat,EV+ now
+CHI@DAL,DAL,Zaccharie Risacher,BLK,0.5,Less,0.543,132,0.26,"<bound method Series.mean of game                     CHI@DAL
+team                         DAL
+player        Zaccharie Risacher
+stat                         BLK
+line                         0.5
+side                        Less
+p                          0.543
+price                        132
+ev                          0.26
+mean                        0.57
+where     Kalshi / Novig / books
+Name: 1, dtype: object>",Kalshi / Novig / books,127,22:50,0.236,against,EV+ now
