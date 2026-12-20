@@ -1,6 +1,6 @@
 # Review calls: did AGREE / SKIP help?
 
-_Built by `review_grade.py` from `review_log.csv` (logging started 2026-11-30). 235 graded calls, 2 pending. AGREE units use the recommended size; SKIP and LEAN rows are a hypothetical flat 1u on the same price basis (book price on Kalshi/Novig/moneyline, -120 on PrizePicks/Underdog)._
+_Built by `review_grade.py` from `review_log.csv` (logging started 2026-11-30). 237 graded calls, 0 pending. AGREE units use the recommended size; SKIP and LEAN rows are a hypothetical flat 1u on the same price basis (book price on Kalshi/Novig/moneyline, -120 on PrizePicks/Underdog)._
 
 ## The question
 
@@ -8,7 +8,7 @@ _Built by `review_grade.py` from `review_log.csv` (logging started 2026-11-30). 
 |---|---|---|---|
 | AGREE | 32-27 | 54.2% | +3.26 |
 | SKIP | 41-33 | 55.4% | +0.10 |
-| LEAN | 6-6 | 50.0% | -0.83 |
+| LEAN | 7-6 | 53.8% | +0.01 |
 
 If SKIP keeps hitting as often as AGREE, the skip rules are not adding anything. A rule earns its place when the picks it skips hit clearly less than the ones we keep.
 
@@ -41,7 +41,7 @@ If SKIP keeps hitting as often as AGREE, the skip rules are not adding anything.
 
 | kc | record | hit % | units |
 |---|---|---|---|
-| boom LEAN | 14-18 | 43.8% | +0.00 |
+| boom LEAN | 14-19 | 42.4% | +0.00 |
 | longshot LEAN | 5-26 | 16.1% | +0.00 |
 | ml AGREE | 2-3 | 40.0% | -0.77 |
 | ml SKIP | 1-1 | 50.0% | -0.86 |
@@ -65,5 +65,5 @@ If SKIP keeps hitting as often as AGREE, the skip rules are not adding anything.
 | 2026-12-16 | 7-6 | 53.8% | -0.17 |
 | 2026-12-17 | 6-3 | 66.7% | +2.49 |
 | 2026-12-18 | 5-3 | 62.5% | +2.02 |
-| 2026-12-19 | 4-6 | 40.0% | -2.50 |
+| 2026-12-19 | 5-6 | 45.5% | -1.67 |
 
