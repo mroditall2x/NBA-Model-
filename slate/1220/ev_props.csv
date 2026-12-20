@@ -1,67 +1,58 @@
 game,team,player,stat,line,side,p,price,ev,mean,where,first_price,first_seen,first_ev,move,status
-GS@MIL,MIL,Ryan Rollins,BLK,0.5,More,0.341,241,0.163,"<bound method Series.mean of game                      GS@MIL
-team                         MIL
-player              Ryan Rollins
-stat                         BLK
-line                         0.5
-side                        More
-p                          0.341
-price                        241
-ev                         0.163
-mean                        0.46
-where     Kalshi / Novig / books
-Name: 54, dtype: object>",Kalshi / Novig / books,246,09:32,0.177,toward,EV+ now
-SA@NO,NO,Saddiq Bey,RA,5.5,Less,0.6,133,0.397,"<bound method Series.mean of game                       SA@NO
+HOU@TOR,TOR,Jamal Shead,RA,7.5,Less,0.504,110.0,0.058,7.74,Kalshi / Novig / books,127,09:32,0.17,toward,kept
+HOU@TOR,TOR,Collin Murray-Boyles,BLK,1.5,More,0.508,187.0,0.457,1.75,Kalshi / Novig / books,187,13:24,0.457,flat,EV+ now
+SA@NO,NO,Saddiq Bey,RA,5.5,Less,0.598,133.0,0.394,"<bound method Series.mean of game                       SA@NO
 team                          NO
 player                Saddiq Bey
 stat                          RA
 line                         5.5
 side                        Less
-p                            0.6
+p                          0.598
 price                        133
-ev                         0.397
+ev                         0.394
 mean                        4.66
 where     Kalshi / Novig / books
-Name: 47, dtype: object>",Kalshi / Novig / books,133,09:32,0.397,flat,EV+ now
-GS@MIL,MIL,Kel'el Ware,BLK,1.5,More,0.504,140,0.209,"<bound method Series.mean of game                      GS@MIL
+Name: 38, dtype: object>",Kalshi / Novig / books,133,09:32,0.397,flat,EV+ now
+GS@MIL,MIL,Kel'el Ware,BLK,1.5,More,0.516,142.0,0.249,"<bound method Series.mean of game                      GS@MIL
 team                         MIL
 player               Kel'el Ware
 stat                         BLK
 line                         1.5
 side                        More
-p                          0.504
-price                        140
-ev                         0.209
-mean                        1.72
+p                          0.516
+price                        142
+ev                         0.249
+mean                        1.79
 where     Kalshi / Novig / books
-Name: 52, dtype: object>",Kalshi / Novig / books,140,09:32,0.206,flat,EV+ now
-SA@NO,SA,Devin Vassell,BLK,0.5,Less,0.556,112,0.18,"<bound method Series.mean of game                       SA@NO
+Name: 49, dtype: object>",Kalshi / Novig / books,140,09:32,0.206,flat,EV+ now
+GS@MIL,MIL,Ryan Rollins,BLK,0.5,More,0.347,245.0,0.196,"<bound method Series.mean of game                      GS@MIL
+team                         MIL
+player              Ryan Rollins
+stat                         BLK
+line                         0.5
+side                        More
+p                          0.347
+price                        245
+ev                         0.196
+mean                        0.47
+where     Kalshi / Novig / books
+Name: 54, dtype: object>",Kalshi / Novig / books,246,09:32,0.177,flat,EV+ now
+SA@NO,SA,Devin Vassell,BLK,0.5,Less,0.555,112.0,0.176,"<bound method Series.mean of game                       SA@NO
 team                          SA
 player             Devin Vassell
 stat                         BLK
 line                         0.5
 side                        Less
-p                          0.556
+p                          0.555
 price                        112
-ev                          0.18
+ev                         0.176
 mean                        0.54
 where     Kalshi / Novig / books
-Name: 44, dtype: object>",Kalshi / Novig / books,112,09:32,0.176,flat,EV+ now
-HOU@TOR,TOR,Jamal Shead,RA,7.5,Less,0.514,127,0.168,7.6,Kalshi / Novig / books,127,09:32,0.17,flat,EV+ now
-GS@MIL,GS,Draymond Green,3PM,0.5,Less,0.405,180,0.133,1.02,Kalshi / Novig / books,181,09:32,0.156,flat,EV+ now
-WSH@BKN,BKN,Egor Demin,PRA,14.5,Less,0.594,-106,0.155,"<bound method Series.mean of game                    WSH@BKN
-team                        BKN
-player               Egor Demin
-stat                        PRA
-line                       14.5
-side                       Less
-p                         0.594
-price                      -106
-ev                        0.155
-mean                      12.65
-where     PrizePicks / Underdog
-Name: 11, dtype: object>",PrizePicks / Underdog,-106,09:32,0.156,flat,EV+ now
-SAC@MIA,SAC,Maxime Raynaud,BLK,0.5,More,0.256,355,0.163,"<bound method Series.mean of game                     SAC@MIA
+Name: 35, dtype: object>",Kalshi / Novig / books,112,09:32,0.176,flat,EV+ now
+GS@MIL,MIL,Kyle Kuzma,STL,0.5,Less,0.504,133.0,0.173,0.71,Kalshi / Novig / books,133,13:24,0.173,flat,EV+ now
+HOU@TOR,HOU,Alperen Sengun,STL,0.5,Less,0.437,166.0,0.162,0.8,Kalshi / Novig / books,166,13:24,0.162,flat,EV+ now
+WSH@BKN,BKN,Egor Demin,PRA,14.5,Less,0.597,-106.0,0.161,12.58,PrizePicks / Underdog,-106,09:32,0.156,flat,EV+ now
+SAC@MIA,SAC,Maxime Raynaud,BLK,0.5,More,0.256,355.0,0.163,"<bound method Series.mean of game                     SAC@MIA
 team                         SAC
 player            Maxime Raynaud
 stat                         BLK
@@ -72,6 +63,7 @@ price                        355
 ev                         0.163
 mean                        0.32
 where     Kalshi / Novig / books
-Name: 41, dtype: object>",Kalshi / Novig / books,355,09:32,0.15,flat,EV+ now
-SAC@MIA,SAC,Maxime Raynaud,REB,5.5,Less,0.615,-115,0.15,4.39,PrizePicks / Underdog,-115,12:24,0.15,flat,EV+ now
-WSH@BKN,BKN,Day'Ron Sharpe,PR,18.5,Less,0.57,100,0.139,17.2,Kalshi / Novig / books,100,12:24,0.139,flat,EV+ now
+Name: 32, dtype: object>",Kalshi / Novig / books,355,09:32,0.15,flat,EV+ now
+SAC@MIA,SAC,Maxime Raynaud,REB,5.5,Less,0.615,-115.0,0.15,4.39,PrizePicks / Underdog,-115,12:24,0.15,flat,EV+ now
+WSH@BKN,BKN,Day'Ron Sharpe,PR,18.5,Less,0.572,100.0,0.144,17.11,Kalshi / Novig / books,100,12:24,0.139,flat,EV+ now
+GS@MIL,GS,Draymond Green,3PM,0.5,Less,0.405,,,1.02,Kalshi / Novig / books,181,09:32,0.156,off,kept
