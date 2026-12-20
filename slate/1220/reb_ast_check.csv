@@ -13,7 +13,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-20,WSH@BKN,WSH,Trae Young,REB,2.5,Less,10,3.0,2.2,0.393,G,BKN,1.008,False,True,OK,,cleared 2.5 REB in 3 of last 10
 2026-12-20,WSH@BKN,BKN,Day'Ron Sharpe,REB,9.5,Less,10,4.0,8.8,0.333,C,WSH,1.108,True,True,OK,WSH gives up a lot of REB to Cs (lean against Under),cleared 9.5 REB in 4 of last 10
 2026-12-20,WSH@BKN,WSH,AJ Dybantsa,REB,6.5,Less,10,5.0,8.0,0.542,F,BKN,0.892,False,True,OK,,cleared 6.5 REB in 5 of last 10
-2026-12-20,WSH@BKN,BKN,Noah Clowney,REB,3.5,Less,10,5.0,3.9,0.481,F,WSH,1.033,True,False,OK,WSH gives up a lot of REB to Fs (lean against Under),cleared 3.5 REB in 5 of last 10
+2026-12-20,WSH@BKN,BKN,Noah Clowney,REB,3.5,More,10,5.0,3.9,0.481,F,WSH,1.033,True,False,,,cleared 3.5 REB in 5 of last 10
 2026-12-20,WSH@BKN,BKN,Julius Randle,REB,6.5,Less,10,4.0,6.8,0.407,F,WSH,1.033,True,True,OK,WSH gives up a lot of REB to Fs (lean against Under),cleared 6.5 REB in 4 of last 10
 2026-12-20,WSH@BKN,WSH,Alex Sarr,REB,6.5,Less,10,1.0,4.8,0.407,C,BKN,0.896,False,True,OK,,cleared 6.5 REB in 1 of last 10
 2026-12-20,WSH@BKN,BKN,Egor Demin,REB,2.5,Less,10,3.0,1.6,0.45,G,WSH,1.092,True,False,OK,WSH gives up a lot of REB to Gs (lean against Under),cleared 2.5 REB in 3 of last 10
@@ -36,11 +36,11 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-20,WSH@BKN,BKN,Noah Clowney,RA,5.5,Less,10,4.0,5.6,0.407,F,WSH,1.033,True,False,OK,WSH gives up a lot of REB to Fs (lean against Under),cleared 5.5 RA in 4 of last 10
 2026-12-20,WSH@BKN,BKN,Noah Clowney,AST,1.5,Less,10,6.0,1.7,0.37,F,WSH,1.033,True,False,SKIP,clears this line often: 6 of 10,cleared 1.5 AST in 6 of last 10
 2026-12-20,PHX@MEM,PHX,Jordan Goodwin,AST,3.5,Less,10,3.0,3.0,0.304,G,MEM,0.929,False,False,OK,,cleared 3.5 AST in 3 of last 10
-2026-12-20,PHX@MEM,PHX,Miles Bridges,AST,2.5,Less,10,3.0,2.2,0.556,F,MEM,0.971,False,False,OK,,cleared 2.5 AST in 3 of last 10
-2026-12-20,PHX@MEM,MEM,Cam Spencer,AST,7.5,More,10,2.0,6.3,0.276,G,PHX,1.069,True,True,,,cleared 7.5 AST in 2 of last 10
+2026-12-20,PHX@MEM,PHX,Miles Bridges,AST,2.5,More,10,3.0,2.2,0.556,F,MEM,0.971,False,False,,,cleared 2.5 AST in 3 of last 10
+2026-12-20,PHX@MEM,MEM,Cam Spencer,AST,7.5,Less,10,2.0,6.3,0.276,G,PHX,1.069,True,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 7.5 AST in 2 of last 10
 2026-12-20,PHX@MEM,PHX,Devin Booker,AST,4.5,More,10,5.0,4.4,0.63,G,MEM,0.929,False,False,,,cleared 4.5 AST in 5 of last 10
 2026-12-20,PHX@MEM,PHX,Oso Ighodaro,AST,2.5,Less,10,5.0,2.9,0.52,F,MEM,0.971,False,False,OK,,cleared 2.5 AST in 5 of last 10
-2026-12-20,PHX@MEM,MEM,Cedric Coward,AST,3.5,More,10,6.0,3.7,0.536,F,PHX,0.911,False,True,,,cleared 3.5 AST in 6 of last 10
+2026-12-20,PHX@MEM,MEM,Cedric Coward,AST,3.5,Less,10,6.0,3.7,0.536,F,PHX,0.911,False,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 3.5 AST in 6 of last 10
 2026-12-20,PHX@MEM,PHX,Dejounte Murray,AST,4.5,Less,10,0.0,2.7,0.286,G,MEM,0.929,False,False,OK,,cleared 4.5 AST in 0 of last 10
 2026-12-20,PHX@MEM,PHX,Devin Booker,REB,3.5,Less,10,5.0,3.1,0.37,G,MEM,0.929,False,False,OK,,cleared 3.5 REB in 5 of last 10
 2026-12-20,PHX@MEM,MEM,Jaylen Wells,REB,2.5,More,10,9.0,3.7,0.655,F,PHX,0.911,False,False,,,cleared 2.5 REB in 9 of last 10
@@ -53,7 +53,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-20,PHX@MEM,MEM,Kris Murray,REB,3.5,More,10,7.0,5.1,0.36,F,PHX,0.911,False,False,,,cleared 3.5 REB in 7 of last 10
 2026-12-20,PHX@MEM,PHX,Miles Bridges,REB,6.5,Less,10,3.0,5.7,0.481,F,MEM,0.971,False,False,OK,,cleared 6.5 REB in 3 of last 10
 2026-12-20,PHX@MEM,PHX,Khaman Maluach,REB,7.5,Less,10,5.0,8.1,0.259,C,MEM,0.901,False,False,OK,,cleared 7.5 REB in 5 of last 10
-2026-12-20,PHX@MEM,PHX,Ryan Dunn,REB,4.5,Less,10,4.0,4.0,0.407,F,MEM,0.971,False,False,OK,,cleared 4.5 REB in 4 of last 10
+2026-12-20,PHX@MEM,PHX,Ryan Dunn,REB,4.5,More,10,4.0,4.0,0.407,F,MEM,0.971,False,False,,,cleared 4.5 REB in 4 of last 10
 2026-12-20,PHX@MEM,PHX,Dejounte Murray,REB,4.5,Less,10,2.0,3.6,0.357,G,MEM,0.929,False,False,OK,,cleared 4.5 REB in 2 of last 10
 2026-12-20,PHX@MEM,PHX,Jordan Goodwin,RA,8.5,Less,10,3.0,7.5,0.261,G,MEM,0.929,False,False,OK,,cleared 8.5 RA in 3 of last 10
 2026-12-20,PHX@MEM,PHX,Oso Ighodaro,RA,6.5,Less,10,5.0,7.2,0.48,F,MEM,0.971,False,False,OK,,cleared 6.5 RA in 5 of last 10
@@ -64,14 +64,14 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-20,PHX@MEM,PHX,Dejounte Murray,RA,9.5,Less,10,2.0,6.3,0.429,G,MEM,0.929,False,False,OK,,cleared 9.5 RA in 2 of last 10
 2026-12-20,PHX@MEM,MEM,Jaylen Wells,AST,1.5,Less,10,5.0,1.4,0.414,F,PHX,0.911,False,False,OK,,cleared 1.5 AST in 5 of last 10
 2026-12-20,PHX@MEM,PHX,Ryan Dunn,AST,1.5,Less,10,5.0,1.3,0.37,F,MEM,0.971,False,False,OK,,cleared 1.5 AST in 5 of last 10
-2026-12-20,PHX@MEM,MEM,Kris Murray,AST,1.5,More,10,7.0,2.2,0.36,F,PHX,0.911,False,False,,,cleared 1.5 AST in 7 of last 10
+2026-12-20,PHX@MEM,MEM,Kris Murray,AST,1.5,Less,10,7.0,2.2,0.36,F,PHX,0.911,False,False,SKIP,clears this line often: 7 of 10,cleared 1.5 AST in 7 of last 10
 2026-12-20,PHX@MEM,MEM,Jerami Grant,AST,1.5,Less,10,7.0,1.7,0.737,F,PHX,0.911,False,False,SKIP,clears this line often: 7 of 10,cleared 1.5 AST in 7 of last 10
 2026-12-20,PHX@MEM,MEM,Zach Edey,AST,0.5,More,10,6.0,0.9,0.609,C,PHX,1.137,True,False,,,cleared 0.5 AST in 6 of last 10
 2026-12-20,PHX@MEM,MEM,Jerami Grant,REB,1.5,More,10,3.0,1.2,0.421,F,PHX,0.911,False,False,,,cleared 1.5 REB in 3 of last 10
 2026-12-20,PHX@MEM,MEM,Zach Edey,RA,8.5,More,10,3.0,7.9,0.391,C,PHX,1.137,True,False,,,cleared 8.5 RA in 3 of last 10
 2026-12-20,PHX@MEM,PHX,Ryan Dunn,RA,6.5,Less,10,4.0,5.3,0.333,F,MEM,0.971,False,False,OK,,cleared 6.5 RA in 4 of last 10
 2026-12-20,PHX@MEM,MEM,Kris Murray,RA,5.5,More,10,7.0,7.3,0.32,F,PHX,0.911,False,False,,,cleared 5.5 RA in 7 of last 10
-2026-12-20,PHX@MEM,MEM,Jaylen Wells,RA,4.5,More,10,7.0,5.1,0.586,F,PHX,0.911,False,False,,,cleared 4.5 RA in 7 of last 10
+2026-12-20,PHX@MEM,MEM,Jaylen Wells,RA,4.5,Less,10,7.0,5.1,0.586,F,PHX,0.911,False,False,SKIP,clears this line often: 7 of 10,cleared 4.5 RA in 7 of last 10
 2026-12-20,PHX@MEM,MEM,Jerami Grant,RA,3.5,Less,10,3.0,2.9,0.368,F,PHX,0.911,False,False,OK,,cleared 3.5 RA in 3 of last 10
 2026-12-20,PHX@MEM,PHX,Khaman Maluach,AST,0.5,More,10,3.0,0.7,0.444,C,MEM,0.901,False,False,,,cleared 0.5 AST in 3 of last 10
 2026-12-20,PHX@MEM,PHX,Khaman Maluach,RA,8.0,More,10,6.0,8.8,0.333,C,MEM,0.901,False,False,,,cleared 8 RA in 6 of last 10
@@ -172,8 +172,8 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-20,OKC@ATL,OKC,Jared McCain,REB,3.5,Less,10,2.0,2.2,0.333,G,ATL,0.933,False,False,OK,,cleared 3.5 REB in 2 of last 10
 2026-12-20,OKC@ATL,ATL,Onyeka Okongwu,REB,7.5,More,10,6.0,7.4,0.593,F,OKC,1.102,True,True,,,cleared 7.5 REB in 6 of last 10
 2026-12-20,OKC@ATL,OKC,Aday Mara,REB,7.5,More,10,7.0,9.6,0.545,C,ATL,1.032,False,False,,,cleared 7.5 REB in 7 of last 10
-2026-12-20,OKC@ATL,OKC,Kenrich Williams,REB,4.5,Less,10,6.0,4.9,0.407,G,ATL,0.933,False,False,OK,,cleared 4.5 REB in 6 of last 10
-2026-12-20,OKC@ATL,OKC,Isaiah Hartenstein,RA,15.5,Less,10,2.0,13.8,0.4,C,ATL,1.032,False,False,OK,,cleared 15.5 RA in 2 of last 10
+2026-12-20,OKC@ATL,OKC,Kenrich Williams,REB,4.5,More,10,6.0,4.9,0.407,G,ATL,0.933,False,False,,,cleared 4.5 REB in 6 of last 10
+2026-12-20,OKC@ATL,OKC,Isaiah Hartenstein,RA,15.5,More,10,2.0,13.8,0.4,C,ATL,1.032,False,False,,,cleared 15.5 RA in 2 of last 10
 2026-12-20,OKC@ATL,ATL,Dyson Daniels,RA,15.5,Less,10,3.0,14.8,0.296,G,OKC,0.959,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 15.5 RA in 3 of last 10
 2026-12-20,OKC@ATL,ATL,Nickeil Alexander-Walker,RA,7.5,Less,10,3.0,6.6,0.37,G,OKC,0.959,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 7.5 RA in 3 of last 10
 2026-12-20,OKC@ATL,OKC,Shai Gilgeous-Alexander,RA,10.5,Less,10,5.0,10.5,0.423,G,ATL,0.933,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 10.5 RA in 5 of last 10
@@ -258,7 +258,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-20,IND@LAC,IND,Obi Toppin,RA,5.5,Less,10,4.0,5.2,0.5,F,LAC,1.106,True,False,OK,LAC gives up a lot of REB to Fs (lean against Under),cleared 5.5 RA in 4 of last 10
 2026-12-20,IND@LAC,LAC,Brook Lopez,RA,7.5,Less,10,3.0,6.1,0.346,C,IND,1.102,True,False,OK,IND gives up a lot of REB to Cs (lean against Under),cleared 7.5 RA in 3 of last 10
 2026-12-20,HOU@TOR,TOR,Immanuel Quickley,AST,6.5,More,10,6.0,8.9,0.542,G,HOU,0.857,False,False,,,cleared 6.5 AST in 6 of last 10
-2026-12-20,HOU@TOR,TOR,Jamal Shead,AST,5.5,More,10,6.0,5.6,0.63,G,HOU,0.857,False,False,,,cleared 5.5 AST in 6 of last 10
+2026-12-20,HOU@TOR,TOR,Jamal Shead,AST,5.5,Less,10,6.0,5.6,0.63,G,HOU,0.857,False,False,SKIP,clears this line often: 6 of 10,cleared 5.5 AST in 6 of last 10
 2026-12-20,HOU@TOR,HOU,Alperen Sengun,AST,6.5,Less,10,8.0,8.0,0.72,C,TOR,0.984,False,False,SKIP,clears this line often: 8 of 10,cleared 6.5 AST in 8 of last 10
 2026-12-20,HOU@TOR,HOU,Kevin Durant,AST,3.5,Less,10,4.0,4.1,0.464,F,TOR,0.942,False,False,OK,,cleared 3.5 AST in 4 of last 10
 2026-12-20,HOU@TOR,TOR,R.J. Barrett,AST,3.5,Less,0,,,,,HOU,,False,False,NO DATA,,no recent games
@@ -292,12 +292,12 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-20,HOU@TOR,HOU,Tari Eason,RA,6.5,More,10,5.0,7.4,0.643,F,TOR,0.942,False,False,,,cleared 6.5 RA in 5 of last 10
 2026-12-20,HOU@TOR,TOR,Allen Graves,RA,6.5,Less,10,5.0,6.2,0.296,F,HOU,0.971,False,False,OK,,cleared 6.5 RA in 5 of last 10
 2026-12-20,HOU@TOR,TOR,Ja'Kobe Walter,AST,1.5,More,10,6.0,2.0,0.667,G,HOU,0.857,False,False,,,cleared 1.5 AST in 6 of last 10
-2026-12-20,HOU@TOR,TOR,Collin Murray-Boyles,AST,1.5,More,10,4.0,1.8,0.476,F,HOU,0.971,False,False,,,cleared 1.5 AST in 4 of last 10
+2026-12-20,HOU@TOR,TOR,Collin Murray-Boyles,AST,1.5,Less,10,4.0,1.8,0.476,F,HOU,0.971,False,False,OK,,cleared 1.5 AST in 4 of last 10
 2026-12-20,HOU@TOR,TOR,Collin Murray-Boyles,RA,8.5,Less,10,3.0,7.7,0.286,F,HOU,0.971,False,False,OK,,cleared 8.5 RA in 3 of last 10
 2026-12-20,HOU@TOR,TOR,Jamal Shead,RA,7.5,Less,10,6.0,7.2,0.519,G,HOU,0.857,False,False,SKIP,clears this line often: 6 of 10,cleared 7.5 RA in 6 of last 10
 2026-12-20,HOU@TOR,TOR,Ja'Kobe Walter,RA,5.5,More,10,6.0,5.7,0.63,G,HOU,0.857,False,False,,,cleared 5.5 RA in 6 of last 10
-2026-12-20,HOU@TOR,HOU,Marcus Smart,RA,4.5,More,10,9.0,6.3,0.636,G,TOR,0.959,False,False,,,cleared 4.5 RA in 9 of last 10
-2026-12-20,HOU@TOR,HOU,Reed Sheppard,RA,3.5,More,10,3.0,3.4,0.48,G,TOR,0.959,False,False,,,cleared 3.5 RA in 3 of last 10
+2026-12-20,HOU@TOR,HOU,Marcus Smart,RA,4.5,Less,10,9.0,6.3,0.636,G,TOR,0.959,False,False,SKIP,clears this line often: 9 of 10,cleared 4.5 RA in 9 of last 10
+2026-12-20,HOU@TOR,HOU,Reed Sheppard,RA,3.5,Less,10,3.0,3.4,0.48,G,TOR,0.959,False,False,OK,,cleared 3.5 RA in 3 of last 10
 2026-12-20,HOU@TOR,TOR,Jamal Shead,REB,1.5,More,10,5.0,1.6,0.556,G,HOU,0.857,False,False,,,cleared 1.5 REB in 5 of last 10
 2026-12-20,DET@BOS,BOS,Paul George,AST,3.5,Less,10,6.0,4.2,0.478,F,DET,1.09,True,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 3.5 AST in 6 of last 10
 2026-12-20,DET@BOS,DET,Daniss Jenkins,AST,4.5,More,10,3.0,3.9,0.444,G,BOS,0.983,False,False,,,cleared 4.5 AST in 3 of last 10
