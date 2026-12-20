@@ -1,14 +1,14 @@
 # Review calls: did AGREE / SKIP help?
 
-_Built by `review_grade.py` from `review_log.csv` (logging started 2026-11-30). 220 graded calls, 17 pending. AGREE units use the recommended size; SKIP and LEAN rows are a hypothetical flat 1u on the same price basis (book price on Kalshi/Novig/moneyline, -120 on PrizePicks/Underdog)._
+_Built by `review_grade.py` from `review_log.csv` (logging started 2026-11-30). 235 graded calls, 2 pending. AGREE units use the recommended size; SKIP and LEAN rows are a hypothetical flat 1u on the same price basis (book price on Kalshi/Novig/moneyline, -120 on PrizePicks/Underdog)._
 
 ## The question
 
 | call | record | hit % | units |
 |---|---|---|---|
-| AGREE | 30-25 | 54.5% | +3.60 |
-| SKIP | 40-32 | 55.6% | +0.10 |
-| LEAN | 5-3 | 62.5% | +1.34 |
+| AGREE | 32-27 | 54.2% | +3.26 |
+| SKIP | 41-33 | 55.4% | +0.10 |
+| LEAN | 6-6 | 50.0% | -0.83 |
 
 If SKIP keeps hitting as often as AGREE, the skip rules are not adding anything. A rule earns its place when the picks it skips hit clearly less than the ones we keep.
 
@@ -23,6 +23,7 @@ If SKIP keeps hitting as often as AGREE, the skip rules are not adding anything.
 | minutes | 5-2 | 71.4% | +2.17 |
 | model_report | 0-2 | 0.0% | -2.00 |
 | other | 4-2 | 66.7% | +1.33 |
+| starter_out | 1-1 | 50.0% | +0.00 |
 | team_play | 4-3 | 57.1% | +0.21 |
 | weak_over | 1-2 | 33.3% | -1.17 |
 
@@ -30,8 +31,8 @@ If SKIP keeps hitting as often as AGREE, the skip rules are not adding anything.
 
 | side_kind | record | hit % | units |
 |---|---|---|---|
-| card Less | 17-17 | 50.0% | +0.14 |
-| card More | 9-5 | 64.3% | +3.29 |
+| card Less | 18-17 | 51.4% | +0.97 |
+| card More | 10-7 | 58.8% | +2.12 |
 | offcard Less | 2-0 | 100.0% | +0.83 |
 | offcard More | 1-2 | 33.3% | -0.58 |
 | situation More | 1-1 | 50.0% | -0.08 |
@@ -40,11 +41,11 @@ If SKIP keeps hitting as often as AGREE, the skip rules are not adding anything.
 
 | kc | record | hit % | units |
 |---|---|---|---|
-| boom LEAN | 13-17 | 43.3% | +0.00 |
-| longshot LEAN | 5-24 | 17.2% | +0.00 |
+| boom LEAN | 14-18 | 43.8% | +0.00 |
+| longshot LEAN | 5-26 | 16.1% | +0.00 |
 | ml AGREE | 2-3 | 40.0% | -0.77 |
 | ml SKIP | 1-1 | 50.0% | -0.86 |
-| total LEAN | 10-9 | 52.6% | +0.10 |
+| total LEAN | 10-10 | 50.0% | -0.90 |
 
 ### By day (props, AGREE + SKIP + LEAN together)
 
@@ -64,4 +65,5 @@ If SKIP keeps hitting as often as AGREE, the skip rules are not adding anything.
 | 2026-12-16 | 7-6 | 53.8% | -0.17 |
 | 2026-12-17 | 6-3 | 66.7% | +2.49 |
 | 2026-12-18 | 5-3 | 62.5% | +2.02 |
+| 2026-12-19 | 4-6 | 40.0% | -2.50 |
 
