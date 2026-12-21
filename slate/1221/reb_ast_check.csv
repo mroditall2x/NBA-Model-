@@ -43,7 +43,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-21,NY@CLE,NY,Josh Hart,AST,5.5,Less,10,5.0,6.1,0.304,G,CLE,1.026,True,False,OK,,cleared 5.5 AST in 5 of last 10
 2026-12-21,NY@CLE,NY,Karl-Anthony Towns,AST,3.5,More,10,7.0,4.1,0.577,C,CLE,1.106,True,False,,,cleared 3.5 AST in 7 of last 10
 2026-12-21,NY@CLE,NY,Tyler Kolek,AST,7.5,Less,10,0.0,2.3,0.087,G,CLE,1.026,True,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 7.5 AST in 0 of last 10
-2026-12-21,NY@CLE,CLE,Evan Mobley,AST,2.5,More,10,7.0,3.1,0.722,C,NY,0.916,False,False,,,cleared 2.5 AST in 7 of last 10
+2026-12-21,NY@CLE,CLE,Evan Mobley,AST,2.5,Less,10,7.0,3.1,0.722,C,NY,0.916,False,False,SKIP,clears this line often: 7 of 10,cleared 2.5 AST in 7 of last 10
 2026-12-21,NY@CLE,NY,OG Anunoby,AST,2.5,Less,10,2.0,2.0,0.182,F,CLE,0.923,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 2.5 AST in 2 of last 10
 2026-12-21,NY@CLE,CLE,Sam Merrill,AST,2.5,Less,10,4.0,2.8,0.348,G,NY,0.968,False,False,OK,,cleared 2.5 AST in 4 of last 10
 2026-12-21,NY@CLE,NY,Mikal Bridges,AST,3.5,Less,10,5.0,4.0,0.321,G,CLE,1.026,True,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 3.5 AST in 5 of last 10
@@ -56,7 +56,6 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-21,NY@CLE,CLE,Donovan Mitchell,REB,4.5,Less,10,4.0,3.9,0.393,G,NY,0.968,False,False,OK,,cleared 4.5 REB in 4 of last 10
 2026-12-21,NY@CLE,NY,OG Anunoby,REB,5.5,Less,10,5.0,6.3,0.455,F,CLE,0.923,False,True,OK,,cleared 5.5 REB in 5 of last 10
 2026-12-21,NY@CLE,CLE,Jarrett Allen,REB,7.5,More,10,5.0,8.2,0.577,C,NY,0.916,False,False,,,cleared 7.5 REB in 5 of last 10
-2026-12-21,NY@CLE,CLE,Peyton Watson,REB,3.5,More,10,5.0,3.2,0.64,G,NY,0.968,False,False,,,cleared 3.5 REB in 5 of last 10
 2026-12-21,NY@CLE,CLE,Sam Merrill,REB,2.5,More,10,6.0,2.5,0.565,G,NY,0.968,False,False,,,cleared 2.5 REB in 6 of last 10
 2026-12-21,NY@CLE,NY,Mikal Bridges,REB,3.5,Less,10,5.0,3.7,0.464,G,CLE,1.026,True,True,OK,CLE gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 5 of last 10
 2026-12-21,NY@CLE,NY,Josh Hart,RA,13.5,Less,10,5.0,12.6,0.304,G,CLE,1.026,True,False,OK,CLE gives up a lot of REB to Gs (lean against Under),cleared 13.5 RA in 5 of last 10
@@ -70,8 +69,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-21,NY@CLE,NY,Mikal Bridges,RA,6.5,More,10,6.0,7.7,0.429,G,CLE,1.026,True,True,,,cleared 6.5 RA in 6 of last 10
 2026-12-21,NY@CLE,CLE,Jarrett Allen,AST,1.5,Less,10,6.0,1.8,0.5,C,NY,0.916,False,False,SKIP,clears this line often: 6 of 10,cleared 1.5 AST in 6 of last 10
 2026-12-21,NY@CLE,CLE,Meleek Thomas,REB,2.5,Less,10,4.0,2.3,0.458,G,NY,0.968,False,False,OK,,cleared 2.5 REB in 4 of last 10
-2026-12-21,NY@CLE,CLE,Jarrett Allen,RA,9.5,Less,10,6.0,10.0,0.5,C,NY,0.916,False,False,SKIP,clears this line often: 6 of 10,cleared 9.5 RA in 6 of last 10
-2026-12-21,NY@CLE,CLE,Peyton Watson,RA,5.5,Less,10,2.0,4.5,0.56,G,NY,0.968,False,False,OK,,cleared 5.5 RA in 2 of last 10
+2026-12-21,NY@CLE,CLE,Jarrett Allen,RA,9.5,More,10,6.0,10.0,0.5,C,NY,0.916,False,False,,,cleared 9.5 RA in 6 of last 10
 2026-12-21,NY@CLE,NY,Jose Alvarado,RA,6.5,Less,10,0.0,2.3,0.0,G,CLE,1.026,True,False,OK,CLE gives up a lot of REB to Gs (lean against Under),cleared 6.5 RA in 0 of last 10
 2026-12-21,NY@CLE,NY,Jose Alvarado,AST,3.5,Less,10,0.0,1.4,0.05,G,CLE,1.026,True,False,OK,,cleared 3.5 AST in 0 of last 10
 2026-12-21,NY@CLE,NY,James Wiseman,REB,4.5,Less,10,5.0,4.7,0.412,C,CLE,1.106,True,False,OK,CLE gives up a lot of REB to Cs (lean against Under),cleared 4.5 REB in 5 of last 10

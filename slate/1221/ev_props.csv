@@ -1,4 +1,5 @@
 game,team,player,stat,line,side,p,price,ev,mean,where,first_price,first_seen,first_ev,move,status
+NY@CLE,NY,Jose Alvarado,AST,3.5,Less,0.603,130.0,0.386,2.87,Kalshi / Novig / books,130,17:23,0.386,flat,EV+ now
 MEM@NO,NO,Saddiq Bey,PRA,16.5,Less,0.579,108.0,0.203,14.92,Kalshi / Novig / books,108,09:32,0.286,flat,EV+ now
 IND@LAL,LAL,Ziaire Williams,STL,0.5,Less,0.46,175.0,0.264,"<bound method Series.mean of game                     IND@LAL
 team                         LAL
@@ -11,7 +12,7 @@ price                        175
 ev                         0.264
 mean                        0.77
 where     Kalshi / Novig / books
-Name: 56, dtype: object>",Kalshi / Novig / books,175,09:32,0.259,flat,EV+ now
+Name: 60, dtype: object>",Kalshi / Novig / books,175,09:32,0.259,flat,EV+ now
 POR@BKN,BKN,Egor Demin,PR,17.5,Less,0.625,-101.0,0.245,"<bound method Series.mean of game                    POR@BKN
 team                        BKN
 player               Egor Demin
@@ -23,7 +24,7 @@ price                      -101
 ev                        0.245
 mean                      14.32
 where     PrizePicks / Underdog
-Name: 68, dtype: object>",PrizePicks / Underdog,-101,16:24,0.243,flat,EV+ now
+Name: 72, dtype: object>",PrizePicks / Underdog,-101,16:24,0.243,flat,EV+ now
 POR@BKN,BKN,Egor Demin,AST,3.5,More,0.507,165.0,0.342,"<bound method Series.mean of game                     POR@BKN
 team                         BKN
 player                Egor Demin
@@ -35,7 +36,7 @@ price                        165
 ev                         0.342
 mean                        3.78
 where     Kalshi / Novig / books
-Name: 66, dtype: object>",Kalshi / Novig / books,165,16:24,0.239,flat,EV+ now
+Name: 70, dtype: object>",Kalshi / Novig / books,165,16:24,0.239,flat,EV+ now
 POR@BKN,BKN,Egor Demin,PA,18.5,Less,0.624,-102.0,0.235,"<bound method Series.mean of game                    POR@BKN
 team                        BKN
 player               Egor Demin
@@ -47,7 +48,8 @@ price                      -102
 ev                        0.235
 mean                      15.31
 where     PrizePicks / Underdog
-Name: 67, dtype: object>",PrizePicks / Underdog,-102,16:24,0.236,flat,EV+ now
+Name: 71, dtype: object>",PrizePicks / Underdog,-102,16:24,0.236,flat,EV+ now
+NY@CLE,NY,Jose Alvarado,RA,6.5,Less,0.69,-127.0,0.233,4.38,PrizePicks / Underdog,-127,17:23,0.233,flat,EV+ now
 MEM@NO,NO,Saddiq Bey,PR,14.5,Less,0.57,101.0,0.145,13.3,Kalshi / Novig / books,101,09:32,0.221,flat,EV+ now
 MEM@NO,NO,Saddiq Bey,PA,13.5,Less,0.595,-108.0,0.147,11.58,PrizePicks / Underdog,-108,09:32,0.219,flat,EV+ now
 MEM@NO,NO,Saddiq Bey,PTS,10.5,Less,0.554,106.0,0.141,9.96,Kalshi / Novig / books,106,09:32,0.214,flat,EV+ now
@@ -63,31 +65,9 @@ price                      -115
 ev                        0.198
 mean                       8.53
 where     PrizePicks / Underdog
-Name: 40, dtype: object>",PrizePicks / Underdog,-115,12:24,0.195,flat,EV+ now
-NY@CLE,NY,OG Anunoby,3PM,2.5,More,0.53,124.0,0.187,"<bound method Series.mean of game                      NY@CLE
-team                          NY
-player                OG Anunoby
-stat                         3PM
-line                         2.5
-side                        More
-p                           0.53
-price                        124
-ev                         0.187
-mean                        3.01
-where     Kalshi / Novig / books
-Name: 18, dtype: object>",Kalshi / Novig / books,124,09:32,0.187,flat,EV+ now
-MEM@NO,NO,Derik Queen,PR,18.5,Less,0.591,100.0,0.182,"<bound method Series.mean of game                      MEM@NO
-team                          NO
-player               Derik Queen
-stat                          PR
-line                        18.5
-side                        Less
-p                          0.591
-price                        100
-ev                         0.182
-mean                       16.53
-where     Kalshi / Novig / books
-Name: 38, dtype: object>",Kalshi / Novig / books,100,12:24,0.184,flat,EV+ now
+Name: 44, dtype: object>",PrizePicks / Underdog,-115,12:24,0.195,flat,EV+ now
+NY@CLE,NY,OG Anunoby,3PM,2.5,More,0.528,124.0,0.182,3.01,Kalshi / Novig / books,124,09:32,0.187,flat,EV+ now
+MEM@NO,NO,Derik Queen,PR,18.5,Less,0.591,100.0,0.182,16.53,Kalshi / Novig / books,100,12:24,0.184,flat,EV+ now
 NY@CLE,NY,Karl-Anthony Towns,REB,12.5,Less,0.6,-103.0,0.182,"<bound method Series.mean of game                     NY@CLE
 team                         NY
 player       Karl-Anthony Towns
@@ -97,9 +77,9 @@ side                       Less
 p                           0.6
 price                      -103
 ev                        0.182
-mean                      11.06
+mean                      11.09
 where     PrizePicks / Underdog
-Name: 15, dtype: object>",PrizePicks / Underdog,-103,12:24,0.182,flat,EV+ now
+Name: 14, dtype: object>",PrizePicks / Underdog,-103,12:24,0.182,flat,EV+ now
 POR@BKN,BKN,Julius Randle,PR,32.5,Less,0.528,-112.0,-0.0,31.86,Kalshi / Underdog,-112,12:24,0.174,flat,kept
 IND@LAL,LAL,Jake LaRavia,3PM,0.5,Less,0.454,160.0,0.181,0.89,Kalshi / Novig / books,160,12:24,0.171,flat,EV+ now
 MEM@NO,NO,Derik Queen,PA,13.5,Less,0.583,101.0,0.171,12.06,Kalshi / Novig / books,101,12:24,0.17,flat,EV+ now
