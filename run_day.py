@@ -213,8 +213,8 @@ if _started and os.path.exists(f'{D}/card.csv'):          # games already tipped
 card.to_csv(f'{D}/card.csv',index=False)
 subprocess.run(f'python3 ledger.py stamp {D}', shell=True)
 subprocess.run(f'python3 shadow.py card {D}', shell=True)   # 12/11 shadow card (Under-shrink test): own file, never changes card.csv   # first-seen time + posted price per pick, for bet_ledger.csv (11/15)
-if not os.path.exists(f'{D}/card_early.csv'):            # first build of the day = early card (stricter bar so it survives line moves)
-    card[(card.p>=0.60)|(card.tier=='goblin')].to_csv(f'{D}/card_early.csv',index=False)
+if not os.path.exists(f'{D}/card_early.csv'):            # first build of the day = early card (12/21 Deon: bar 60% -> 50%; the price-based tiers have p ~.50-.57, so 60% left it empty)
+    card[(card.p>=0.50)|(card.tier=='goblin')].to_csv(f'{D}/card_early.csv',index=False)
 G=pd.read_csv(f'{D}/games.csv')
 # 12/19 (Deon: yes): full-game leans use the team-strength number from fullgame_shadow.py, not the sim.
 # Replay 316 games 10/28-12/18: sim spread 44.6% ATS (corr -0.10), sim total 43.4% O/U; team strength 51.9% ATS,

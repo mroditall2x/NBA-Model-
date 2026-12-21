@@ -8,10 +8,12 @@ Writes early_status.csv; pushes a 'pick pulled' alert (ntfy) for any newly dropp
 import sys, os, json, urllib.request, pandas as pd
 D = sys.argv[1]
 if not os.path.exists(f'{D}/card_early.csv'): sys.exit('no early card')
-E = pd.read_csv(f'{D}/card_early.csv'); B = pd.read_csv(f'{D}/board_all.csv')
+E = pd.read_csv(f'{D}/card_early.csv')
+if E.empty: sys.exit('early card has no picks')   # 12/21: never write a blank early_status.csv
+B = pd.read_csv(f'{D}/board_all.csv')
 B = B[B.type.isin(['PP standard', 'book line'])].copy(); B['adj'] = 0.5 + 0.6 * (B.model - 0.5)
 alerts = open(f'{D}/injury_alerts.log').read() if os.path.exists(f'{D}/injury_alerts.log') else ''
-prev = pd.read_csv(f'{D}/early_status.csv') if os.path.exists(f'{D}/early_status.csv') else None
+prev = pd.read_csv(f'{D}/early_status.csv') if os.path.exists(f'{D}/early_status.csv') and os.path.getsize(f'{D}/early_status.csv') > 1 else None
 rows = []
 for r in E.itertuples():
     m = B[(B.player == r.player) & (B.stat == r.stat)]

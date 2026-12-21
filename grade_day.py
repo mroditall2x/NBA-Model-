@@ -47,8 +47,9 @@ if '--no-log' not in sys.argv and not partial:
     subprocess.run(f'python3 ledger.py add {DATE}', shell=True); subprocess.run('python3 model_report.py > /dev/null', shell=True)
     subprocess.run('python3 review_grade.py > /dev/null', shell=True)   # 12/1: grade the daily review's AGREE/SKIP calls -> review_report.md
 
-if os.path.exists(f'{D}/early_status.csv') or os.path.exists(f'{D}/card_early.csv'):
-    X=pd.read_csv(f'{D}/early_status.csv') if os.path.exists(f'{D}/early_status.csv') else pd.read_csv(f'{D}/card_early.csv').assign(status='Hold')
+_es,_ce=f'{D}/early_status.csv',f'{D}/card_early.csv'
+X=pd.read_csv(_es) if os.path.exists(_es) and os.path.getsize(_es)>1 else pd.read_csv(_ce).assign(status='Hold') if os.path.exists(_ce) else pd.DataFrame()
+if len(X):   # 12/21: no early picks that day = nothing to grade (a blank early_status.csv used to crash here)
     if done is not None: X=X[X.game.isin(done)]
     X['actual']=[stat(p_,s_) for p_,s_ in zip(X.player,X.stat)]
     X['result']=['DNP' if pd.isna(a) else 'Push' if a==l else 'Win' if ((a>l) if sd=='More' else (a<l)) else 'Loss' for a,l,sd in zip(X.actual,X.line,X.side)]
