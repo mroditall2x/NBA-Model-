@@ -12,6 +12,9 @@ ev                         0.259
 mean                        0.76
 where     Kalshi / Novig / books
 Name: 57, dtype: object>",Kalshi / Novig / books,175,09:32,0.259,flat,EV+ now
+POR@BKN,BKN,Egor Demin,PR,17.5,Less,0.625,-101.0,0.243,14.38,PrizePicks / Underdog,-101,16:24,0.243,flat,EV+ now
+POR@BKN,BKN,Egor Demin,AST,3.5,More,0.467,165.0,0.239,3.7,Kalshi / Novig / books,165,16:24,0.239,flat,EV+ now
+POR@BKN,BKN,Egor Demin,PA,18.5,Less,0.624,-102.0,0.236,15.27,PrizePicks / Underdog,-102,16:24,0.236,flat,EV+ now
 MEM@NO,NO,Saddiq Bey,PR,14.5,Less,0.574,101.0,0.153,13.17,Kalshi / Novig / books,101,09:32,0.221,flat,EV+ now
 MEM@NO,NO,Saddiq Bey,PA,13.5,Less,0.603,-108.0,0.162,11.43,PrizePicks / Underdog,-108,09:32,0.219,flat,EV+ now
 MEM@NO,NO,Saddiq Bey,PTS,10.5,Less,0.559,106.0,0.151,9.83,Kalshi / Novig / books,106,09:32,0.214,flat,EV+ now
@@ -64,41 +67,8 @@ ev                        0.182
 mean                      11.06
 where     PrizePicks / Underdog
 Name: 16, dtype: object>",PrizePicks / Underdog,-103,12:24,0.182,flat,EV+ now
-POR@BKN,BKN,Julius Randle,PR,32.5,Less,0.58,-112.0,0.097,29.78,Kalshi / Underdog,-112,12:24,0.174,flat,EV+ now
-IND@LAL,LAL,Jake LaRavia,3PM,0.5,Less,0.45,160.0,0.171,"<bound method Series.mean of game                     IND@LAL
-team                         LAL
-player              Jake LaRavia
-stat                         3PM
-line                         0.5
-side                        Less
-p                           0.45
-price                        160
-ev                         0.171
-mean                        0.91
-where     Kalshi / Novig / books
-Name: 46, dtype: object>",Kalshi / Novig / books,160,12:24,0.171,flat,EV+ now
-MEM@NO,NO,Derik Queen,PA,13.5,Less,0.582,101.0,0.169,"<bound method Series.mean of game                      MEM@NO
-team                          NO
-player               Derik Queen
-stat                          PA
-line                        13.5
-side                        Less
-p                          0.582
-price                        101
-ev                         0.169
-mean                       11.97
-where     Kalshi / Novig / books
-Name: 39, dtype: object>",Kalshi / Novig / books,101,12:24,0.17,flat,EV+ now
-MEM@NO,NO,Derik Queen,AST,2.5,Less,0.605,-108.0,0.165,"<bound method Series.mean of game                 MEM@NO
-team                     NO
-player          Derik Queen
-stat                    AST
-line                    2.5
-side                   Less
-p                     0.605
-price                  -108
-ev                    0.165
-mean                   2.01
-where     Kalshi / Underdog
-Name: 35, dtype: object>",Kalshi / Underdog,-108,13:24,0.165,flat,EV+ now
+POR@BKN,BKN,Julius Randle,PR,32.5,Less,0.534,-112.0,0.01,31.61,Kalshi / Underdog,-112,12:24,0.174,flat,kept
+IND@LAL,LAL,Jake LaRavia,3PM,0.5,Less,0.45,160.0,0.171,0.91,Kalshi / Novig / books,160,12:24,0.171,flat,EV+ now
+MEM@NO,NO,Derik Queen,PA,13.5,Less,0.582,101.0,0.169,11.97,Kalshi / Novig / books,101,12:24,0.17,flat,EV+ now
+MEM@NO,NO,Derik Queen,AST,2.5,Less,0.605,-108.0,0.165,2.01,Kalshi / Underdog,-108,13:24,0.165,flat,EV+ now
 MIL@SA,MIL,Kel'el Ware,BLK,1.5,More,0.538,,,1.92,Kalshi / Novig / books,181,09:32,0.511,off,kept
