@@ -185,7 +185,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-21,DEN@LAC,DEN,Nikola Jokic,AST,9.5,Less,10,4.0,8.4,0.462,C,LAC,1.038,False,False,OK,,cleared 9.5 AST in 4 of last 10
 2026-12-21,DEN@LAC,LAC,Max Strus,AST,2.5,More,10,5.0,2.5,0.571,G,DEN,1.038,True,False,,,cleared 2.5 AST in 5 of last 10
 2026-12-21,DEN@LAC,DEN,Jamal Murray,AST,5.5,More,10,4.0,5.0,0.56,G,LAC,0.98,False,False,,,cleared 5.5 AST in 4 of last 10
-2026-12-21,DEN@LAC,LAC,Aaron Gordon,AST,2.5,More,10,6.0,3.0,0.391,F,DEN,0.926,False,False,,,cleared 2.5 AST in 6 of last 10
+2026-12-21,DEN@LAC,LAC,Aaron Gordon,AST,2.5,Less,10,6.0,3.0,0.391,F,DEN,0.926,False,False,SKIP,clears this line often: 6 of 10,cleared 2.5 AST in 6 of last 10
 2026-12-21,DEN@LAC,DEN,Christian Braun,AST,2.5,Less,10,6.0,2.9,0.6,G,LAC,0.98,False,False,SKIP,clears this line often: 6 of 10,cleared 2.5 AST in 6 of last 10
 2026-12-21,DEN@LAC,LAC,Keaton Wagler,AST,2.5,More,10,3.0,1.9,0.481,G,DEN,1.038,True,False,,,cleared 2.5 AST in 3 of last 10
 2026-12-21,DEN@LAC,DEN,Cameron Johnson,AST,2.5,Less,10,4.0,2.3,0.391,F,LAC,1.103,True,False,OK,,cleared 2.5 AST in 4 of last 10
@@ -227,7 +227,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-21,SAC@ORL,ORL,Kevin Porter Jr.,AST,3.5,Less,8,1.0,2.25,0.125,G,SAC,1.026,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 3.5 AST in 1 of last 8
 2026-12-21,SAC@ORL,SAC,Zach LaVine,REB,3.5,Less,10,5.0,4.4,0.55,G,ORL,0.972,False,True,OK,,cleared 3.5 REB in 5 of last 10
 2026-12-21,SAC@ORL,ORL,Tristan da Silva,REB,4.5,Less,10,2.0,3.7,0.24,F,SAC,0.975,False,False,OK,,cleared 4.5 REB in 2 of last 10
-2026-12-21,SAC@ORL,ORL,Jalen Suggs,REB,5.5,Less,10,6.0,6.4,0.579,G,SAC,1.026,False,True,OK,,cleared 5.5 REB in 6 of last 10
+2026-12-21,SAC@ORL,ORL,Jalen Suggs,REB,5.5,More,10,6.0,6.4,0.579,G,SAC,1.026,False,True,,,cleared 5.5 REB in 6 of last 10
 2026-12-21,SAC@ORL,ORL,Wendell Carter Jr,REB,8.5,More,0,,,,,SAC,,False,False,NO DATA,,no recent games
 2026-12-21,SAC@ORL,SAC,De'Andre Hunter,REB,4.5,Less,10,4.0,4.6,0.52,F,ORL,0.887,False,False,OK,,cleared 4.5 REB in 4 of last 10
 2026-12-21,SAC@ORL,ORL,Desmond Bane,REB,3.5,More,10,3.0,3.3,0.385,G,SAC,1.026,False,False,,,cleared 3.5 REB in 3 of last 10
@@ -235,7 +235,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-21,SAC@ORL,SAC,Domantas Sabonis,REB,11.5,Less,10,5.0,12.4,0.731,F,ORL,0.887,False,True,OK,,cleared 11.5 REB in 5 of last 10
 2026-12-21,SAC@ORL,ORL,Nikola Vucevic,REB,8.5,Less,10,3.0,5.5,0.125,C,SAC,1.085,True,True,OK,SAC gives up a lot of REB to Cs (lean against Under),cleared 8.5 REB in 3 of last 10
 2026-12-21,SAC@ORL,ORL,Kevin Porter Jr.,REB,3.5,Less,8,6.0,3.62,0.75,G,SAC,1.026,False,True,SKIP,clears this line often: 6 of 8,cleared 3.5 REB in 6 of last 8
-2026-12-21,SAC@ORL,ORL,Anthony Black,REB,4.5,More,10,5.0,5.0,0.565,G,SAC,1.026,False,True,,,cleared 4.5 REB in 5 of last 10
+2026-12-21,SAC@ORL,ORL,Anthony Black,REB,4.5,Less,10,5.0,5.0,0.565,G,SAC,1.026,False,True,OK,,cleared 4.5 REB in 5 of last 10
 2026-12-21,SAC@ORL,ORL,Jalen Suggs,RA,10.5,More,10,5.0,11.7,0.421,G,SAC,1.026,False,True,,,cleared 10.5 RA in 5 of last 10
 2026-12-21,SAC@ORL,SAC,Zach LaVine,RA,5.5,Less,10,6.0,6.8,0.65,G,ORL,0.972,False,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 5.5 RA in 6 of last 10
 2026-12-21,SAC@ORL,ORL,Anthony Black,RA,9.5,Less,10,6.0,9.8,0.565,G,SAC,1.026,False,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 9.5 RA in 6 of last 10
@@ -259,7 +259,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-21,POR@BKN,BKN,Julius Randle,AST,3.5,More,10,6.0,4.1,0.714,F,POR,1.018,False,True,,,cleared 3.5 AST in 6 of last 10
 2026-12-21,POR@BKN,POR,Donovan Clingan,AST,2.5,Less,10,5.0,2.3,0.393,C,BKN,0.899,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 2.5 AST in 5 of last 10
 2026-12-21,POR@BKN,POR,Ja Morant,AST,6.5,Less,10,4.0,5.2,0.462,G,BKN,0.997,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 6.5 AST in 4 of last 10
-2026-12-21,POR@BKN,POR,Deni Avdija,AST,5.5,Less,10,7.0,6.6,0.615,F,BKN,0.897,False,True,SKIP,clears this line often: 7 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 5.5 AST in 7 of last 10
+2026-12-21,POR@BKN,POR,Deni Avdija,AST,5.5,More,10,7.0,6.6,0.615,F,BKN,0.897,False,True,,,cleared 5.5 AST in 7 of last 10
 2026-12-21,POR@BKN,POR,Jrue Holiday,AST,3.5,More,10,8.0,5.5,0.609,G,BKN,0.997,False,True,,,cleared 3.5 AST in 8 of last 10
 2026-12-21,POR@BKN,POR,Toumani Camara,REB,4.5,Less,10,5.0,5.2,0.429,F,BKN,0.897,False,True,OK,,cleared 4.5 REB in 5 of last 10
 2026-12-21,POR@BKN,BKN,Julius Randle,REB,6.5,More,10,5.0,7.1,0.429,F,POR,1.018,False,True,,,cleared 6.5 REB in 5 of last 10
@@ -275,7 +275,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-21,POR@BKN,POR,Deni Avdija,RA,13.5,Less,10,7.0,15.4,0.538,F,BKN,0.897,False,True,SKIP,clears this line often: 7 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 13.5 RA in 7 of last 10
 2026-12-21,POR@BKN,POR,Toumani Camara,AST,1.5,Less,10,6.0,1.6,0.464,F,BKN,0.897,False,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 1.5 AST in 6 of last 10
 2026-12-21,POR@BKN,BKN,Danny Wolf,AST,1.5,More,10,6.0,2.2,0.609,F,POR,1.018,False,False,,,cleared 1.5 AST in 6 of last 10
-2026-12-21,POR@BKN,BKN,Egor Demin,AST,3.5,Less,10,3.0,3.1,0.381,G,POR,0.928,False,False,OK,,cleared 3.5 AST in 3 of last 10
+2026-12-21,POR@BKN,BKN,Egor Demin,AST,3.5,More,10,3.0,3.1,0.381,G,POR,0.928,False,False,,,cleared 3.5 AST in 3 of last 10
 2026-12-21,POR@BKN,BKN,Egor Demin,REB,2.5,More,10,3.0,1.9,0.476,G,POR,0.928,False,False,,,cleared 2.5 REB in 3 of last 10
 2026-12-21,POR@BKN,POR,Jayson Kent,REB,3.5,Less,10,4.0,2.7,0.235,G,BKN,0.997,False,False,OK,,cleared 3.5 REB in 4 of last 10
 2026-12-21,POR@BKN,POR,Scoot Henderson,REB,2.5,Less,10,9.0,3.4,0.5,G,BKN,0.997,False,True,SKIP,clears this line often: 9 of 10,cleared 2.5 REB in 9 of last 10
@@ -289,7 +289,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-21,POR@BKN,POR,Sidy Cissoko,RA,4.5,Less,10,7.0,5.7,0.679,G,BKN,0.997,False,True,SKIP,clears this line often: 7 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 4.5 RA in 7 of last 10
 2026-12-21,MIL@SA,MIL,Brayden Burries,AST,3.5,More,10,7.0,3.8,0.4,G,SA,1.128,True,True,,,cleared 3.5 AST in 7 of last 10
 2026-12-21,MIL@SA,SA,Julian Champagnie,AST,1.5,More,10,7.0,1.8,0.548,F,MIL,1.064,True,False,,,cleared 1.5 AST in 7 of last 10
-2026-12-21,MIL@SA,SA,Dylan Harper,AST,5.5,More,10,4.0,4.4,0.375,G,MIL,1.065,True,True,,,cleared 5.5 AST in 4 of last 10
+2026-12-21,MIL@SA,SA,Dylan Harper,AST,5.5,Less,10,4.0,4.4,0.375,G,MIL,1.065,True,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 5.5 AST in 4 of last 10
 2026-12-21,MIL@SA,SA,Stephon Castle,AST,7.5,More,10,6.0,7.7,0.433,G,MIL,1.065,True,True,,,cleared 7.5 AST in 6 of last 10
 2026-12-21,MIL@SA,MIL,Ryan Rollins,AST,4.5,More,10,7.0,5.0,0.5,G,SA,1.128,True,True,,,cleared 4.5 AST in 7 of last 10
 2026-12-21,MIL@SA,SA,Julian Champagnie,REB,5.5,More,10,3.0,5.3,0.323,F,MIL,1.064,True,False,,,cleared 5.5 REB in 3 of last 10
