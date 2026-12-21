@@ -184,18 +184,18 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-21,IND@LAL,IND,Kelly Oubre Jr.,RA,5.5,Less,10,4.0,4.6,0.308,G,LAL,1.004,False,False,OK,,cleared 5.5 RA in 4 of last 10
 2026-12-21,DEN@LAC,DEN,Nikola Jokic,AST,9.5,Less,10,4.0,8.4,0.462,C,LAC,1.038,False,False,OK,,cleared 9.5 AST in 4 of last 10
 2026-12-21,DEN@LAC,LAC,Max Strus,AST,2.5,More,10,5.0,2.5,0.571,G,DEN,1.038,True,False,,,cleared 2.5 AST in 5 of last 10
-2026-12-21,DEN@LAC,LAC,Darius Garland,AST,6.5,More,10,9.0,7.9,0.667,G,DEN,1.038,True,True,,,cleared 6.5 AST in 9 of last 10
 2026-12-21,DEN@LAC,DEN,Jamal Murray,AST,5.5,More,10,4.0,5.0,0.56,G,LAC,0.98,False,False,,,cleared 5.5 AST in 4 of last 10
+2026-12-21,DEN@LAC,LAC,Aaron Gordon,AST,2.5,More,10,6.0,3.0,0.391,F,DEN,0.926,False,False,,,cleared 2.5 AST in 6 of last 10
 2026-12-21,DEN@LAC,DEN,Christian Braun,AST,2.5,Less,10,6.0,2.9,0.6,G,LAC,0.98,False,False,SKIP,clears this line often: 6 of 10,cleared 2.5 AST in 6 of last 10
-2026-12-21,DEN@LAC,LAC,Keaton Wagler,AST,2.5,Less,10,3.0,1.9,0.481,G,DEN,1.038,True,False,OK,,cleared 2.5 AST in 3 of last 10
+2026-12-21,DEN@LAC,LAC,Keaton Wagler,AST,2.5,More,10,3.0,1.9,0.481,G,DEN,1.038,True,False,,,cleared 2.5 AST in 3 of last 10
 2026-12-21,DEN@LAC,DEN,Cameron Johnson,AST,2.5,Less,10,4.0,2.3,0.391,F,LAC,1.103,True,False,OK,,cleared 2.5 AST in 4 of last 10
-2026-12-21,DEN@LAC,LAC,Kris Dunn,AST,2.5,Less,10,6.0,2.8,0.731,G,DEN,1.038,True,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 2.5 AST in 6 of last 10
-2026-12-21,DEN@LAC,LAC,Brandon Ingram,AST,3.5,Less,10,6.0,4.4,0.636,F,DEN,0.926,False,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 3.5 AST in 6 of last 10
+2026-12-21,DEN@LAC,LAC,Kris Dunn,AST,2.5,More,10,6.0,2.8,0.731,G,DEN,1.038,True,True,,,cleared 2.5 AST in 6 of last 10
+2026-12-21,DEN@LAC,LAC,Brandon Ingram,AST,3.5,More,10,6.0,4.4,0.636,F,DEN,0.926,False,True,,,cleared 3.5 AST in 6 of last 10
 2026-12-21,DEN@LAC,LAC,Kris Dunn,REB,2.5,Less,10,5.0,3.6,0.692,G,DEN,1.038,True,True,OK,DEN gives up a lot of REB to Gs (lean against Under),cleared 2.5 REB in 5 of last 10
 2026-12-21,DEN@LAC,LAC,Brandon Ingram,REB,5.5,Less,10,3.0,4.8,0.364,F,DEN,0.926,False,True,OK,,cleared 5.5 REB in 3 of last 10
 2026-12-21,DEN@LAC,DEN,Christian Braun,REB,4.5,Less,10,5.0,4.3,0.52,G,LAC,0.98,False,False,OK,,cleared 4.5 REB in 5 of last 10
 2026-12-21,DEN@LAC,LAC,Keaton Wagler,REB,3.5,Less,10,3.0,3.2,0.444,G,DEN,1.038,True,False,OK,DEN gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 3 of last 10
-2026-12-21,DEN@LAC,LAC,Darius Garland,REB,2.5,Less,10,4.0,2.1,0.407,G,DEN,1.038,True,True,OK,DEN gives up a lot of REB to Gs (lean against Under),cleared 2.5 REB in 4 of last 10
+2026-12-21,DEN@LAC,LAC,Aaron Gordon,REB,5.5,Less,10,4.0,4.9,0.348,F,DEN,0.926,False,False,OK,,cleared 5.5 REB in 4 of last 10
 2026-12-21,DEN@LAC,LAC,Brook Lopez,REB,4.5,More,10,5.0,5.1,0.519,C,DEN,1.125,True,False,,,cleared 4.5 REB in 5 of last 10
 2026-12-21,DEN@LAC,DEN,Jamal Murray,REB,4.5,Less,10,4.0,3.7,0.52,G,LAC,0.98,False,False,OK,,cleared 4.5 REB in 4 of last 10
 2026-12-21,DEN@LAC,DEN,Nikola Jokic,REB,10.5,Less,10,4.0,9.0,0.462,C,LAC,1.038,False,False,OK,,cleared 10.5 REB in 4 of last 10
@@ -203,15 +203,15 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-21,DEN@LAC,LAC,Rui Hachimura,REB,5.5,Less,10,7.0,6.3,0.609,F,DEN,0.926,False,True,SKIP,clears this line often: 7 of 10,cleared 5.5 REB in 7 of last 10
 2026-12-21,DEN@LAC,DEN,Jamal Murray,RA,9.5,More,10,2.0,8.7,0.44,G,LAC,0.98,False,False,,,cleared 9.5 RA in 2 of last 10
 2026-12-21,DEN@LAC,LAC,Kris Dunn,RA,4.5,More,10,8.0,6.4,0.846,G,DEN,1.038,True,True,,,cleared 4.5 RA in 8 of last 10
-2026-12-21,DEN@LAC,LAC,Darius Garland,RA,9.5,Less,10,4.0,10.0,0.407,G,DEN,1.038,True,True,OK,DEN gives up a lot of REB to Gs (lean against Under); teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 9.5 RA in 4 of last 10
-2026-12-21,DEN@LAC,LAC,Keaton Wagler,RA,6.5,Less,10,2.0,5.1,0.37,G,DEN,1.038,True,False,OK,DEN gives up a lot of REB to Gs (lean against Under),cleared 6.5 RA in 2 of last 10
+2026-12-21,DEN@LAC,LAC,Keaton Wagler,RA,6.5,More,10,2.0,5.1,0.37,G,DEN,1.038,True,False,,,cleared 6.5 RA in 2 of last 10
 2026-12-21,DEN@LAC,DEN,Nikola Jokic,RA,20.5,Less,10,4.0,17.4,0.423,C,LAC,1.038,False,False,OK,,cleared 20.5 RA in 4 of last 10
+2026-12-21,DEN@LAC,LAC,Aaron Gordon,RA,7.5,Less,10,5.0,7.9,0.435,F,DEN,0.926,False,False,OK,,cleared 7.5 RA in 5 of last 10
 2026-12-21,DEN@LAC,LAC,Brandon Ingram,RA,9.5,Less,10,4.0,9.2,0.455,F,DEN,0.926,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 9.5 RA in 4 of last 10
-2026-12-21,DEN@LAC,LAC,Max Strus,RA,7.5,Less,10,5.0,7.1,0.429,G,DEN,1.038,True,False,OK,DEN gives up a lot of REB to Gs (lean against Under),cleared 7.5 RA in 5 of last 10
+2026-12-21,DEN@LAC,LAC,Max Strus,RA,7.5,More,10,5.0,7.1,0.429,G,DEN,1.038,True,False,,,cleared 7.5 RA in 5 of last 10
 2026-12-21,DEN@LAC,DEN,Cameron Johnson,RA,5.5,Less,10,3.0,5.4,0.478,F,LAC,1.103,True,False,OK,LAC gives up a lot of REB to Fs (lean against Under),cleared 5.5 RA in 3 of last 10
 2026-12-21,DEN@LAC,DEN,Christian Braun,RA,7.5,Less,10,5.0,7.2,0.48,G,LAC,0.98,False,False,OK,,cleared 7.5 RA in 5 of last 10
 2026-12-21,DEN@LAC,LAC,Kobe Sanders,AST,1.5,More,10,3.0,0.7,0.462,G,DEN,1.038,True,False,,,cleared 1.5 AST in 3 of last 10
-2026-12-21,DEN@LAC,LAC,Brook Lopez,AST,1.5,Less,10,5.0,1.5,0.407,C,DEN,1.125,True,False,OK,,cleared 1.5 AST in 5 of last 10
+2026-12-21,DEN@LAC,LAC,Brook Lopez,AST,1.5,More,10,5.0,1.5,0.407,C,DEN,1.125,True,False,,,cleared 1.5 AST in 5 of last 10
 2026-12-21,DEN@LAC,LAC,Max Strus,REB,4.5,Less,10,5.0,4.6,0.429,G,DEN,1.038,True,False,OK,DEN gives up a lot of REB to Gs (lean against Under),cleared 4.5 REB in 5 of last 10
 2026-12-21,DEN@LAC,LAC,Kobe Sanders,REB,2.5,Less,10,3.0,1.7,0.462,G,DEN,1.038,True,False,OK,DEN gives up a lot of REB to Gs (lean against Under),cleared 2.5 REB in 3 of last 10
 2026-12-21,DEN@LAC,LAC,Kobe Sanders,RA,5.5,Less,10,1.0,2.4,0.308,G,DEN,1.038,True,False,OK,DEN gives up a lot of REB to Gs (lean against Under),cleared 5.5 RA in 1 of last 10
