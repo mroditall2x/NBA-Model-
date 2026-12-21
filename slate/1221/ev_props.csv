@@ -1,9 +1,37 @@
 game,team,player,stat,line,side,p,price,ev,mean,where,first_price,first_seen,first_ev,move,status
-MIL@SA,MIL,Kel'el Ware,BLK,1.5,More,0.538,181,0.511,1.92,Kalshi / Novig / books,181,09:32,0.511,flat,EV+ now
-MEM@NO,NO,Saddiq Bey,PRA,16.5,Less,0.618,108,0.286,13.64,Kalshi / Novig / books,108,09:32,0.286,flat,EV+ now
-IND@LAL,LAL,Ziaire Williams,STL,0.5,Less,0.458,175,0.259,0.76,Kalshi / Novig / books,175,09:32,0.259,flat,EV+ now
-MEM@NO,NO,Saddiq Bey,PR,14.5,Less,0.607,101,0.221,12.14,Kalshi / Novig / books,101,09:32,0.221,flat,EV+ now
-MEM@NO,NO,Saddiq Bey,PA,13.5,Less,0.633,-108,0.219,10.51,PrizePicks / Underdog,-108,09:32,0.219,flat,EV+ now
-MEM@NO,NO,Saddiq Bey,PTS,10.5,Less,0.589,106,0.214,9.01,Kalshi / Novig / books,106,09:32,0.214,flat,EV+ now
-MEM@NO,NO,Derik Queen,STL,0.5,Less,0.446,171,0.207,0.79,Kalshi / Novig / books,171,09:32,0.207,flat,EV+ now
-NY@CLE,NY,OG Anunoby,3PM,2.5,More,0.53,124,0.187,3.01,Kalshi / Novig / books,124,09:32,0.187,flat,EV+ now
+MEM@NO,NO,Saddiq Bey,PRA,16.5,Less,0.579,108.0,0.203,14.89,Kalshi / Novig / books,108,09:32,0.286,flat,EV+ now
+IND@LAL,LAL,Ziaire Williams,STL,0.5,Less,0.458,175.0,0.259,"<bound method Series.mean of game                     IND@LAL
+team                         LAL
+player           Ziaire Williams
+stat                         STL
+line                         0.5
+side                        Less
+p                          0.458
+price                        175
+ev                         0.259
+mean                        0.76
+where     Kalshi / Novig / books
+Name: 61, dtype: object>",Kalshi / Novig / books,175,09:32,0.259,flat,EV+ now
+MEM@NO,NO,Saddiq Bey,PR,14.5,Less,0.57,101.0,0.146,13.26,Kalshi / Novig / books,101,09:32,0.221,flat,EV+ now
+MEM@NO,NO,Saddiq Bey,PA,13.5,Less,0.601,-108.0,0.157,11.53,PrizePicks / Underdog,-108,09:32,0.219,flat,EV+ now
+MEM@NO,NO,Saddiq Bey,PTS,10.5,Less,0.554,106.0,0.141,9.9,Kalshi / Novig / books,106,09:32,0.214,flat,EV+ now
+MEM@NO,NO,Derik Queen,STL,0.5,Less,0.419,171.0,0.135,0.85,Kalshi / Novig / books,171,09:32,0.207,flat,EV+ now
+MEM@NO,NO,Derik Queen,RA,10.5,Less,0.639,-115.0,0.195,8.55,PrizePicks / Underdog,-115,12:24,0.195,flat,EV+ now
+NY@CLE,NY,OG Anunoby,3PM,2.5,More,0.53,124.0,0.187,"<bound method Series.mean of game                      NY@CLE
+team                          NY
+player                OG Anunoby
+stat                         3PM
+line                         2.5
+side                        More
+p                           0.53
+price                        124
+ev                         0.187
+mean                        3.01
+where     Kalshi / Novig / books
+Name: 19, dtype: object>",Kalshi / Novig / books,124,09:32,0.187,flat,EV+ now
+MEM@NO,NO,Derik Queen,PR,18.5,Less,0.592,100.0,0.184,16.53,Kalshi / Novig / books,100,12:24,0.184,flat,EV+ now
+NY@CLE,NY,Karl-Anthony Towns,REB,12.5,Less,0.6,-103.0,0.182,11.06,PrizePicks / Underdog,-103,12:24,0.182,flat,EV+ now
+POR@BKN,BKN,Julius Randle,PR,32.5,Less,0.62,-112.0,0.174,28.22,Kalshi / Underdog,-112,12:24,0.174,flat,EV+ now
+IND@LAL,LAL,Jake LaRavia,3PM,0.5,Less,0.45,160.0,0.171,0.91,Kalshi / Novig / books,160,12:24,0.171,flat,EV+ now
+MEM@NO,NO,Derik Queen,PA,13.5,Less,0.582,101.0,0.17,12.02,Kalshi / Novig / books,101,12:24,0.17,flat,EV+ now
+MIL@SA,MIL,Kel'el Ware,BLK,1.5,More,0.538,,,1.92,Kalshi / Novig / books,181,09:32,0.511,off,kept
