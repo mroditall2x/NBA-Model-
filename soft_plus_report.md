@@ -4,18 +4,18 @@ _Built by `soft_plus.py`. Tracking only, no units. Flat 1u at the median book pr
 
 ## Live (from 12/16/26)
 
-3 nights with a match
+4 nights with a match
 
 | group | record | win % | units | ROI |
 |---|---|---|---|---|
-| **one per player (the record)** | 4-4 | 50.0% | +0.4 | +5.1% |
-| all matches | 4-6 | 40.0% | -1.6 | -15.9% |
-| 3PM | 1-0 | 100.0% | +1.1 | +110.0% |
-| AST | 1-0 | 100.0% | +1.1 | +107.0% |
+| **one per player (the record)** | 5-6 | 45.5% | -0.3 | -3.2% |
+| all matches | 5-8 | 38.5% | -2.3 | -18.1% |
+| 3PM | 2-0 | 100.0% | +2.3 | +117.0% |
+| AST | 1-1 | 50.0% | +0.1 | +3.5% |
 | BLK | 0-1 | 0.0% | -1.0 | -100.0% |
 | PA | 0-1 | 0.0% | -1.0 | -100.0% |
 | PRA | 1-0 | 100.0% | +1.1 | +110.0% |
-| RA | 0-3 | 0.0% | -3.0 | -100.0% |
+| RA | 0-4 | 0.0% | -4.0 | -100.0% |
 | REB | 0-1 | 0.0% | -1.0 | -100.0% |
 | STL | 1-0 | 100.0% | +1.1 | +114.0% |
 
