@@ -21,10 +21,10 @@ button,select{font:600 15px Figtree,system-ui,sans-serif;cursor:pointer}
 header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;background:var(--deep);position:relative;z-index:6}
 h1{font:900 34px/1 var(--head);margin:0;letter-spacing:.3px;color:#fff}
 #day{background:#174a2a;color:#fff;border:0;border-radius:8px;height:44px;padding:0 12px;font-size:16px}
-#hero{position:relative;height:min(62vh,560px);min-height:400px;background:#061a0c;overflow:hidden}
+#hero{position:relative;height:min(74vh,640px);min-height:480px;background:#061a0c;overflow:hidden}
 #hero canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
-#hero h2{position:absolute;left:0;right:0;top:0;padding:14px 16px 26px;background:linear-gradient(#08240f,#08240fc0 65%,#08240f00);margin:0;font:900 clamp(38px,9vw,64px)/.95 var(--head);color:#fff;pointer-events:none;z-index:2}
-#hero h2 small{display:block;font:500 15px/1.4 Figtree,sans-serif;color:#cfe3d2;margin-top:6px}
+#hero h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
+#hint{margin:0;padding:10px 16px;background:var(--deep);color:#cfe3d2;font-size:15px}
 .lab{position:absolute;left:0;top:0;z-index:2;border:0;background:#08240fd9;color:#fff;border-radius:6px;padding:3px 8px;font:600 13px Figtree,sans-serif;white-space:nowrap;will-change:transform}
 .lab.on{background:var(--sky);color:#06240f}
 #lower{position:absolute;left:12px;right:12px;bottom:12px;z-index:3;display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:stretch;max-width:620px;margin:0 auto;background:#fff;color:var(--ink);border-radius:10px;overflow:hidden}
@@ -40,6 +40,7 @@ h1{font:900 34px/1 var(--head);margin:0;letter-spacing:.3px;color:#fff}
 <header><h1>De Game</h1><select id="day" aria-label="Slate date"></select></header>
 <section id="hero" aria-label="Tonight's picks on the court"><h2 id="ht">Setting the floor</h2><div id="labs"></div>
 <div id="lower" hidden><button id="prev" aria-label="Previous pick">‹</button><div id="lt" aria-live="polite"></div><button id="next" aria-label="Next pick">›</button></div></section>
+<p id="hint">Farther out means a tougher shot. Tap a ball.</p>
 <section id="tape" aria-label="Record"></section>
 <style>
 nav{position:fixed;left:0;right:0;bottom:0;z-index:9;display:grid;grid-template-columns:repeat(4,1fr);background:var(--deep);padding-bottom:env(safe-area-inset-bottom,0)}
@@ -49,7 +50,7 @@ nav button.on{color:#fff;border-color:var(--sky);background:#123f22}
 #sub button{border:0;border-radius:8px;height:44px;padding:0 16px;background:#1b5230;color:#e2f0e4}
 #sub button.on{background:#fff;color:var(--ink)}
 main{max-width:1080px;margin:0 auto;padding:16px;min-height:40vh}
-@media(min-width:900px){body{padding-bottom:0}nav{position:sticky;top:0;bottom:auto;display:flex;padding:0 16px}nav button{height:52px;padding:0 22px;border-top:0;border-bottom:4px solid transparent}#hero{height:min(66vh,640px)}#hero h2{background:none}}
+@media(min-width:900px){body{padding-bottom:0}nav{position:sticky;top:0;bottom:auto;display:flex;padding:0 16px}nav button{height:52px;padding:0 22px;border-top:0;border-bottom:4px solid transparent}#hero{height:min(78vh,760px)}}
 .sec{margin:26px 0 10px;font:900 30px/1 var(--head);color:#fff}.sec:first-child{margin-top:2px}
 .sec small{display:block;font:500 15px/1.4 Figtree,sans-serif;color:#c3dac8;margin-top:4px}
 .grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
@@ -99,7 +100,7 @@ footer{padding:22px 16px 30px;text-align:center;font-size:14px;color:#c3dac8}
 <footer>Model output, not a promise. Every graded pick stays on the record.</footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="court.js?v=3"></script>
+<script src="court.js?v=4"></script>
 <script>
 const REPO='mroditall2x/NBA-Model-', LIVE=/github\.io$/.test(location.hostname), RAW=LIVE?`https://raw.githubusercontent.com/${REPO}/main/`:'data/'; // off GitHub it reads the saved copy in data/
 const RULE='2026-12-17'; // first card under the new rules
@@ -144,6 +145,17 @@ function noteBanner(n){
   if(!m) return `<div class="why">${esc(n)}</div>`;
   const [,st,rt,who,gp,m1,m2,u1,u2]=m;
   return `<div class="why"><b>Without ${esc(who)}:</b> ${esc((STAT[st]||st).toLowerCase())} rate ${+rt<0?'down':'up'} ${Math.abs(+rt)}%, minutes ${m1} to ${m2}, usage ${u1}% to ${u2}%. ${gp} games${+gp<10?', small sample':''}.</div>`;
+}
+// Two bonus balls: the likeliest 30-point scorer and the likeliest long shot. Graded from the box score, never counted in the record.
+async function extraShots(D){
+  const best=(a,k)=>(a||[]).reduce((m,r)=>num(r[k])&&(!m||+r[k]>+m[k])?r:m,null);
+  const [bm,ls,bx]=await Promise.all(['boom','longshots','espn_box'].map(f=>csv(D+f+'.csv')));
+  const box=n=>(bx||[]).find(r=>r.player===n&&+r.minutes>0), done=!!(bx&&bx.length), out=[];
+  const add=(kind,r,p,call,ok,fair)=>{const b=box(r.player);out.push({kind,player:r.player,team:r.team,game:r.game,model:p,call,fair,result:!done?'':!b?'DNP':ok(b)?'Win':'Loss',actual:b?`${b.PTS} pts, ${b.REB} reb, ${b.AST} ast`:''})};
+  const b=best(bm,'p30'), l=best(ls,'chance');
+  if(b)add('boom',b,+b.p30,'30+ points',x=>+x.PTS>=30,b.fair_30);
+  if(l){const need=[...String(l.combo).matchAll(/(\d+)\+ (pts|reb|ast)/g)];if(need.length)add('long',l,+l.chance,l.combo,x=>need.every(m=>+x[m[2].toUpperCase()]>=+m[1]),l.fair_odds)}
+  return out;
 }
 const isTop=r=>r.top===true||r.top==='True';
 async function ledger(){return ((await csv('bet_ledger.csv'))||[]).filter(r=>r.source==='live')}
@@ -195,7 +207,8 @@ async function render(){ const my=++turn;
     const res={}; ((await csv(D+'card_graded.csv'))||[]).forEach(r=>res[r.player+r.stat]=r);
     const egr={}; eg.forEach(r=>egr[r.player+r.stat]=r);
     if(my!==turn) return;
-    startCourt(rows,res);
+    const extras=await extraShots(D); const led=await ledger(); if(my!==turn) return;
+    startCourt(rows,res,extras,led);
     const allTop=rows.length&&rows.every(isTop);
     const SECT=[['even','Exchange picks','Kalshi and Novig, 2.00x or better'],['star','Starter out','Teammates picking up the minutes'],['value','Regular picks','Fair prices on PrizePicks and Underdog'],['goblin','Goblins',''],['standard','Other picks','']];
     let h='';
@@ -203,6 +216,7 @@ async function render(){ const my=++turn;
       const list=rows.filter(r=>(r.tier||'standard')===t); if(!list.length) continue;
       h+=`<h2 class="sec">${name}<small>${sub}</small></h2><div class="grid">`+list.map(r=>cardPick(r,rows.indexOf(r),(isTop(r)&&!allTop?'<span class="tag t-top">Top play</span> ':'')+(r.line_move==='toward'?'<span class="tag t-even">Line moved our way</span> ':r.line_move==='against'?'<span class="tag t-loss">Line moved against</span> ':'')+resTag(res[r.player+r.stat]))).join('')+'</div>';
     }
+    if(extras.length) h+=`<h2 class="sec">Bonus balls<small>For fun, not counted in the record</small></h2><div class="grid">`+extras.map((x,i)=>`<article class="pc" id="p${rows.length+i}"><div class="t"><div class="jer" style="--c:${TC[x.team]||'#3a4256'}">${esc(x.team)}</div><div><h3>${esc(x.player)}</h3><span>${x.kind==='boom'?'Top 30-point player':'Top long shot'}, ${esc(String(x.game).replace('@',' at '))}</span></div><div class="call">${pct(x.model)}<small>chance</small></div></div><div class="ex"><span><b>${esc(x.call)}</b>${x.actual?`, had ${esc(x.actual)}`:''}</span><span>${x.result?resTag(x):`fair price <b>${esc(x.fair)}</b>`}</span></div></article>`).join('')+'</div>';
     if(!rows.length) h='<div class="empty">No card yet for this day. It lands around 4:50 PM CT.</div>';
     const badge=s=>{s=String(s||'');return s.startsWith('Hold')?'<span class="tag t-even">Hold</span>':s==='Lean'?'<span class="tag t-warn">Lean, go smaller</span>':'<span class="tag t-loss">Pulled</span>'};
     if(es.length) h+=`<h2 class="sec">Early card<small>Posted this morning, re-checked at current lines</small></h2><div class="game">`+es.map(r=>`<div class="pick"><div class="who">${esc(r.player)} ${badge(r.status)}${resTag(egr[r.player+r.stat])}</div>${ring(+r.p_now,pCol(+r.p_now))}<div class="line">${side(r.side)} <span class="ln">${esc(r.line)}</span> ${STAT[r.stat]||esc(r.stat)}</div><div class="what">${esc(r.game)}${num(r.line_now)&&r.line_now!=r.line?` · now ${r.line_now}`:''} · posted ${pct(r.p)}</div></div>`).join('')+'</div>';
@@ -304,7 +318,7 @@ const GROUPS=[['Tonight',[['card','The card'],['team','By team']]],['Games',[['g
 function go(t,push){tab=t; const g=GROUPS.find(x=>x[1].some(y=>y[0]===t))||GROUPS[0];
   $('#nav').innerHTML=GROUPS.map(x=>`<button data-t="${x[1][0][0]}" class="${x===g?'on':''}" ${x===g?'aria-current="page"':''}>${x[0]}</button>`).join('');
   $('#sub').innerHTML=g[1].length>1?g[1].map(y=>`<button data-t="${y[0]}" class="${y[0]===t?'on':''}" aria-pressed="${y[0]===t}">${y[1]}</button>`).join(''):'';
-  $('#hero').hidden=$('#tape').hidden=t!=='card'; if(push){try{history.replaceState(null,'','#'+t)}catch(e){} scrollTo(0,0)} render()}
+  $('#hero').hidden=$('#hint').hidden=$('#tape').hidden=t!=='card'; if(push){try{history.replaceState(null,'','#'+t)}catch(e){} scrollTo(0,0)} render()}
 document.addEventListener('click',e=>{const b=e.target.closest('#nav button,#sub button');if(b)go(b.dataset.t,true)});
 addEventListener('hashchange',()=>{const t=location.hash.slice(1);if(t!==tab&&GROUPS.some(g=>g[1].some(y=>y[0]===t)))go(t)});
 $('#day').onchange=e=>{day=e.target.value;render()};

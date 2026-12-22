@@ -6,21 +6,30 @@ const BALL_R=.395, RIM_Y=10, RIM_R=.78, RIM_TUBE=.07, GRAVITY=32.174;
 const BALL_SHOW=1.6;
 const FLIGHT_SPIN=11.5, FLOOR_BOUNCE=.52;
 const clamp=(x,min,max)=>Math.max(min,Math.min(max,x));
-function startCourt(rows,res){
+function startCourt(card,res,extras=[],led=[]){
   const $=s=>document.querySelector(s), last=n=>String(n).replace(/ (Jr\.?|Sr\.?|II|III|IV)$/,'').split(' ').slice(1).join(' ')||n;
-  const g=rows.map(r=>(res[r.player+r.stat]||{}).result||''), w=g.filter(x=>x==='Win').length, l=g.filter(x=>x==='Loss').length, n=rows.length, open=n-g.filter(Boolean).length;
-  const h=$('#ht'); h.textContent=!n?'The floor is empty':open?`${open} shot${open>1?'s':''} in the air`:`${w} made, ${l} missed`;
-  const sm=document.createElement('small'); sm.textContent=!n?'The card lands around 4:50 PM CT.':'The farther out the shot, the lower the model\'s chance. Tap a ball.'; h.append(sm);
-  $('#lower').hidden=!n;
-  const pick=(i,shoot)=>{ if(!n) return; court.sel=(i+n)%n; const r=rows[court.sel], t=$('#lt'); t.textContent='';
-    const b=document.createElement('b'), s=document.createElement('span'); b.textContent=`${r.player}, ${r.side==='More'?'Over':'Under'} ${r.line}`;
-    const x=res[r.player+r.stat]; s.textContent=`${STAT[r.stat]||r.stat}. ${x?`${x.result==='Win'?'Made it':x.result==='Loss'?'Missed':x.result}, finished with ${x.actual}`:`Model ${pct(chance(r))}, price needs ${pct(needs(r))}`}`;
-    t.append(b,s); document.querySelectorAll('.pc.sel').forEach(e=>e.classList.remove('sel')); const c=document.getElementById('p'+court.sel); if(c)c.classList.add('sel');
+  const rows=[...card,...extras], n=rows.length, c=card.length;
+  const g=rows.map(r=>r.kind?r.result:(res[r.player+r.stat]||{}).result||''), cg=g.slice(0,c), w=cg.filter(x=>x==='Win').length, l=cg.filter(x=>x==='Loss').length, open=g.filter(x=>!x).length;
+  const head=!n?'The card lands around 4:50 PM CT':cg.some(x=>!x)||!c?`${open} shots in the air`:`${w} made, ${l} missed on the card`;
+  $('#ht').textContent=head; $('#lower').hidden=!n;
+  const call=r=>r.kind?r.call:`${r.side==='More'?'Over':'Under'} ${r.line} ${STAT[r.stat]||r.stat}`;
+  const pick=(i,shoot)=>{ if(!n) return; court.sel=(i+n)%n; const r=rows[court.sel], x=r.kind?(r.result?r:null):res[r.player+r.stat], t=$('#lt'); t.textContent='';
+    const b=document.createElement('b'), s=document.createElement('span'), did=x&&(x.result==='Win'?'Made it':x.result==='Loss'?'Missed':'Did not play');
+    b.textContent=r.kind?`${r.player}, ${r.call}`:`${r.player}, ${r.side==='More'?'Over':'Under'} ${r.line}`;
+    s.textContent=r.kind?`${r.kind==='boom'?'30-point ball':'Long shot'}. ${x?did+(x.actual?`, ${x.actual}`:''):`Model ${pct(r.model)}`}`:`${STAT[r.stat]||r.stat}. ${x?`${did}${x.result==='Win'||x.result==='Loss'?`, finished with ${x.actual}`:''}`:`Model ${pct(chance(r))}, price needs ${pct(needs(r))}`}`;
+    t.append(b,s); document.querySelectorAll('.pc.sel').forEach(e=>e.classList.remove('sel')); const el=document.getElementById('p'+court.sel); if(el)el.classList.add('sel');
     if(shoot&&court.items[court.sel]) court.items[court.sel].t0=performance.now()-(court.still?1e5:0); };
   $('#prev').onclick=()=>pick(court.sel-1,true); $('#next').onclick=()=>pick(court.sel+1,true);
   const labs=$('#labs'); labs.textContent='';
-  rows.forEach((r,i)=>{const b=document.createElement('button');b.className='lab';b.textContent=last(r.player);b.onclick=()=>pick(i,true);labs.append(b)});
-  try{ court.ready||build(); layout(rows,g); }catch(e){ console.warn('court off',e); labs.textContent=''; }
+  rows.forEach((r,i)=>{const b=document.createElement('button');b.className='lab';b.textContent=(r.kind==='boom'?'30+ ':r.kind==='long'?'Long shot: ':'')+last(r.player);b.onclick=()=>pick(i,true);labs.append(b)});
+  // Top play = the pick whose model chance beats its price by the most.
+  const edge=r=>chance(r)-needs(r), top=c?card.reduce((a,b)=>edge(b)>edge(a)?b:a):null, boom=extras.find(x=>x.kind==='boom');
+  const rec=rs=>{const W=rs.filter(r=>r.result==='Win').length,L=rs.filter(r=>r.result==='Loss').length,u=rs.reduce((a,r)=>a+(+r.units||0),0);return[`${W}-${L}`,`${u<0?'−':'+'}${Math.abs(u).toFixed(1)}u`]};
+  const A=rec(led), B=rec(led.filter(r=>r.date>=RULE));
+  const slot=(title,r,x,line)=>r?{title,name:last(r.player),line,big:pct(r.kind?r.model:chance(r)),res:x&&x.result||''}:{title,name:'None yet',line:'',big:'',res:''};
+  court.board={rec:led.length?[A[0]+' this season',A[1],B[0]+' since Dec 17',B[1],head]:[head],
+    a:slot('Top play',top,top&&res[top.player+top.stat],top?call(top):''),b:slot('30-point watch',boom,boom,'30+ points'),ai:top?rows.indexOf(top):-1,bi:boom?rows.indexOf(boom):-1};
+  try{ court.ready||build(); court.jumbo.draw(); layout(rows,g); }catch(e){ console.warn('court off',e); labs.textContent=''; }
   court.pick=pick; pick(0);
 }
 function build(){
@@ -81,12 +90,15 @@ function build(){
   const bump=document.createElement('canvas');bump.width=512;bump.height=256;
   const bx=bump.getContext('2d');bx.fillStyle='#858585';bx.fillRect(0,0,512,256);
   for(let i=0;i<8500;i++){bx.fillStyle=i%2?'#aaaaaa':'#666666';bx.beginPath();bx.arc(rnd()*512,rnd()*256,.65+rnd()*.6,0,Math.PI*2);bx.fill();}
-  court.bump=new T.CanvasTexture(bump);court.group=new T.Group();S.add(court.group);
-  const size=()=>{const W=host.clientWidth,H=host.clientHeight;if(!W||!H)return;R.setSize(W,H,false);C.aspect=W/H;C.fov=W/H<1?62:W/H<1.6?46:36;C.updateProjectionMatrix();court.W=W;court.H=H;court.dirty=true};
+  court.bump=new T.CanvasTexture(bump);
+  court.skins={boom:ballSkin(T,'#f4f7f8','#2aa6dc'),long:ballSkin(T,'#f2c230','#17653a')};
+  court.jumbo=jumbotron(T,S);
+  court.group=new T.Group();S.add(court.group);
+  const size=()=>{const W=host.clientWidth,H=host.clientHeight;if(!W||!H)return;R.setSize(W,H,false);C.aspect=W/H;C.fov=W/H<1?62:W/H<1.6?56:50;C.setViewOffset(W,H,0,-Math.round(H*(W/H<1?.13:.17)),W,H);court.W=W;court.H=H;court.jumbo.place(C,W,H);court.dirty=true};
   new ResizeObserver(size).observe(host);size();
   court.yaw=0;let d=null;const el=R.domElement;
   el.addEventListener('pointerdown',e=>d={x:e.clientX,y:e.clientY,w:court.yaw});el.addEventListener('pointermove',e=>{if(d)court.yaw=Math.max(-.7,Math.min(.7,d.w-(e.clientX-d.x)*.004))});
-  el.addEventListener('pointerup',e=>{if(d&&Math.hypot(e.clientX-d.x,e.clientY-d.y)<8){const b=el.getBoundingClientRect(),m=[e.clientX-b.left,e.clientY-b.top];let best=null,bd=60;court.items.forEach((o,i)=>{const q=Math.hypot(o.sx-m[0],o.sy-m[1]);if(q<bd){bd=q;best=i}});if(best!=null)court.pick(best,true)}d=null});el.addEventListener('pointercancel',()=>d=null);
+  el.addEventListener('pointerup',e=>{if(d&&Math.hypot(e.clientX-d.x,e.clientY-d.y)<8){const b=el.getBoundingClientRect(),m=[e.clientX-b.left,e.clientY-b.top];let best=null,bd=46;court.items.forEach((o,i)=>{const q=Math.hypot(o.sx-m[0],o.sy-m[1]);if(q<bd){bd=q;best=i}});if(best==null&&m[1]<court.jumbo.bottom){const k=m[0]<court.W/2?court.board.ai:court.board.bi;if(k>=0)best=k}if(best!=null)court.pick(best,true)}d=null});el.addEventListener('pointercancel',()=>d=null);
   court.still=matchMedia('(prefers-reduced-motion:reduce)').matches;court.t0=performance.now();court.ready=true;
   document.fonts&&document.fonts.load('900 40px "Big Shoulders Display"').then(()=>{x.fillStyle='#d9a566';x.fillRect(-14,27.6,28,7.4);x.fillStyle='#0f4a26';x.font='900 7px "Big Shoulders Display",Impact,sans-serif';x.fillText('DE GAME',0,34.3);ft.needsUpdate=true}).catch(()=>{});
   (function loop(now){requestAnimationFrame(loop);if(document.hidden||document.querySelector('#hero').hidden||scrollY>court.H+80)return;frame(now||performance.now())})();
@@ -147,8 +159,9 @@ function layout(rows,g){
   court.group.children.forEach(o=>{o.geometry?.dispose();o.material?.dispose();});
   court.group.clear();
   court.items=rows.map((r,i)=>{
-    const m=clamp(chance(r),.48,.72),d=9+(.72-m)/.24*17;
-    const a=n>1?(-1.12+2.24*i/(n-1)):.5;
+    const cards=rows.filter(x=>!x.kind).length,m=clamp(r.kind?r.model:chance(r),.48,.72),d=r.kind==='long'?29:9+(.72-m)/.24*17;
+    // bonus balls get their own spots: 30-point just right of the lane, long shot from way out
+    const a=r.kind==='boom'?.2:r.kind==='long'?-.3:cards>1?(-1.12+2.24*i/(cards-1)):.5;
     const from=new T.Vector3(Math.sin(a)*d,6.25,Math.cos(a)*d*.95+1);
     const outward=from.clone().setY(0).normalize();
     const tangent=new T.Vector3(-outward.z,0,outward.x);
@@ -164,9 +177,9 @@ function layout(rows,g){
       .addScaledVector(tangent,(i%2?1:-1)*(2+i%3*.55))
       .setY(Math.abs(flight.entryVelocity.y)*.37);
     const ball=new T.Mesh(new T.SphereGeometry(BALL_R,40,28),
-      new T.MeshStandardMaterial({map:court.skin,bumpMap:court.bump,bumpScale:.018,roughness:.8}));
+      new T.MeshStandardMaterial({map:court.skins[r.kind]||court.skin,bumpMap:court.bump,bumpScale:.018,roughness:.8}));
     ball.castShadow=true;
-    const col=win?'#60cffa':loss?'#e8705f':'#ffffff',N=72;
+    const col=!win&&!loss&&r.kind?(r.kind==='boom'?'#8fdcff':'#f2c230'):win?'#60cffa':loss?'#e8705f':'#ffffff',N=72;
     const all=Array.from({length:N+1},(_,j)=>flight.at(j/N));
     const lengths=[0]; for(let j=1;j<=N;j++)lengths.push(lengths[j-1]+all[j].distanceTo(all[j-1]));
     const tube=new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(all),72,.045,6),
@@ -174,7 +187,7 @@ function layout(rows,g){
     const ring=new T.Mesh(new T.RingGeometry(.84,1.06,40),new T.MeshBasicMaterial({color:'#0f4a26'}));
     ring.rotation.x=-Math.PI/2;ring.position.set(from.x,.04,from.z);
     court.group.add(ball,tube,ring);
-    return {ball,tube,ring,...flight,end,from,win,loss,a,outward,axis,rebound,lengths,i,
+    return {kind:r.kind,ball,tube,ring,...flight,end,from,win,loss,a,outward,axis,rebound,lengths,i,
       t0:now+(court.still?-1e5:650+i*260)};
   });
 }
@@ -239,18 +252,19 @@ function frame(now){
     const L=labs[o.i];
     if(L){
       const w=L.offsetWidth;let lx=Math.max(4,Math.min(court.W-w-4,(v.x+1)/2*court.W-w/2));
-      L.style.visibility=selected||(!done&&court.items.length<7)?'visible':'hidden';
-      let ly=(1-v.y)/2*court.H+(done&&s>=F?-34:16);
+      L.style.visibility=selected||(!done&&(court.items.length<8||o.kind))?'visible':'hidden';
+      let ly=Math.max(court.jumbo.bottom+4,(1-v.y)/2*court.H+(done&&s>=F?-34:16));
       for(let k=0;k<9&&L.style.visibility==='visible';k++){
         const u=used.find(u=>Math.abs(u[1]-ly)<26&&lx<u[0]+u[2]+4&&u[0]<lx+w+4); if(!u)break;
         const d=u[0]+u[2]+5-lx; if(d>0&&d<34&&lx+d+w<court.W)lx+=d; else ly+=27;
       }
       if(L.style.visibility==='visible')used.push([lx,ly,w]);
-      L.style.transform=`translate(${lx}px,${Math.max(100,ly)}px)`;L.classList.toggle('on',selected);
+      L.style.transform=`translate(${lx}px,${ly}px)`;L.classList.toggle('on',selected);
     }
   }
   const clock=court.still?0:now/1000%1000;
   court.arenaMat.uniforms.time.value=clock;court.arenaMat.uniforms.cheer.value=cheer;court.front.tick(clock,cheer);
+  court.jumbo.tick(clock,cheer);
   updateNet(deform);court.R.render(court.S,C);
 }
 // The arena photo, brought to life: on a make the people in it bounce, the lights lift and cameras flash.
@@ -307,4 +321,44 @@ function frontRow(T,S,rnd){
   ring(33,2.5,1.3,bm);ring(33,.16,2.63,new T.MeshBasicMaterial({color:'#0a120d',side:T.BackSide}));
   document.fonts&&document.fonts.load('900 40px "Big Shoulders Display"').then(()=>{paint();t.needsUpdate=true}).catch(()=>{});
   return{tick(time,cheer){mat.uniforms.time.value=time;mat.uniforms.cheer.value=cheer;t.offset.x=time/34%1;bm.color.setScalar(.72+.28*cheer*(.5+.5*Math.sin(time*14)))}};
+}
+function ballSkin(T,a,b){
+  const c=document.createElement('canvas');c.width=512;c.height=256;const x=c.getContext('2d');x.fillStyle=a;x.fillRect(0,0,512,256);
+  x.fillStyle=b;for(const u of[128,384]){x.beginPath();x.ellipse(u,128,62,96,0,0,7);x.fill()}x.strokeStyle='#14201a';x.lineWidth=7;
+  x.beginPath();x.moveTo(0,128);x.lineTo(512,128);for(const u of[0,256,512]){x.moveTo(u,0);x.lineTo(u,256)}x.stroke();for(const u of[128,384]){x.beginPath();x.ellipse(u,128,62,96,0,0,7);x.stroke()}
+  const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=8;return t;
+}
+// Center-hung Jumbotron: the record scrolls across the top, top play on the left, top 30-point player on the right.
+function jumbotron(T,S){
+  const G=new T.Group();S.add(G);const F='"Big Shoulders Display",Impact,sans-serif',cv=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c};
+  const main=cv(1280,440),good=cv(1280,440),tick=cv(2048,96),tex=c=>{const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=8;t.minFilter=T.LinearFilter;t.generateMipmaps=false;return t};
+  const tm=tex(main),tg=tex(good),tt=tex(tick);tt.wrapS=T.RepeatWrapping;
+  const flat=o=>new T.MeshBasicMaterial({fog:false,...o}),add=(w,h,x,y,z,m,ro)=>{const o=new T.Mesh(new T.PlaneGeometry(w,h),m);o.position.set(x,y,z);o.renderOrder=ro;G.add(o);return o};
+  // unit size: 10 wide, 4.36 tall
+  const shell=new T.Mesh(new T.BoxGeometry(10.3,4.66,2.2),flat({color:'#0b1410'}));shell.position.z=-1.14;G.add(shell);
+  for(const q of[-1,1]){const o=new T.Mesh(new T.CylinderGeometry(.05,.05,14,6),flat({color:'#1b2a22'}));o.position.set(q*3.4,9.2,-1.1);G.add(o)}
+  const screen=add(10,3.44,0,-.46,.01,flat({map:tm}),0),strip=add(10,.86,0,1.75,.01,flat({map:tt}),0);add(10,.05,0,1.29,.02,flat({color:'#60cffa'}),0);
+  const fit=(x,t,w,s,wt=900)=>{do{x.font=`${wt} ${s}px ${F}`;s-=3}while(x.measureText(t).width>w&&s>24)};
+  const draw=()=>{const B=court.board;if(!B)return;let x=main.getContext('2d');x.textBaseline='alphabetic';
+    [[B.a,0,'#0e4526'],[B.b,640,'#0b3a55']].forEach(([p,X,bg])=>{x.fillStyle=bg;x.fillRect(X,0,640,440);x.fillStyle='#a9e4ff';x.textAlign='left';fit(x,p.title,560,62,700);x.fillText(p.title,X+34,74);
+      x.fillStyle='#fff';fit(x,p.name,572,130);x.fillText(p.name,X+34,192);
+      x.fillStyle='#fff';fit(x,p.line,572,78,700);x.fillText(p.line,X+34,280);
+      if(p.res==='Win'||p.res==='Loss'){x.fillStyle=p.res==='Win'?'#7be39a':'#ff9a8c';x.font=`900 84px ${F}`;x.fillText(p.res==='Win'?'Made it':'Missed',X+34,406)}
+      else if(p.big){x.fillStyle='#dfeee4';x.font=`700 54px ${F}`;x.fillText(p.res?'Did not play':'Model chance',X+34,400)}
+      if(p.big){x.fillStyle='#60cffa';x.textAlign='right';x.font=`900 142px ${F}`;x.fillText(p.big,X+610,408)}});
+    x.fillStyle='#07130d';x.fillRect(636,0,8,440);tm.needsUpdate=true;
+    x=good.getContext('2d');x.fillStyle='#60cffa';x.fillRect(0,0,1280,440);x.fillStyle='#08240f';x.textAlign='center';x.font=`900 330px ${F}`;x.fillText("IT'S GOOD",640,338);tg.needsUpdate=true;
+    x=tick.getContext('2d');x.fillStyle='#04110a';x.fillRect(0,0,2048,96);x.textAlign='left';x.textBaseline='middle';
+    let s=84,W;const gap=46;do{x.font=`900 ${s}px ${F}`;W=B.rec.reduce((a,t)=>a+x.measureText(t).width+gap*(/^[+−]/.test(t)?.6:1.6),0);s-=2}while(W>2048);
+    let X=10;B.rec.forEach(t=>{const u=/^[+−]/.test(t);x.fillStyle=u?(t[0]==='+'?'#7be39a':'#ff9a8c'):'#fff';if(!u&&X>20){x.fillStyle='#60cffa';x.fillRect(X-gap*.95,40,14,14);x.fillStyle='#fff'}x.fillText(t,X,52);X+=x.measureText(t).width+gap*(u?1.6:.6)});
+    tt.repeat.set(10/.86*96/2048,1);tt.needsUpdate=true};
+  document.fonts&&Promise.all([document.fonts.load(`900 40px ${F}`),document.fonts.load(`700 40px ${F}`)]).then(draw).catch(()=>{});
+  const J={bottom:0,draw,
+    // sized and placed from the screen, so it fills the top on a phone and stays in proportion on a desktop
+    place(C,W,H){const tall=W/H<1,D=tall?39:41,P=C.position.clone(),Q=C.quaternion.clone();C.position.set(0,tall?18:12,D+4);C.lookAt(0,tall?8.6:8.4,5);C.updateMatrixWorld();
+      const w=Math.min(W-22,520,H*(tall?.8:.66)),h=w*.466,top=tall?8:12,cy=top+h/2,Z=-3,ray=y=>{const v=new T.Vector3(0,1-2*y/H,.5).unproject(C).sub(C.position);return C.position.clone().addScaledVector(v,(Z-C.position.z)/v.z)};
+      const p=ray(cy),dist=p.clone().sub(C.position).dot(new T.Vector3(0,0,-1).applyQuaternion(C.quaternion)),px=2*dist*Math.tan(C.fov*Math.PI/360)/H;
+      G.scale.setScalar(w*px/10.3);G.position.copy(p);J.bottom=top+h;C.position.copy(P);C.quaternion.copy(Q);C.updateMatrixWorld()},
+    tick(time,cheer){tt.offset.x=time*.055%1;const g=cheer>.45;screen.material.map=g?tg:tm;screen.material.color.setScalar(g?.82+.18*Math.sin(time*16):1)}};
+  return J;
 }
