@@ -113,17 +113,17 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-21,CHI@MIA,CHI,Buddy Hield,RA,5.5,Less,10,6.0,6.1,0.423,G,MIA,1.007,False,False,SKIP,clears this line often: 6 of 10,cleared 5.5 RA in 6 of last 10
 2026-12-21,CHI@MIA,CHI,Buddy Hield,REB,3.5,Less,10,6.0,3.9,0.462,G,MIA,1.007,False,False,OK,,cleared 3.5 REB in 6 of last 10
 2026-12-21,CHI@MIA,CHI,Patrick Williams,RA,5.5,Less,10,3.0,4.6,0.381,F,MIA,1.112,True,False,OK,MIA gives up a lot of REB to Fs (lean against Under),cleared 5.5 RA in 3 of last 10
-2026-12-21,MEM@NO,MEM,Cam Spencer,AST,7.5,More,10,2.0,6.6,0.267,G,NO,0.9,False,True,,,cleared 7.5 AST in 2 of last 10
+2026-12-21,MEM@NO,MEM,Cam Spencer,AST,7.5,Less,10,2.0,6.6,0.267,G,NO,0.9,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 7.5 AST in 2 of last 10
 2026-12-21,MEM@NO,NO,Jalen Green,AST,3.5,Less,10,6.0,3.3,0.444,G,MEM,0.931,False,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 3.5 AST in 6 of last 10
 2026-12-21,MEM@NO,NO,Jeremiah Fears,AST,4.5,Less,10,6.0,4.7,0.6,G,MEM,0.931,False,False,SKIP,clears this line often: 6 of 10,cleared 4.5 AST in 6 of last 10
 2026-12-21,MEM@NO,NO,Zion Williamson,AST,3.5,Less,10,4.0,3.8,0.333,F,MEM,0.978,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 3.5 AST in 4 of last 10
-2026-12-21,MEM@NO,MEM,Cedric Coward,AST,3.5,More,10,6.0,3.7,0.517,F,NO,1.162,True,True,,,cleared 3.5 AST in 6 of last 10
+2026-12-21,MEM@NO,MEM,Cedric Coward,AST,3.5,Less,10,6.0,3.7,0.517,F,NO,1.162,True,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 3.5 AST in 6 of last 10
 2026-12-21,MEM@NO,NO,Yves Missi,REB,5.5,Less,10,5.0,6.8,0.611,C,MEM,0.899,False,False,OK,,cleared 5.5 REB in 5 of last 10
 2026-12-21,MEM@NO,MEM,Kris Murray,REB,3.5,More,10,7.0,5.1,0.385,F,NO,1.162,True,True,,,cleared 3.5 REB in 7 of last 10
-2026-12-21,MEM@NO,MEM,Cam Spencer,REB,3.5,More,10,7.0,4.1,0.467,G,NO,0.9,False,True,,,cleared 3.5 REB in 7 of last 10
+2026-12-21,MEM@NO,MEM,Cam Spencer,REB,3.5,Less,10,7.0,4.1,0.467,G,NO,0.9,False,True,SKIP,clears this line often: 7 of 10,cleared 3.5 REB in 7 of last 10
 2026-12-21,MEM@NO,NO,Zion Williamson,REB,5.5,Less,10,4.0,6.1,0.444,F,MEM,0.978,False,True,OK,,cleared 5.5 REB in 4 of last 10
-2026-12-21,MEM@NO,MEM,Cedric Coward,REB,7.5,More,10,6.0,8.0,0.552,F,NO,1.162,True,True,,,cleared 7.5 REB in 6 of last 10
-2026-12-21,MEM@NO,MEM,Zach Edey,REB,7.5,More,10,3.0,6.7,0.417,C,NO,1.069,True,False,,,cleared 7.5 REB in 3 of last 10
+2026-12-21,MEM@NO,MEM,Cedric Coward,REB,7.5,Less,10,6.0,8.0,0.552,F,NO,1.162,True,True,OK,NO gives up a lot of REB to Fs (lean against Under),cleared 7.5 REB in 6 of last 10
+2026-12-21,MEM@NO,MEM,Zach Edey,REB,7.5,Less,10,3.0,6.7,0.417,C,NO,1.069,True,False,OK,NO gives up a lot of REB to Cs (lean against Under),cleared 7.5 REB in 3 of last 10
 2026-12-21,MEM@NO,NO,Jalen Green,REB,3.5,Less,10,6.0,3.7,0.556,G,MEM,0.931,False,True,OK,,cleared 3.5 REB in 6 of last 10
 2026-12-21,MEM@NO,MEM,Jaylen Wells,REB,2.5,More,10,9.0,3.9,0.667,F,NO,1.162,True,False,,,cleared 2.5 REB in 9 of last 10
 2026-12-21,MEM@NO,NO,Michael Porter Jr.,REB,6.5,Less,10,5.0,7.1,0.519,F,MEM,0.978,False,True,OK,,cleared 6.5 REB in 5 of last 10
@@ -132,10 +132,10 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-21,MEM@NO,MEM,Jaylen Wells,RA,4.5,Less,10,7.0,5.1,0.6,F,NO,1.162,True,False,SKIP,clears this line often: 7 of 10; NO gives up a lot of REB to Fs (lean against Under),cleared 4.5 RA in 7 of last 10
 2026-12-21,MEM@NO,NO,Jalen Green,RA,7.5,Less,10,6.0,7.0,0.481,G,MEM,0.931,False,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 7.5 RA in 6 of last 10
 2026-12-21,MEM@NO,NO,Zion Williamson,RA,8.5,Less,10,6.0,9.9,0.407,F,MEM,0.978,False,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 8.5 RA in 6 of last 10
-2026-12-21,MEM@NO,MEM,Cedric Coward,RA,11.5,More,10,6.0,11.7,0.517,F,NO,1.162,True,True,,,cleared 11.5 RA in 6 of last 10
+2026-12-21,MEM@NO,MEM,Cedric Coward,RA,11.5,Less,10,6.0,11.7,0.517,F,NO,1.162,True,True,SKIP,clears this line often: 6 of 10; NO gives up a lot of REB to Fs (lean against Under); teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 11.5 RA in 6 of last 10
 2026-12-21,MEM@NO,MEM,Cam Spencer,RA,10.5,More,10,6.0,10.7,0.367,G,NO,0.9,False,True,,,cleared 10.5 RA in 6 of last 10
 2026-12-21,MEM@NO,NO,Michael Porter Jr.,AST,1.5,Less,10,6.0,2.2,0.519,F,MEM,0.978,False,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 1.5 AST in 6 of last 10
-2026-12-21,MEM@NO,MEM,Kris Murray,AST,1.5,More,10,6.0,2.1,0.346,F,NO,1.162,True,True,,,cleared 1.5 AST in 6 of last 10
+2026-12-21,MEM@NO,MEM,Kris Murray,AST,1.5,Less,10,6.0,2.1,0.346,F,NO,1.162,True,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 1.5 AST in 6 of last 10
 2026-12-21,MEM@NO,NO,Yves Missi,AST,1.5,Less,10,3.0,1.2,0.278,C,MEM,0.899,False,False,OK,,cleared 1.5 AST in 3 of last 10
 2026-12-21,MEM@NO,NO,Saddiq Bey,AST,2.5,Less,10,3.0,2.0,0.533,F,MEM,0.978,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 2.5 AST in 3 of last 10
 2026-12-21,MEM@NO,NO,Derik Queen,AST,2.5,Less,10,3.0,2.0,0.333,C,MEM,0.899,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 2.5 AST in 3 of last 10
