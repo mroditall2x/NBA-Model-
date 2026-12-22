@@ -254,6 +254,7 @@ function frame(now){
       const w=L.offsetWidth;let lx=Math.max(4,Math.min(court.W-w-4,(v.x+1)/2*court.W-w/2));
       L.style.visibility=selected||(!done&&(court.items.length<8||o.kind))?'visible':'hidden';
       let ly=Math.max(court.jumbo.bottom+4,(1-v.y)/2*court.H+(done&&s>=F?-34:16));
+      if(o.kind==='long'&&!(done&&s>=F)){lx=Math.max(4,o.sx-w-16);ly=Math.max(court.jumbo.bottom+4,o.sy-14)} // tag sits beside the long shot
       for(let k=0;k<9&&L.style.visibility==='visible';k++){
         const u=used.find(u=>Math.abs(u[1]-ly)<26&&lx<u[0]+u[2]+4&&u[0]<lx+w+4); if(!u)break;
         const d=u[0]+u[2]+5-lx; if(d>0&&d<34&&lx+d+w<court.W)lx+=d; else ly+=27;
