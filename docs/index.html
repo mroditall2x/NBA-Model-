@@ -52,9 +52,8 @@ main{max-width:1080px;margin:0 auto;padding:16px;min-height:40vh}
 .grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
 .pc{background:#fff;color:var(--ink);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px;scroll-margin:70px}
 .pc.sel{box-shadow:0 0 0 4px var(--sky)}
-.pc .t{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;align-items:center}
-.jer{width:52px;height:56px;border-radius:14px 14px 6px 6px;color:#fff;display:grid;place-items:center;font:900 21px/1 var(--head);position:relative;background:var(--c)}
-.jer:before{content:'';position:absolute;top:-1px;left:50%;width:22px;height:11px;margin-left:-11px;background:#fff;border-radius:0 0 11px 11px}
+.pc .t{display:grid;grid-template-columns:60px minmax(0,1fr) auto;gap:12px;align-items:center}
+.jer{width:60px;height:88px;display:block;flex:none}.jer text{font-family:var(--head);font-weight:900;fill:#fff;text-anchor:middle}
 .pc h3{margin:0;font:700 18px/1.2 Figtree,sans-serif}.pc h3+span{font-size:14px;color:var(--muted)}
 .call{text-align:right;font:900 34px/.95 var(--head)}.call small{display:block;font:600 14px/1.3 Figtree,sans-serif;color:var(--muted)}
 .o{color:var(--green)}.u{color:var(--red)}
@@ -159,6 +158,26 @@ async function reviewCalls(d){
   ((await csv('review_log.csv'))||[]).forEach(r=>{if(r.kind==='card'&&r.date===date)out[r.player+r.stat]=r});
   return out;
 }
+// Jerseys: team color, team code and the player's current number from ESPN's roster. No number found = team code only.
+const NUM={}, nkey=n=>String(n).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ (jr|sr|ii|iii|iv)\.?$/,'').replace(/[^a-z]/g,'');
+const jin=(t,n)=>n?`<text x="180" y="172" font-size="44">${esc(t)}</text><text x="180" y="284" font-size="124">${esc(n)}</text>`:`<text x="180" y="232" font-size="76">${esc(t)}</text>`;
+function jersey(player,team){
+  const n=(NUM[team]||{})[nkey(player)]||'';
+  return `<svg class="jer" viewBox="86 40 188 281" role="img" aria-label="${esc(team)}${n?' number '+esc(n):''}" data-p="${esc(player)}" data-t="${esc(team)}"><path fill="${TC[team]||'#3a4256'}" d="M109 53 137 43C143 75 160 93 180 93S217 75 223 43L251 53C250 92 256 122 271 139V318H89V139C104 122 110 92 109 53Z"/><path fill="none" stroke="#fff" stroke-width="6" d="M132 46C138 82 158 100 180 100S222 82 228 46"/><g>${jin(team,n)}</g></svg>`;
+}
+async function loadNumbers(teams){
+  await Promise.all([...new Set(teams)].filter(t=>t&&!NUM[t]).map(async t=>{
+    const k='roster-'+t, code={UTA:'utah',WAS:'wsh'}[t]||t.toLowerCase(); let m;
+    try{const c=JSON.parse(sessionStorage.getItem(k));if(c&&Date.now()-c.at<6*36e5)m=c.m}catch(e){}
+    if(!m)try{
+      const j=await (await fetch(`https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/${code}/roster`)).json(); m={};
+      (j.athletes||[]).forEach(a=>{if(a.jersey!=null)m[nkey(a.displayName)]=String(a.jersey)});
+      try{sessionStorage.setItem(k,JSON.stringify({at:Date.now(),m}))}catch(e){}
+    }catch(e){return}
+    NUM[t]=m;
+  }));
+  document.querySelectorAll('.jer').forEach(e=>{const n=(NUM[e.dataset.t]||{})[nkey(e.dataset.p)];if(n){e.querySelector('g').innerHTML=jin(e.dataset.t,n);e.setAttribute('aria-label',e.dataset.t+' number '+n)}});
+}
 const isTop=r=>r.top===true||r.top==='True';
 async function ledger(){return ((await csv('bet_ledger.csv'))||[]).filter(r=>r.source==='live')}
 const streakTag=s=>{s=String(s||'');return s.startsWith('cold')?`<span class="tag t-cold">Cold ${esc(s.slice(6))}</span>`:s.startsWith('hot')?`<span class="tag t-hot">Hot ${esc(s.slice(5))}</span>`:''};
@@ -172,7 +191,7 @@ const chance=r=>num(r.model)?+r.model:+r.p, needs=r=>num(r.need)?+r.need:need(r.
 const edgeTxt=e=>{const n=Math.round(e*100);return n===0?'Right at the price':Math.abs(n)+(Math.abs(n)===1?' pt ':' pts ')+(n>0?'better than the price':'short of the price')};
 function cardPick(r,i,extra){
   const m=chance(r), nd=needs(r), e=m-nd;
-  return `<article class="pc" id="p${i}"><div class="t"><div class="jer" style="--c:${TC[r.team]||'#3a4256'}">${esc(r.team||'')}</div><div><h3>${esc(r.player)}</h3><span>${esc(String(r.game||'').replace('@',' at '))}</span></div>
+  return `<article class="pc" id="p${i}"><div class="t">${jersey(r.player,r.team)}<div><h3>${esc(r.player)}</h3><span>${esc(String(r.game||'').replace('@',' at '))}</span></div>
     <div class="call ${r.side==='More'?'o':'u'}">${r.side==='More'?'Over':'Under'} ${esc(r.line)}<small>${STAT[r.stat]||esc(r.stat)}</small></div></div>
     ${extra||r.flags||r.streak||(e>=0&&+r.ev>=0.05)?`<div>${extra}${e>=0&&+r.ev>=0.05?'<span class="tag t-ev">EV+</span> ':''}${streakTag(r.streak)}${flagTags(r.flags)}</div>`:''}
     <div><div class="vs ${e<0?'no':''}" role="img" aria-label="Model ${pct(m)}, price needs ${pct(nd)}"><i style="width:${(m*100).toFixed(1)}%"></i><u style="left:${(nd*100).toFixed(1)}%"></u><em>Model ${pct(m)}</em></div>
@@ -219,14 +238,14 @@ async function render(){ const my=++turn;
       const list=rows.filter(r=>(r.tier||'standard')===t); if(!list.length) continue;
       h+=`<h2 class="sec">${name}<small>${sub}</small></h2><div class="grid">`+list.map(r=>cardPick(r,rows.indexOf(r),skipTag(r)+(isTop(r)&&!allTop?'<span class="tag t-top">Top play</span> ':'')+(r.line_move==='toward'?'<span class="tag t-even">Line moved our way</span> ':r.line_move==='against'?'<span class="tag t-loss">Line moved against</span> ':'')+resTag(res[r.player+r.stat]))).join('')+'</div>';
     }
-    if(extras.length) h+=`<h2 class="sec">Bonus balls<small>For fun, not counted in the record</small></h2><div class="grid">`+extras.map((x,i)=>`<article class="pc" id="p${rows.length+i}"><div class="t"><div class="jer" style="--c:${TC[x.team]||'#3a4256'}">${esc(x.team)}</div><div><h3>${esc(x.player)}</h3><span>${x.kind==='boom'?'Top 30-point player':'Top long shot'}, ${esc(String(x.game).replace('@',' at '))}</span></div><div class="call">${pct(x.model)}<small>chance</small></div></div><div class="ex"><span><b>${esc(x.call)}</b>${x.actual?`, had ${esc(x.actual)}`:''}</span><span>${x.result?resTag(x):`fair price <b>${esc(x.fair)}</b>`}</span></div></article>`).join('')+'</div>';
+    if(extras.length) h+=`<h2 class="sec">Bonus balls<small>For fun, not counted in the record</small></h2><div class="grid">`+extras.map((x,i)=>`<article class="pc" id="p${rows.length+i}"><div class="t">${jersey(x.player,x.team)}<div><h3>${esc(x.player)}</h3><span>${x.kind==='boom'?'Top 30-point player':'Top long shot'}, ${esc(String(x.game).replace('@',' at '))}</span></div><div class="call">${pct(x.model)}<small>chance</small></div></div><div class="ex"><span><b>${esc(x.call)}</b>${x.actual?`, had ${esc(x.actual)}`:''}</span><span>${x.result?resTag(x):`fair price <b>${esc(x.fair)}</b>`}</span></div></article>`).join('')+'</div>';
     if(!rows.length) h='<div class="empty">No card yet for this day. It lands around 4:50 PM CT.</div>';
     const badge=s=>{s=String(s||'');return s.startsWith('Hold')?'<span class="tag t-even">Hold</span>':s==='Lean'?'<span class="tag t-warn">Lean, go smaller</span>':'<span class="tag t-loss">Pulled</span>'};
     if(es.length) h+=`<h2 class="sec">Early card<small>Posted this morning, re-checked at current lines</small></h2><div class="game">`+es.map(r=>`<div class="pick"><div class="who">${esc(r.player)} ${badge(r.status)}${resTag(egr[r.player+r.stat])}</div>${ring(+r.p_now,pCol(+r.p_now))}<div class="line">${side(r.side)} <span class="ln">${esc(r.line)}</span> ${STAT[r.stat]||esc(r.stat)}</div><div class="what">${esc(r.game)}${num(r.line_now)&&r.line_now!=r.line?` · now ${r.line_now}`:''} · posted ${pct(r.p)}</div></div>`).join('')+'</div>';
     const evp=(await csv(D+'ev_props.csv'))||[], mvT={toward:'<span class="tag t-even">Price moved our way</span>',against:'<span class="tag t-loss">Moved against, skip</span>',off:'<span class="tag t-warn">Line changed or pulled</span>'};
     if(evp.length) h+=`<h2 class="sec">EV+ props<small>Tracking only, not bets</small></h2><div class="game">`+evp.map(r=>pickRow(r,`<span class="tag t-ev">${r.status==='kept'?'Was EV+':'EV+'}</span>${mvT[r.move]||''}`)).join('')+'</div>';
     if(my!==turn) return;
-    V.innerHTML=h;
+    V.innerHTML=h; loadNumbers([...rows,...extras].map(r=>r.team));
   }
   if(tab==='games'){
     const rows=await csv(D+'games.csv'), mv=(await csv(D+'moves.csv'))||[];
