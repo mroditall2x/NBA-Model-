@@ -6,30 +6,32 @@ const BALL_R=.395, RIM_Y=10, RIM_R=.78, RIM_TUBE=.07, GRAVITY=32.174;
 const BALL_SHOW=1.6;
 const FLIGHT_SPIN=11.5, FLOOR_BOUNCE=.52;
 const clamp=(x,min,max)=>Math.max(min,Math.min(max,x));
-function startCourt(card,res,extras=[],led=[]){
+function startCourt(card,res,extras=[],led=[],calls={}){
   const $=s=>document.querySelector(s), last=n=>String(n).replace(/ (Jr\.?|Sr\.?|II|III|IV)$/,'').split(' ').slice(1).join(' ')||n;
   const rows=[...card,...extras], n=rows.length, c=card.length;
-  const g=rows.map(r=>r.kind?r.result:(res[r.player+r.stat]||{}).result||''), cg=g.slice(0,c), w=cg.filter(x=>x==='Win').length, l=cg.filter(x=>x==='Loss').length, open=g.filter(x=>!x).length;
-  const head=!n?'The card lands around 4:50 PM CT':cg.some(x=>!x)||!c?`${open} shots in the air`:`${w} made, ${l} missed on the card`;
+  const skip=rows.map(r=>!r.kind&&calls[r.player+r.stat]?.call==='SKIP'), reviewed=card.some(r=>calls[r.player+r.stat]);
+  const g=rows.map(r=>r.kind?r.result:(res[r.player+r.stat]||{}).result||''), cg=g.slice(0,c).filter((_,i)=>!skip[i]), sk=skip.filter(Boolean).length, w=cg.filter(x=>x==='Win').length, l=cg.filter(x=>x==='Loss').length, open=g.filter(x=>!x).length;
+  const head=!n?'The card lands around 4:50 PM CT':cg.some(x=>!x)||!c?`${open} shots in the air`:`${w} made, ${l} missed${sk?`, ${sk} skipped`:' on the card'}`;
   $('#ht').textContent=head; $('#lower').hidden=!n;
   const call=r=>r.kind?r.call:`${r.side==='More'?'Over':'Under'} ${r.line} ${STAT[r.stat]||r.stat}`;
   const pick=(i,shoot)=>{ if(!n) return; court.sel=(i+n)%n; const r=rows[court.sel], x=r.kind?(r.result?r:null):res[r.player+r.stat], t=$('#lt'); t.textContent='';
     const b=document.createElement('b'), s=document.createElement('span'), did=x&&(x.result==='Win'?'Made it':x.result==='Loss'?'Missed':'Did not play');
     b.textContent=r.kind?`${r.player}, ${r.call}`:`${r.player}, ${r.side==='More'?'Over':'Under'} ${r.line}`;
     s.textContent=r.kind?`${r.kind==='boom'?'30-point ball':'Long shot'}. ${x?did+(x.actual?`, ${x.actual}`:''):`Model ${pct(r.model)}`}`:`${STAT[r.stat]||r.stat}. ${x?`${did}${x.result==='Win'||x.result==='Loss'?`, finished with ${x.actual}`:''}`:`Model ${pct(chance(r))}, price needs ${pct(needs(r))}`}`;
+    if(skip[court.sel]) s.textContent='Skipped in review. '+s.textContent;
     t.append(b,s); document.querySelectorAll('.pc.sel').forEach(e=>e.classList.remove('sel')); const el=document.getElementById('p'+court.sel); if(el)el.classList.add('sel');
     if(shoot&&court.items[court.sel]) court.items[court.sel].t0=performance.now()-(court.still?1e5:0); };
   $('#prev').onclick=()=>pick(court.sel-1,true); $('#next').onclick=()=>pick(court.sel+1,true);
   const labs=$('#labs'); labs.textContent='';
-  rows.forEach((r,i)=>{const b=document.createElement('button');b.className='lab';b.textContent=(r.kind==='boom'?'30+ ':r.kind==='long'?'Long shot: ':'')+last(r.player);b.onclick=()=>pick(i,true);labs.append(b)});
+  rows.forEach((r,i)=>{const b=document.createElement('button');b.className='lab';b.textContent=(r.kind==='boom'?'30+ ':r.kind==='long'?'Long shot: ':'')+last(r.player)+(skip[i]?', skipped':'');b.onclick=()=>pick(i,true);labs.append(b)});
   // Top play = the pick whose model chance beats its price by the most.
-  const edge=r=>chance(r)-needs(r), top=c?card.reduce((a,b)=>edge(b)>edge(a)?b:a):null, boom=extras.find(x=>x.kind==='boom');
+  const edge=r=>chance(r)-needs(r), live=card.filter((_,i)=>!skip[i]), top=live.length?live.reduce((a,b)=>edge(b)>edge(a)?b:a):null, pending=!!c&&!reviewed&&cg.some(x=>!x), boom=extras.find(x=>x.kind==='boom');
   const rec=rs=>{const W=rs.filter(r=>r.result==='Win').length,L=rs.filter(r=>r.result==='Loss').length,u=rs.reduce((a,r)=>a+(+r.units||0),0);return[`${W}-${L}`,`${u<0?'−':'+'}${Math.abs(u).toFixed(1)}u`]};
   const A=rec(led), B=rec(led.filter(r=>r.date>=RULE));
   const slot=(title,r,x,line)=>r?{title,name:last(r.player),line,big:pct(r.kind?r.model:chance(r)),res:x&&x.result||''}:{title,name:'None yet',line:'',big:'',res:''};
   court.board={rec:led.length?[A[0]+' this season',A[1],B[0]+' since Dec 17',B[1],head]:[head],
-    a:slot('Top play',top,top&&res[top.player+top.stat],top?call(top):''),b:slot('30-point watch',boom,boom,'30+ points'),ai:top?rows.indexOf(top):-1,bi:boom?rows.indexOf(boom):-1};
-  try{ court.ready||build(); court.jumbo.draw(); layout(rows,g); }catch(e){ console.warn('court off',e); labs.textContent=''; }
+    a:slot(pending?'Top play, pending review':'Top play',top,top&&res[top.player+top.stat],top?call(top):''),b:slot('30-point watch',boom,boom,'30+ points'),ai:top?rows.indexOf(top):-1,bi:boom?rows.indexOf(boom):-1};
+  try{ court.ready||build(); court.jumbo.draw(); layout(rows,g,skip); }catch(e){ console.warn('court off',e); labs.textContent=''; }
   court.pick=pick; pick(0);
 }
 function build(){
@@ -91,7 +93,7 @@ function build(){
   const bx=bump.getContext('2d');bx.fillStyle='#858585';bx.fillRect(0,0,512,256);
   for(let i=0;i<8500;i++){bx.fillStyle=i%2?'#aaaaaa':'#666666';bx.beginPath();bx.arc(rnd()*512,rnd()*256,.65+rnd()*.6,0,Math.PI*2);bx.fill();}
   court.bump=new T.CanvasTexture(bump);
-  court.skins={boom:ballSkin(T,'#f4f7f8','#2aa6dc'),long:ballSkin(T,'#f2c230','#17653a')};
+  court.skins={boom:ballSkin(T,'#f4f7f8','#2aa6dc'),long:ballSkin(T,'#f2c230','#17653a'),skip:ballSkin(T,'#8d9490','#767d79')};
   court.jumbo=jumbotron(T,S);
   court.group=new T.Group();S.add(court.group);
   const size=()=>{const W=host.clientWidth,H=host.clientHeight;if(!W||!H)return;R.setSize(W,H,false);C.aspect=W/H;C.fov=W/H<1?62:W/H<1.6?56:50;C.setViewOffset(W,H,0,-Math.round(H*(W/H<1?.13:.17)),W,H);court.W=W;court.H=H;court.jumbo.place(C,W,H);court.dirty=true};
@@ -154,7 +156,7 @@ function madePosition(o,elapsed){
   const out=v.clone().setY(0).multiplyScalar(derivative).setY(vy);
   return floorMotion(start,out,u-netTime);
 }
-function layout(rows,g){
+function layout(rows,g,skip=[]){
   const T=THREE,n=rows.length,now=performance.now();
   court.group.children.forEach(o=>{o.geometry?.dispose();o.material?.dispose();});
   court.group.clear();
@@ -177,9 +179,9 @@ function layout(rows,g){
       .addScaledVector(tangent,(i%2?1:-1)*(2+i%3*.55))
       .setY(Math.abs(flight.entryVelocity.y)*.37);
     const ball=new T.Mesh(new T.SphereGeometry(BALL_R,40,28),
-      new T.MeshStandardMaterial({map:court.skins[r.kind]||court.skin,bumpMap:court.bump,bumpScale:.018,roughness:.8}));
+      new T.MeshStandardMaterial({map:skip[i]?court.skins.skip:court.skins[r.kind]||court.skin,bumpMap:court.bump,bumpScale:.018,roughness:.8}));
     ball.castShadow=true;
-    const col=!win&&!loss&&r.kind?(r.kind==='boom'?'#8fdcff':'#f2c230'):win?'#60cffa':loss?'#e8705f':'#ffffff',N=72;
+    const col=skip[i]?'#9aa39d':!win&&!loss&&r.kind?(r.kind==='boom'?'#8fdcff':'#f2c230'):win?'#60cffa':loss?'#e8705f':'#ffffff',N=72;
     const all=Array.from({length:N+1},(_,j)=>flight.at(j/N));
     const lengths=[0]; for(let j=1;j<=N;j++)lengths.push(lengths[j-1]+all[j].distanceTo(all[j-1]));
     const tube=new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(all),72,.045,6),
@@ -187,7 +189,7 @@ function layout(rows,g){
     const ring=new T.Mesh(new T.RingGeometry(.84,1.06,40),new T.MeshBasicMaterial({color:'#0f4a26'}));
     ring.rotation.x=-Math.PI/2;ring.position.set(from.x,.04,from.z);
     court.group.add(ball,tube,ring);
-    return {kind:r.kind,ball,tube,ring,...flight,end,from,win,loss,a,outward,axis,rebound,lengths,i,
+    return {kind:r.kind,skip:skip[i],ball,tube,ring,...flight,end,from,win,loss,a,outward,axis,rebound,lengths,i,
       t0:now+(court.still?-1e5:650+i*260)};
   });
 }
@@ -224,7 +226,7 @@ function frame(now){
     if(!done||s<F){
       b.position.copy(o.at(t));
     }else if(o.win){
-      if(!court.still)cheer=Math.max(cheer,Math.min(1,f*5)*clamp((4.4-f)/1.8,0,1));
+      if(!court.still&&!o.skip)cheer=Math.max(cheer,Math.min(1,f*5)*clamp((4.4-f)/1.8,0,1));
       b.position.copy(madePosition(o,f));
       if(!court.still&&f<.65){
         const strength=f<.20?Math.sin(Math.PI*f/.40):Math.cos((f-.20)*18)*Math.exp(-(f-.20)*8);
