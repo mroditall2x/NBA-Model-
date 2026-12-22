@@ -38,10 +38,35 @@ function build(){
   const fl=new T.Mesh(new T.PlaneGeometry(70,64),new T.MeshStandardMaterial({map:ft,roughness:.42,metalness:.05}));fl.rotation.x=-Math.PI/2;fl.position.z=20.75;fl.receiveShadow=true;S.add(fl);
   S.add(new T.HemisphereLight('#dff3ff','#2c5a38',.62));
   const sp=new T.SpotLight('#fff3dc',1.15,120,.62,.6,1);sp.position.set(10,48,26);sp.target.position.set(0,0,12);sp.castShadow=true;sp.shadow.mapSize.set(1024,1024);S.add(sp,sp.target);
-  // stands: rows of people and phone lights behind the basket
+  // Lightweight fallback crowd stays visible if the arena photo cannot load.
   const pp=[],pc=[],q=new T.Color();for(let r=0;r<17;r++)for(let i=0;i<120;i++){const a=(-.5+i/119)*2.7,d=38+r*2.5;pp.push(Math.sin(a)*d+rnd(),1.5+r*2+rnd()*.7,12-Math.cos(a)*d);const b=rnd();q.set(b>.985?'#ffffff':b>.7?'#2f7d4b':b>.4?'#1c5733':'#3d6f86').multiplyScalar(b>.985?1:.75-r*.026);pc.push(q.r,q.g,q.b)}
   const dot=document.createElement('canvas');dot.width=dot.height=32;const dx=dot.getContext('2d');dx.fillStyle='#fff';dx.beginPath();dx.arc(16,10,7,0,7);dx.fill();dx.beginPath();dx.ellipse(16,30,14,13,0,0,7);dx.fill();
-  const pg=new T.BufferGeometry();pg.setAttribute('position',new T.Float32BufferAttribute(pp,3));pg.setAttribute('color',new T.Float32BufferAttribute(pc,3));S.add(new T.Points(pg,new T.PointsMaterial({size:2.1,map:new T.CanvasTexture(dot),alphaTest:.5,vertexColors:true,fog:false})));
+  const pg=new T.BufferGeometry();pg.setAttribute('position',new T.Float32BufferAttribute(pp,3));pg.setAttribute('color',new T.Float32BufferAttribute(pc,3));const fallbackCrowd=new T.Points(pg,new T.PointsMaterial({size:2.1,map:new T.CanvasTexture(dot),alphaTest:.5,vertexColors:true,fog:false}));S.add(fallbackCrowd);
+  // Photographic spectator stands on an inward-facing curved arena bowl.
+  // The photo is mirrored beyond the center section to avoid hard seams when the court is rotated.
+  const arenaGeo=new T.CylinderGeometry(49,40,46,112,1,true,Math.PI*.20,Math.PI*1.60);
+  const arenaMat=new T.MeshBasicMaterial({color:'#d8e1dd',side:T.BackSide,fog:false});
+  const arena=new T.Mesh(arenaGeo,arenaMat);
+  arena.position.set(0,20,12);
+  arena.visible=false;
+  S.add(arena);
+  new T.TextureLoader().load('arena-crowd.webp',texture=>{
+    texture.encoding=T.sRGBEncoding;
+    texture.wrapS=T.MirroredRepeatWrapping;
+    texture.repeat.set(3,1);
+    texture.offset.set(-1,0);
+    texture.anisotropy=Math.min(8,R.capabilities.getMaxAnisotropy());
+    arenaMat.map=texture;
+    arenaMat.needsUpdate=true;
+    arena.visible=true;
+    fallbackCrowd.visible=false;
+  },undefined,()=>console.warn('Arena photo unavailable; using the lightweight crowd.'));
+  // Extend the shadowed concourse behind the painted court to the arena facade.
+  const concourse=new T.Mesh(new T.PlaneGeometry(180,150),new T.MeshStandardMaterial({color:'#0b1712',roughness:.88}));
+  concourse.rotation.x=-Math.PI/2;
+  concourse.position.set(0,-.055,6);
+  concourse.receiveShadow=true;
+  S.add(concourse);
   // basket
   const st=new T.MeshStandardMaterial({color:'#123f22',roughness:.6}),box=(w,h,d,X,Y,Z,m)=>{const o=new T.Mesh(new T.BoxGeometry(w,h,d),m);o.position.set(X,Y,Z);o.castShadow=true;S.add(o);return o};
   box(1.3,9.5,1.3,0,4.7,-9.6,st);const arm=box(.7,.7,6.8,0,10.6,-6.4,st);arm.rotation.x=-.2;
