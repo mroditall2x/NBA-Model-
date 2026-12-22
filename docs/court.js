@@ -37,22 +37,22 @@ function startCourt(card,res,extras=[],led=[],calls={}){
 function build(){
   const T=THREE, host=document.querySelector('#hero'), rnd=(s=>()=>(s=s*16807%2147483647)/2147483647)(77);
   const R=court.R=new T.WebGLRenderer({antialias:true,powerPreference:'low-power'}); R.setPixelRatio(Math.min(devicePixelRatio||1,2)); R.outputEncoding=T.sRGBEncoding; R.shadowMap.enabled=true; host.prepend(R.domElement);
-  const S=court.S=new T.Scene(); S.background=new T.Color('#061a0c'); S.fog=new T.Fog('#061a0c',60,130);
+  const S=court.S=new T.Scene(); S.background=new T.Color('#0d090a'); S.fog=new T.Fog('#0d090a',60,130);
   const C=court.C=new T.PerspectiveCamera(48,1,.1,300);
   // floor, drawn to scale: 16 px a foot, hoop centre at the origin
-  const k=16,c=document.createElement('canvas'); c.width=70*k;c.height=64*k; const x=c.getContext('2d'); x.fillStyle='#0f4a26';x.fillRect(0,0,c.width,c.height); x.translate(35*k,11.25*k);x.scale(k,k);
+  const k=16,c=document.createElement('canvas'); c.width=70*k;c.height=64*k; const x=c.getContext('2d'); x.fillStyle='#1a1113';x.fillRect(0,0,c.width,c.height); x.translate(35*k,11.25*k);x.scale(k,k);
   for(let i=-25;i<25;i+=.5)for(let z=-5.25-rnd()*6;z<41.75;){const L=5+rnd()*7,a=Math.max(z,-5.25),b=Math.min(z+L,41.75);x.fillStyle=`hsl(${31+rnd()*5},${54+rnd()*9}%,${60+rnd()*9}%)`;if(b>a)x.fillRect(i,a,.49,b-a-.03);z+=L}
-  x.fillStyle='#17653a';x.fillRect(-8,-5.25,16,19);x.beginPath();x.arc(0,13.75,6,0,7);x.fill();
-  x.fillStyle='#60cffa';x.beginPath();x.arc(0,41.75,6,Math.PI,0);x.fill();
+  x.fillStyle='#ce1141';x.fillRect(-8,-5.25,16,19);x.beginPath();x.arc(0,13.75,6,0,7);x.fill();
+  x.fillStyle='#f5b52e';x.beginPath();x.arc(0,41.75,6,Math.PI,0);x.fill();
   x.strokeStyle='#fff';x.lineWidth=.26;x.strokeRect(-25,-5.25,50,47);x.strokeRect(-8,-5.25,16,19);x.beginPath();x.arc(0,13.75,6,0,Math.PI);x.stroke();
   const a3=Math.acos(22/23.75);x.beginPath();x.moveTo(22,-5.25);x.lineTo(22,23.75*Math.sin(a3));x.arc(0,0,23.75,a3,Math.PI-a3);x.lineTo(-22,-5.25);x.stroke();x.beginPath();x.arc(0,0,4,0,Math.PI);x.stroke();
-  x.fillStyle='#0f4a26';x.font='900 7px "Big Shoulders Display",Impact,sans-serif';x.textAlign='center';x.fillText('DE GAME',0,34.3);
+  x.fillStyle='#1a1113';x.font='900 7px "Big Shoulders Display",Impact,sans-serif';x.textAlign='center';x.fillText('DE GAME',0,34.3);
   const ft=new T.CanvasTexture(c);ft.encoding=T.sRGBEncoding;ft.anisotropy=8;
   const fl=new T.Mesh(new T.PlaneGeometry(70,64),new T.MeshStandardMaterial({map:ft,roughness:.42,metalness:.05}));fl.rotation.x=-Math.PI/2;fl.position.z=20.75;fl.receiveShadow=true;S.add(fl);
-  S.add(new T.HemisphereLight('#dff3ff','#2c5a38',.62));
+  S.add(new T.HemisphereLight('#fff2e6','#4a2c2c',.62));
   const sp=new T.SpotLight('#fff3dc',1.15,120,.62,.6,1);sp.position.set(10,48,26);sp.target.position.set(0,0,12);sp.castShadow=true;sp.shadow.mapSize.set(1024,1024);S.add(sp,sp.target);
   // Lightweight fallback crowd stays visible if the arena photo cannot load.
-  const pp=[],pc=[],q=new T.Color();for(let r=0;r<17;r++)for(let i=0;i<120;i++){const a=(-.5+i/119)*2.7,d=38+r*2.5;pp.push(Math.sin(a)*d+rnd(),1.5+r*2+rnd()*.7,12-Math.cos(a)*d);const b=rnd();q.set(b>.985?'#ffffff':b>.7?'#2f7d4b':b>.4?'#1c5733':'#3d6f86').multiplyScalar(b>.985?1:.75-r*.026);pc.push(q.r,q.g,q.b)}
+  const pp=[],pc=[],q=new T.Color();for(let r=0;r<17;r++)for(let i=0;i<120;i++){const a=(-.5+i/119)*2.7,d=38+r*2.5;pp.push(Math.sin(a)*d+rnd(),1.5+r*2+rnd()*.7,12-Math.cos(a)*d);const b=rnd();q.set(b>.985?'#ffffff':b>.7?'#8f1732':b>.4?'#4d1020':'#5a5254').multiplyScalar(b>.985?1:.75-r*.026);pc.push(q.r,q.g,q.b)}
   const dot=document.createElement('canvas');dot.width=dot.height=32;const dx=dot.getContext('2d');dx.fillStyle='#fff';dx.beginPath();dx.arc(16,10,7,0,7);dx.fill();dx.beginPath();dx.ellipse(16,30,14,13,0,0,7);dx.fill();
   const pg=new T.BufferGeometry();pg.setAttribute('position',new T.Float32BufferAttribute(pp,3));pg.setAttribute('color',new T.Float32BufferAttribute(pc,3));const fallbackCrowd=new T.Points(pg,new T.PointsMaterial({size:2.1,map:new T.CanvasTexture(dot),alphaTest:.5,vertexColors:true,fog:false}));S.add(fallbackCrowd);
   // Photographic spectator stands on an inward-facing curved arena bowl.
@@ -71,16 +71,16 @@ function build(){
     fallbackCrowd.visible=false;
   },undefined,()=>console.warn('Arena photo unavailable; using the lightweight crowd.'));
   // Extend the shadowed concourse behind the painted court to the arena facade.
-  const concourse=new T.Mesh(new T.PlaneGeometry(180,150),new T.MeshStandardMaterial({color:'#0b1712',roughness:.88}));
+  const concourse=new T.Mesh(new T.PlaneGeometry(180,150),new T.MeshStandardMaterial({color:'#141012',roughness:.88}));
   concourse.rotation.x=-Math.PI/2;
   concourse.position.set(0,-.055,6);
   concourse.receiveShadow=true;
   S.add(concourse);
   court.front=frontRow(T,S,rnd);
   // basket
-  const st=new T.MeshStandardMaterial({color:'#123f22',roughness:.6}),box=(w,h,d,X,Y,Z,m)=>{const o=new T.Mesh(new T.BoxGeometry(w,h,d),m);o.position.set(X,Y,Z);o.castShadow=true;S.add(o);return o};
+  const st=new T.MeshStandardMaterial({color:'#1c1517',roughness:.6}),box=(w,h,d,X,Y,Z,m)=>{const o=new T.Mesh(new T.BoxGeometry(w,h,d),m);o.position.set(X,Y,Z);o.castShadow=true;S.add(o);return o};
   box(1.3,9.5,1.3,0,4.7,-9.6,st);const arm=box(.7,.7,6.8,0,10.6,-6.4,st);arm.rotation.x=-.2;
-  const bb=document.createElement('canvas');bb.width=576;bb.height=336;const y=bb.getContext('2d');y.fillStyle='#e8f6fb';y.fillRect(0,0,576,336);y.fillStyle='#c8e6f0';y.beginPath();y.moveTo(0,0);y.lineTo(260,0);y.lineTo(90,336);y.lineTo(0,336);y.fill();y.strokeStyle='#17653a';y.lineWidth=18;y.strokeRect(9,9,558,318);y.lineWidth=10;y.strokeRect(192,140,192,142);
+  const bb=document.createElement('canvas');bb.width=576;bb.height=336;const y=bb.getContext('2d');y.fillStyle='#e8f6fb';y.fillRect(0,0,576,336);y.fillStyle='#c8e6f0';y.beginPath();y.moveTo(0,0);y.lineTo(260,0);y.lineTo(90,336);y.lineTo(0,336);y.fill();y.strokeStyle='#ce1141';y.lineWidth=18;y.strokeRect(9,9,558,318);y.lineWidth=10;y.strokeRect(192,140,192,142);
   const bt=new T.CanvasTexture(bb);bt.encoding=T.sRGBEncoding;const bo=box(6,3.5,.16,0,11.25,-1.35,new T.MeshStandardMaterial({map:bt,roughness:.25,transparent:true,opacity:.93}));
   const rim=new T.Mesh(new T.TorusGeometry(RIM_R,RIM_TUBE,12,48),new T.MeshStandardMaterial({color:'#f0571e',roughness:.4}));rim.rotation.x=Math.PI/2;rim.position.y=RIM_Y;rim.castShadow=true;S.add(rim);
   const nv=[];for(let i=0;i<12;i++)for(let j=0;j<4;j++)for(const s of[1,-1]){const rr=v=>.76-.3*Math.sqrt(v/4),a=(i+j*.5)*Math.PI/6,b=a+s*Math.PI/12;nv.push(Math.cos(a)*rr(j),10-j*.42,Math.sin(a)*rr(j),Math.cos(b)*rr(j+1),10-(j+1)*.42,Math.sin(b)*rr(j+1))}
@@ -93,7 +93,7 @@ function build(){
   const bx=bump.getContext('2d');bx.fillStyle='#858585';bx.fillRect(0,0,512,256);
   for(let i=0;i<8500;i++){bx.fillStyle=i%2?'#aaaaaa':'#666666';bx.beginPath();bx.arc(rnd()*512,rnd()*256,.65+rnd()*.6,0,Math.PI*2);bx.fill();}
   court.bump=new T.CanvasTexture(bump);
-  court.skins={boom:ballSkin(T,'#f4f7f8','#2aa6dc'),long:ballSkin(T,'#f2c230','#17653a'),skip:ballSkin(T,'#8d9490','#767d79')};
+  court.skins={boom:ballSkin(T,'#f4f7f8','#ce1141'),long:ballSkin(T,'#f2c230','#ce1141'),skip:ballSkin(T,'#8d9490','#767d79')};
   court.jumbo=jumbotron(T,S);
   court.group=new T.Group();S.add(court.group);
   const size=()=>{const W=host.clientWidth,H=host.clientHeight;if(!W||!H)return;R.setSize(W,H,false);C.aspect=W/H;C.fov=W/H<1?62:W/H<1.6?56:50;C.setViewOffset(W,H,0,-Math.round(H*(W/H<1?.13:.17)),W,H);court.W=W;court.H=H;court.jumbo.place(C,W,H);court.dirty=true};
@@ -102,7 +102,7 @@ function build(){
   el.addEventListener('pointerdown',e=>d={x:e.clientX,y:e.clientY,w:court.yaw});el.addEventListener('pointermove',e=>{if(d)court.yaw=Math.max(-.7,Math.min(.7,d.w-(e.clientX-d.x)*.004))});
   el.addEventListener('pointerup',e=>{if(d&&Math.hypot(e.clientX-d.x,e.clientY-d.y)<8){const b=el.getBoundingClientRect(),m=[e.clientX-b.left,e.clientY-b.top];let best=null,bd=46;court.items.forEach((o,i)=>{const q=Math.hypot(o.sx-m[0],o.sy-m[1]);if(q<bd){bd=q;best=i}});if(best==null&&m[1]<court.jumbo.bottom){const k=m[0]<court.W/2?court.board.ai:court.board.bi;if(k>=0)best=k}if(best!=null)court.pick(best,true)}d=null});el.addEventListener('pointercancel',()=>d=null);
   court.still=matchMedia('(prefers-reduced-motion:reduce)').matches;court.t0=performance.now();court.ready=true;
-  document.fonts&&document.fonts.load('900 40px "Big Shoulders Display"').then(()=>{x.fillStyle='#d9a566';x.fillRect(-14,27.6,28,7.4);x.fillStyle='#0f4a26';x.font='900 7px "Big Shoulders Display",Impact,sans-serif';x.fillText('DE GAME',0,34.3);ft.needsUpdate=true}).catch(()=>{});
+  document.fonts&&document.fonts.load('900 40px "Big Shoulders Display"').then(()=>{x.fillStyle='#d9a566';x.fillRect(-14,27.6,28,7.4);x.fillStyle='#1a1113';x.font='900 7px "Big Shoulders Display",Impact,sans-serif';x.fillText('DE GAME',0,34.3);ft.needsUpdate=true}).catch(()=>{});
   (function loop(now){requestAnimationFrame(loop);if(document.hidden||document.querySelector('#hero').hidden||scrollY>court.H+80)return;frame(now||performance.now())})();
 }
 // A shot uses a ballistic parabola, parameterized by actual elapsed time.
@@ -181,12 +181,12 @@ function layout(rows,g,skip=[]){
     const ball=new T.Mesh(new T.SphereGeometry(BALL_R,40,28),
       new T.MeshStandardMaterial({map:skip[i]?court.skins.skip:court.skins[r.kind]||court.skin,bumpMap:court.bump,bumpScale:.018,roughness:.8}));
     ball.castShadow=true;
-    const col=skip[i]?'#9aa39d':!win&&!loss&&r.kind?(r.kind==='boom'?'#8fdcff':'#f2c230'):win?'#60cffa':loss?'#e8705f':'#ffffff',N=72;
+    const col=skip[i]?'#9aa39d':!win&&!loss&&r.kind?(r.kind==='boom'?'#ffffff':'#f2c230'):win?'#f5b52e':loss?'#ff5a4a':'#ffffff',N=72;
     const all=Array.from({length:N+1},(_,j)=>flight.at(j/N));
     const lengths=[0]; for(let j=1;j<=N;j++)lengths.push(lengths[j-1]+all[j].distanceTo(all[j-1]));
     const tube=new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(all),72,.045,6),
       new T.MeshBasicMaterial({color:col,transparent:true,opacity:.55,depthWrite:false}));
-    const ring=new T.Mesh(new T.RingGeometry(.84,1.06,40),new T.MeshBasicMaterial({color:'#0f4a26'}));
+    const ring=new T.Mesh(new T.RingGeometry(.84,1.06,40),new T.MeshBasicMaterial({color:'#1a1113'}));
     ring.rotation.x=-Math.PI/2;ring.position.set(from.x,.04,from.z);
     court.group.add(ball,tube,ring);
     return {kind:r.kind,skip:skip[i],ball,tube,ring,...flight,end,from,win,loss,a,outward,axis,rebound,lengths,i,
@@ -248,7 +248,7 @@ function frame(now){
     o.tube.geometry.setDrawRange(0,Math.floor(72*ratio)*36);
     const selected=o.i===court.sel;
     o.tube.material.opacity=selected?.76:.27;
-    o.ring.material.color.set(selected?'#60cffa':'#0f4a26');
+    o.ring.material.color.set(selected?'#f5b52e':'#1a1113');
     const v=(done&&s>=F?o.at(o.apexT):b.position.clone()).project(C),q=b.position.clone().project(C);
     o.sx=(q.x+1)/2*court.W;o.sy=(1-q.y)/2*court.H;
     const L=labs[o.i];
@@ -287,7 +287,9 @@ function arenaMaterial(T){
         u.x+=still*crowd*mix(.0006,.003,near)*(cheer*sin(time*5.+ph*1.7)+.35*sin(time*.6+ph));
         vec3 c=texture2D(map,u).rgb*.9;
         float led=smoothstep(.12,.3,c.g-c.r)*smoothstep(.62,.64,vU.y)*smoothstep(.73,.71,vU.y);
-        c=mix(c,vec3(.376,.81,.98)*(.55+.45*sin(vU.x*40.-time*9.)*cheer+.25*cheer),led*.85);
+        c=mix(c,vec3(.96,.70,.16)*(.6+.45*sin(vU.x*40.-time*9.)*cheer+.25*cheer),led*.85);
+        // green seats, rails and shirts in the photo become Houston red
+        float lum=dot(c,vec3(.3,.59,.11));float gr=(1.-led)*smoothstep(.004,.022,c.g-c.r*1.04)*smoothstep(1.16,1.02,c.b/max(c.g,.01))*smoothstep(.62,.45,lum);c=mix(c,vec3(lum*2.3+.03,lum*.26,lum*.4),gr);
         c*=1.+cheer*(.38*crowd+.12);
         float k=floor(time*8.);vec2 q=vU*vec2(64.,44.),id=floor(q);float on=step(1.-.0006-cheer*.012,h(id+k*vec2(3.7,9.1)))*crowd;
         vec2 o=fract(q)-.5;float d=length(o*vec2(1.,1.));c+=on*(smoothstep(.16,.0,d)*1.5+smoothstep(.5,.0,d)*.4)*vec3(.92,.97,1.);
@@ -296,7 +298,7 @@ function arenaMaterial(T){
 // Out-of-focus fans right behind a lit board. Heads only until a shot drops, then hands go up.
 function frontRow(T,S,rnd){
   const W=128,H=160,c=document.createElement('canvas');c.width=W*8;c.height=H*2;const x=c.getContext('2d');
-  const cloth=['#12161a','#1b2126','#23292e','#10281a','#123021','#1a2233','#3a3f42','#241a1a'],skin=['#8d6a50','#7a583f','#5f412c','#432c1d','#99775c'],hair=['#0c0a09','#14100d','#241912','#4a3a28'];
+  const cloth=['#12161a','#1b2126','#23292e','#4d0e1f','#6b1029','#1a2233','#3a3f42','#241a1a'],skin=['#8d6a50','#7a583f','#5f412c','#432c1d','#99775c'],hair=['#0c0a09','#14100d','#241912','#4a3a28'];
   for(let i=0;i<8;i++){const sh=cloth[i],sk=skin[Math.floor(rnd()*5)],hr=hair[Math.floor(rnd()*4)],w=31+rnd()*7,long=rnd()<.35,cap=rnd()<.3,open=rnd()<.6;
     for(let up=0;up<2;up++){x.save();x.beginPath();x.rect(i*W+4,up*H+4,W-8,H-8);x.clip();x.translate(i*W+64,up*H);x.filter='blur(1.6px)';x.lineCap='round';
       const y=up?66:52,line=(pts,wd,col)=>{x.strokeStyle=col;x.lineWidth=wd;x.beginPath();x.moveTo(...pts[0]);x.quadraticCurveTo(...pts[1],...pts[2]);x.stroke()};
@@ -318,16 +320,16 @@ function frontRow(T,S,rnd){
       gl_Position=projectionMatrix*viewMatrix*vec4(w,1.);}`,
     fragmentShader:`uniform sampler2D map;varying vec2 vU,vQ;varying float vL;void main(){vec4 c=texture2D(map,vU,1.1);if(c.a<.02)discard;gl_FragColor=vec4(c.rgb*vL*mix(.55,1.15,vQ.y),smoothstep(.0,.8,c.a));}`});
   const fans=new T.Mesh(g,mat);fans.frustumCulled=false;fans.renderOrder=-2;S.add(fans);
-  const b=document.createElement('canvas');b.width=1024;b.height=64;const y=b.getContext('2d'),paint=()=>{y.fillStyle='#07283c';y.fillRect(0,0,1024,64);y.fillStyle='#7fdcff';y.font='900 50px "Big Shoulders Display",Impact,sans-serif';y.textBaseline='middle';for(let i=0;i<4;i++){y.fillText('DE GAME',i*256+18,35);y.beginPath();y.arc(i*256+214,32,10,0,7);y.fill()}};paint();
+  const b=document.createElement('canvas');b.width=1024;b.height=64;const y=b.getContext('2d'),paint=()=>{y.fillStyle='#b80f39';y.fillRect(0,0,1024,64);y.fillStyle='#ffd15c';y.font='900 50px "Big Shoulders Display",Impact,sans-serif';y.textBaseline='middle';for(let i=0;i<4;i++){y.fillText('DE GAME',i*256+18,35);y.beginPath();y.arc(i*256+214,32,10,0,7);y.fill()}};paint();
   const t=new T.CanvasTexture(b);t.encoding=T.sRGBEncoding;t.wrapS=T.RepeatWrapping;t.anisotropy=8;t.repeat.set(-2.25,1);
   const bm=new T.MeshBasicMaterial({map:t,side:T.BackSide,fog:false}),ring=(rad,h,Y,mm)=>{const o=new T.Mesh(new T.CylinderGeometry(rad,rad,h,96,1,true,Math.PI-1.42,2.84),mm);o.position.set(0,Y,12);o.renderOrder=-1;S.add(o)};
-  ring(33,2.5,1.3,bm);ring(33,.16,2.63,new T.MeshBasicMaterial({color:'#0a120d',side:T.BackSide}));
+  ring(33,2.5,1.3,bm);ring(33,.16,2.63,new T.MeshBasicMaterial({color:'#0d090a',side:T.BackSide}));
   document.fonts&&document.fonts.load('900 40px "Big Shoulders Display"').then(()=>{paint();t.needsUpdate=true}).catch(()=>{});
   return{tick(time,cheer){mat.uniforms.time.value=time;mat.uniforms.cheer.value=cheer;t.offset.x=time/34%1;bm.color.setScalar(.72+.28*cheer*(.5+.5*Math.sin(time*14)))}};
 }
 function ballSkin(T,a,b){
   const c=document.createElement('canvas');c.width=512;c.height=256;const x=c.getContext('2d');x.fillStyle=a;x.fillRect(0,0,512,256);
-  x.fillStyle=b;for(const u of[128,384]){x.beginPath();x.ellipse(u,128,62,96,0,0,7);x.fill()}x.strokeStyle='#14201a';x.lineWidth=7;
+  x.fillStyle=b;for(const u of[128,384]){x.beginPath();x.ellipse(u,128,62,96,0,0,7);x.fill()}x.strokeStyle='#1a1214';x.lineWidth=7;
   x.beginPath();x.moveTo(0,128);x.lineTo(512,128);for(const u of[0,256,512]){x.moveTo(u,0);x.lineTo(u,256)}x.stroke();for(const u of[128,384]){x.beginPath();x.ellipse(u,128,62,96,0,0,7);x.stroke()}
   const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=8;return t;
 }
@@ -338,22 +340,22 @@ function jumbotron(T,S){
   const tm=tex(main),tg=tex(good),tt=tex(tick);tt.wrapS=T.RepeatWrapping;
   const flat=o=>new T.MeshBasicMaterial({fog:false,...o}),add=(w,h,x,y,z,m,ro)=>{const o=new T.Mesh(new T.PlaneGeometry(w,h),m);o.position.set(x,y,z);o.renderOrder=ro;G.add(o);return o};
   // unit size: 10 wide, 4.36 tall
-  const shell=new T.Mesh(new T.BoxGeometry(10.3,4.66,2.2),flat({color:'#0b1410'}));shell.position.z=-1.14;G.add(shell);
-  for(const q of[-1,1]){const o=new T.Mesh(new T.CylinderGeometry(.05,.05,14,6),flat({color:'#1b2a22'}));o.position.set(q*3.4,9.2,-1.1);G.add(o)}
-  const screen=add(10,3.44,0,-.46,.01,flat({map:tm}),0),strip=add(10,.86,0,1.75,.01,flat({map:tt}),0);add(10,.05,0,1.29,.02,flat({color:'#60cffa'}),0);
+  const shell=new T.Mesh(new T.BoxGeometry(10.3,4.66,2.2),flat({color:'#141012'}));shell.position.z=-1.14;G.add(shell);
+  for(const q of[-1,1]){const o=new T.Mesh(new T.CylinderGeometry(.05,.05,14,6),flat({color:'#2a2224'}));o.position.set(q*3.4,9.2,-1.1);G.add(o)}
+  const screen=add(10,3.44,0,-.46,.01,flat({map:tm}),0),strip=add(10,.86,0,1.75,.01,flat({map:tt}),0);add(10,.05,0,1.29,.02,flat({color:'#f5b52e'}),0);
   const fit=(x,t,w,s,wt=900)=>{do{x.font=`${wt} ${s}px ${F}`;s-=3}while(x.measureText(t).width>w&&s>24)};
   const draw=()=>{const B=court.board;if(!B)return;let x=main.getContext('2d');x.textBaseline='alphabetic';
-    [[B.a,0,'#0e4526'],[B.b,640,'#0b3a55']].forEach(([p,X,bg])=>{x.fillStyle=bg;x.fillRect(X,0,640,440);x.fillStyle='#a9e4ff';x.textAlign='left';fit(x,p.title,560,62,700);x.fillText(p.title,X+34,74);
+    [[B.a,0,'#a30d33'],[B.b,640,'#191113']].forEach(([p,X,bg])=>{x.fillStyle=bg;x.fillRect(X,0,640,440);x.fillStyle='#ffd98a';x.textAlign='left';fit(x,p.title,560,62,700);x.fillText(p.title,X+34,74);
       x.fillStyle='#fff';fit(x,p.name,572,130);x.fillText(p.name,X+34,192);
       x.fillStyle='#fff';fit(x,p.line,572,78,700);x.fillText(p.line,X+34,280);
-      if(p.res==='Win'||p.res==='Loss'){x.fillStyle=p.res==='Win'?'#7be39a':'#ff9a8c';x.font=`900 84px ${F}`;x.fillText(p.res==='Win'?'Made it':'Missed',X+34,406)}
-      else if(p.big){x.fillStyle='#dfeee4';x.font=`700 54px ${F}`;x.fillText(p.res?'Did not play':'Model chance',X+34,400)}
-      if(p.big){x.fillStyle='#60cffa';x.textAlign='right';x.font=`900 142px ${F}`;x.fillText(p.big,X+610,408)}});
-    x.fillStyle='#07130d';x.fillRect(636,0,8,440);tm.needsUpdate=true;
-    x=good.getContext('2d');x.fillStyle='#60cffa';x.fillRect(0,0,1280,440);x.fillStyle='#08240f';x.textAlign='center';x.font=`900 330px ${F}`;x.fillText("IT'S GOOD",640,338);tg.needsUpdate=true;
-    x=tick.getContext('2d');x.fillStyle='#04110a';x.fillRect(0,0,2048,96);x.textAlign='left';x.textBaseline='middle';
+      if(p.res==='Win'||p.res==='Loss'){x.fillStyle=p.res==='Win'?'#ffd75e':'#ffc4b8';x.font=`900 84px ${F}`;x.fillText(p.res==='Win'?'Made it':'Missed',X+34,406)}
+      else if(p.big){x.fillStyle='#f3e6e3';x.font=`700 54px ${F}`;x.fillText(p.res?'Did not play':'Model chance',X+34,400)}
+      if(p.big){x.fillStyle='#f5b52e';x.textAlign='right';x.font=`900 142px ${F}`;x.fillText(p.big,X+610,408)}});
+    x.fillStyle='#0d090a';x.fillRect(636,0,8,440);tm.needsUpdate=true;
+    x=good.getContext('2d');x.fillStyle='#f5b52e';x.fillRect(0,0,1280,440);x.fillStyle='#1a0f05';x.textAlign='center';x.font=`900 330px ${F}`;x.fillText("IT'S GOOD",640,338);tg.needsUpdate=true;
+    x=tick.getContext('2d');x.fillStyle='#0d090a';x.fillRect(0,0,2048,96);x.textAlign='left';x.textBaseline='middle';
     let s=84,W;const gap=46;do{x.font=`900 ${s}px ${F}`;W=B.rec.reduce((a,t)=>a+x.measureText(t).width+gap*(/^[+−]/.test(t)?.6:1.6),0);s-=2}while(W>2048);
-    let X=10;B.rec.forEach(t=>{const u=/^[+−]/.test(t);x.fillStyle=u?(t[0]==='+'?'#7be39a':'#ff9a8c'):'#fff';if(!u&&X>20){x.fillStyle='#60cffa';x.fillRect(X-gap*.95,40,14,14);x.fillStyle='#fff'}x.fillText(t,X,52);X+=x.measureText(t).width+gap*(u?1.6:.6)});
+    let X=10;B.rec.forEach(t=>{const u=/^[+−]/.test(t);x.fillStyle=u?(t[0]==='+'?'#7be39a':'#ff9a8c'):'#fff';if(!u&&X>20){x.fillStyle='#f5b52e';x.fillRect(X-gap*.95,40,14,14);x.fillStyle='#fff'}x.fillText(t,X,52);X+=x.measureText(t).width+gap*(u?1.6:.6)});
     tt.repeat.set(10/.86*96/2048,1);tt.needsUpdate=true};
   document.fonts&&Promise.all([document.fonts.load(`900 40px ${F}`),document.fonts.load(`700 40px ${F}`)]).then(draw).catch(()=>{});
   const J={bottom:0,draw,

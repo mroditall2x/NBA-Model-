@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <title>De Game</title>
-<meta name="claude:search" content="De Game, an NBA betting model dashboard. The first screen is a 3D half court at night where each pick is a basketball in the air; graded picks drop in or rim out. Below are pick cards, game lines, big swings and a unit-by-unit results tracker, in forest green, maple and sky blue.">
+<meta name="claude:search" content="De Game, an NBA betting model dashboard. The first screen is a 3D half court at night where each pick is a basketball in the air; graded picks drop in or rim out. Below are pick cards, game lines, big swings and a unit-by-unit results tracker, in red, black and gold.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#0e3a20;--deep:#08240f;--ink:#10231a;--panel:#fff;--panel2:#f1f5ef;--panel3:#dfe7dc;--line:#d5dfd2;--text:#10231a;--muted:#51655a;--dim:#7d8f84;
---red:#c8322b;--green:#137a35;--lime:#4d7d0c;--amber:#9a6200;--orange:#b8490b;--blue:#1c62b8;--cyan:#0b6f97;--violet:#6a42b8;--gold:#8f6400;--sky:#60cffa;--maple:#e3b176;--head:'Big Shoulders Display',Impact,sans-serif}
+:root{color-scheme:light;--bg:#1a1113;--deep:#0d090a;--ink:#1a1214;--panel:#fff;--panel2:#f6f1ef;--panel3:#e7dfdd;--line:#e2d8d6;--text:#1a1214;--muted:#6a5b5e;--dim:#978a8c;
+--red:#c8322b;--green:#137a35;--lime:#4d7d0c;--amber:#9a6200;--orange:#b8490b;--blue:#1c62b8;--cyan:#0b6f97;--violet:#6a42b8;--gold:#8f6400;--sky:#f5b52e;--maple:#cfc4c1;--head:'Big Shoulders Display',Impact,sans-serif}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:#f2f7f0;font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;padding-bottom:76px}
+body{margin:0;background:var(--bg);color:#faf4f2;font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;padding-bottom:76px}
 button,select{font:600 15px Figtree,system-ui,sans-serif;cursor:pointer}
 :focus-visible{outline:3px solid var(--sky);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -18,17 +18,17 @@ button,select{font:600 15px Figtree,system-ui,sans-serif;cursor:pointer}
 </head>
 <body>
 <style>
-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;background:var(--deep);position:relative;z-index:6}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;background:#ce1141;position:relative;z-index:6}
 h1{font:900 34px/1 var(--head);margin:0;letter-spacing:.3px;color:#fff}
-#day{background:#174a2a;color:#fff;border:0;border-radius:8px;height:44px;padding:0 12px;font-size:16px}
-#hero{position:relative;height:min(74vh,640px);min-height:480px;background:#061a0c;overflow:hidden}
+#day{background:#8f0b2d;color:#fff;border:0;border-radius:8px;height:44px;padding:0 12px;font-size:16px}
+#hero{position:relative;height:min(74vh,640px);min-height:480px;background:#0d090a;overflow:hidden}
 #hero canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
 #hero h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
-#hint{margin:0;padding:10px 16px;background:var(--deep);color:#cfe3d2;font-size:15px}
-.lab{position:absolute;left:0;top:0;z-index:2;border:0;background:#08240fd9;color:#fff;border-radius:6px;padding:3px 8px;font:600 13px Figtree,sans-serif;white-space:nowrap;will-change:transform}
-.lab.on{background:var(--sky);color:#06240f}
+#hint{margin:0;padding:10px 16px;background:var(--deep);color:#e0d2d0;font-size:15px}
+.lab{position:absolute;left:0;top:0;z-index:2;border:0;background:#0d090ae0;color:#fff;border-radius:6px;padding:3px 8px;font:600 13px Figtree,sans-serif;white-space:nowrap;will-change:transform}
+.lab.on{background:var(--sky);color:#1a0f05}
 #lower{position:absolute;left:12px;right:12px;bottom:12px;z-index:3;display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:stretch;max-width:620px;margin:0 auto;background:#fff;color:var(--ink);border-radius:10px;overflow:hidden}
-#lower button{border:0;background:var(--sky);color:#06240f;font-size:24px}
+#lower button{border:0;background:var(--sky);color:#1a0f05;font-size:24px}
 #lower div{padding:9px 12px}
 #lower b{font:900 25px/1.05 var(--head);display:block}
 #lower span{font-size:14px;color:var(--muted);display:block}
@@ -40,15 +40,15 @@ h1{font:900 34px/1 var(--head);margin:0;letter-spacing:.3px;color:#fff}
 <p id="hint">Farther out means a tougher shot. Tap a ball.</p>
 <style>
 nav{position:fixed;left:0;right:0;bottom:0;z-index:9;display:grid;grid-template-columns:repeat(4,1fr);background:var(--deep);padding-bottom:env(safe-area-inset-bottom,0)}
-nav button{border:0;background:none;color:#b9d1be;height:60px;border-top:4px solid transparent}
-nav button.on{color:#fff;border-color:var(--sky);background:#123f22}
+nav button{border:0;background:none;color:#cbbbb9;height:60px;border-top:4px solid transparent}
+nav button.on{color:#fff;border-color:var(--sky);background:#33141c}
 #sub{display:flex;gap:8px;max-width:1080px;margin:0 auto;padding:18px 16px 0;flex-wrap:wrap}
-#sub button{border:0;border-radius:8px;height:44px;padding:0 16px;background:#1b5230;color:#e2f0e4}
+#sub button{border:0;border-radius:8px;height:44px;padding:0 16px;background:#3a2227;color:#f3e6e3}
 #sub button.on{background:#fff;color:var(--ink)}
 main{max-width:1080px;margin:0 auto;padding:16px;min-height:40vh}
 @media(min-width:900px){body{padding-bottom:0}nav{position:sticky;top:0;bottom:auto;display:flex;padding:0 16px}nav button{height:52px;padding:0 22px;border-top:0;border-bottom:4px solid transparent}#hero{height:min(78vh,760px)}}
 .sec{margin:26px 0 10px;font:900 30px/1 var(--head);color:#fff}.sec:first-child{margin-top:2px}
-.sec small{display:block;font:500 15px/1.4 Figtree,sans-serif;color:#c3dac8;margin-top:4px}
+.sec small{display:block;font:500 15px/1.4 Figtree,sans-serif;color:#d6c6c4;margin-top:4px}
 .grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
 .pc{background:#fff;color:var(--ink);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px;scroll-margin:70px}
 .pc.sel{box-shadow:0 0 0 4px var(--sky)}
@@ -56,10 +56,10 @@ main{max-width:1080px;margin:0 auto;padding:16px;min-height:40vh}
 .jer{width:60px;height:88px;display:block;flex:none}.jer text{font-family:var(--head);font-weight:900;fill:#fff;text-anchor:middle}
 .pc h3{margin:0;font:700 18px/1.2 Figtree,sans-serif}.pc h3+span{font-size:14px;color:var(--muted)}
 .call{text-align:right;font:900 34px/.95 var(--head)}.call small{display:block;font:600 14px/1.3 Figtree,sans-serif;color:var(--muted)}
-.o{color:var(--green)}.u{color:var(--red)}
+.o{color:#ce1141}.u{color:var(--ink)}
 .vs{position:relative;height:30px;background:var(--panel3);border-radius:6px;overflow:hidden}
 .vs i{position:absolute;inset:0 auto 0 0;background:var(--sky)}.vs.no i{background:var(--maple)}
-.vs em{position:absolute;left:10px;top:4px;font:700 15px Figtree,sans-serif;color:#06240f}
+.vs em{position:absolute;left:10px;top:4px;font:700 15px Figtree,sans-serif;color:#1a0f05}
 .vs u{position:absolute;top:0;bottom:0;width:3px;background:var(--ink)}
 .ex{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--muted)}.ex b{color:var(--ink)}
 .why{background:var(--panel2);border-radius:8px;padding:9px 11px;font-size:14px}.why b{font-weight:700}
@@ -75,19 +75,19 @@ main{max-width:1080px;margin:0 auto;padding:16px;min-height:40vh}
 .px{font:600 13px Figtree;padding:3px 8px;border-radius:5px;background:var(--panel2)}
 .ring{grid-row:span 3;grid-column:2;align-self:center;text-align:right;color:var(--c)}.ring span{font:900 32px/1 var(--head)}.ring small{display:block;font:500 13px Figtree;color:var(--muted)}
 .tag{display:inline-block;font:600 13px Figtree;padding:2px 8px;border-radius:5px;background:var(--panel2);color:var(--muted)}
-.t-even{color:var(--green)}.t-star{color:var(--gold)}.t-value{color:var(--cyan)}.t-gob{color:var(--blue)}.t-ev{background:#dff5fe;color:#0a5877}.t-warn{color:var(--amber);background:#fdf0d8}.t-top{background:var(--ink);color:#fff}.t-win{background:var(--green);color:#fff}.t-loss{background:#fbe5e3;color:var(--red)}.t-loss.res{background:var(--red);color:#fff}
+.t-even{color:var(--green)}.t-star{color:var(--gold)}.t-value{color:var(--cyan)}.t-gob{color:var(--blue)}.t-ev{background:#fdf0cc;color:#6b4a00}.t-warn{color:var(--amber);background:#fdf0d8}.t-top{background:var(--ink);color:#fff}.t-win{background:var(--green);color:#fff}.t-loss{background:#fbe5e3;color:var(--red)}.t-loss.res{background:var(--red);color:#fff}
 .win{color:var(--green)}.loss{color:var(--red)}.more{color:var(--green)}.less{color:var(--red)}
 .row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 14px;border-top:1px solid var(--line)}.row .r{text-align:right}.big{font:900 24px var(--head)}
 .note{color:var(--muted);font-size:14px;padding:10px 14px;border-top:1px solid var(--line)}
 .bar{height:8px;background:var(--panel3);border-radius:4px;margin-top:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--sky)}
-.empty{color:#d5e8d8;text-align:center;padding:40px 10px}.legend{color:#d5e8d8;font-size:15px;margin:0 0 14px}
-.chip{margin:0 8px 8px 0;height:44px;padding:0 14px;border-radius:8px;border:0;background:#1b5230;color:#e2f0e4}.chip.on{background:#fff;color:var(--ink)}
+.empty{color:#e8dad8;text-align:center;padding:40px 10px}.legend{color:#e8dad8;font-size:15px;margin:0 0 14px}
+.chip{margin:0 8px 8px 0;height:44px;padding:0 14px;border-radius:8px;border:0;background:#3a2227;color:#f3e6e3}.chip.on{background:#fff;color:var(--ink)}
 .heat{display:inline-block;min-width:58px;text-align:center;padding:3px 8px;border-radius:5px;font:700 14px Figtree}
 .curve{background:#fff;color:var(--ink);border-radius:12px;padding:16px}.curve h2{margin:0;font:900 clamp(32px,7vw,48px)/1 var(--head)}.curve p{margin:6px 0 10px;color:var(--muted);font-size:15px}.curve svg{display:block;width:100%;height:250px;overflow:visible}
 .kv{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:4px 16px;padding:11px 14px;border-top:1px solid var(--line);align-items:center}.kv:first-child{border-top:0}.kv b:last-child{min-width:64px;text-align:right}
 details.nt{border-top:1px solid var(--line)}details.nt:first-child{border-top:0}details.nt .kv{border-top:0}details.nt summary{cursor:pointer;min-height:44px}details.nt summary::-webkit-details-marker{display:none}details.nt[open] summary{background:var(--panel2);font-weight:600}
-.kv.in{font-size:14px;padding:7px 14px;background:#f8faf7}.old{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border-top:1px solid var(--line);background:var(--panel2);font-weight:600}.old select{height:44px;border:1px solid var(--dim);border-radius:8px;background:#fff;color:var(--ink);padding:0 10px;font-size:16px}
-footer{padding:22px 16px 30px;text-align:center;font-size:14px;color:#c3dac8}
+.kv.in{font-size:14px;padding:7px 14px;background:#fbf8f7}.old{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border-top:1px solid var(--line);background:var(--panel2);font-weight:600}.old select{height:44px;border:1px solid var(--dim);border-radius:8px;background:#fff;color:var(--ink);padding:0 10px;font-size:16px}
+footer{padding:22px 16px 30px;text-align:center;font-size:14px;color:#d6c6c4}
 </style>
 <nav id="nav" aria-label="Sections"></nav>
 <div id="sub"></div>
@@ -95,7 +95,7 @@ footer{padding:22px 16px 30px;text-align:center;font-size:14px;color:#c3dac8}
 <footer>Model output, not a promise. Every graded pick stays on the record.</footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="court.js?v=7"></script>
+<script src="court.js?v=8"></script>
 <script>
 const REPO='mroditall2x/NBA-Model-', LIVE=/github\.io$/.test(location.hostname), RAW=LIVE?`https://raw.githubusercontent.com/${REPO}/main/`:'data/'; // off GitHub it reads the saved copy in data/
 const RULE='2026-12-17'; // first card under the new rules
@@ -110,7 +110,7 @@ const cal=p=>0.5+0.6*(p-0.5); // same shrink the card uses
 const num=x=>x!==undefined&&x!==null&&x!==''&&!isNaN(x);
 const pct=p=>!num(p)?'–':Math.round(p*100)+'%';
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const tm=t=>`<span class="tm" style="background:${TC[t]||'#3a4256'}">${esc(t)}</span>`;
+const tm=t=>`<span class="tm" style="background:${TC[t]||'#3b3134'}">${esc(t)}</span>`;
 const matchup=g=>{const [a,h]=String(g).split('@');return h?`<span class="matchup">${tm(a)}<span class="at">@</span>${tm(h)}</span>`:esc(g)};
 const side=s=>s==='More'?'<span class="side o">Over</span>':'<span class="side u">Under</span>';
 const mult=a=>!num(a)?null:(a>0?1+a/100:1+100/Math.abs(a));
@@ -163,7 +163,7 @@ const NUM={}, nkey=n=>String(n).normalize('NFD').replace(/[\u0300-\u036f]/g,'').
 const jin=(t,n)=>n?`<text x="180" y="172" font-size="44">${esc(t)}</text><text x="180" y="284" font-size="124">${esc(n)}</text>`:`<text x="180" y="232" font-size="76">${esc(t)}</text>`;
 function jersey(player,team){
   const n=(NUM[team]||{})[nkey(player)]||'';
-  return `<svg class="jer" viewBox="86 40 188 281" role="img" aria-label="${esc(team)}${n?' number '+esc(n):''}" data-p="${esc(player)}" data-t="${esc(team)}"><path fill="${TC[team]||'#3a4256'}" d="M109 53 137 43C143 75 160 93 180 93S217 75 223 43L251 53C250 92 256 122 271 139V318H89V139C104 122 110 92 109 53Z"/><path fill="none" stroke="#fff" stroke-width="6" d="M132 46C138 82 158 100 180 100S222 82 228 46"/><g>${jin(team,n)}</g></svg>`;
+  return `<svg class="jer" viewBox="86 40 188 281" role="img" aria-label="${esc(team)}${n?' number '+esc(n):''}" data-p="${esc(player)}" data-t="${esc(team)}"><path fill="${TC[team]||'#3b3134'}" d="M109 53 137 43C143 75 160 93 180 93S217 75 223 43L251 53C250 92 256 122 271 139V318H89V139C104 122 110 92 109 53Z"/><path fill="none" stroke="#fff" stroke-width="6" d="M132 46C138 82 158 100 180 100S222 82 228 46"/><g>${jin(team,n)}</g></svg>`;
 }
 async function loadNumbers(teams){
   await Promise.all([...new Set(teams)].filter(t=>t&&!NUM[t]).map(async t=>{
@@ -330,9 +330,9 @@ async function render(){ const my=++turn;
     for(const [id,list] of [['oldN',nights],['oldF',fbn]]){const e=$('#'+id); if(e) e.onchange=()=>{const x=list.find(y=>y.d===e.value),o=$('#'+id+'x'); o.innerHTML=x?x.html:''; if(x) o.firstElementChild.open=true}}
     const svg=$('#cv'), draw=()=>{const W=svg.clientWidth,H=250,lo=Math.min(0,...days.map(d=>d.run))-3,hi=Math.max(0,...days.map(d=>d.run))+3,X=i=>8+i*(W-70)/Math.max(1,days.length-1),Y=v=>12+(hi-v)/(hi-lo)*(H-36);
       const c=days.findIndex(d=>d.d>=RULE), pt=(a,o=0)=>a.map((d,i)=>`${X(i+o).toFixed(1)},${Y(d.run).toFixed(1)}`).join(' '), e=days.length-1;
-      if(e<1) return; svg.innerHTML=`<line x1="0" x2="${W}" y1="${Y(0)}" y2="${Y(0)}" stroke="#7d8f84" stroke-dasharray="3 5"/><text x="${W}" y="${Y(0)-6}" text-anchor="end" font-size="13" fill="#51655a">even</text>
-      <polyline points="${pt(days)}" fill="none" stroke="#c39a66" stroke-width="4" stroke-linejoin="round"/>${c>0?`<polyline points="${pt(days.slice(c-1),c-1)}" fill="none" stroke="#1597cc" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><line x1="${X(c-1)}" x2="${X(c-1)}" y1="${Y(days[c-1].run)-8}" y2="${Y(0)+34}" stroke="#10231a"/><text x="${X(c-1)}" y="${Y(0)+26}" text-anchor="middle" font-size="13" font-weight="700" fill="#10231a">New card rules</text>`:''}
-      <circle cx="${X(e)}" cy="${Y(days[e].run)}" r="7" fill="#1597cc"/><text x="${X(e)+11}" y="${Y(days[e].run)+5}" font-size="15" font-weight="700" fill="#10231a">${u(days[e].run)}</text><text x="8" y="${H-2}" font-size="13" fill="#51655a">${fd(days[0].d)}</text><text x="${X(e)}" y="${H-2}" text-anchor="end" font-size="13" fill="#51655a">${fd(days[e].d)}</text>`};
+      if(e<1) return; svg.innerHTML=`<line x1="0" x2="${W}" y1="${Y(0)}" y2="${Y(0)}" stroke="#978a8c" stroke-dasharray="3 5"/><text x="${W}" y="${Y(0)-6}" text-anchor="end" font-size="13" fill="#6a5b5e">even</text>
+      <polyline points="${pt(days)}" fill="none" stroke="#b3a6a4" stroke-width="4" stroke-linejoin="round"/>${c>0?`<polyline points="${pt(days.slice(c-1),c-1)}" fill="none" stroke="#c98a00" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><line x1="${X(c-1)}" x2="${X(c-1)}" y1="${Y(days[c-1].run)-8}" y2="${Y(0)+34}" stroke="#1a1214"/><text x="${X(c-1)}" y="${Y(0)+26}" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1214">New card rules</text>`:''}
+      <circle cx="${X(e)}" cy="${Y(days[e].run)}" r="7" fill="#c98a00"/><text x="${X(e)+11}" y="${Y(days[e].run)+5}" font-size="15" font-weight="700" fill="#1a1214">${u(days[e].run)}</text><text x="8" y="${H-2}" font-size="13" fill="#6a5b5e">${fd(days[0].d)}</text><text x="${X(e)}" y="${H-2}" text-anchor="end" font-size="13" fill="#6a5b5e">${fd(days[e].d)}</text>`};
     draw(); window.__ro&&__ro.disconnect(); window.__ro=new ResizeObserver(draw); __ro.observe(svg);
   }
 }
