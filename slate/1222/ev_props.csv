@@ -1,20 +1,33 @@
 game,team,player,stat,line,side,p,price,ev,mean,where,first_price,first_seen,first_ev,move,status
-DAL@GS,GS,Gui Santos,AST,2.5,More,0.557,-176,-0.127,3.24,Kalshi / Novig / books,115,14:23,0.172,toward,kept
-DAL@GS,DAL,Cooper Flagg,AST,8.5,Less,0.564,-112,0.067,7.88,Kalshi / Novig / books,100,09:31,0.116,toward,EV+ now
-TOR@WSH,TOR,Collin Murray-Boyles,BLK,1.5,More,0.564,146,0.386,2.08,Kalshi / Novig / books,146,16:46,0.386,flat,EV+ now
-DET@OKC,DET,Duncan Robinson,STL,0.5,Less,0.522,149,0.299,"<bound method Series.mean of game                     DET@OKC
+TOR@WSH,TOR,Collin Murray-Boyles,BLK,1.5,More,0.572,133.0,0.333,"<bound method Series.mean of game                     TOR@WSH
+team                         TOR
+player      Collin Murray-Boyles
+stat                         BLK
+line                         1.5
+side                        More
+p                          0.572
+price                        133
+ev                         0.333
+mean                        2.13
+where     Kalshi / Novig / books
+Name: 9, dtype: object>",Kalshi / Novig / books,146,16:46,0.386,toward,EV+ now
+DAL@GS,GS,Gui Santos,AST,2.5,More,0.557,-176.0,-0.127,3.24,Kalshi / Novig / books,115,14:23,0.172,toward,kept
+DAL@GS,DAL,Cooper Flagg,AST,8.5,Less,0.564,-112.0,0.067,7.88,Kalshi / Novig / books,100,09:31,0.116,toward,EV+ now
+TOR@WSH,WSH,Alex Sarr,STL,0.5,Less,0.525,-104.0,0.03,0.64,Kalshi / Novig / books,113,09:31,0.115,toward,kept
+TOR@WSH,WSH,Kyshawn George,BLK,0.5,Less,0.37,191.0,0.078,0.96,Kalshi / Novig / books,202,09:31,0.107,toward,kept
+DET@OKC,DET,Duncan Robinson,STL,0.5,Less,0.517,149.0,0.287,"<bound method Series.mean of game                     DET@OKC
 team                         DET
 player           Duncan Robinson
 stat                         STL
 line                         0.5
 side                        Less
-p                          0.522
+p                          0.517
 price                        149
-ev                         0.299
-mean                        0.65
+ev                         0.287
+mean                        0.66
 where     Kalshi / Novig / books
-Name: 10, dtype: object>",Kalshi / Novig / books,149,09:31,0.303,flat,EV+ now
-DAL@GS,DAL,Zaccharie Risacher,BLK,0.5,Less,0.551,121,0.218,"<bound method Series.mean of game                      DAL@GS
+Name: 3, dtype: object>",Kalshi / Novig / books,149,09:31,0.303,flat,EV+ now
+DAL@GS,DAL,Zaccharie Risacher,BLK,0.5,Less,0.551,121.0,0.218,"<bound method Series.mean of game                      DAL@GS
 team                         DAL
 player        Zaccharie Risacher
 stat                         BLK
@@ -25,8 +38,8 @@ price                        121
 ev                         0.218
 mean                        0.55
 where     Kalshi / Novig / books
-Name: 14, dtype: object>",Kalshi / Novig / books,121,15:23,0.22,flat,EV+ now
-DAL@GS,GS,Brandon Williams,BLK,0.5,More,0.343,249,0.197,"<bound method Series.mean of game                      DAL@GS
+Name: 7, dtype: object>",Kalshi / Novig / books,121,15:23,0.22,flat,EV+ now
+DAL@GS,GS,Brandon Williams,BLK,0.5,More,0.343,249.0,0.197,"<bound method Series.mean of game                      DAL@GS
 team                          GS
 player          Brandon Williams
 stat                         BLK
@@ -37,8 +50,36 @@ price                        249
 ev                         0.197
 mean                        0.46
 where     Kalshi / Novig / books
-Name: 15, dtype: object>",Kalshi / Novig / books,249,15:23,0.204,flat,EV+ now
-TOR@WSH,WSH,Alex Sarr,RA,8.5,Less,0.609,-116,0.133,"<bound method Series.mean of game                    TOR@WSH
+Name: 8, dtype: object>",Kalshi / Novig / books,249,15:23,0.204,flat,EV+ now
+DET@OKC,DET,Kevin Huerter,STL,0.5,Less,0.507,126.0,0.145,"<bound method Series.mean of game                     DET@OKC
+team                         DET
+player             Kevin Huerter
+stat                         STL
+line                         0.5
+side                        Less
+p                          0.507
+price                        126
+ev                         0.145
+mean                         0.7
+where     Kalshi / Novig / books
+Name: 2, dtype: object>",Kalshi / Novig / books,126,09:31,0.142,flat,EV+ now
+TOR@WSH,TOR,R.J. Barrett,STL,0.5,Less,0.501,121.0,0.108,0.71,Kalshi / Novig / books,123,16:46,0.124,flat,EV+ now
+DET@OKC,OKC,Kenrich Williams,REB,4.5,Less,0.52,109.0,0.086,4.58,Kalshi / Novig / books,109,09:31,0.121,flat,EV+ now
+DET@OKC,DET,Daniss Jenkins,STL,0.5,Less,0.443,149.0,0.102,"<bound method Series.mean of game                     DET@OKC
+team                         DET
+player            Daniss Jenkins
+stat                         STL
+line                         0.5
+side                        Less
+p                          0.443
+price                        149
+ev                         0.102
+mean                        0.78
+where     Kalshi / Novig / books
+Name: 1, dtype: object>",Kalshi / Novig / books,149,09:31,0.107,flat,EV+ now
+DAL@GS,DAL,Cooper Flagg,RA,15.5,Less,0.563,-104.0,0.104,14.55,PrizePicks / Underdog,-104,17:23,0.104,flat,EV+ now
+TOR@WSH,WSH,Alex Sarr,3PM,0.5,Less,0.394,180.0,0.104,1.05,Kalshi / Novig / books,180,17:23,0.104,flat,EV+ now
+TOR@WSH,WSH,Alex Sarr,RA,8.5,Less,0.609,,,"<bound method Series.mean of game                    TOR@WSH
 team                        WSH
 player                Alex Sarr
 stat                         RA
@@ -49,33 +90,5 @@ price                      -116
 ev                        0.133
 mean                       7.24
 where     PrizePicks / Underdog
-Name: 1, dtype: object>",PrizePicks / Underdog,-116,09:31,0.142,flat,EV+ now
-DET@OKC,DET,Kevin Huerter,STL,0.5,Less,0.504,126,0.139,"<bound method Series.mean of game                     DET@OKC
-team                         DET
-player             Kevin Huerter
-stat                         STL
-line                         0.5
-side                        Less
-p                          0.504
-price                        126
-ev                         0.139
-mean                         0.7
-where     Kalshi / Novig / books
-Name: 9, dtype: object>",Kalshi / Novig / books,126,09:31,0.142,flat,EV+ now
-TOR@WSH,TOR,R.J. Barrett,STL,0.5,Less,0.504,123,0.124,0.7,Kalshi / Novig / books,123,16:46,0.124,flat,EV+ now
-DET@OKC,OKC,Kenrich Williams,REB,4.5,Less,0.535,109,0.118,4.4,Kalshi / Novig / books,109,09:31,0.121,flat,EV+ now
-TOR@WSH,WSH,Alex Sarr,STL,0.5,Less,0.528,113,0.125,"<bound method Series.mean of game                     TOR@WSH
-team                         WSH
-player                 Alex Sarr
-stat                         STL
-line                         0.5
-side                        Less
-p                          0.528
-price                        113
-ev                         0.125
-mean                        0.63
-where     Kalshi / Novig / books
-Name: 4, dtype: object>",Kalshi / Novig / books,113,09:31,0.115,flat,EV+ now
-DET@OKC,DET,Daniss Jenkins,STL,0.5,Less,0.443,149,0.102,0.79,Kalshi / Novig / books,149,09:31,0.107,flat,EV+ now
-TOR@WSH,WSH,Kyshawn George,BLK,0.5,Less,0.366,202,0.105,0.97,Kalshi / Novig / books,202,09:31,0.107,flat,EV+ now
-TOR@WSH,TOR,Jamal Shead,STL,0.5,Less,0.355,193,0.041,1.03,Kalshi / Novig / books,193,15:23,0.105,flat,kept
+Name: 1, dtype: object>",PrizePicks / Underdog,-116,09:31,0.142,off,kept
+TOR@WSH,TOR,Jamal Shead,STL,0.5,Less,0.355,210.0,0.101,1.03,Kalshi / Novig / books,193,15:23,0.105,against,EV+ now
