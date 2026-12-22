@@ -1,5 +1,9 @@
 // De Game court: every pick is a shot. Ungraded = hanging in the air. Win = drops in. Loss = rims out.
 const court={ready:false,items:[],sel:0};
+// Scene units are feet. Keep the basketball smaller than the 18-inch rim.
+const BALL_R=.395, RIM_Y=10, RIM_R=.78, RIM_TUBE=.07, GRAVITY=32.174;
+const FLIGHT_SPIN=11.5, FLOOR_BOUNCE=.52;
+const clamp=(x,min,max)=>Math.max(min,Math.min(max,x));
 function startCourt(rows,res){
   const $=s=>document.querySelector(s), last=n=>String(n).replace(/ (Jr\.?|Sr\.?|II|III|IV)$/,'').split(' ').slice(1).join(' ')||n;
   const g=rows.map(r=>(res[r.player+r.stat]||{}).result||''), w=g.filter(x=>x==='Win').length, l=g.filter(x=>x==='Loss').length, n=rows.length, open=n-g.filter(Boolean).length;
@@ -10,7 +14,7 @@ function startCourt(rows,res){
     const b=document.createElement('b'), s=document.createElement('span'); b.textContent=`${r.player}, ${r.side==='More'?'Over':'Under'} ${r.line}`;
     const x=res[r.player+r.stat]; s.textContent=`${STAT[r.stat]||r.stat}. ${x?`${x.result==='Win'?'Made it':x.result==='Loss'?'Missed':x.result}, finished with ${x.actual}`:`Model ${pct(chance(r))}, price needs ${pct(needs(r))}`}`;
     t.append(b,s); document.querySelectorAll('.pc.sel').forEach(e=>e.classList.remove('sel')); const c=document.getElementById('p'+court.sel); if(c)c.classList.add('sel');
-    if(shoot&&court.items[court.sel]) court.items[court.sel].t0=performance.now(); };
+    if(shoot&&court.items[court.sel]) court.items[court.sel].t0=performance.now()-(court.still?1e5:0); };
   $('#prev').onclick=()=>pick(court.sel-1,true); $('#next').onclick=()=>pick(court.sel+1,true);
   const labs=$('#labs'); labs.textContent='';
   rows.forEach((r,i)=>{const b=document.createElement('button');b.className='lab';b.textContent=last(r.player);b.onclick=()=>pick(i,true);labs.append(b)});
@@ -43,12 +47,17 @@ function build(){
   box(1.3,9.5,1.3,0,4.7,-9.6,st);const arm=box(.7,.7,6.8,0,10.6,-6.4,st);arm.rotation.x=-.2;
   const bb=document.createElement('canvas');bb.width=576;bb.height=336;const y=bb.getContext('2d');y.fillStyle='#e8f6fb';y.fillRect(0,0,576,336);y.fillStyle='#c8e6f0';y.beginPath();y.moveTo(0,0);y.lineTo(260,0);y.lineTo(90,336);y.lineTo(0,336);y.fill();y.strokeStyle='#17653a';y.lineWidth=18;y.strokeRect(9,9,558,318);y.lineWidth=10;y.strokeRect(192,140,192,142);
   const bt=new T.CanvasTexture(bb);bt.encoding=T.sRGBEncoding;const bo=box(6,3.5,.16,0,11.25,-1.35,new T.MeshStandardMaterial({map:bt,roughness:.25,transparent:true,opacity:.93}));
-  const rim=new T.Mesh(new T.TorusGeometry(.78,.07,10,36),new T.MeshStandardMaterial({color:'#f0571e',roughness:.4}));rim.rotation.x=Math.PI/2;rim.position.y=10;S.add(rim);
+  const rim=new T.Mesh(new T.TorusGeometry(RIM_R,RIM_TUBE,12,48),new T.MeshStandardMaterial({color:'#f0571e',roughness:.4}));rim.rotation.x=Math.PI/2;rim.position.y=RIM_Y;rim.castShadow=true;S.add(rim);
   const nv=[];for(let i=0;i<12;i++)for(let j=0;j<4;j++)for(const s of[1,-1]){const rr=v=>.76-.3*Math.sqrt(v/4),a=(i+j*.5)*Math.PI/6,b=a+s*Math.PI/12;nv.push(Math.cos(a)*rr(j),10-j*.42,Math.sin(a)*rr(j),Math.cos(b)*rr(j+1),10-(j+1)*.42,Math.sin(b)*rr(j+1))}
-  const ng=new T.BufferGeometry();ng.setAttribute('position',new T.Float32BufferAttribute(nv,3));court.net=new T.LineSegments(ng,new T.LineBasicMaterial({color:'#fff'}));S.add(court.net);
+  const ng=new T.BufferGeometry();ng.setAttribute('position',new T.Float32BufferAttribute(nv,3));court.net=new T.LineSegments(ng,new T.LineBasicMaterial({color:'#fff'}));court.netRest=Float32Array.from(nv);S.add(court.net);
   // ball skin
   const bc=document.createElement('canvas');bc.width=512;bc.height=256;const z=bc.getContext('2d');z.fillStyle='#d9691f';z.fillRect(0,0,512,256);for(let i=0;i<5200;i++){z.fillStyle=rnd()>.5?'#c45a16':'#e87f35';z.fillRect(rnd()*512,rnd()*256,2,2)}z.strokeStyle='#2a1408';z.lineWidth=7;z.beginPath();z.moveTo(0,128);z.lineTo(512,128);for(const u of[0,256,512]){z.moveTo(u,0);z.lineTo(u,256)}z.stroke();for(const u of[128,384]){z.beginPath();z.ellipse(u,128,62,96,0,0,7);z.stroke()}
-  court.skin=new T.CanvasTexture(bc);court.skin.encoding=T.sRGBEncoding;court.group=new T.Group();S.add(court.group);
+  court.skin=new T.CanvasTexture(bc);court.skin.encoding=T.sRGBEncoding;court.skin.anisotropy=Math.min(8,R.capabilities.getMaxAnisotropy());
+  // A subtle leather relief map gives the ball texture without an external asset.
+  const bump=document.createElement('canvas');bump.width=512;bump.height=256;
+  const bx=bump.getContext('2d');bx.fillStyle='#858585';bx.fillRect(0,0,512,256);
+  for(let i=0;i<8500;i++){bx.fillStyle=i%2?'#aaaaaa':'#666666';bx.beginPath();bx.arc(rnd()*512,rnd()*256,.65+rnd()*.6,0,Math.PI*2);bx.fill();}
+  court.bump=new T.CanvasTexture(bump);court.group=new T.Group();S.add(court.group);
   const size=()=>{const W=host.clientWidth,H=host.clientHeight;if(!W||!H)return;R.setSize(W,H,false);C.aspect=W/H;C.fov=W/H<1?62:W/H<1.6?46:36;C.updateProjectionMatrix();court.W=W;court.H=H;court.dirty=true};
   new ResizeObserver(size).observe(host);size();
   court.yaw=0;let d=null;const el=R.domElement;
@@ -58,30 +67,158 @@ function build(){
   document.fonts&&document.fonts.load('900 40px "Big Shoulders Display"').then(()=>{x.fillStyle='#d9a566';x.fillRect(-14,27.6,28,7.4);x.fillStyle='#0f4a26';x.font='900 7px "Big Shoulders Display",Impact,sans-serif';x.fillText('DE GAME',0,34.3);ft.needsUpdate=true}).catch(()=>{});
   (function loop(now){requestAnimationFrame(loop);if(document.hidden||document.querySelector('#hero').hidden||scrollY>court.H+80)return;frame(now||performance.now())})();
 }
+// A shot uses a ballistic parabola, parameterized by actual elapsed time.
+// The apex is intentionally held for an ungraded pick; that is a status,
+// not a simulated outcome. Never infer a make or miss from probability.
+function makeFlight(from,end,distance){
+  const peak=Math.max(13.8+distance*.17,end.y+2);
+  const up=Math.sqrt(2*(peak-from.y)/GRAVITY);
+  const down=Math.sqrt(2*(peak-end.y)/GRAVITY);
+  const duration=up+down, vy=GRAVITY*up;
+  const velocity=end.clone().sub(from).divideScalar(duration).setY(vy);
+  const at=t=>{const sec=clamp(t,0,1)*duration;
+    return from.clone().addScaledVector(velocity,sec).setY(from.y+vy*sec-.5*GRAVITY*sec*sec);
+  };
+  return {at,duration,apexTime:up,apexT:up/duration,velocity,
+    entryVelocity:velocity.clone().setY(-GRAVITY*down)};
+}
+// Deterministic, frame-rate-independent floor impacts. Each bounce loses
+// vertical energy and horizontal speed. The final roll decays to rest.
+function floorMotion(start,velocity,elapsed){
+  let p=start.clone(),v=velocity.clone(),t=Math.max(0,elapsed);
+  const g=GRAVITY;
+  for(let i=0;i<10;i++){
+    if(p.y<=BALL_R+1e-6&&Math.abs(v.y)<.8){
+      const drag=2.35;
+      return p.addScaledVector(v.clone().setY(0),(1-Math.exp(-drag*t))/drag).setY(BALL_R);
+    }
+    const hit=(v.y+Math.sqrt(v.y*v.y+2*g*Math.max(0,p.y-BALL_R)))/g;
+    if(t<hit)return p.addScaledVector(v,t).setY(p.y-.5*g*t*t);
+    p.addScaledVector(v,hit).setY(BALL_R);t-=hit;
+    v.set(v.x*.80,(g*hit-v.y)*FLOOR_BOUNCE,v.z*.80);
+  }
+  return p.setY(BALL_R);
+}
+// A make crosses the center of the rim with its incoming velocity intact.
+// The net dissipates forward motion so the ball falls through rather than
+// clipping sideways through the metal; it then bounces off the floor.
+function madePosition(o,elapsed){
+  const u=Math.max(0,elapsed), netTime=.20;
+  const v=o.entryVelocity, netLoss=.04;
+  const netX=t=>netLoss*(1-Math.exp(-t/netLoss))*Math.exp(-t/.13);
+  if(u<netTime){
+    return o.end.clone().addScaledVector(v.clone().setY(0),netX(u))
+      .setY(RIM_Y+v.y*.11*(1-Math.exp(-u/.11))-.5*GRAVITY*u*u);
+  }
+  const start=o.end.clone().addScaledVector(v.clone().setY(0),netX(netTime))
+    .setY(RIM_Y+v.y*.11*(1-Math.exp(-netTime/.11))-.5*GRAVITY*netTime*netTime);
+  const vy=v.y*Math.exp(-netTime/.11)-GRAVITY*netTime;
+  // Net deflection sends the ball gently toward the shooter.
+  const derivative=Math.exp(-netTime/.13)*(Math.exp(-netTime/netLoss)-(netLoss/.13)*(1-Math.exp(-netTime/netLoss)));
+  const out=v.clone().setY(0).multiplyScalar(derivative).setY(vy);
+  return floorMotion(start,out,u-netTime);
+}
 function layout(rows,g){
-  const T=THREE,n=rows.length,now=performance.now();court.group.clear();
-  court.items=rows.map((r,i)=>{const m=Math.max(.48,Math.min(.72,chance(r))),d=9+(.72-m)/.24*17,a=n>1?(-1.12+2.24*i/(n-1)):.5,from=new T.Vector3(Math.sin(a)*d,0.4,Math.cos(a)*d*.95+1);
-    const win=g[i]==='Win',loss=g[i]==='Loss',end=new T.Vector3(loss?Math.sin(a)*.75:0,10.25,loss?.6:0),top=12.6+d*.13;
-    const at=t=>new T.Vector3().lerpVectors(from,end,t).setY((1-t)*(1-t)*from.y+2*t*(1-t)*(2*top-(from.y+end.y)/2)+t*t*end.y);
-    const ball=new T.Mesh(new T.SphereGeometry(.92,28,20),new T.MeshStandardMaterial({map:court.skin,roughness:.62}));ball.castShadow=true;
-    const col=win?'#60cffa':loss?'#e8705f':'#ffffff',N=40,all=[...Array(N+1)].map((_,j)=>at(j/N));
-    const tube=new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(all),48,.09,6),new T.MeshBasicMaterial({color:col,transparent:true,opacity:.85}));
-    const ring=new T.Mesh(new T.RingGeometry(.9,1.25,32),new T.MeshBasicMaterial({color:'#0f4a26'}));ring.rotation.x=-Math.PI/2;ring.position.set(from.x,.04,from.z);
-    court.group.add(ball,tube,ring);return{ball,tube,at,end,from,win,loss,a,t0:now+(court.still?-1e5:900+i*170),i}});
+  const T=THREE,n=rows.length,now=performance.now();
+  court.group.children.forEach(o=>{o.geometry?.dispose();o.material?.dispose();});
+  court.group.clear();
+  court.items=rows.map((r,i)=>{
+    const m=clamp(chance(r),.48,.72),d=9+(.72-m)/.24*17;
+    const a=n>1?(-1.12+2.24*i/(n-1)):.5;
+    const from=new T.Vector3(Math.sin(a)*d,6.25,Math.cos(a)*d*.95+1);
+    const outward=from.clone().setY(0).normalize();
+    const tangent=new T.Vector3(-outward.z,0,outward.x);
+    const win=g[i]==='Win',loss=g[i]==='Loss';
+    // Misses contact the top of the near rim, never pass through it.
+    const missAngle=(i%3-1)*.22;
+    const contact=outward.clone().multiplyScalar(Math.cos(missAngle))
+      .addScaledVector(tangent,Math.sin(missAngle));
+    const end=loss?contact.clone().multiplyScalar(RIM_R).setY(RIM_Y+BALL_R+RIM_TUBE):new T.Vector3(0,RIM_Y,0);
+    const flight=makeFlight(from,end,from.clone().setY(0).distanceTo(end.clone().setY(0)));
+    const axis=flight.velocity.clone().setY(0).normalize().cross(new T.Vector3(0,1,0)).normalize();
+    const rebound=contact.clone().multiplyScalar(4.6+Math.min(3.2,d*.1))
+      .addScaledVector(tangent,(i%2?1:-1)*(2+i%3*.55))
+      .setY(Math.abs(flight.entryVelocity.y)*.37);
+    const ball=new T.Mesh(new T.SphereGeometry(BALL_R,40,28),
+      new T.MeshStandardMaterial({map:court.skin,bumpMap:court.bump,bumpScale:.018,roughness:.8}));
+    ball.castShadow=true;
+    const col=win?'#60cffa':loss?'#e8705f':'#ffffff',N=72;
+    const all=Array.from({length:N+1},(_,j)=>flight.at(j/N));
+    const lengths=[0]; for(let j=1;j<=N;j++)lengths.push(lengths[j-1]+all[j].distanceTo(all[j-1]));
+    const tube=new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(all),72,.045,6),
+      new T.MeshBasicMaterial({color:col,transparent:true,opacity:.55,depthWrite:false}));
+    const ring=new T.Mesh(new T.RingGeometry(.84,1.06,40),new T.MeshBasicMaterial({color:'#0f4a26'}));
+    ring.rotation.x=-Math.PI/2;ring.position.set(from.x,.04,from.z);
+    court.group.add(ball,tube,ring);
+    return {ball,tube,ring,...flight,end,from,win,loss,a,outward,axis,rebound,lengths,i,
+      t0:now+(court.still?-1e5:650+i*260)};
+  });
+}
+function updateNet(deform){
+  const attr=court.net.geometry.attributes.position,rest=court.netRest,arr=attr.array;
+  const f=deform?.strength||0,offset=deform?.offset;
+  for(let k=0;k<arr.length;k+=3){
+    const y=rest[k+1],depth=clamp((RIM_Y-y)/1.68,0,1);
+    const follow=Math.sin(depth*Math.PI*.75)*f;
+    arr[k]=rest[k]*(1+.29*follow)+(offset?.x||0)*.55*follow;
+    arr[k+1]=y-.14*follow;
+    arr[k+2]=rest[k+2]*(1+.29*follow)+(offset?.z||0)*.55*follow;
+  }
+  attr.needsUpdate=true;
 }
 function frame(now){
-  const T=THREE,C=court.C,e=court.still?1:1-Math.pow(1-Math.min(1,(now-court.t0)/1900),3),tall=court.W/court.H<1,sway=court.still?0:Math.sin(now/5200)*.05,yaw=court.yaw+sway+(1-e)*.9,D=(tall?39:41)-(1-e)*14;
-  C.position.set(Math.sin(yaw)*D,(tall?18:12)+(1-e)*16,Math.cos(yaw)*D+4);C.lookAt(0,tall?8.6:8.4,5);
-  let hit=0;const labs=document.querySelectorAll('.lab'),used=[];
-  for(const o of court.items){let s=(now-o.t0)/1000;const b=o.ball,done=o.win||o.loss,F=1.25;if(s<0)s=0;let t;
-    if(!done){t=.52*(1-Math.pow(1-Math.min(1,s/F),2.2));b.position.copy(o.at(t));if(!court.still)b.position.y+=Math.sin(now/700+o.i*1.7)*.22*(t/.52)}
-    else if(s<F){t=s/F;b.position.copy(o.at(t))}
-    else{t=1;const f=s-F;if(o.win){const y=10.25-16*f*f;if(f<.35)hit=Math.max(hit,1-f/.35);b.position.set(0,Math.max(y,.92),0);if(y<=.92){const z=Math.min(1,(f-.76)/1.1);b.position.set(Math.sin(o.a)*5.5*z,.92+Math.abs(Math.sin(z*7))*2.2*(1-z),(3+Math.cos(o.a)*3)*z)}}
-      else{const z=Math.min(1,f/1.4),y=10.25+9*f-16*f*f;b.position.set(Math.sin(o.a)*(.75+11*z),y>.92?y:.92+Math.abs(Math.sin(z*9))*(1-z)*2,.6+(4+Math.cos(o.a)*8)*z)}}
-    if(!court.still&&(s<4||!done)){b.rotation.x-=done?.09:.018;b.rotation.y+=.004}
-    o.tube.geometry.setDrawRange(0,Math.floor(48*t)*36);o.tube.material.opacity=o.i===court.sel?1:.5;b.scale.setScalar(o.i===court.sel?1.25:1);
-    const v=(done&&s>=F?o.at(.5):b.position.clone()).project(C),q=b.position.clone().project(C);o.sx=(q.x+1)/2*court.W;o.sy=(1-q.y)/2*court.H;
-    const L=labs[o.i];if(L){const w=L.offsetWidth,lx=Math.max(4,Math.min(court.W-w-4,(v.x+1)/2*court.W-w/2));L.style.visibility=o.i===court.sel||(!done&&court.items.length<7)?'visible':'hidden';let ly=(1-v.y)/2*court.H+(done?-34:20);for(let k=0;k<9&&L.style.visibility==='visible'&&used.some(u=>Math.abs(u[1]-ly)<26&&lx<u[0]+u[2]+4&&u[0]<lx+w+4);k++)ly+=27;if(L.style.visibility==='visible')used.push([lx,ly,w]);L.style.transform=`translate(${lx}px,${Math.max(100,ly)}px)`;L.classList.toggle('on',o.i===court.sel)}}
-  court.net.scale.set(1-hit*.12,1+hit*.28,1-hit*.12);court.net.position.y=-10*hit*.28;
-  court.R.render(court.S,C);
+  const T=THREE,C=court.C,e=court.still?1:1-Math.pow(1-Math.min(1,(now-court.t0)/1900),3),tall=court.W/court.H<1;
+  const sway=court.still?0:Math.sin(now/5200)*.05,yaw=court.yaw+sway+(1-e)*.9,D=(tall?39:41)-(1-e)*14;
+  C.position.set(Math.sin(yaw)*D,(tall?18:12)+(1-e)*16,Math.cos(yaw)*D+4);C.lookAt(0,tall?8.6:8.4,5);C.updateMatrixWorld();
+  let deform=null;const labs=document.querySelectorAll('.lab'),used=[];
+  for(const o of court.items){
+    const s=Math.max(0,(now-o.t0)/1000),b=o.ball,done=o.win||o.loss,F=o.duration;
+    // Slow just the last tenth of a pending shot into its intentionally
+    // suspended state. Resolved shots use uninterrupted ballistic time.
+    let shotTime=s;
+    if(!done){
+      const stop=o.apexTime,soft=Math.min(.16,stop*.35);
+      if(s>stop-soft){
+        const q=clamp((s-(stop-soft))/(soft*2),0,1);
+        shotTime=stop-soft+soft*(2*q-q*q);
+      }
+    }
+    const t=clamp(shotTime/F,0,1),f=Math.max(0,s-F);
+    if(!done||s<F){
+      b.position.copy(o.at(t));
+    }else if(o.win){
+      b.position.copy(madePosition(o,f));
+      if(!court.still&&f<.65){
+        const strength=f<.20?Math.sin(Math.PI*f/.40):Math.cos((f-.20)*18)*Math.exp(-(f-.20)*8);
+        if(!deform||Math.abs(strength)>Math.abs(deform.strength))deform={strength,offset:b.position.clone().setY(0)};
+      }
+    }else b.position.copy(floorMotion(o.end,o.rebound,f));
+    // Backspin is a rotation about the plane of the actual flight, not
+    // a frame-count-based spin. Selection never enlarges the ball physically.
+    const initial=o.i*.73,spin=initial+FLIGHT_SPIN*Math.min(shotTime,F);
+    b.quaternion.setFromAxisAngle(o.axis,spin);
+    if(done&&s>=F){
+      const bounceAxis=o.outward.clone().cross(new T.Vector3(0,1,0)).normalize();
+      const postSpin=(o.loss?10:5)*(1-Math.exp(-f*.9))/.9;
+      b.quaternion.premultiply(new T.Quaternion().setFromAxisAngle(bounceAxis,postSpin));
+    }
+    const j=t*(o.lengths.length-1),lo=Math.floor(j),hi=Math.min(lo+1,o.lengths.length-1);
+    const ratio=(o.lengths[lo]+(o.lengths[hi]-o.lengths[lo])*(j-lo))/o.lengths[o.lengths.length-1];
+    o.tube.geometry.setDrawRange(0,Math.floor(72*ratio)*36);
+    const selected=o.i===court.sel;
+    o.tube.material.opacity=selected?.76:.27;
+    o.ring.material.color.set(selected?'#60cffa':'#0f4a26');
+    const v=(done&&s>=F?o.at(o.apexT):b.position.clone()).project(C),q=b.position.clone().project(C);
+    o.sx=(q.x+1)/2*court.W;o.sy=(1-q.y)/2*court.H;
+    const L=labs[o.i];
+    if(L){
+      const w=L.offsetWidth,lx=Math.max(4,Math.min(court.W-w-4,(v.x+1)/2*court.W-w/2));
+      L.style.visibility=selected||(!done&&court.items.length<7)?'visible':'hidden';
+      let ly=(1-v.y)/2*court.H+(done&&s>=F?-34:12);
+      for(let k=0;k<9&&L.style.visibility==='visible'&&used.some(u=>Math.abs(u[1]-ly)<26&&lx<u[0]+u[2]+4&&u[0]<lx+w+4);k++)ly+=27;
+      if(L.style.visibility==='visible')used.push([lx,ly,w]);
+      L.style.transform=`translate(${lx}px,${Math.max(100,ly)}px)`;L.classList.toggle('on',selected);
+    }
+  }
+  updateNet(deform);court.R.render(court.S,C);
 }
