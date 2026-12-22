@@ -2,6 +2,8 @@
 const court={ready:false,items:[],sel:0};
 // Scene units are feet. Keep the basketball smaller than the 18-inch rim.
 const BALL_R=.395, RIM_Y=10, RIM_R=.78, RIM_TUBE=.07, GRAVITY=32.174;
+// Drawn larger than true size so a phone can see and tap it. It still fits through the rim.
+const BALL_SHOW=1.6;
 const FLIGHT_SPIN=11.5, FLOOR_BOUNCE=.52;
 const clamp=(x,min,max)=>Math.max(min,Math.min(max,x));
 function startCourt(rows,res){
@@ -45,19 +47,15 @@ function build(){
   // Photographic spectator stands on an inward-facing curved arena bowl.
   // The photo is mirrored beyond the center section to avoid hard seams when the court is rotated.
   const arenaGeo=new T.CylinderGeometry(49,40,46,112,1,true,Math.PI*.20,Math.PI*1.60);
-  const arenaMat=new T.MeshBasicMaterial({color:'#d8e1dd',side:T.BackSide,fog:false});
+  const arenaMat=arenaMaterial(T);court.arenaMat=arenaMat;
   const arena=new T.Mesh(arenaGeo,arenaMat);
   arena.position.set(0,20,12);
   arena.visible=false;
   S.add(arena);
   new T.TextureLoader().load('arena-crowd.webp',texture=>{
-    texture.encoding=T.sRGBEncoding;
     texture.wrapS=T.MirroredRepeatWrapping;
-    texture.repeat.set(3,1);
-    texture.offset.set(-1,0);
     texture.anisotropy=Math.min(8,R.capabilities.getMaxAnisotropy());
-    arenaMat.map=texture;
-    arenaMat.needsUpdate=true;
+    arenaMat.uniforms.map.value=texture;
     arena.visible=true;
     fallbackCrowd.visible=false;
   },undefined,()=>console.warn('Arena photo unavailable; using the lightweight crowd.'));
@@ -67,6 +65,7 @@ function build(){
   concourse.position.set(0,-.055,6);
   concourse.receiveShadow=true;
   S.add(concourse);
+  court.front=frontRow(T,S,rnd);
   // basket
   const st=new T.MeshStandardMaterial({color:'#123f22',roughness:.6}),box=(w,h,d,X,Y,Z,m)=>{const o=new T.Mesh(new T.BoxGeometry(w,h,d),m);o.position.set(X,Y,Z);o.castShadow=true;S.add(o);return o};
   box(1.3,9.5,1.3,0,4.7,-9.6,st);const arm=box(.7,.7,6.8,0,10.6,-6.4,st);arm.rotation.x=-.2;
@@ -195,7 +194,7 @@ function frame(now){
   const T=THREE,C=court.C,e=court.still?1:1-Math.pow(1-Math.min(1,(now-court.t0)/1900),3),tall=court.W/court.H<1;
   const sway=court.still?0:Math.sin(now/5200)*.05,yaw=court.yaw+sway+(1-e)*.9,D=(tall?39:41)-(1-e)*14;
   C.position.set(Math.sin(yaw)*D,(tall?18:12)+(1-e)*16,Math.cos(yaw)*D+4);C.lookAt(0,tall?8.6:8.4,5);C.updateMatrixWorld();
-  let deform=null;const labs=document.querySelectorAll('.lab'),used=[];
+  let deform=null,cheer=0;const labs=document.querySelectorAll('.lab'),used=[];
   for(const o of court.items){
     const s=Math.max(0,(now-o.t0)/1000),b=o.ball,done=o.win||o.loss,F=o.duration;
     // Slow just the last tenth of a pending shot into its intentionally
@@ -212,12 +211,14 @@ function frame(now){
     if(!done||s<F){
       b.position.copy(o.at(t));
     }else if(o.win){
+      if(!court.still)cheer=Math.max(cheer,Math.min(1,f*5)*clamp((4.4-f)/1.8,0,1));
       b.position.copy(madePosition(o,f));
       if(!court.still&&f<.65){
         const strength=f<.20?Math.sin(Math.PI*f/.40):Math.cos((f-.20)*18)*Math.exp(-(f-.20)*8);
         if(!deform||Math.abs(strength)>Math.abs(deform.strength))deform={strength,offset:b.position.clone().setY(0)};
       }
     }else b.position.copy(floorMotion(o.end,o.rebound,f));
+    b.scale.setScalar(BALL_SHOW);b.position.y=Math.max(b.position.y,BALL_R*BALL_SHOW);
     // Backspin is a rotation about the plane of the actual flight, not
     // a frame-count-based spin. Selection never enlarges the ball physically.
     const initial=o.i*.73,spin=initial+FLIGHT_SPIN*Math.min(shotTime,F);
@@ -237,13 +238,73 @@ function frame(now){
     o.sx=(q.x+1)/2*court.W;o.sy=(1-q.y)/2*court.H;
     const L=labs[o.i];
     if(L){
-      const w=L.offsetWidth,lx=Math.max(4,Math.min(court.W-w-4,(v.x+1)/2*court.W-w/2));
+      const w=L.offsetWidth;let lx=Math.max(4,Math.min(court.W-w-4,(v.x+1)/2*court.W-w/2));
       L.style.visibility=selected||(!done&&court.items.length<7)?'visible':'hidden';
-      let ly=(1-v.y)/2*court.H+(done&&s>=F?-34:12);
-      for(let k=0;k<9&&L.style.visibility==='visible'&&used.some(u=>Math.abs(u[1]-ly)<26&&lx<u[0]+u[2]+4&&u[0]<lx+w+4);k++)ly+=27;
+      let ly=(1-v.y)/2*court.H+(done&&s>=F?-34:16);
+      for(let k=0;k<9&&L.style.visibility==='visible';k++){
+        const u=used.find(u=>Math.abs(u[1]-ly)<26&&lx<u[0]+u[2]+4&&u[0]<lx+w+4); if(!u)break;
+        const d=u[0]+u[2]+5-lx; if(d>0&&d<34&&lx+d+w<court.W)lx+=d; else ly+=27;
+      }
       if(L.style.visibility==='visible')used.push([lx,ly,w]);
       L.style.transform=`translate(${lx}px,${Math.max(100,ly)}px)`;L.classList.toggle('on',selected);
     }
   }
+  const clock=court.still?0:now/1000%1000;
+  court.arenaMat.uniforms.time.value=clock;court.arenaMat.uniforms.cheer.value=cheer;court.front.tick(clock,cheer);
   updateNet(deform);court.R.render(court.S,C);
+}
+// The arena photo, brought to life: on a make the people in it bounce, the lights lift and cameras flash.
+function arenaMaterial(T){
+  return new T.ShaderMaterial({side:T.BackSide,uniforms:{map:{value:null},time:{value:0},cheer:{value:0}},
+    vertexShader:`varying vec2 vU;void main(){vU=vec2(uv.x*3.-1.,uv.y);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
+    fragmentShader:`uniform sampler2D map;uniform float time,cheer;varying vec2 vU;
+      float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+      float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+      void main(){
+        float low=smoothstep(.60,.55,vU.y)*smoothstep(.0,.05,vU.y),up=smoothstep(.69,.71,vU.y)*smoothstep(.81,.78,vU.y),crowd=max(low,up);
+        // the two staircases stay still
+        float mx=mod(vU.x,2.);mx=mx>1.?2.-mx:mx;mx=min(mx,1.-mx);float st=clamp((.56-vU.y)/.45,-.1,1.2),off=abs(mx-(.2-st*.185));float still=smoothstep(.035+.045*st,.06+.06*st,off);
+        float near=1.-clamp(vU.y/.6,0.,1.);vec2 g=vU*mix(vec2(46.,34.),vec2(15.,12.),near);
+        float ph=n(g)*6.283;vec2 u=vU;
+        u.y-=still*crowd*mix(.003,.017,near*near)*(cheer*abs(sin(time*6.2+ph))+.05*sin(time*.9+ph));
+        u.x+=still*crowd*mix(.0006,.003,near)*(cheer*sin(time*5.+ph*1.7)+.35*sin(time*.6+ph));
+        vec3 c=texture2D(map,u).rgb*.9;
+        float led=smoothstep(.12,.3,c.g-c.r)*smoothstep(.62,.64,vU.y)*smoothstep(.73,.71,vU.y);
+        c=mix(c,vec3(.376,.81,.98)*(.55+.45*sin(vU.x*40.-time*9.)*cheer+.25*cheer),led*.85);
+        c*=1.+cheer*(.38*crowd+.12);
+        float k=floor(time*8.);vec2 q=vU*vec2(64.,44.),id=floor(q);float on=step(1.-.0006-cheer*.012,h(id+k*vec2(3.7,9.1)))*crowd;
+        vec2 o=fract(q)-.5;float d=length(o*vec2(1.,1.));c+=on*(smoothstep(.16,.0,d)*1.5+smoothstep(.5,.0,d)*.4)*vec3(.92,.97,1.);
+        gl_FragColor=vec4(c,1.);}`});
+}
+// Out-of-focus fans right behind a lit board. Heads only until a shot drops, then hands go up.
+function frontRow(T,S,rnd){
+  const W=128,H=160,c=document.createElement('canvas');c.width=W*8;c.height=H*2;const x=c.getContext('2d');
+  const cloth=['#12161a','#1b2126','#23292e','#10281a','#123021','#1a2233','#3a3f42','#241a1a'],skin=['#8d6a50','#7a583f','#5f412c','#432c1d','#99775c'],hair=['#0c0a09','#14100d','#241912','#4a3a28'];
+  for(let i=0;i<8;i++){const sh=cloth[i],sk=skin[Math.floor(rnd()*5)],hr=hair[Math.floor(rnd()*4)],w=31+rnd()*7,long=rnd()<.35,cap=rnd()<.3,open=rnd()<.6;
+    for(let up=0;up<2;up++){x.save();x.beginPath();x.rect(i*W+4,up*H+4,W-8,H-8);x.clip();x.translate(i*W+64,up*H);x.filter='blur(1.6px)';x.lineCap='round';
+      const y=up?66:52,line=(pts,wd,col)=>{x.strokeStyle=col;x.lineWidth=wd;x.beginPath();x.moveTo(...pts[0]);x.quadraticCurveTo(...pts[1],...pts[2]);x.stroke()};
+      if(up)for(const q of[-1,1]){line([[q*(w-4),y+40],[q*(w+16),y+8],[q*(w+6),y-14]],14,sh);line([[q*(w+6),y-14],[q*(w+3),y-26],[q*(w-3),y-40]],9,sk);x.fillStyle=sk;x.beginPath();x.ellipse(q*(w-4),y-47,open?8:7,open?10:7,0,0,7);x.fill()}
+      if(long){x.fillStyle=hr;x.beginPath();x.ellipse(0,y+10,22,33,0,0,7);x.fill()}
+      x.fillStyle=sh;x.beginPath();x.moveTo(-9,y+22);x.bezierCurveTo(-w*.6,y+27,-w-2,y+30,-w-3,y+56);x.lineTo(-w,H);x.lineTo(w,H);x.lineTo(w+3,y+56);x.bezierCurveTo(w+2,y+30,w*.6,y+27,9,y+22);x.fill();
+      const g=x.createLinearGradient(-16,0,16,0);g.addColorStop(0,sk);g.addColorStop(1,'#1c120b');x.fillStyle=g;x.beginPath();x.ellipse(0,y,15.5,20.5,0,0,7);x.fill();x.fillRect(-7,y+12,14,14);
+      x.fillStyle=cap?sh:hr;x.beginPath();x.ellipse(0,y-8,17,17,0,Math.PI,0);x.fill();if(cap)x.fillRect(-19,y-9,38,4);
+      x.fillStyle='#0b0705';x.globalAlpha=.55;x.fillRect(-9,y-3,6,2.5);x.fillRect(3,y-3,6,2.5);if(up){x.beginPath();x.ellipse(0,y+10,4.5,4,0,0,7);x.fill()}x.restore()}}
+  const p=[],m=[],A=1.36;
+  for(const [d,y,l] of[[37.6,1.5,.62],[35.1,.35,.8]])for(let a=-A;a<A;a+=2.05/d){if(rnd()<.07)continue;const b=a+(rnd()-.5)*.012;p.push(Math.sin(b)*d,y+rnd()*.3,12-Math.cos(b)*d);m.push(rnd(),Math.floor(rnd()*8),l*(.8+rnd()*.35),rnd()<.5?-1:1)}
+  const g=new T.InstancedBufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute([-.5,0,0,.5,0,0,.5,1,0,-.5,1,0],3));g.setAttribute('uv',new T.Float32BufferAttribute([0,0,1,0,1,1,0,1],2));g.setIndex([0,1,2,0,2,3]);
+  g.setAttribute('at',new T.InstancedBufferAttribute(new Float32Array(p),3));g.setAttribute('meta',new T.InstancedBufferAttribute(new Float32Array(m),4));g.instanceCount=p.length/3;
+  const mat=new T.ShaderMaterial({transparent:true,depthWrite:false,uniforms:{map:{value:new T.CanvasTexture(c)},time:{value:0},cheer:{value:0}},
+    vertexShader:`attribute vec3 at;attribute vec4 meta;uniform float time,cheer;varying vec2 vU,vQ;varying float vL;
+      void main(){float up=step(meta.x*.8+.08,cheer),ph=meta.x*41.;vQ=uv;vL=meta.z*(1.+.35*cheer);float ux=meta.w<0.?1.-uv.x:uv.x;vU=vec2((meta.y+ux)/8.,(uv.y+1.-up)/2.);
+      vec3 f=normalize(vec3(cameraPosition.x-at.x,0.,cameraPosition.z-at.z)),r=vec3(f.z,0.,-f.x);
+      vec3 w=at+r*(position.x*3.2+position.y*(sin(time*(.5+meta.x)+ph)*.06+up*sin(time*6.+ph)*.12))+vec3(0.,position.y*4.+up*(.7+.55*abs(sin(time*6.2+ph))),0.);
+      gl_Position=projectionMatrix*viewMatrix*vec4(w,1.);}`,
+    fragmentShader:`uniform sampler2D map;varying vec2 vU,vQ;varying float vL;void main(){vec4 c=texture2D(map,vU,1.1);if(c.a<.02)discard;gl_FragColor=vec4(c.rgb*vL*mix(.55,1.15,vQ.y),smoothstep(.0,.8,c.a));}`});
+  const fans=new T.Mesh(g,mat);fans.frustumCulled=false;fans.renderOrder=-2;S.add(fans);
+  const b=document.createElement('canvas');b.width=1024;b.height=64;const y=b.getContext('2d'),paint=()=>{y.fillStyle='#07283c';y.fillRect(0,0,1024,64);y.fillStyle='#7fdcff';y.font='900 50px "Big Shoulders Display",Impact,sans-serif';y.textBaseline='middle';for(let i=0;i<4;i++){y.fillText('DE GAME',i*256+18,35);y.beginPath();y.arc(i*256+214,32,10,0,7);y.fill()}};paint();
+  const t=new T.CanvasTexture(b);t.encoding=T.sRGBEncoding;t.wrapS=T.RepeatWrapping;t.anisotropy=8;t.repeat.set(-2.25,1);
+  const bm=new T.MeshBasicMaterial({map:t,side:T.BackSide,fog:false}),ring=(rad,h,Y,mm)=>{const o=new T.Mesh(new T.CylinderGeometry(rad,rad,h,96,1,true,Math.PI-1.42,2.84),mm);o.position.set(0,Y,12);o.renderOrder=-1;S.add(o)};
+  ring(33,2.5,1.3,bm);ring(33,.16,2.63,new T.MeshBasicMaterial({color:'#0a120d',side:T.BackSide}));
+  document.fonts&&document.fonts.load('900 40px "Big Shoulders Display"').then(()=>{paint();t.needsUpdate=true}).catch(()=>{});
+  return{tick(time,cheer){mat.uniforms.time.value=time;mat.uniforms.cheer.value=cheer;t.offset.x=time/34%1;bm.color.setScalar(.72+.28*cheer*(.5+.5*Math.sin(time*14)))}};
 }
