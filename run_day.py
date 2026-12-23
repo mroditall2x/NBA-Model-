@@ -264,31 +264,27 @@ def _ev(r):   # moneyline EV+ tag: calibrated model win% beats market by 3+ pts;
 G['ev_tag']=[_ev(r) for r in G.itertuples()]
 G.to_csv(f'{D}/games.csv',index=False)
 print(card.head(30).to_string(index=False))
-# ---- best 3 per team (incl. a points slot when one is close) for games with props; leans marked below the card bar
+# ---- by-team list: up to 4 a team at the card's price and edge rules (team_card.py); card picks shown as 'card'
 ok_bt=ok|((B['gap'].abs()<=4)&(B['flags']=='new team'))   # traded players still count here (graded lean at most)
 pool=B[ok_bt&B.type.isin(['PP standard','book line'])&~B.stat.isin(['STL','BLK','STL+BLK','Stl+Blk'])&(B.edge>=0.02)].copy()
 pool=pool[~((pool['min']>=35)&(pool.side=='Less')&(pool.adj<0.62))].sort_values('adj',ascending=False).drop_duplicates(['player','stat'])
-rows=[]
-for t,x in pool.groupby('team'):   # 4 per team, one prop per player, always an Over and a points prop when one is close
-    u=x.drop_duplicates('player'); sel=list(u.index[:2])
-    def add(m):
-        c=x[m&~x.player.isin(x.loc[sel,'player'])&(x.adj>=0.53)].head(1)
-        if len(c): sel.append(c.index[0])
-    if not (x.loc[sel,'side']=='More').any(): add(x.side=='More')
-    if not x.loc[sel,'stat'].isin(['PTS','PA','PR','PRA']).any(): add(x.stat.isin(['PTS','PA','PR','PRA']))
-    for i in u.index:
-        if len(sel)>=4: break
-        if i not in sel and x.loc[i,'player'] not in set(x.loc[sel,'player']): sel.append(i)
-    rows.append(x.loc[sel].sort_values('adj',ascending=False))
-if rows:
-    BT=pd.concat(rows); BT['grade']=['card' if a>=0.58 and f=='' else 'lean' for a,f in zip(BT.adj,BT['flags'])]; BT['adj']=BT.adj.round(3)
-    BT=BT[['game','team','player','stat','line','side','adj','mean','min','grade','where']+(['streak'] if 'streak' in BT else [])].rename(columns={'adj':'p'})
+# 12/23 (Deon: "same fix so it is consistent in all areas"): the by-team list now uses the main card's rules (team_card.py):
+#  price no worse than -134, Overs need +6 over break-even, Unders +10 to +16, max 2 Unders a team, Overs first, one prop a player.
+#  Replay 45 slates 11/04-12/22 (research/team_card_replay.md), flat 1u at book price: old 868-701 -53.3u (-3.4%), Unders
+#  -39.0u -> new 136-103 +25.9u (+10.8%), both halves up, but ~5 picks a night: many teams show none. Rules chosen after looking.
+import team_card as _tc
+BT=_tc.select(pool)
+_cp=card[~card.game.isin(_started)].drop_duplicates('player').assign(grade='card')
+if len(BT) or len(_cp):
+    BT=BT.assign(grade='lean')
+    BT['p']=BT.adj.round(3) if 'adj' in BT else np.nan
+    _keep=['game','team','player','stat','line','side','p','price','mean','min','grade','where']+(['streak'] if 'streak' in BT else [])
+    BT=BT[[c for c in _keep if c in BT]]
     # 12/23 (Deon: Jenkins was a card AST Over while the team card had his PA Under): a player on card.csv shows on the
     #  team card with his card pick only (best one if he has two), so the two lists never disagree on the same player.
-    _cp=card[~card.game.isin(_started)].drop_duplicates('player').assign(grade='card')
     if len(_cp):
         _cp=_cp[[c for c in BT.columns if c in _cp]]
-        BT=pd.concat([BT[~BT.player.isin(_cp.player)],_cp[_cp.team.isin(BT.team)]]).sort_values(['game','team','grade','p'],ascending=[True,True,True,False])
+        BT=pd.concat([BT[~BT.player.isin(_cp.player)],_cp]).sort_values(['game','team','grade','p'],ascending=[True,True,True,False])
     BT=BT[~BT.game.isin(_started)]
     if _started and os.path.exists(f'{D}/by_team.csv'):
         _o=pd.read_csv(f'{D}/by_team.csv'); BT=pd.concat([_o[_o.game.isin(_started)],BT])

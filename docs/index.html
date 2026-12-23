@@ -215,7 +215,7 @@ async function render(){ const my=++turn;
     let rows=await csv(D+'by_team.csv');
     if(!rows){ rows=(await csv(D+'card.csv'))||[]; rows.forEach(r=>r.grade=r.tier==='goblin'?'goblin':'card'); }
     if(!rows.length) return V.innerHTML='<div class="empty">No props yet for this day. The card lands around 4:50 PM CT.</div>';
-    let h='<div class="legend"><span class="tag t-even">Card</span> on the card <span class="tag t-warn">Lean</span> best on that team, play small</div>';
+    let h='<div class="legend"><span class="tag t-even">Card</span> on the card <span class="tag t-warn">Lean</span> passes the card\'s price and edge rules but did not make the card, play small. Same rules as the card (nothing worse than 1.75x / -134, Overs first), so a team with no fair-price pick is left off.</div>';
     for(const [g,gr] of group(rows,'game')){
       h+=`<div class="game"><div class="ghead">${matchup(g)}</div>`;
       for(const [t,tr] of group(gr,'team')){
