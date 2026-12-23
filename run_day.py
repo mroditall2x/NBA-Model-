@@ -282,6 +282,12 @@ for t,x in pool.groupby('team'):   # 4 per team, one prop per player, always an 
 if rows:
     BT=pd.concat(rows); BT['grade']=['card' if a>=0.58 and f=='' else 'lean' for a,f in zip(BT.adj,BT['flags'])]; BT['adj']=BT.adj.round(3)
     BT=BT[['game','team','player','stat','line','side','adj','mean','min','grade','where']+(['streak'] if 'streak' in BT else [])].rename(columns={'adj':'p'})
+    # 12/23 (Deon: Jenkins was a card AST Over while the team card had his PA Under): a player on card.csv shows on the
+    #  team card with his card pick only (best one if he has two), so the two lists never disagree on the same player.
+    _cp=card[~card.game.isin(_started)].drop_duplicates('player').assign(grade='card')
+    if len(_cp):
+        _cp=_cp[[c for c in BT.columns if c in _cp]]
+        BT=pd.concat([BT[~BT.player.isin(_cp.player)],_cp[_cp.team.isin(BT.team)]]).sort_values(['game','team','grade','p'],ascending=[True,True,True,False])
     BT=BT[~BT.game.isin(_started)]
     if _started and os.path.exists(f'{D}/by_team.csv'):
         _o=pd.read_csv(f'{D}/by_team.csv'); BT=pd.concat([_o[_o.game.isin(_started)],BT])
