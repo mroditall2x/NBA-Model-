@@ -1,16 +1,16 @@
 game,team,player,stat,line,side,p,price,ev,mean,where,first_price,first_seen,first_ev,move,status
-HOU@PHI,PHI,Tyrese Maxey,BLK,0.5,More,0.507,173,0.385,"<bound method Series.mean of game                     HOU@PHI
+HOU@PHI,PHI,Tyrese Maxey,BLK,0.5,More,0.504,173,0.375,"<bound method Series.mean of game                     HOU@PHI
 team                         PHI
 player              Tyrese Maxey
 stat                         BLK
 line                         0.5
 side                        More
-p                          0.507
+p                          0.504
 price                        173
-ev                         0.385
-mean                        0.73
+ev                         0.375
+mean                        0.72
 where     Kalshi / Novig / books
-Name: 44, dtype: object>",Kalshi / Novig / books,173,09:33,0.37,flat,EV+ now
+Name: 37, dtype: object>",Kalshi / Novig / books,173,09:33,0.37,flat,EV+ now
 DET@ATL,DET,Duncan Robinson,STL,0.5,Less,0.442,210,0.369,"<bound method Series.mean of game                     DET@ATL
 team                         DET
 player           Duncan Robinson
@@ -34,7 +34,7 @@ price                        181
 ev                         0.289
 mean                        1.65
 where     Kalshi / Novig / books
-Name: 45, dtype: object>",Kalshi / Novig / books,181,09:33,0.297,flat,EV+ now
+Name: 38, dtype: object>",Kalshi / Novig / books,181,09:33,0.297,flat,EV+ now
 DAL@SAC,DAL,Zaccharie Risacher,BLK,0.5,Less,0.521,146,0.282,"<bound method Series.mean of game                     DAL@SAC
 team                         DAL
 player        Zaccharie Risacher
@@ -46,7 +46,7 @@ price                        146
 ev                         0.282
 mean                        0.64
 where     Kalshi / Novig / books
-Name: 58, dtype: object>",Kalshi / Novig / books,146,09:33,0.282,flat,EV+ now
+Name: 51, dtype: object>",Kalshi / Novig / books,146,09:33,0.282,flat,EV+ now
 SA@BKN,SA,Victor Wembanyama,BLK,3.5,Less,0.675,-120,0.238,"<bound method Series.mean of game                     SA@BKN
 team                         SA
 player        Victor Wembanyama
@@ -56,33 +56,44 @@ side                       Less
 p                         0.675
 price                      -120
 ev                        0.238
-mean                       2.34
+mean                       2.33
 where     PrizePicks / Underdog
-Name: 23, dtype: object>",PrizePicks / Underdog,-120,09:33,0.232,flat,EV+ now
-SA@BKN,BKN,Egor Demin,BLK,0.5,More,0.275,348,0.234,"<bound method Series.mean of game                      SA@BKN
+Name: 15, dtype: object>",PrizePicks / Underdog,-120,09:33,0.232,flat,EV+ now
+SA@BKN,BKN,Egor Demin,BLK,0.5,More,0.274,348,0.226,"<bound method Series.mean of game                      SA@BKN
 team                         BKN
 player                Egor Demin
 stat                         BLK
 line                         0.5
 side                        More
-p                          0.275
+p                          0.274
 price                        348
-ev                         0.234
+ev                         0.226
 mean                        0.35
 where     Kalshi / Novig / books
-Name: 32, dtype: object>",Kalshi / Novig / books,348,11:25,0.221,flat,EV+ now
-OKC@NO,NO,Saddiq Bey,STL,0.5,Less,0.525,131,0.213,0.64,Kalshi / Novig / books,131,12:24,0.213,flat,EV+ now
-MIN@MIL,MIL,Kel'el Ware,BLK,1.5,More,0.505,160,0.312,"<bound method Series.mean of game                     MIN@MIL
+Name: 24, dtype: object>",Kalshi / Novig / books,348,11:25,0.221,flat,EV+ now
+OKC@NO,NO,Saddiq Bey,STL,0.5,Less,0.526,131,0.215,"<bound method Series.mean of game                      OKC@NO
+team                          NO
+player                Saddiq Bey
+stat                         STL
+line                         0.5
+side                        Less
+p                          0.526
+price                        131
+ev                         0.215
+mean                        0.63
+where     Kalshi / Novig / books
+Name: 68, dtype: object>",Kalshi / Novig / books,131,12:24,0.213,flat,EV+ now
+MIN@MIL,MIL,Kel'el Ware,BLK,1.5,More,0.508,160,0.32,"<bound method Series.mean of game                     MIN@MIL
 team                         MIL
 player               Kel'el Ware
 stat                         BLK
 line                         1.5
 side                        More
-p                          0.505
+p                          0.508
 price                        160
-ev                         0.312
-mean                        1.72
+ev                          0.32
+mean                        1.73
 where     Kalshi / Novig / books
-Name: 66, dtype: object>",Kalshi / Novig / books,154,09:33,0.291,against,EV+ now
-CLE@WSH,CLE,Jarrett Allen,STL,0.5,Less,0.457,153,0.156,0.76,Kalshi / Novig / books,150,09:33,0.258,against,EV+ now
-OKC@NO,NO,Derik Queen,STL,0.5,Less,0.446,174,0.221,0.77,Kalshi / Novig / books,133,09:33,0.235,against,EV+ now
+Name: 59, dtype: object>",Kalshi / Novig / books,154,09:33,0.291,against,EV+ now
+CLE@WSH,CLE,Jarrett Allen,STL,0.5,Less,0.456,153,0.154,0.76,Kalshi / Novig / books,150,09:33,0.258,against,EV+ now
+OKC@NO,NO,Derik Queen,STL,0.5,Less,0.45,174,0.234,0.78,Kalshi / Novig / books,133,09:33,0.235,against,EV+ now
