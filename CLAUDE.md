@@ -70,3 +70,9 @@ Adds to the message; it does not replace any rule.
 - `usage_shadow.py` grades every board prop on a teammate of a main starter OUT 0-3 games in a row: shadow projection = model mean x his per-minute lift without the starter (shrunk by games without him). Results in `usage_shadow_report.md`.
 - Never AGREE, SKIP or add units because of it, and do not log it in review_log.csv. Add its "FLIPS (the test)" shadow record to the tracker line.
 - Suggest turning it on only after 30+ graded flips with a hit rate clearly above 52.4% and a positive ROI, and only if Deon says yes. One night's flips are one or two teams' games: never call it proven.
+
+## Double-double / triple-double watch (TRACKING ONLY, Deon 12/23: the group asked for it)
+- Read `slate/MMDD/dd.csv` (from `dd.py`, game sims): p_dd / fair_dd = chance of a double-double and its fair odds, p_td / fair_td = triple-double (cut 10% for sim tails), how = the likeliest pair (PTS/REB etc.).
+- In the message, under "🏀🏀 DOUBLE-DOUBLE WATCH": the top 3 by p_dd (player, likeliest pair, chance, fair price as multiplier then American odds, lineup status) and any player with p_td >= 5% as a triple-double watch. Tell him "take it only if the app pays more than fair; tracking, no units". Leave the section out if the file is missing or empty.
+- Never AGREE, SKIP or add units because of it, and do not log it in review_log.csv: dd.py grades it into `dd_report.md`. Add its "Top 3 a night" record to the tracker line once it exists.
+- Suggest units only after 30+ nights where the calibration table in dd_report.md holds up, and only if Deon says yes.

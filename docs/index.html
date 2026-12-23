@@ -310,6 +310,22 @@ async function render(){ const my=++turn;
         <div class="line"><b>${esc(r.combo)}</b></div>
         <div class="what"><span style="color:var(--amber)">${esc(r.why||'')}</span> · ${esc(r.avg)} · ${r.min} min${+r.min_bump>0?` (+${r.min_bump})`:''}</div></div>`).join('')+'</div>').join('');
   }
+  if(tab==='dd'){
+    const [rows,bx]=await Promise.all([csv(D+'dd.csv'),csv(D+'espn_box.csv')]);
+    if(!rows||!rows.length) return V.innerHTML='<div class="empty">No double-double watch for this day.</div>';
+    const box=n=>(bx||[]).find(r=>r.player===n&&+r.minutes>0), cnt=b=>['PTS','REB','AST','STL','BLK'].filter(s=>+b[s]>=10).length;
+    const res=(r,need)=>{const b=box(r.player);if(!bx||!bx.length)return '';if(!b)return ' · DNP';const ok=cnt(b)>=need;return ` · had ${b.PTS}/${b.REB}/${b.AST} <span class="${ok?'win':'loss'}">${ok?'hit':'miss'}</span>`};
+    const td=rows.filter(r=>+r.p_td>=0.02).sort((a,b)=>b.p_td-a.p_td);
+    let h='<div class="legend">Chance of 10+ in two stats (double-double) or three (triple-double), straight from the game sims. Tracking only. <b>Only bet if the app pays MORE than fair.</b></div>';
+    h+='<div class="game"><div class="ghead">Double-double watch<small>most likely first</small></div>'+rows.slice(0,12).map(r=>`<div class="pick"><div class="who">${esc(r.player)} ${tm(r.team)} <span class="sub">${esc(String(r.game).replace('@',' at '))}</span></div>
+      ${ring(+r.p_dd,'var(--green)','fair '+esc(r.fair_dd))}
+      <div class="line"><b>${esc(r.how)}</b> double-double</div>
+      <div class="what">${esc(r.avg)} · ${r.min} min${res(r,2)}</div></div>`).join('')+'</div>';
+    if(td.length) h+='<div class="game"><div class="ghead">Triple-double watch<small>long shots</small></div>'+td.slice(0,5).map(r=>`<div class="pick"><div class="who">${esc(r.player)} ${tm(r.team)}</div>
+      ${ring(+r.p_td,'var(--violet)','fair '+esc(r.fair_td))}
+      <div class="what">${esc(r.avg)} · ${r.min} min${res(r,3)}</div></div>`).join('')+'</div>';
+    V.innerHTML=h;
+  }
   if(tab==='results'){
     const L=await ledger(), u=x=>(x>=0?'+':'−')+Math.abs(x).toFixed(1)+'u';
     const sum=rs=>{const w=rs.filter(r=>r.result==='Win').length,l=rs.filter(r=>r.result==='Loss').length,n=rs.reduce((a,r)=>a+(+r.units||0),0);return{w,l,n,p:w+l?w/(w+l):0}};
@@ -338,7 +354,7 @@ async function render(){ const my=++turn;
     draw(); window.__ro&&__ro.disconnect(); window.__ro=new ResizeObserver(draw); __ro.observe(svg);
   }
 }
-const GROUPS=[['Tonight',[['card','The card'],['team','By team']]],['Games',[['games','Lines'],['mx','Matchups']]],['Big swings',[['boom','30+ watch'],['fb','First basket'],['ls','Long shots']]],['Results',[['results','Results']]]];
+const GROUPS=[['Tonight',[['card','The card'],['team','By team']]],['Games',[['games','Lines'],['mx','Matchups']]],['Big swings',[['boom','30+ watch'],['fb','First basket'],['ls','Long shots'],['dd','Double-doubles']]],['Results',[['results','Results']]]];
 function go(t,push){tab=t; const g=GROUPS.find(x=>x[1].some(y=>y[0]===t))||GROUPS[0];
   $('#nav').innerHTML=GROUPS.map(x=>`<button data-t="${x[1][0][0]}" class="${x===g?'on':''}" ${x===g?'aria-current="page"':''}>${x[0]}</button>`).join('');
   $('#sub').innerHTML=g[1].length>1?g[1].map(y=>`<button data-t="${y[0]}" class="${y[0]===t?'on':''}" aria-pressed="${y[0]===t}">${y[1]}</button>`).join(''):'';
