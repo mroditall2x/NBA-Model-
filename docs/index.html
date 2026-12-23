@@ -215,11 +215,11 @@ async function render(){ const my=++turn;
     let rows=await csv(D+'by_team.csv');
     if(!rows){ rows=(await csv(D+'card.csv'))||[]; rows.forEach(r=>r.grade=r.tier==='goblin'?'goblin':'card'); }
     if(!rows.length) return V.innerHTML='<div class="empty">No props yet for this day. The card lands around 4:50 PM CT.</div>';
-    let h='<div class="legend"><span class="tag t-even">Card</span> on the card <span class="tag t-warn">Lean</span> passes the card\'s price and edge rules but did not make the card, play small. Same rules as the card (nothing worse than 1.75x / -134, Overs first), so a team with no fair-price pick is left off.</div>';
+    let h='<div class="legend"><span class="tag t-even">Card</span> on the card <span class="tag t-warn">Lean</span> passes the card\'s price and edge rules but did not make the card <span class="tag t-loss">Thin</span> no pick passed the rules for this team: its best fair-priced prop, close to a coin flip, play small or skip.</div>';
     for(const [g,gr] of group(rows,'game')){
       h+=`<div class="game"><div class="ghead">${matchup(g)}</div>`;
       for(const [t,tr] of group(gr,'team')){
-        h+=`<div class="team">${tm(t)}</div>`+tr.map(r=>pickRow(r,`<span class="tag ${r.grade==='lean'?'t-warn':r.grade==='goblin'?'t-gob':'t-even'}">${esc(r.grade)}</span>`)).join('');
+        h+=`<div class="team">${tm(t)}</div>`+tr.map(r=>pickRow(r,`<span class="tag ${r.grade==='lean'?'t-warn':r.grade==='thin'?'t-loss':r.grade==='goblin'?'t-gob':'t-even'}">${esc(r.grade)}</span>`)).join('');
       }
       h+='</div>';
     }

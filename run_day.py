@@ -273,10 +273,12 @@ pool=pool[~((pool['min']>=35)&(pool.side=='Less')&(pool.adj<0.62))].sort_values(
 #  Replay 45 slates 11/04-12/22 (research/team_card_replay.md), flat 1u at book price: old 868-701 -53.3u (-3.4%), Unders
 #  -39.0u -> new 136-103 +25.9u (+10.8%), both halves up, but ~5 picks a night: many teams show none. Rules chosen after looking.
 import team_card as _tc
-BT=_tc.select(pool)
+BT=_tc.select(pool).assign(grade='lean')
 _cp=card[~card.game.isin(_started)].drop_duplicates('player').assign(grade='card')
+# 12/23 (Deon: wants a pick from every team for nights he can only play late games): teams with no rule pick and no card pick
+#  get their best price-capped prop graded 'thin' (replay: coin flips, -4.0%; play small or skip).
+BT=pd.concat([BT,_tc.fill(pool,pd.concat([BT,_cp[['team','player']]])).assign(grade='thin')])
 if len(BT) or len(_cp):
-    BT=BT.assign(grade='lean')
     BT['p']=BT.adj.round(3) if 'adj' in BT else np.nan
     _keep=['game','team','player','stat','line','side','p','price','mean','min','grade','where']+(['streak'] if 'streak' in BT else [])
     BT=BT[[c for c in _keep if c in BT]]
