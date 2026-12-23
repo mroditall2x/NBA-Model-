@@ -65,3 +65,8 @@ Adds to the message; it does not replace any rule.
 - `slate/MMDD/ev_props.csv` now keeps every prop tagged EV+ in any run that day: `first_price` / `first_seen` = when first tagged, `price` = now, `move` = toward (price shortened: market agrees) / flat / against / off, `status` = EV+ now / kept.
 - In the review you may show up to 3 under "📈 TRACKING: EV+ props" (toward first): player, stat, side, line, first price -> now as multipliers, move. Say "tracking, no units". Call any `against` row "🔴 moved against: skip" (replay: 13-29).
 - Never AGREE, SKIP or add units because of it, and do not log these rows in review_log.csv: ev_sticky.py grades them at first_price into `ev_sticky_report.md`. Suggest units only after 30+ graded live picks with a positive ROI, and only if Deon says yes.
+
+## New-absence rate shadow (TRACKING ONLY, Deon 12/23)
+- `usage_shadow.py` grades every board prop on a teammate of a main starter OUT 0-3 games in a row: shadow projection = model mean x his per-minute lift without the starter (shrunk by games without him). Results in `usage_shadow_report.md`.
+- Never AGREE, SKIP or add units because of it, and do not log it in review_log.csv. Add its "FLIPS (the test)" shadow record to the tracker line.
+- Suggest turning it on only after 30+ graded flips with a hit rate clearly above 52.4% and a positive ROI, and only if Deon says yes. One night's flips are one or two teams' games: never call it proven.
