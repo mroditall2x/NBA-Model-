@@ -268,12 +268,12 @@ date,game,kind,player,stat,side,line,tier,call,units,app,p,market,price,reason_c
 2026-12-21,PHX@MIN,boom,Devin Booker,PTS,More,29.5,,LEAN,0.0,,0.43,,133.0,,30+ spot (boom.csv),,2026-12-21 17:10 CT,40.0,Win,
 2026-12-21,IND@LAL,longshot,Andrew Nembhard,PTS>=15&AST>=10,More,,,LEAN,0.0,,0.176,,468.0,,"long shot, Haliburton out",,2026-12-21 17:10 CT,12 PTS / 9 AST,Loss,
 2026-12-21,MIL@SA,longshot,Julian Champagnie,PTS>=15&REB>=9,More,,,LEAN,0.0,,0.171,,485.0,,"long shot, Wembanyama out",,2026-12-21 17:10 CT,8 PTS / 7 REB,Loss,
-2026-12-22,DET@OKC,card,Daniss Jenkins,AST,More,4.5,star,AGREE,1.0,PrizePicks / Underdog,0.5114,0.518,-124.0,,thin: AST model-too-high in model report; OKC tough AST vs G; Cade out confirmed (19 gp: 2.9->5.8 ast),starter (RotoWire expected),2026-12-22 17:05 CT,,pending,0.0
-2026-12-22,DET@OKC,card,Ausar Thompson,RA,More,13.5,star,AGREE,1.0,PrizePicks / Underdog,0.5172,0.531,-130.0,,"Cade out confirmed (16 gp: RA 9.9->13.5, min 26->31); cleared 13.5 RA in 7 of last 10",starter (RotoWire expected),2026-12-22 17:05 CT,,pending,0.0
-2026-12-22,TOR@WSH,card,Alex Sarr,RA,Less,8.5,value,AGREE,1.0,PrizePicks / Underdog,0.5733,0.538,-116.0,,thin: backup C Vukcevic out; model p 65-70% bucket flagged too high; cleared 8.5 RA in 2 of last 10,starter (RotoWire expected),2026-12-22 17:05 CT,,pending,0.0
-2026-12-22,DAL@GS,total,DAL@GS,TOTAL,More,221.5,,LEAN,0.0,,0.601,0.501,-110.0,,total lean (sim 226.1),,2026-12-22 17:05 CT,,pending,0.0
-2026-12-22,DET@OKC,boom,Shai Gilgeous-Alexander,PTS,More,29.5,,LEAN,0.0,,0.638,,-176.0,,30+ spot (boom.csv),,2026-12-22 17:05 CT,,pending,0.0
-2026-12-22,DAL@GS,boom,Cooper Flagg,PTS,More,29.5,,LEAN,0.0,,0.548,,-121.0,,30+ spot (boom.csv),,2026-12-22 17:05 CT,,pending,0.0
-2026-12-22,TOR@WSH,boom,RJ Barrett,PTS,More,29.5,,LEAN,0.0,,0.342,,192.0,,30+ spot (boom.csv),,2026-12-22 17:05 CT,,pending,0.0
-2026-12-22,TOR@WSH,longshot,AJ Dybantsa,PTS>=15&REB>=8,More,,,LEAN,0.0,,0.172,,481.0,,"long shot, +7 min",,2026-12-22 17:05 CT,,pending,0.0
-2026-12-22,TOR@WSH,longshot,Collin Murray-Boyles,PTS>=15&REB>=8,More,,,LEAN,0.0,,0.163,,515.0,,"long shot, Kawhi Leonard, Scottie Barnes out",,2026-12-22 17:05 CT,,pending,0.0
+2026-12-22,DET@OKC,card,Daniss Jenkins,AST,More,4.5,star,AGREE,1.0,PrizePicks / Underdog,0.5114,0.518,-124.0,,thin: AST model-too-high in model report; OKC tough AST vs G; Cade out confirmed (19 gp: 2.9->5.8 ast),starter (RotoWire expected),2026-12-22 17:05 CT,6.0,Win,0.833
+2026-12-22,DET@OKC,card,Ausar Thompson,RA,More,13.5,star,AGREE,1.0,PrizePicks / Underdog,0.5172,0.531,-130.0,,"Cade out confirmed (16 gp: RA 9.9->13.5, min 26->31); cleared 13.5 RA in 7 of last 10",starter (RotoWire expected),2026-12-22 17:05 CT,18.0,Win,0.833
+2026-12-22,TOR@WSH,card,Alex Sarr,RA,Less,8.5,value,AGREE,1.0,PrizePicks / Underdog,0.5733,0.538,-116.0,,thin: backup C Vukcevic out; model p 65-70% bucket flagged too high; cleared 8.5 RA in 2 of last 10,starter (RotoWire expected),2026-12-22 17:05 CT,6.0,Win,0.833
+2026-12-22,DAL@GS,total,DAL@GS,TOTAL,More,221.5,,LEAN,0.0,,0.601,0.501,-110.0,,total lean (sim 226.1),,2026-12-22 17:05 CT,246.0,Win,0.909
+2026-12-22,DET@OKC,boom,Shai Gilgeous-Alexander,PTS,More,29.5,,LEAN,0.0,,0.638,,-176.0,,30+ spot (boom.csv),,2026-12-22 17:05 CT,31.0,Win,
+2026-12-22,DAL@GS,boom,Cooper Flagg,PTS,More,29.5,,LEAN,0.0,,0.548,,-121.0,,30+ spot (boom.csv),,2026-12-22 17:05 CT,29.0,Loss,
+2026-12-22,TOR@WSH,boom,RJ Barrett,PTS,More,29.5,,LEAN,0.0,,0.342,,192.0,,30+ spot (boom.csv),,2026-12-22 17:05 CT,9.0,Loss,
+2026-12-22,TOR@WSH,longshot,AJ Dybantsa,PTS>=15&REB>=8,More,,,LEAN,0.0,,0.172,,481.0,,"long shot, +7 min",,2026-12-22 17:05 CT,23 PTS / 6 REB,Loss,
+2026-12-22,TOR@WSH,longshot,Collin Murray-Boyles,PTS>=15&REB>=8,More,,,LEAN,0.0,,0.163,,515.0,,"long shot, Kawhi Leonard, Scottie Barnes out",,2026-12-22 17:05 CT,22 PTS / 11 REB,Win,

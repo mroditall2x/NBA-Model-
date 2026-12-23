@@ -1,8 +1,8 @@
 # Model error report
 
-_Updated 2026-12-22 01:45 CT. 534 graded picks with a model probability (2026-10-21 to 2026-12-21). Report only: nothing here changes the model._
+_Updated 2026-12-23 01:00 CT. 536 graded picks with a model probability (2026-10-21 to 2026-12-22). Report only: nothing here changes the model._
 
-**Overall:** model said 62.5%, picks hit 57.7% (308-226). z = -2.4 -> LIKELY REAL (model too high).
+**Overall:** model said 62.5%, picks hit 57.8% (310-226). z = -2.3 -> LIKELY REAL (model too high).
 
 _How to read: `gap` = actual minus what the model said. `z` says whether the gap is bigger than luck would explain for that many picks. Only LIKELY REAL rows are worth acting on, and only after the out-of-sample check._
 
@@ -10,7 +10,7 @@ _How to read: `gap` = actual minus what the model said. `z` says whether the gap
 
 | model p | n | model_says | actual | gap | z | read |
 |---|---|---|---|---|---|---|
-| <55% | 75 | 52.7% | 52.0% | -0.7% | -0.1 | noise |
+| <55% | 77 | 52.7% | 53.2% | +0.6% | 0.1 | noise |
 | 55-60% | 231 | 57.7% | 56.7% | -1.0% | -0.3 | noise |
 | 60-65% | 105 | 62.4% | 45.7% | -16.7% | -3.5 | LIKELY REAL (model too high) |
 | 65-70% | 40 | 67.0% | 50.0% | -17.0% | -2.3 | LIKELY REAL (model too high) |
@@ -21,9 +21,9 @@ _How to read: `gap` = actual minus what the model said. `z` says whether the gap
 
 | stat | n | model_says | actual | gap | z | read |
 |---|---|---|---|---|---|---|
-| AST | 127 | 62.5% | 52.8% | -9.8% | -2.3 | LIKELY REAL (model too high) |
+| AST | 128 | 62.4% | 53.1% | -9.3% | -2.2 | LIKELY REAL (model too high) |
 | PA | 14 | 66.3% | 42.9% | -23.4% | -1.9 | watch (running cold) |
-| 3PM | 111 | 61.4% | 55.9% | -5.5% | -1.2 | watch (running cold) |
+| 3PM | 112 | 61.3% | 56.2% | -5.0% | -1.1 | watch (running cold) |
 | PRA | 18 | 67.0% | 61.1% | -5.9% | -0.6 | noise |
 | REB | 94 | 61.7% | 58.5% | -3.2% | -0.6 | noise |
 | SB | 13 | 75.0% | 69.2% | -5.8% | -0.5 | noise |
@@ -36,7 +36,7 @@ _How to read: `gap` = actual minus what the model said. `z` says whether the gap
 | side | n | model_says | actual | gap | z | read |
 |---|---|---|---|---|---|---|
 | Less | 366 | 59.5% | 50.0% | -9.5% | -3.7 | LIKELY REAL (model too high) |
-| More | 163 | 68.5% | 73.6% | +5.2% | 1.5 | watch (running hot) |
+| More | 165 | 68.3% | 73.9% | +5.7% | 1.6 | watch (running hot) |
 
 ## 4. Stat + side
 
@@ -52,8 +52,8 @@ _How to read: `gap` = actual minus what the model said. `z` says whether the gap
 | RA Less | 75 | 57.8% | 56.0% | -1.8% | -0.3 | noise |
 | PR Less | 16 | 54.7% | 56.2% | +1.5% | 0.1 | noise |
 | PR More | 15 | 77.8% | 80.0% | +2.2% | 0.2 | noise |
-| 3PM More | 54 | 60.6% | 63.0% | +2.4% | 0.4 | noise |
-| AST More | 29 | 68.5% | 72.4% | +3.9% | 0.5 | noise |
+| 3PM More | 55 | 60.5% | 63.6% | +3.2% | 0.5 | noise |
+| AST More | 30 | 67.9% | 73.3% | +5.4% | 0.7 | noise |
 | RA More | 14 | 65.8% | 78.6% | +12.7% | 1.1 | watch (running hot) |
 | PRA More | 10 | 76.0% | 90.0% | +14.0% | 1.1 | watch (running hot) |
 | PTS More | 9 | 68.9% | 88.9% | +19.9% | 1.4 | watch (running hot) |
@@ -74,15 +74,15 @@ _How to read: `gap` = actual minus what the model said. `z` says whether the gap
 | card-standard | 8 | 62.4% | 75.0% | +12.6% | 0.7 | noise |
 | extra-goblin | 11 | 82.0% | 100.0% | +18.0% | 1.6 | watch (running hot) |
 | four | 33 | 62.9% | 75.8% | +12.8% | 1.6 | watch (running hot) |
-| star | 10 | 51.2% | 80.0% | +28.8% | 1.8 | watch (running hot) |
+| star | 12 | 51.3% | 83.3% | +32.0% | 2.2 | LIKELY REAL (model too low) |
 
 ## 6. By line size
 
 | line_size | n | model_says | actual | gap | z | read |
 |---|---|---|---|---|---|---|
 | 7-15.5 | 128 | 60.1% | 50.0% | -10.1% | -2.4 | LIKELY REAL (model too high) |
-| 3-6.5 | 162 | 61.9% | 56.2% | -5.7% | -1.5 | watch (running cold) |
-| 0.5-2.5 | 199 | 64.2% | 60.8% | -3.4% | -1.0 | watch (running cold) |
+| 3-6.5 | 163 | 61.8% | 56.4% | -5.4% | -1.4 | watch (running cold) |
+| 0.5-2.5 | 200 | 64.2% | 61.0% | -3.2% | -0.9 | noise |
 | 16+ | 45 | 64.0% | 71.1% | +7.1% | 1.0 | watch (running hot) |
 
 ## 7. Projection bias (projected mean vs what happened)
@@ -91,8 +91,8 @@ _Positive miss = players beat the projection (model too low). Only players the m
 
 | stat | n | avg_projection | avg_actual | miss | beat_projection | z | read |
 |---|---|---|---|---|---|---|---|
-| 3PM | 101 | 1.68 | 2.13 | +0.45 | 52% | 2.8 | LIKELY REAL (projects too low) |
-| AST | 103 | 3.73 | 4.8 | +1.07 | 56% | 3.7 | LIKELY REAL (projects too low) |
+| 3PM | 102 | 1.68 | 2.14 | +0.46 | 53% | 2.8 | LIKELY REAL (projects too low) |
+| AST | 104 | 3.74 | 4.81 | +1.06 | 57% | 3.7 | LIKELY REAL (projects too low) |
 | PA | 14 | 14.96 | 17.43 | +2.47 | 57% | 1.0 | noise |
 | PR | 30 | 17.81 | 19.07 | +1.26 | 53% | 0.9 | noise |
 | PRA | 18 | 22.19 | 25.22 | +3.03 | 67% | 2.0 | watch (projects too low) |
@@ -103,8 +103,8 @@ _Positive miss = players beat the projection (model too low). Only players the m
 
 ## 8. Price check (card picks with a real book price)
 
-- 341 priced picks: hit 50.1% vs average break-even 58.3% (average price -132).
-- Model's own EV was **negative at the posted price on 234 of 341** (those went 124-110, -26.32u). The card ranks by chance, not price, so heavy-juice Unders (e.g. 3PM Unders at -180 to -240) make the card even when the price eats the edge.
+- 343 priced picks: hit 50.4% vs average break-even 58.3% (average price -132).
+- Model's own EV was **negative at the posted price on 236 of 343** (those went 126-110, -24.80u). The card ranks by chance, not price, so heavy-juice Unders (e.g. 3PM Unders at -180 to -240) make the card even when the price eats the edge.
 - Picks the model rated +EV at the price went 47-60, -21.04u.
 
 ## 9. Players picked 4+ times
@@ -142,11 +142,11 @@ _Small samples: treat as a heads-up, not a rule._
 | Isaiah Jackson | 8 | 62.1% | 62.5% | +0.4% | 0.0 | noise |
 | Obi Toppin | 5 | 59.0% | 60.0% | +1.0% | 0.0 | noise |
 | Zach LaVine | 5 | 59.9% | 60.0% | +0.1% | 0.0 | noise |
-| Cooper Flagg | 5 | 55.9% | 60.0% | +4.1% | 0.2 | noise |
-| Brandon Miller | 4 | 69.6% | 75.0% | +5.4% | 0.2 | noise |
 | Kyle Kuzma | 9 | 63.8% | 66.7% | +2.9% | 0.2 | noise |
-| Dyson Daniels | 5 | 72.4% | 80.0% | +7.6% | 0.4 | noise |
+| Brandon Miller | 4 | 69.6% | 75.0% | +5.4% | 0.2 | noise |
 | Andrew Nembhard | 9 | 60.1% | 66.7% | +6.6% | 0.4 | noise |
+| Dyson Daniels | 5 | 72.4% | 80.0% | +7.6% | 0.4 | noise |
+| Cooper Flagg | 6 | 55.2% | 66.7% | +11.5% | 0.6 | noise |
 | Jalen Brunson | 5 | 69.2% | 80.0% | +10.8% | 0.6 | noise |
 | Keyonte George | 4 | 58.4% | 75.0% | +16.6% | 0.7 | noise |
 | Kelly Oubre Jr. | 4 | 55.6% | 75.0% | +19.4% | 0.8 | noise |
@@ -159,10 +159,10 @@ _Small samples: treat as a heads-up, not a rule._
 
 ## 10. Out-of-sample check (calibration)
 
-Fit on the oldest 373 picks (2026-10-21 to 2026-11-25), tested on the newest 161 (2026-11-25 to 2026-12-21) that the fit never saw.
+Fit on the oldest 375 picks (2026-10-21 to 2026-11-25), tested on the newest 161 (2026-11-25 to 2026-12-22) that the fit never saw.
 
 - Best extra shrink on the old picks: x0.85 (1.0 = keep the current probabilities).
-- Log loss on the new picks: current 0.6814, with x0.85: 0.6821 (lower is better).
+- Log loss on the new picks: current 0.6808, with x0.85: 0.6817 (lower is better).
 - **Does not pass: keep the current calibration.**
 
 ## Rules
