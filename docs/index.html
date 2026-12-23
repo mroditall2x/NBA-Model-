@@ -316,13 +316,20 @@ async function render(){ const my=++turn;
     const box=n=>(bx||[]).find(r=>r.player===n&&+r.minutes>0), cnt=b=>['PTS','REB','AST','STL','BLK'].filter(s=>+b[s]>=10).length;
     const res=(r,need)=>{const b=box(r.player);if(!bx||!bx.length)return '';if(!b)return ' · DNP';const ok=cnt(b)>=need;return ` · had ${b.PTS}/${b.REB}/${b.AST} <span class="${ok?'win':'loss'}">${ok?'hit':'miss'}</span>`};
     const td=rows.filter(r=>+r.p_td>=0.02).sort((a,b)=>b.p_td-a.p_td);
-    let h='<div class="legend">Chance of 10+ in two stats (double-double) or three (triple-double), straight from the game sims. Tracking only. <b>Only bet if the app pays MORE than fair.</b></div>';
+    const am=o=>num(o)?(+o>0?'+':'')+Math.round(+o):'', bk=(r,m)=>num(r['book_'+m])?`<span class="px">book <b>${am(r['book_'+m])}</b> ${esc(r['book_'+m+'_at']||'')}</span>${num(r['ev_'+m])?` <span class="${+r['ev_'+m]>=0.05?'win':'loss'}">EV ${+r['ev_'+m]>0?'+':''}${Math.round(r['ev_'+m]*100)}%</span>`:''}`:'';
+    const val=[...rows.filter(r=>/DD/.test(r.value||'')).map(r=>({r,m:'dd',p:+r.p_dd,ev:+r.ev_dd,lab:'double-double'})),...rows.filter(r=>/TD/.test(r.value||'')).map(r=>({r,m:'td',p:+r.p_td,ev:+r.ev_td,lab:'triple-double'}))].sort((a,b)=>b.ev-a.ev);
+    let h='<div class="legend">Chance of 10+ in two stats (double-double) or three (triple-double), straight from the game sims. Tracking only. <b>Only bet if the app pays MORE than fair.</b> <span class="tag t-ev">value</span> = the best book price beats our fair price by 5%+.</div>';
+    if(val.length) h+='<div class="game"><div class="ghead">Fair value tonight<small>book pays more than fair</small></div>'+val.slice(0,6).map(({r,m,p,lab})=>`<div class="pick"><div class="who">${esc(r.player)} ${tm(r.team)}<span class="tag t-ev">value</span></div>
+      ${ring(p,'var(--green)','fair '+esc(r['fair_'+m]))}
+      <div class="line"><b>${lab}</b> ${bk(r,m)}</div>
+      <div class="what">${esc(r.avg)} · ${r.min} min${res(r,m==='dd'?2:3)}</div></div>`).join('')+'</div>';
     h+='<div class="game"><div class="ghead">Double-double watch<small>most likely first</small></div>'+rows.slice(0,12).map(r=>`<div class="pick"><div class="who">${esc(r.player)} ${tm(r.team)} <span class="sub">${esc(String(r.game).replace('@',' at '))}</span></div>
       ${ring(+r.p_dd,'var(--green)','fair '+esc(r.fair_dd))}
-      <div class="line"><b>${esc(r.how)}</b> double-double</div>
+      <div class="line"><b>${esc(r.how)}</b> double-double ${bk(r,'dd')}</div>
       <div class="what">${esc(r.avg)} · ${r.min} min${res(r,2)}</div></div>`).join('')+'</div>';
     if(td.length) h+='<div class="game"><div class="ghead">Triple-double watch<small>long shots</small></div>'+td.slice(0,5).map(r=>`<div class="pick"><div class="who">${esc(r.player)} ${tm(r.team)}</div>
       ${ring(+r.p_td,'var(--violet)','fair '+esc(r.fair_td))}
+      <div class="line">${bk(r,'td')}</div>
       <div class="what">${esc(r.avg)} · ${r.min} min${res(r,3)}</div></div>`).join('')+'</div>';
     V.innerHTML=h;
   }

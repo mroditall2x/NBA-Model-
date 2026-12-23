@@ -147,7 +147,7 @@ if 'AUTO' in _auto_src and '--props-all' not in args:
     if '--snap' in args and '--props-teams' not in args: PROPS_TEAMS = set()   # opening snapshot: game lines only
     print('AUTO props games:', ', '.join(_ch['games']) if PROPS_TEAMS else '(none this pull)')
 
-props_txt, compact, alt_rows, fb = [], [], [], {}
+props_txt, compact, alt_rows, fb, ddo = [], [], [], {}, {}
 # 12/19 (Deon): Kalshi / Novig props (Odds API region us_ex) on ONE pull a day: the first props pull at or after
 # 12:00 Central. +1 region = +50% on that pull only (~30-50 credits). Never used for the consensus line; saved to
 # slate/MMDD/app_props.csv for comparing his apps' prices with the books.
@@ -197,6 +197,18 @@ for g in out:
                     pl = o.get('description') or o.get('name')
                     if o.get('name') in ('Yes', pl) and o['price'] >= 100: fbp.setdefault(pl, []).append(o['price'])
     if fbp: fb[gk] = [[pl, round(med(v))] for pl, v in fbp.items()]
+    # 12/23 (Deon: double-doubles at a fair price, not always a premium): 'Yes' prices for double / triple-double, best book
+    #  per player, for dd.py. Own call (us region only, ~2 credits a game) so a feed problem never breaks the main props pull.
+    try:
+        dq = get(f"{BASE}/events/{g['id']}/odds?apiKey={KEY}&regions=us&markets=player_double_double,player_triple_double&oddsFormat=american")
+        for b in dq.get('bookmakers', []):
+            for m in b['markets']:
+                for o in m['outcomes']:
+                    pl = o.get('description') or ''
+                    if o.get('name') != 'Yes' or not pl: continue
+                    k = (gk, pl, 'DD' if m['key'] == 'player_double_double' else 'TD')
+                    if k not in ddo or o['price'] > ddo[k][3]: ddo[k] = [*k, o['price'], b['key']]
+    except Exception as e: print('double-double odds skipped:', e)
     for (player, mk), d in lines.items():
         if mk in ('player_points_alternate', 'player_first_basket'): continue
         code, label = PROP[mk]
@@ -228,6 +240,9 @@ else:
   json.dump(compact, open(f'{D}/pp_compact.json', 'w'))
   json.dump(alt_rows, open(f'{D}/pts_alt.json', 'w'))
   if fb: json.dump(fb, open(f'{D}/fb_odds.json', 'w'))   # best Over price per points milestone (for boom.py)
+  if ddo or os.path.exists(f'{D}/dd_odds.json'):   # 12/23: best 'Yes' price per player for double / triple-double (dd.py)
+    _dd = [r for r in (json.load(open(f'{D}/dd_odds.json')) if os.path.exists(f'{D}/dd_odds.json') else []) if r[0] not in hit] if MERGE else []
+    json.dump(_dd + list(ddo.values()), open(f'{D}/dd_odds.json', 'w'))
 json.dump(raw, open(f'{D}/odds_raw_{dt.datetime.now(ct):%H%M}.json', 'w'))
 try:
     import subprocess; subprocess.run([sys.executable, 'sharp_ev.py', DATE], timeout=120)   # sharp-book EV+ (tracking)
