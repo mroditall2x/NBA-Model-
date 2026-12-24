@@ -1,6 +1,6 @@
 {
  "DET": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Daniss Jenkins",
    "Isaiah Joe",
@@ -18,7 +18,7 @@
   "prob": []
  },
  "ATL": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Kingston Flemings",
    "Nickeil Alexander-Walker",
@@ -39,7 +39,7 @@
   "prob": []
  },
  "CHA": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Coby White",
    "Grayson Allen",
@@ -51,12 +51,14 @@
    "Moussa Diabate",
    "Kon Knueppel"
   ],
-  "ques": [],
+  "ques": [
+   "Grayson Allen"
+  ],
   "doubt": [],
   "prob": []
  },
  "ORL": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Jalen Suggs",
    "Desmond Bane",
@@ -78,7 +80,7 @@
   "prob": []
  },
  "CLE": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "James Harden",
    "Donovan Mitchell",
@@ -95,12 +97,12 @@
   "prob": []
  },
  "WSH": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Trae Young",
    "Kyshawn George",
    "AJ Dybantsa",
-   "Will Riley",
+   "Bilal Coulibaly",
    "Alex Sarr"
   ],
   "out": [
@@ -114,9 +116,9 @@
   "prob": []
  },
  "POR": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
-   "Jrue Holiday",
+   "Scoot Henderson",
    "Jayson Kent",
    "Toumani Camara",
    "Deni Avdija",
@@ -133,7 +135,7 @@
   "prob": []
  },
  "BOS": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Derrick White",
    "Jordan Walsh",
@@ -146,12 +148,10 @@
   ],
   "ques": [],
   "doubt": [],
-  "prob": [
-   "Neemias Queta"
-  ]
+  "prob": []
  },
  "CHI": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Josh Giddey",
    "Norman Powell",
@@ -170,7 +170,7 @@
   "prob": []
  },
  "MIA": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Davion Mitchell",
    "Klay Thompson",
@@ -184,7 +184,7 @@
   "prob": []
  },
  "SA": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Dylan Harper",
    "Stephon Castle",
@@ -202,7 +202,7 @@
   "prob": []
  },
  "BKN": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Mikel Brown",
    "Trey Murphy",
@@ -218,13 +218,13 @@
   "prob": []
  },
  "UTAH": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Keyonte George",
    "Ace Bailey",
+   "Brice Sensabaugh",
    "Lauri Markkanen",
-   "Jaren Jackson",
-   "Jusuf Nurkic"
+   "Jaren Jackson"
   ],
   "out": [
    "Josh Green",
@@ -235,7 +235,7 @@
   "prob": []
  },
  "NY": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Jalen Brunson",
    "Josh Hart",
@@ -254,12 +254,12 @@
   "prob": []
  },
  "HOU": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Fred VanVleet",
+   "Marcus Smart",
    "Amen Thompson",
    "Kevin Durant",
-   "Tari Eason",
    "Alperen Sengun"
   ],
   "out": [
@@ -270,7 +270,7 @@
   "prob": []
  },
  "PHI": {
-  "status": "expected",
+  "status": "confirmed",
   "starters": [
    "Tyrese Maxey",
    "VJ Edgecombe",
@@ -342,9 +342,7 @@
    "Anthony Edwards",
    "Terrence Shannon"
   ],
-  "ques": [
-   "Bones Hyland"
-  ],
+  "ques": [],
   "doubt": [],
   "prob": []
  },
@@ -358,14 +356,13 @@
    "Kel'el Ware"
   ],
   "out": [
+   "Nate Ament",
    "Tyler Herro",
    "Jaime Jaquez",
    "Caris LeVert",
    "Myles Turner"
   ],
-  "ques": [
-   "Nate Ament"
-  ],
+  "ques": [],
   "doubt": [],
   "prob": []
  },
@@ -376,17 +373,16 @@
    "Jamal Shead",
    "RJ Barrett",
    "Allen Graves",
-   "Jakob Poeltl"
+   "Collin Murray-Boyles"
   ],
   "out": [
    "Scottie Barnes",
-   "Trayce Jackson-Davis",
-   "Kawhi Leonard"
-  ],
-  "ques": [
    "Jamison Battle",
+   "Trayce Jackson-Davis",
+   "Kawhi Leonard",
    "Jakob Poeltl"
   ],
+  "ques": [],
   "doubt": [],
   "prob": []
  },
@@ -405,10 +401,7 @@
    "Karim Lopez",
    "Quinten Post"
   ],
-  "ques": [
-   "Cedric Coward",
-   "Jaylen Wells"
-  ],
+  "ques": [],
   "doubt": [],
   "prob": []
  },
@@ -451,8 +444,8 @@
    "Mark Williams"
   ],
   "ques": [
-   "Miles Bridges",
-   "Collin Gillespie"
+   "Collin Gillespie",
+   "Miles Bridges"
   ],
   "doubt": [],
   "prob": []
@@ -501,6 +494,7 @@
   "out": [
    "Jett Howard",
    "Kyrie Irving",
+   "Tobi Lawal",
    "Dereck Lively",
    "P.J. Washington"
   ],
