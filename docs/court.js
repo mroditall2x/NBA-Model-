@@ -24,8 +24,8 @@ function startCourt(card,res,extras=[],led=[],calls={}){
   $('#prev').onclick=()=>pick(court.sel-1,true); $('#next').onclick=()=>pick(court.sel+1,true);
   const labs=$('#labs'); labs.textContent='';
   rows.forEach((r,i)=>{const b=document.createElement('button');b.className='lab';b.textContent=(r.kind==='boom'?'30+ ':r.kind==='long'?'Long shot: ':'')+last(r.player)+(skip[i]?', skipped':'');b.onclick=()=>pick(i,true);labs.append(b)});
-  // Top play = the pick whose model chance beats its price by the most.
-  const edge=r=>chance(r)-needs(r), live=card.filter((_,i)=>!skip[i]), top=live.length?live.reduce((a,b)=>edge(b)>edge(a)?b:a):null, pending=!!c&&!reviewed&&cg.some(x=>!x), boom=extras.find(x=>x.kind==='boom');
+  // Top play = the first card pick (card order), skipping any the review SKIPped. Deon 12/23.
+  const live=card.filter((_,i)=>!skip[i]), top=live.length?live[0]:null, pending=!!c&&!reviewed&&cg.some(x=>!x), boom=extras.find(x=>x.kind==='boom');
   const rec=rs=>{const W=rs.filter(r=>r.result==='Win').length,L=rs.filter(r=>r.result==='Loss').length,u=rs.reduce((a,r)=>a+(+r.units||0),0);return[`${W}-${L}`,`${u<0?'−':'+'}${Math.abs(u).toFixed(1)}u`]};
   const A=rec(led), B=rec(led.filter(r=>r.date>=RULE));
   const slot=(title,r,x,line)=>r?{title,name:last(r.player),line,big:pct(r.kind?r.model:chance(r)),res:x&&x.result||''}:{title,name:'None yet',line:'',big:'',res:''};

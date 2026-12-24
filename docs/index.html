@@ -147,10 +147,17 @@ function noteBanner(n){
 async function extraShots(D){
   const best=(a,k)=>(a||[]).reduce((m,r)=>num(r[k])&&(!m||+r[k]>+m[k])?r:m,null);
   const [bm,ls,bx]=await Promise.all(['boom','longshots','espn_box'].map(f=>csv(D+f+'.csv')));
+  // 30-point watch = best fair value: model 30+ chance (p30) vs the best book price on the 29.5 rung (pts_alt.json),
+  // among players with a 40%+ chance. No priced 40%+ player with positive EV = the highest p30, as before. Deon 12/23.
+  let alt=[]; try{const r=await fetch(RAW+D+'pts_alt.json?t='+Date.now()); if(r.ok) alt=await r.json()}catch(e){}
+  const px30={}; (alt||[]).forEach(([g,pl,L,pr,bk])=>{if(+L===29.5){const k=g+'|'+nkey(pl); if(!px30[k]||+pr>+px30[k][0]) px30[k]=[+pr,bk]}});
+  const dec=a=>a>0?1+a/100:1+100/-a, am=a=>a>0?'+'+a:String(a);
+  (bm||[]).forEach(r=>{const x=px30[r.game+'|'+nkey(r.player)]; if(x&&num(r.p30)){r.book_30=x[0];r.book_30_bk=x[1];r.ev_30=+r.p30*dec(x[0])-1}});
+  const val30=(bm||[]).filter(r=>num(r.ev_30)&&+r.p30>=0.40&&r.ev_30>0).reduce((m,r)=>!m||r.ev_30>m.ev_30?r:m,null);
   const box=n=>(bx||[]).find(r=>r.player===n&&+r.minutes>0), done=!!(bx&&bx.length), out=[];
   const add=(kind,r,p,call,ok,fair)=>{const b=box(r.player);out.push({kind,player:r.player,team:r.team,game:r.game,model:p,call,fair,result:!done?'':!b?'DNP':ok(b)?'Win':'Loss',actual:b?`${b.PTS} pts, ${b.REB} reb, ${b.AST} ast`:''})};
-  const b=best(bm,'p30'), l=best(ls,'chance');
-  if(b)add('boom',b,+b.p30,'30+ points',x=>+x.PTS>=30,b.fair_30);
+  const b=val30||best(bm,'p30'), l=best(ls,'chance');
+  if(b)add('boom',b,+b.p30,'30+ points',x=>+x.PTS>=30,b.fair_30+(num(b.book_30)?`, best book ${am(b.book_30)} ${b.book_30_bk}${num(b.ev_30)?` (EV ${b.ev_30>0?'+':''}${Math.round(b.ev_30*100)}%)`:''}`:''));
   if(l){const need=[...String(l.combo).matchAll(/(\d+)\+ (pts|reb|ast)/g)];if(need.length)add('long',l,+l.chance,l.combo,x=>need.every(m=>+x[m[2].toUpperCase()]>=+m[1]),l.fair_odds)}
   return out;
 }
