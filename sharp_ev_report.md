@@ -6,23 +6,24 @@ _Built by `sharp_ev.py` from `sharp_ev_log.csv` (live since 2026-12-03). EV+ = b
 
 | sharp | record | win % | units | ROI |
 |---|---|---|---|---|
-| circasports | 0-1 | 0.0% | -1.00 | -100.0% |
-| pinnacle | 0-3 | 0.0% | -3.00 | -100.0% |
+| circasports | 0-2 | 0.0% | -2.00 | -100.0% |
+| pinnacle | 1-4 | 20.0% | -1.35 | -27.0% |
 
 ## By sharp book and market
 
 | sharp | market | record | win % | units | ROI |
 |---|---|---|---|---|---|
-| circasports | ML | 0-1 | 0.0% | -1.00 | -100.0% |
-| pinnacle | ML | 0-3 | 0.0% | -3.00 | -100.0% |
+| circasports | ML | 0-2 | 0.0% | -2.00 | -100.0% |
+| pinnacle | ML | 1-4 | 20.0% | -1.35 | -27.0% |
 
 ## By EV size (avg method, both sharps)
 
 | ev | record | win % | units | ROI |
 |---|---|---|---|---|
 | 2-3% | 0-1 | 0.0% | -1.00 | -100.0% |
-| 3-5% | 0-2 | 0.0% | -2.00 | -100.0% |
-| 5-10% | 0-1 | 0.0% | -1.00 | -100.0% |
+| 3-5% | 0-3 | 0.0% | -3.00 | -100.0% |
+| 5-10% | 0-2 | 0.0% | -2.00 | -100.0% |
+| 10%+ | 1-0 | 100.0% | +2.65 | +265.0% |
 
 ## Last 15
 
@@ -32,3 +33,6 @@ _Built by `sharp_ev.py` from `sharp_ev_log.csv` (live since 2026-12-03). EV+ = b
 | 2026-12-16 | pinnacle | SAC@OKC | SAC ML | +675 (betmgm) | +629 | +6.3% | Loss | -1.00 |
 | 2026-12-20 | circasports | OKC@ATL | ATL ML | +102 (mybookieag) | -105 | +3.3% | Loss | -1.00 |
 | 2026-12-21 | pinnacle | DEN@LAC | LAC ML | +400 (betrivers) | +384 | +3.2% | Loss | -1.00 |
+| 2026-12-23 | pinnacle | SA@BKN | BKN ML | +440 (betrivers) | +418 | +4.2% | Loss | -1.00 |
+| 2026-12-23 | circasports | UTAH@NY | NY ML | -235 (betus) | -289 | +5.9% | Loss | -1.00 |
+| 2026-12-23 | pinnacle | UTAH@NY | UTAH ML | +265 (fanduel) | +218 | +14.9% | Win | +2.65 |

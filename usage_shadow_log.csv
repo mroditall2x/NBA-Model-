@@ -201,3 +201,638 @@ date,game,team,out,missed,g_wo,player,stat,line,model_mean,factor,shadow_mean,mo
 2026-12-22,TOR@WSH,TOR,Scottie Barnes,2,7,R.J. Barrett,PTS,23.5,22.37,0.978,21.87,Less,Less,False,9.0,Win,0.8064516129032258,Win,0.8064516129032258
 2026-12-22,TOR@WSH,TOR,Scottie Barnes,2,7,R.J. Barrett,RA,11.5,10.21,1.097,11.2,Less,Less,False,8.0,Win,0.7518796992481203,Win,0.7518796992481203
 2026-12-22,TOR@WSH,TOR,Scottie Barnes,2,7,R.J. Barrett,REB,6.5,6.66,1.107,7.38,More,More,False,5.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,11,Brandon Miller,3PM,2.5,2.57,1.109,2.85,More,More,False,4.0,Win,0.7407407407407407,Win,0.7407407407407407
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,11,Brandon Miller,AST,2.5,2.7,1.123,3.03,More,More,False,3.0,Win,0.5882352941176471,Win,0.5882352941176471
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,11,Brandon Miller,PA,22.5,21.07,1.016,21.4,Less,Less,False,38.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,11,Brandon Miller,PR,23.5,23.45,1.001,23.47,Less,Less,False,38.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,11,Brandon Miller,PRA,26.5,26.15,1.015,26.54,Less,More,True,41.0,Loss,-1.0,Win,0.8130081300813008
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,11,Brandon Miller,PTS,18.5,18.37,0.998,18.34,Less,Less,False,35.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,11,Brandon Miller,RA,7.5,7.78,1.056,8.21,More,More,False,6.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,11,Brandon Miller,REB,4.5,5.08,1.012,5.14,More,More,False,3.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Christian Anderson,3PM,1.5,1.29,0.933,1.2,Less,Less,False,0.0,Win,0.5617977528089888,Win,0.5617977528089888
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Christian Anderson,AST,2.5,2.1,1.211,2.54,Less,More,True,6.0,Loss,-1.0,Win,1.24
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Christian Anderson,PA,8.5,8.49,0.986,8.37,Less,Less,False,8.0,Win,0.8264462809917356,Win,0.8264462809917356
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Christian Anderson,PR,8.5,8.65,0.933,8.07,More,Less,True,4.0,Loss,-1.0,Win,0.7936507936507936
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Christian Anderson,PRA,10.5,10.76,0.982,10.57,More,More,False,10.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Christian Anderson,PTS,5.5,6.38,0.924,5.9,More,More,False,2.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Christian Anderson,RA,4.5,4.37,1.087,4.75,Less,More,True,8.0,Loss,-1.0,Win,0.9259259259259259
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Christian Anderson,REB,2.5,2.27,0.963,2.19,Less,Less,False,2.0,Win,0.5813953488372093,Win,0.5813953488372093
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,4,Coby White,3PM,2.5,2.41,0.955,2.3,Less,Less,False,0.0,Win,0.8928571428571429,Win,0.8928571428571429
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,4,Coby White,AST,4.5,3.97,1.122,4.46,Less,Less,False,3.0,Win,0.7246376811594203,Win,0.7246376811594203
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,4,Coby White,PA,24.5,22.82,1.038,23.68,Less,Less,False,10.0,Win,0.8333333333333334,Win,0.8333333333333334
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,4,Coby White,PR,23.5,22.13,1.013,22.43,Less,Less,False,9.0,Win,0.8403361344537815,Win,0.8403361344537815
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,4,Coby White,PRA,27.5,26.1,1.03,26.88,Less,Less,False,12.0,Win,0.9090909090909091,Win,0.9090909090909091
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,4,Coby White,PTS,19.5,18.84,1.02,19.22,Less,Less,False,7.0,Win,0.9523809523809523,Win,0.9523809523809523
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,4,Coby White,RA,7.5,7.26,1.057,7.67,Less,More,True,5.0,Win,0.9433962264150944,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,4,Coby White,REB,3.5,3.29,0.973,3.2,Less,Less,False,2.0,Win,0.6756756756756757,Win,0.6756756756756757
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,5,Grant Williams,3PM,1.5,1.16,0.941,1.09,Less,Less,False,3.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,5,Grant Williams,PR,9.5,8.83,1.021,9.02,Less,Less,False,21.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,5,Grant Williams,PRA,10.5,9.71,1.049,10.19,Less,Less,False,22.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,5,Grant Williams,PTS,5.5,5.72,1.01,5.78,More,More,False,20.0,Win,0.9090909090909091,Win,0.9090909090909091
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,5,Grant Williams,RA,4.5,4.0,1.108,4.43,Less,Less,False,2.0,Win,0.9803921568627451,Win,0.9803921568627451
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,5,Grant Williams,REB,3.5,3.11,1.045,3.25,Less,Less,False,1.0,Win,0.9615384615384616,Win,0.9615384615384616
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Grayson Allen,3PM,2.5,2.66,0.985,2.62,More,More,False,0.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Grayson Allen,AST,2.5,3.07,1.066,3.27,More,More,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Grayson Allen,PA,16.5,17.04,1.021,17.39,More,More,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Grayson Allen,PR,17.5,17.61,0.998,17.57,More,More,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Grayson Allen,PRA,20.5,20.68,1.008,20.84,More,More,False,2.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Grayson Allen,PTS,13.5,13.98,1.011,14.14,More,More,False,0.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Grayson Allen,RA,6.5,6.7,0.999,6.69,More,More,False,2.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Grayson Allen,REB,3.5,3.64,0.94,3.42,More,Less,True,1.0,Loss,-1.0,Win,0.8333333333333334
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Naz Reid,3PM,2.5,2.02,1.019,2.06,Less,Less,False,6.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Naz Reid,AST,2.5,2.25,1.027,2.31,Less,Less,False,4.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Naz Reid,PA,19.5,19.34,1.082,20.93,Less,More,True,27.0,Loss,-1.0,Win,0.9090909090909091
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Naz Reid,PR,25.5,26.22,1.052,27.59,More,More,False,32.0,Win,0.9009009009009009,Win,0.9009009009009009
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Naz Reid,PRA,28.5,28.47,1.05,29.89,Less,More,True,36.0,Loss,-1.0,Win,0.9615384615384616
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Naz Reid,PTS,16.5,17.1,1.09,18.65,More,More,False,23.0,Win,0.8695652173913043,Win,0.8695652173913043
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Naz Reid,RA,11.5,11.38,0.991,11.27,Less,Less,False,13.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,3,Naz Reid,REB,8.5,9.13,0.98,8.95,More,More,False,9.0,Win,0.8771929824561403,Win,0.8771929824561403
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,10,Ryan Kalkbrenner,AST,1.5,1.15,1.271,1.46,Less,Less,False,6.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,10,Ryan Kalkbrenner,PA,7.5,6.89,0.941,6.48,Less,Less,False,13.0,Loss,,Loss,
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,10,Ryan Kalkbrenner,PR,13.5,12.62,0.98,12.37,Less,Less,False,16.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,10,Ryan Kalkbrenner,PRA,14.5,13.77,0.998,13.75,Less,Less,False,22.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,10,Ryan Kalkbrenner,PTS,6.5,5.74,0.902,5.18,Less,Less,False,7.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,10,Ryan Kalkbrenner,RA,8.5,8.03,1.109,8.91,Less,More,True,15.0,Loss,-1.0,Win,0.9433962264150944
+2026-12-23,CHA@ORL,CHA,Moussa Diabate,0,10,Ryan Kalkbrenner,REB,6.5,6.88,1.084,7.46,More,More,False,9.0,Win,0.7299270072992701,Win,0.7299270072992701
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,5,Buddy Hield,3PM,1.5,2.19,0.979,2.14,More,More,False,7.0,Win,0.9174311926605505,Win,0.9174311926605505
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,5,Buddy Hield,PA,9.5,11.08,0.937,10.39,More,More,False,28.0,Win,0.9009009009009009,Win,0.9009009009009009
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,5,Buddy Hield,PR,10.5,12.34,0.948,11.7,More,More,False,29.0,Win,0.9009009009009009,Win,0.9009009009009009
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,5,Buddy Hield,PRA,13.5,14.16,0.955,13.52,More,More,False,32.0,Win,1.13,Win,1.13
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,5,Buddy Hield,PTS,7.5,9.26,0.925,8.56,More,More,False,25.0,Win,0.8695652173913043,Win,0.8695652173913043
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,5,Buddy Hield,RA,4.5,4.9,1.018,4.99,More,More,False,7.0,Win,0.8333333333333334,Win,0.8333333333333334
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,23,Isaac Okoro,3PM,0.5,1.38,0.722,1.0,More,More,False,2.0,Win,0.42735042735042733,Win,0.42735042735042733
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,23,Isaac Okoro,AST,1.5,1.84,0.937,1.72,More,More,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,23,Isaac Okoro,PA,10.5,11.23,0.923,10.37,More,Less,True,13.0,Win,0.9090909090909091,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,23,Isaac Okoro,PR,11.5,13.09,0.955,12.5,More,More,False,13.0,Win,0.8620689655172413,Win,0.8620689655172413
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,23,Isaac Okoro,PRA,13.5,14.93,0.953,14.22,More,More,False,14.0,Win,0.8771929824561403,Win,0.8771929824561403
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,23,Isaac Okoro,PTS,8.5,9.39,0.921,8.64,More,More,False,12.0,Win,0.9090909090909091,Win,0.9090909090909091
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,23,Isaac Okoro,RA,4.5,5.54,1.018,5.64,More,More,False,2.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,23,Isaac Okoro,REB,2.5,3.7,1.071,3.96,More,More,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,20,Josh Giddey,3PM,1.5,1.73,0.922,1.6,More,More,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,20,Josh Giddey,AST,8.5,9.48,0.931,8.82,More,More,False,7.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,20,Josh Giddey,PA,20.5,23.16,0.887,20.55,More,More,False,12.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,20,Josh Giddey,PR,19.5,21.36,0.908,19.4,More,Less,True,12.0,Loss,-1.0,Win,0.8130081300813008
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,20,Josh Giddey,PRA,27.5,30.85,0.915,28.22,More,More,False,19.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,20,Josh Giddey,PTS,12.5,13.68,0.861,11.78,More,Less,True,5.0,Loss,-1.0,Win,0.78125
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,20,Josh Giddey,RA,15.5,17.17,0.964,16.55,More,More,False,14.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,20,Josh Giddey,REB,6.5,7.68,1.003,7.71,More,More,False,7.0,Win,0.684931506849315,Win,0.684931506849315
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,29,Matas Buzelis,3PM,1.5,2.54,0.92,2.34,More,More,False,2.0,Win,0.546448087431694,Win,0.546448087431694
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,29,Matas Buzelis,AST,1.5,1.96,1.041,2.04,More,More,False,2.0,Win,0.8333333333333334,Win,0.8333333333333334
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,29,Matas Buzelis,PA,16.5,18.8,1.018,19.15,More,More,False,14.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,29,Matas Buzelis,PR,20.5,22.44,1.054,23.65,More,More,False,16.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,29,Matas Buzelis,PRA,22.5,24.41,1.053,25.7,More,More,False,18.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,29,Matas Buzelis,PTS,15.5,16.84,1.016,17.1,More,More,False,12.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,29,Matas Buzelis,RA,6.5,7.57,1.135,8.6,More,More,False,6.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,29,Matas Buzelis,REB,5.5,5.61,1.173,6.58,More,More,False,4.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,4,Nic Claxton,AST,2.5,2.18,0.905,1.97,Less,Less,False,3.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,4,Nic Claxton,PA,12.5,12.99,0.987,12.83,More,More,False,12.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,4,Nic Claxton,PR,17.5,17.58,0.989,17.39,More,Less,True,18.0,Win,0.9090909090909091,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,4,Nic Claxton,PRA,19.5,19.75,0.981,19.38,More,Less,True,21.0,Win,0.8928571428571429,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,4,Nic Claxton,PTS,10.5,10.81,1.001,10.82,More,More,False,9.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,4,Nic Claxton,RA,8.5,8.95,0.954,8.54,More,More,False,12.0,Win,0.7874015748031497,Win,0.7874015748031497
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,4,Nic Claxton,REB,6.5,6.77,0.969,6.56,More,More,False,9.0,Win,0.8771929824561403,Win,0.8771929824561403
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,4,Norman Powell,3PM,2.5,2.94,0.951,2.8,More,More,False,2.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,4,Norman Powell,AST,2.5,2.26,0.957,2.16,Less,Less,False,4.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,4,Norman Powell,PA,24.5,25.74,1.011,26.03,More,More,False,16.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,4,Norman Powell,PR,24.5,26.65,1.026,27.33,More,More,False,12.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,4,Norman Powell,PRA,27.5,28.91,1.02,29.48,More,More,False,16.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,4,Norman Powell,PTS,22.5,23.48,1.017,23.88,More,More,False,12.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,4,Norman Powell,RA,4.5,5.43,1.033,5.61,More,More,False,4.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,4,Norman Powell,REB,2.5,3.17,1.103,3.5,More,More,False,0.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,26,Tre Jones,3PM,0.5,0.61,1.558,0.95,More,More,False,0.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,26,Tre Jones,AST,4.5,4.93,0.884,4.36,More,Less,True,6.0,Win,0.8333333333333334,Loss,-1.0
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,26,Tre Jones,PA,16.5,18.45,1.107,20.42,More,More,False,21.0,Win,0.819672131147541,Win,0.819672131147541
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,26,Tre Jones,PR,14.5,16.44,1.184,19.46,More,More,False,17.0,Win,0.8849557522123894,Win,0.8849557522123894
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,26,Tre Jones,PRA,19.5,21.38,1.106,23.64,More,More,False,23.0,Win,0.9433962264150944,Win,0.9433962264150944
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,26,Tre Jones,PTS,11.5,13.52,1.203,16.26,More,More,False,15.0,Win,0.78125,Win,0.78125
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,26,Tre Jones,RA,6.5,7.86,0.959,7.53,More,More,False,8.0,Win,0.7407407407407407,Win,0.7407407407407407
+2026-12-23,CHI@MIA,CHI,Jalen Smith,2,26,Tre Jones,REB,2.5,2.92,1.1,3.21,More,More,False,2.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,AJ Dybantsa,3PM,1.5,1.27,1.211,1.54,Less,More,True,1.0,Win,0.5076142131979695,Loss,-1.0
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,AJ Dybantsa,AST,3.5,2.67,0.956,2.55,Less,Less,False,4.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,AJ Dybantsa,PA,21.5,20.52,0.974,19.98,Less,Less,False,22.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,AJ Dybantsa,PR,24.5,25.3,0.975,24.66,More,More,False,23.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,AJ Dybantsa,PRA,28.5,27.96,0.973,27.2,Less,Less,False,27.0,Win,0.8333333333333334,Win,0.8333333333333334
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,AJ Dybantsa,PTS,17.5,17.86,0.977,17.45,More,Less,True,18.0,Win,0.8771929824561403,Loss,-1.0
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,AJ Dybantsa,RA,10.5,10.11,0.966,9.76,Less,Less,False,9.0,Win,0.8547008547008547,Win,0.8547008547008547
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,AJ Dybantsa,REB,6.5,7.44,0.97,7.21,More,More,False,5.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Alex Sarr,3PM,1.5,1.23,1.034,1.27,Less,Less,False,3.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Alex Sarr,AST,1.5,1.65,0.994,1.64,More,More,False,2.0,Win,0.8130081300813008,Win,0.8130081300813008
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Alex Sarr,PA,13.5,13.56,1.057,14.34,More,More,False,11.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Alex Sarr,PR,18.5,18.77,1.061,19.92,More,More,False,13.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Alex Sarr,PRA,20.5,20.42,1.055,21.55,Less,More,True,15.0,Win,0.7692307692307693,Loss,-1.0
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Alex Sarr,PTS,11.5,11.91,1.067,12.71,More,More,False,9.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Alex Sarr,RA,8.5,8.51,1.039,8.84,More,More,False,6.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Alex Sarr,REB,6.5,6.86,1.051,7.21,More,More,False,4.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Kyshawn George,3PM,1.5,2.39,0.984,2.35,More,More,False,3.0,Win,0.5376344086021505,Win,0.5376344086021505
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Kyshawn George,AST,4.5,3.61,1.154,4.17,Less,Less,False,5.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Kyshawn George,PA,20.5,20.3,1.068,21.69,Less,More,True,31.0,Loss,-1.0,Win,0.8333333333333334
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Kyshawn George,PR,21.5,21.94,1.049,23.02,More,More,False,28.0,Win,0.8064516129032258,Win,0.8064516129032258
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Kyshawn George,PRA,25.5,25.55,1.065,27.22,More,More,False,33.0,Win,0.78125,Win,0.78125
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Kyshawn George,PTS,16.5,16.69,1.048,17.5,More,More,False,26.0,Win,0.8771929824561403,Win,0.8771929824561403
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Kyshawn George,RA,9.5,8.86,1.099,9.74,Less,More,True,7.0,Win,0.7692307692307693,Loss,-1.0
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Kyshawn George,REB,4.5,5.25,1.052,5.52,More,More,False,2.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Trae Young,3PM,2.5,2.48,1.006,2.5,Less,Less,False,2.0,Win,0.5555555555555556,Win,0.5555555555555556
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Trae Young,AST,8.5,8.35,0.962,8.03,Less,Less,False,6.0,Win,0.8771929824561403,Win,0.8771929824561403
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Trae Young,PA,26.5,27.09,0.966,26.18,More,Less,True,25.0,Loss,-1.0,Win,0.8064516129032258
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Trae Young,PR,19.5,21.45,0.982,21.06,More,More,False,22.0,Win,0.78125,Win,0.78125
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Trae Young,PRA,28.5,29.79,0.975,29.06,More,More,False,28.0,Loss,-1.0,Loss,-1.0
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Trae Young,PTS,17.5,18.74,0.969,18.16,More,More,False,19.0,Win,0.9009009009009009,Win,0.9009009009009009
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Trae Young,RA,11.5,11.05,0.985,10.89,Less,Less,False,9.0,Win,0.7352941176470589,Win,0.7352941176470589
+2026-12-23,CLE@WSH,WSH,Anthony Davis,0,4,Trae Young,REB,2.5,2.71,1.069,2.9,More,More,False,3.0,Win,1.08,Win,1.08
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,7,Caleb Martin,3PM,1.5,1.27,1.065,1.35,Less,Less,False,4.0,Loss,-1.0,Loss,-1.0
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,7,Caleb Martin,AST,2.5,3.05,1.135,3.46,More,More,False,0.0,Loss,-1.0,Loss,-1.0
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,7,Caleb Martin,PA,11.5,11.34,1.028,11.66,Less,More,True,26.0,Loss,-1.0,Win,
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,7,Caleb Martin,PR,11.5,11.95,0.977,11.68,More,More,False,32.0,Win,0.78125,Win,0.78125
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,7,Caleb Martin,PRA,15.5,15.0,1.009,15.13,Less,Less,False,32.0,Loss,-1.0,Loss,-1.0
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,7,Caleb Martin,PTS,7.5,8.3,0.988,8.2,More,More,False,26.0,Win,0.7692307692307693,Win,0.7692307692307693
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,7,Caleb Martin,RA,6.5,6.7,1.034,6.92,More,More,False,6.0,Loss,-1.0,Loss,-1.0
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,7,Caleb Martin,REB,3.5,3.65,0.956,3.49,More,Less,True,6.0,Win,0.6756756756756757,Loss,-1.0
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,7,Cooper Flagg,3PM,1.5,1.81,0.981,1.78,More,More,False,2.0,Win,0.684931506849315,Win,0.684931506849315
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,7,Cooper Flagg,AST,8.5,7.9,1.009,7.97,Less,Less,False,15.0,Loss,-1.0,Loss,-1.0
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,7,Cooper Flagg,PA,37.5,39.04,1.01,39.45,More,More,False,54.0,Win,0.8620689655172413,Win,0.8620689655172413
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,7,Cooper Flagg,PR,36.5,37.97,1.005,38.17,More,More,False,46.0,Win,0.9433962264150944,Win,0.9433962264150944
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,7,Cooper Flagg,PRA,44.5,45.87,1.006,46.15,More,More,False,61.0,Win,0.847457627118644,Win,0.847457627118644
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,7,Cooper Flagg,PTS,28.5,31.14,1.011,31.47,More,More,False,39.0,Win,0.8064516129032258,Win,0.8064516129032258
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,7,Cooper Flagg,RA,15.5,14.73,0.998,14.7,Less,Less,False,22.0,Loss,-1.0,Loss,-1.0
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,7,Cooper Flagg,REB,6.5,6.83,0.985,6.73,More,More,False,7.0,Win,0.7407407407407407,Win,0.7407407407407407
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Daniel Gafford,3PM,0.5,0.24,1.019,0.24,Less,Less,False,0.0,Win,0.2898550724637681,Win,0.2898550724637681
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Daniel Gafford,AST,1.5,2.16,0.838,1.81,More,More,False,5.0,Win,0.6451612903225806,Win,0.6451612903225806
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Daniel Gafford,PA,13.5,14.78,1.043,15.41,More,More,False,17.0,Win,0.8064516129032258,Win,0.8064516129032258
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Daniel Gafford,PR,19.5,19.71,1.123,22.13,More,More,False,19.0,Loss,-1.0,Loss,-1.0
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Daniel Gafford,PRA,21.5,21.86,1.086,23.73,More,More,False,24.0,Win,0.9090909090909091,Win,0.9090909090909091
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Daniel Gafford,PTS,11.5,12.62,1.091,13.77,More,More,False,12.0,Win,0.8064516129032258,Win,0.8064516129032258
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Daniel Gafford,RA,9.5,9.24,1.079,9.97,Less,More,True,12.0,Loss,-1.0,Win,1.0
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Daniel Gafford,REB,7.5,7.09,1.178,8.35,Less,More,True,7.0,Win,0.7352941176470589,Loss,-1.0
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,11,Darius Acuff Jr.,3PM,2.5,2.89,1.203,3.48,More,More,False,6.0,Win,0.684931506849315,Win,0.684931506849315
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,11,Darius Acuff Jr.,AST,7.5,7.35,1.166,8.57,Less,More,True,11.0,Loss,-1.0,Win,0.8333333333333334
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,11,Darius Acuff Jr.,PA,31.5,30.99,1.072,33.22,Less,More,True,39.0,Loss,-1.0,Win,0.8
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,11,Darius Acuff Jr.,PR,27.5,26.79,1.045,28.0,Less,More,True,31.0,Loss,-1.0,Win,0.8771929824561403
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,11,Darius Acuff Jr.,PRA,35.5,34.14,1.068,36.46,Less,More,True,42.0,Loss,-1.0,Win,0.8620689655172413
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,11,Darius Acuff Jr.,PTS,23.5,23.64,1.047,24.74,More,More,False,28.0,Win,0.8695652173913043,Win,0.8695652173913043
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,11,Darius Acuff Jr.,RA,11.5,10.51,1.12,11.77,Less,More,True,14.0,Loss,-1.0,Win,1.05
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,11,Darius Acuff Jr.,REB,3.5,3.16,1.036,3.27,Less,Less,False,3.0,Win,0.7692307692307693,Win,0.7692307692307693
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,12,De'Andre Hunter,3PM,1.5,2.06,1.078,2.22,More,More,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,12,De'Andre Hunter,AST,1.5,2.08,0.798,1.66,More,More,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,12,De'Andre Hunter,PA,16.5,16.8,0.983,16.51,More,More,False,6.0,Loss,,Loss,
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,12,De'Andre Hunter,PR,19.5,19.08,0.995,18.98,Less,Less,False,8.0,Win,0.819672131147541,Win,0.819672131147541
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,12,De'Andre Hunter,PRA,21.5,21.16,0.973,20.59,Less,Less,False,9.0,Win,0.7575757575757576,Win,0.7575757575757576
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,12,De'Andre Hunter,PTS,14.5,14.71,1.013,14.9,More,More,False,5.0,Loss,-1.0,Loss,-1.0
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,12,De'Andre Hunter,RA,6.5,6.45,0.892,5.75,Less,Less,False,4.0,Win,0.8264462809917356,Win,0.8264462809917356
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,12,De'Andre Hunter,REB,4.5,4.36,0.939,4.09,Less,Less,False,3.0,Win,1.0,Win,1.0
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,30,Domantas Sabonis,3PM,0.5,0.3,0.836,0.25,Less,Less,False,0.0,Win,0.25,Win,0.25
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,30,Domantas Sabonis,AST,3.5,4.44,0.887,3.94,More,More,False,2.0,Loss,-1.0,Loss,-1.0
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,30,Domantas Sabonis,PA,18.5,17.59,0.993,17.47,Less,Less,False,16.0,Win,0.8333333333333334,Win,0.8333333333333334
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,30,Domantas Sabonis,PR,25.5,24.08,0.985,23.71,Less,Less,False,21.0,Win,0.8620689655172413,Win,0.8620689655172413
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,30,Domantas Sabonis,PRA,29.5,28.51,0.97,27.65,Less,Less,False,23.0,Win,0.9009009009009009,Win,0.9009009009009009
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,30,Domantas Sabonis,PTS,13.5,13.15,1.029,13.53,Less,More,True,14.0,Loss,-1.0,Win,0.7936507936507936
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,30,Domantas Sabonis,RA,15.5,15.36,0.922,14.17,Less,Less,False,9.0,Win,0.8620689655172413,Win,0.8620689655172413
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,30,Domantas Sabonis,REB,11.5,10.92,0.935,10.22,Less,Less,False,7.0,Win,0.8064516129032258,Win,0.8064516129032258
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Morez Johnson Jr.,3PM,0.5,0.56,0.6,0.34,More,Less,True,0.0,Loss,-1.0,Win,0.5291005291005291
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Morez Johnson Jr.,AST,2.5,2.19,1.3,2.85,Less,More,True,2.0,Win,0.5714285714285714,Loss,-1.0
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Morez Johnson Jr.,PA,13.5,13.6,0.997,13.57,More,More,False,16.0,Win,0.9090909090909091,Win,0.9090909090909091
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Morez Johnson Jr.,PR,17.5,17.65,0.95,16.77,More,Less,True,19.0,Win,0.8620689655172413,Loss,-1.0
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Morez Johnson Jr.,PRA,19.5,19.84,0.982,19.48,More,Less,True,21.0,Win,0.7936507936507936,Loss,-1.0
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Morez Johnson Jr.,PTS,10.5,11.42,0.945,10.79,More,More,False,14.0,Win,0.7751937984496124,Win,0.7751937984496124
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Morez Johnson Jr.,RA,8.5,8.42,1.022,8.61,Less,More,True,7.0,Win,0.9900990099009901,Loss,-1.0
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Morez Johnson Jr.,REB,6.5,6.24,0.957,5.97,Less,Less,False,5.0,Win,0.8130081300813008,Win,0.8130081300813008
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,61,Precious Achiuwa,3PM,0.5,0.43,0.885,0.38,Less,Less,False,0.0,Win,0.5586592178770949,Win,0.5586592178770949
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,61,Precious Achiuwa,AST,1.5,1.55,0.954,1.48,More,Less,True,1.0,Loss,-1.0,Win,0.7142857142857143
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,61,Precious Achiuwa,PA,13.5,13.1,1.001,13.11,Less,Less,False,19.0,Loss,-1.0,Loss,-1.0
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,61,Precious Achiuwa,PR,20.5,18.14,1.011,18.33,Less,Less,False,25.0,Loss,-1.0,Loss,-1.0
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,61,Precious Achiuwa,PRA,21.5,19.69,1.006,19.81,Less,Less,False,26.0,Loss,-1.0,Loss,-1.0
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,61,Precious Achiuwa,PTS,12.5,11.56,1.007,11.64,Less,Less,False,18.0,Loss,-1.0,Loss,-1.0
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,61,Precious Achiuwa,RA,8.5,8.13,1.005,8.17,Less,Less,False,8.0,Win,,Win,
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,61,Precious Achiuwa,REB,7.5,6.59,1.016,6.7,Less,Less,False,7.0,Win,0.8,Win,0.8
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Zaccharie Risacher,3PM,1.5,1.56,1.044,1.63,More,More,False,0.0,Loss,-1.0,Loss,-1.0
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Zaccharie Risacher,AST,1.5,1.34,0.904,1.21,Less,Less,False,0.0,Win,0.6329113924050633,Win,0.6329113924050633
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Zaccharie Risacher,PA,12.5,13.49,1.108,14.95,More,More,False,14.0,Win,0.8620689655172413,Win,0.8620689655172413
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Zaccharie Risacher,PR,16.5,16.6,1.052,17.46,More,More,False,21.0,Win,0.9523809523809523,Win,0.9523809523809523
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Zaccharie Risacher,PRA,17.5,17.94,1.039,18.64,More,More,False,21.0,Win,0.8333333333333334,Win,0.8333333333333334
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Zaccharie Risacher,PTS,11.5,12.15,1.138,13.82,More,More,False,14.0,Win,0.9523809523809523,Win,0.9523809523809523
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Zaccharie Risacher,RA,6.5,5.79,0.893,5.17,Less,Less,False,7.0,Loss,-1.0,Loss,-1.0
+2026-12-23,DAL@SAC,DAL,Kyrie Irving,3,8,Zaccharie Risacher,REB,4.5,4.45,0.89,3.96,Less,Less,False,7.0,Loss,-1.0,Loss,-1.0
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,39,Zach LaVine,3PM,2.5,2.42,1.045,2.53,Less,More,True,3.0,Loss,-1.0,Win,0.9433962264150944
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,39,Zach LaVine,AST,2.5,2.56,0.959,2.46,More,Less,True,3.0,Win,1.26,Loss,-1.0
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,39,Zach LaVine,PA,19.5,19.04,1.047,19.93,Less,More,True,28.0,Loss,-1.0,Win,0.8
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,39,Zach LaVine,PR,20.5,19.51,1.042,20.34,Less,Less,False,27.0,Loss,-1.0,Loss,-1.0
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,39,Zach LaVine,PRA,23.5,22.07,1.034,22.82,Less,Less,False,30.0,Loss,-1.0,Loss,-1.0
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,39,Zach LaVine,PTS,17.5,16.48,1.058,17.44,Less,Less,False,25.0,Loss,-1.0,Loss,-1.0
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,39,Zach LaVine,RA,5.5,5.59,0.955,5.34,More,Less,True,5.0,Loss,-1.0,Win,0.8333333333333334
+2026-12-23,DAL@SAC,SAC,Keegan Murray,3,39,Zach LaVine,REB,3.5,3.03,0.952,2.89,Less,Less,False,2.0,Win,0.6756756756756757,Win,0.6756756756756757
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,49,Adem Bona,PR,12.5,10.26,1.257,12.9,Less,More,True,13.0,Loss,-1.0,Win,0.8695652173913043
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,49,Adem Bona,PRA,13.5,11.08,1.252,13.88,Less,More,True,13.0,Win,,Loss,
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,49,Adem Bona,PTS,5.5,5.15,1.435,7.39,Less,More,True,8.0,Loss,-1.0,Win,0.6802721088435374
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,49,Adem Bona,RA,7.5,5.93,1.111,6.59,Less,Less,False,5.0,Win,0.8064516129032258,Win,0.8064516129032258
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,49,Adem Bona,REB,6.5,5.11,1.105,5.64,Less,Less,False,5.0,Win,0.7142857142857143,Win,0.7142857142857143
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Alperen Sengun,3PM,0.5,0.65,0.822,0.53,More,More,False,1.0,Win,0.9433962264150944,Win,0.9433962264150944
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Alperen Sengun,AST,6.5,6.36,0.852,5.42,Less,Less,False,7.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Alperen Sengun,PA,29.5,28.41,0.998,28.36,Less,Less,False,34.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Alperen Sengun,PR,32.5,31.24,1.029,32.14,Less,Less,False,38.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Alperen Sengun,PRA,39.5,37.6,0.997,37.48,Less,Less,False,45.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Alperen Sengun,PTS,22.5,22.05,1.044,23.03,Less,More,True,27.0,Loss,-1.0,Win,0.8620689655172413
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Alperen Sengun,RA,16.5,15.55,0.933,14.51,Less,Less,False,18.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Alperen Sengun,REB,9.5,9.19,0.992,9.12,Less,Less,False,11.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Amen Thompson,3PM,0.5,0.54,1.089,0.59,More,More,False,2.0,Win,,Win,
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Amen Thompson,AST,3.5,3.41,0.993,3.39,Less,Less,False,3.0,Win,0.746268656716418,Win,0.746268656716418
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Amen Thompson,PA,21.5,20.19,1.072,21.63,Less,More,True,23.0,Loss,-1.0,Win,0.8771929824561403
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Amen Thompson,PR,25.5,24.13,1.078,26.02,Less,More,True,24.0,Win,0.819672131147541,Loss,-1.0
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Amen Thompson,PRA,28.5,27.54,1.065,29.32,Less,More,True,27.0,Win,0.847457627118644,Loss,-1.0
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Amen Thompson,PTS,17.5,16.79,1.093,18.35,Less,More,True,20.0,Loss,-1.0,Win,0.9090909090909091
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Amen Thompson,RA,10.5,10.75,1.024,11.0,More,More,False,7.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Amen Thompson,REB,7.5,7.35,1.043,7.67,Less,More,True,4.0,Win,0.7751937984496124,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,8,Anfernee Simons,3PM,2.5,2.12,1.044,2.21,Less,Less,False,2.0,Win,0.704225352112676,Win,0.704225352112676
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,8,Anfernee Simons,AST,1.5,1.73,0.948,1.64,More,More,False,2.0,Win,0.9523809523809523,Win,0.9523809523809523
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,8,Anfernee Simons,PA,11.5,12.3,1.034,12.72,More,More,False,14.0,Win,0.7692307692307693,Win,0.7692307692307693
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,8,Anfernee Simons,PR,12.5,12.35,0.991,12.24,Less,Less,False,14.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,8,Anfernee Simons,PRA,13.5,14.08,0.987,13.9,More,More,False,16.0,Win,0.8771929824561403,Win,0.8771929824561403
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,8,Anfernee Simons,PTS,10.5,10.57,1.044,11.04,More,More,False,12.0,Win,0.9433962264150944,Win,0.9433962264150944
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,8,Anfernee Simons,REB,1.5,1.79,0.728,1.3,More,Less,True,2.0,Win,0.7142857142857143,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,6,Dean Wade,3PM,1.5,1.04,1.022,1.06,Less,Less,False,2.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,6,Dean Wade,AST,1.5,1.78,1.367,2.43,More,More,False,2.0,Win,0.5847953216374269,Win,0.5847953216374269
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,6,Dean Wade,PA,7.5,6.99,1.163,8.13,Less,More,True,8.0,Loss,-1.0,Win,0.9615384615384616
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,6,Dean Wade,PR,9.5,9.65,0.999,9.64,More,More,False,11.0,Win,0.8333333333333334,Win,0.8333333333333334
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,6,Dean Wade,PRA,11.5,11.42,1.045,11.94,Less,More,True,13.0,Loss,-1.0,Win,0.819672131147541
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,6,Dean Wade,PTS,5.5,5.21,1.101,5.73,Less,More,True,6.0,Loss,-1.0,Win,0.9523809523809523
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,6,Dean Wade,RA,6.5,6.21,1.007,6.25,Less,Less,False,7.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,6,Dean Wade,REB,4.5,4.44,0.909,4.04,Less,Less,False,5.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,44,Dominick Barlow,3PM,0.5,0.26,1.048,0.27,Less,Less,False,0.0,Win,0.2597402597402597,Win,0.2597402597402597
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,44,Dominick Barlow,PR,11.5,10.78,0.919,9.91,Less,Less,False,5.0,Win,,Win,
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,44,Dominick Barlow,PRA,12.5,11.67,0.943,11.01,Less,Less,False,5.0,Win,,Win,
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,44,Dominick Barlow,PTS,7.5,6.81,0.958,6.52,Less,Less,False,4.0,Win,,Win,
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,44,Dominick Barlow,RA,4.5,4.87,0.925,4.5,More,More,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,44,Dominick Barlow,REB,4.5,3.97,0.861,3.42,Less,Less,False,1.0,Win,0.7407407407407407,Win,0.7407407407407407
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,6,Jaylen Brown,3PM,1.5,1.55,0.88,1.36,More,Less,True,2.0,Win,0.746268656716418,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,6,Jaylen Brown,AST,3.5,3.99,0.949,3.79,More,More,False,6.0,Win,0.7575757575757576,Win,0.7575757575757576
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,6,Jaylen Brown,PA,26.5,26.97,0.973,26.25,More,Less,True,26.0,Loss,-1.0,Win,0.9433962264150944
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,6,Jaylen Brown,PR,28.5,28.32,0.926,26.23,Less,Less,False,25.0,Win,0.9259259259259259,Win,0.9259259259259259
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,6,Jaylen Brown,PRA,32.5,32.31,0.929,30.01,Less,Less,False,31.0,Win,0.9090909090909091,Win,0.9090909090909091
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,6,Jaylen Brown,PTS,23.5,22.99,0.977,22.46,Less,Less,False,20.0,Win,0.8,Win,0.8
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,6,Jaylen Brown,RA,9.5,9.32,0.831,7.75,Less,Less,False,11.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,6,Jaylen Brown,REB,5.5,5.33,0.774,4.12,Less,Less,False,5.0,Win,0.9523809523809523,Win,0.9523809523809523
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,8,Kentavious Caldwell-Pope,3PM,1.5,1.25,0.941,1.18,Less,Less,False,1.0,Win,0.6097560975609756,Win,0.6097560975609756
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,8,Kentavious Caldwell-Pope,AST,1.5,2.07,1.025,2.12,More,More,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,8,Kentavious Caldwell-Pope,PA,8.5,8.96,1.006,9.01,More,More,False,6.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,8,Kentavious Caldwell-Pope,PR,9.5,9.53,1.024,9.76,More,More,False,9.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,8,Kentavious Caldwell-Pope,PRA,11.5,11.6,1.024,11.88,More,More,False,10.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,8,Kentavious Caldwell-Pope,PTS,7.5,6.89,1.001,6.9,Less,Less,False,5.0,Win,0.7633587786259542,Win,0.7633587786259542
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,8,Kentavious Caldwell-Pope,RA,4.5,4.7,1.059,4.98,More,More,False,5.0,Win,0.9259259259259259,Win,0.9259259259259259
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,8,Kentavious Caldwell-Pope,REB,2.5,2.64,1.081,2.85,More,More,False,4.0,Win,0.8264462809917356,Win,0.8264462809917356
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Kevin Durant,3PM,1.5,1.76,0.931,1.64,More,More,False,3.0,Win,0.8064516129032258,Win,0.8064516129032258
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Kevin Durant,AST,3.5,3.69,0.998,3.68,More,More,False,3.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Kevin Durant,PA,26.5,25.92,0.995,25.8,Less,Less,False,29.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Kevin Durant,PR,27.5,27.36,1.004,27.47,Less,Less,False,32.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Kevin Durant,PRA,31.5,31.05,1.003,31.16,Less,Less,False,35.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Kevin Durant,PTS,22.5,22.23,0.995,22.12,Less,Less,False,26.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Kevin Durant,RA,8.5,8.82,1.025,9.04,More,More,False,9.0,Win,0.7936507936507936,Win,0.7936507936507936
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,4,Kevin Durant,REB,4.5,5.13,1.049,5.38,More,More,False,6.0,Win,0.6329113924050633,Win,0.6329113924050633
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,5,Tari Eason,3PM,1.5,1.47,0.915,1.34,Less,Less,False,3.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,5,Tari Eason,AST,1.5,1.63,1.148,1.87,More,More,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,5,Tari Eason,PA,13.5,13.33,1.021,13.62,Less,More,True,13.0,Win,0.9523809523809523,Loss,-1.0
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,5,Tari Eason,PR,19.5,18.48,1.005,18.57,Less,Less,False,19.0,Win,0.8,Win,0.8
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,5,Tari Eason,PRA,21.5,20.11,1.017,20.44,Less,Less,False,20.0,Win,0.8064516129032258,Win,0.8064516129032258
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,5,Tari Eason,PTS,11.5,11.7,1.004,11.74,More,More,False,12.0,Win,0.7633587786259542,Win,0.7633587786259542
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,5,Tari Eason,RA,8.5,8.41,1.035,8.7,Less,More,True,8.0,Win,,Loss,-1.0
+2026-12-23,HOU@PHI,HOU,Jabari Smith Jr.,0,5,Tari Eason,REB,6.5,6.78,1.007,6.83,More,More,False,7.0,Win,0.6993006993006993,Win,0.6993006993006993
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,47,Tyrese Maxey,3PM,2.5,2.37,1.046,2.48,Less,Less,False,0.0,Win,0.819672131147541,Win,0.819672131147541
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,47,Tyrese Maxey,AST,5.5,6.14,0.935,5.74,More,More,False,2.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,47,Tyrese Maxey,PA,31.5,32.72,1.051,34.39,More,More,False,19.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,47,Tyrese Maxey,PR,29.5,30.08,1.06,31.9,More,More,False,23.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,47,Tyrese Maxey,PRA,35.5,36.22,1.038,37.6,More,More,False,25.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,47,Tyrese Maxey,PTS,25.5,26.58,1.08,28.71,More,More,False,17.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,47,Tyrese Maxey,RA,9.5,9.64,0.935,9.01,More,Less,True,8.0,Loss,-1.0,Win,0.7633587786259542
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,47,Tyrese Maxey,REB,3.5,3.5,0.935,3.27,Less,Less,False,6.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,49,VJ Edgecombe,3PM,1.5,1.74,0.998,1.74,More,More,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,49,VJ Edgecombe,AST,4.5,5.41,0.998,5.4,More,More,False,3.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,49,VJ Edgecombe,PA,20.5,20.69,1.151,23.81,More,More,False,10.0,Loss,,Loss,
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,49,VJ Edgecombe,PR,21.5,21.14,1.154,24.4,Less,More,True,8.0,Win,0.8,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,49,VJ Edgecombe,PRA,25.5,26.54,1.126,29.89,More,More,False,11.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,49,VJ Edgecombe,PTS,15.5,15.28,1.198,18.3,Less,More,True,7.0,Win,0.8,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,49,VJ Edgecombe,RA,10.5,11.26,1.026,11.55,More,More,False,4.0,Loss,-1.0,Loss,-1.0
+2026-12-23,HOU@PHI,PHI,Joel Embiid,1,49,VJ Edgecombe,REB,5.5,5.85,1.047,6.13,More,More,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,19,Aaron Nesmith,3PM,2.5,2.21,0.86,1.9,Less,Less,False,3.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,19,Aaron Nesmith,AST,2.5,2.75,1.005,2.76,More,More,False,2.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,19,Aaron Nesmith,PA,16.5,17.08,1.004,17.15,More,More,False,26.0,Win,0.7936507936507936,Win,0.7936507936507936
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,19,Aaron Nesmith,PR,18.5,18.13,1.029,18.66,Less,More,True,27.0,Loss,-1.0,Win,0.8333333333333334
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,19,Aaron Nesmith,PRA,21.5,20.88,1.026,21.42,Less,Less,False,29.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,19,Aaron Nesmith,PTS,14.5,14.33,1.004,14.39,Less,Less,False,24.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,19,Aaron Nesmith,RA,6.5,6.55,1.079,7.07,More,More,False,5.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,19,Aaron Nesmith,REB,4.5,3.8,1.137,4.32,Less,Less,False,3.0,Win,0.684931506849315,Win,0.684931506849315
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,18,Andrew Nembhard,3PM,1.5,1.86,1.6,2.98,More,More,False,0.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,18,Andrew Nembhard,AST,7.5,8.98,1.222,10.98,More,More,False,9.0,Win,0.7407407407407407,Win,0.7407407407407407
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,18,Andrew Nembhard,PA,22.5,23.04,1.196,27.56,More,More,False,13.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,18,Andrew Nembhard,PR,17.5,16.8,1.162,19.53,Less,More,True,9.0,Win,0.7692307692307693,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,18,Andrew Nembhard,PRA,25.5,25.78,1.181,30.44,More,More,False,18.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,18,Andrew Nembhard,PTS,14.5,14.06,1.182,16.62,Less,More,True,4.0,Win,0.8,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,18,Andrew Nembhard,RA,10.5,11.72,1.179,13.82,More,More,False,14.0,Win,0.78125,Win,0.78125
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,18,Andrew Nembhard,REB,2.5,2.74,1.069,2.93,More,More,False,5.0,Win,0.6666666666666666,Win,0.6666666666666666
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,24,Devin Booker,3PM,2.5,2.48,1.328,3.29,Less,More,True,2.0,Win,0.5617977528089888,Loss,-1.0
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,24,Devin Booker,AST,4.5,5.2,1.035,5.38,More,More,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,24,Devin Booker,PA,34.5,33.39,1.113,37.16,Less,More,True,27.0,Win,0.8264462809917356,Loss,-1.0
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,24,Devin Booker,PR,32.5,31.57,1.128,35.61,Less,More,True,28.0,Win,0.8695652173913043,Loss,-1.0
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,24,Devin Booker,PRA,37.5,36.77,1.112,40.9,Less,More,True,29.0,Win,0.8695652173913043,Loss,-1.0
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,24,Devin Booker,PTS,29.5,28.19,1.131,31.87,Less,More,True,26.0,Win,0.8333333333333334,Loss,-1.0
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,24,Devin Booker,RA,8.5,8.58,1.063,9.12,More,More,False,3.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,24,Devin Booker,REB,3.5,3.38,1.108,3.75,Less,More,True,2.0,Win,0.6329113924050633,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,17,Ivica Zubac,AST,2.5,2.24,1.047,2.34,Less,Less,False,1.0,Win,0.5208333333333334,Win,0.5208333333333334
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,17,Ivica Zubac,PA,15.5,15.66,1.123,17.59,More,More,False,14.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,17,Ivica Zubac,PR,24.5,23.57,1.056,24.89,Less,More,True,21.0,Win,0.8264462809917356,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,17,Ivica Zubac,PRA,26.5,25.82,1.055,27.24,Less,More,True,22.0,Win,0.8771929824561403,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,17,Ivica Zubac,PTS,13.5,13.42,1.137,15.25,Less,More,True,13.0,Win,0.8928571428571429,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,17,Ivica Zubac,RA,12.5,12.4,0.987,12.24,Less,Less,False,9.0,Win,0.9090909090909091,Win,0.9090909090909091
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,17,Ivica Zubac,REB,10.5,10.16,0.977,9.92,Less,Less,False,8.0,Win,0.8333333333333334,Win,0.8333333333333334
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,20,Jalen Slawson,3PM,0.5,0.59,1.035,0.61,More,More,False,0.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,20,Jalen Slawson,PRA,9.5,11.49,0.959,11.02,More,More,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,20,Jalen Slawson,RA,5.5,6.13,0.902,5.53,More,More,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,20,Jalen Slawson,REB,3.5,3.97,0.939,3.73,More,More,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,18,Jordan Goodwin,3PM,1.5,1.8,0.986,1.77,More,More,False,2.0,Win,0.9009009009009009,Win,0.9009009009009009
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,18,Jordan Goodwin,AST,2.5,2.47,0.875,2.16,Less,Less,False,2.0,Win,0.8771929824561403,Win,0.8771929824561403
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,18,Jordan Goodwin,PA,11.5,11.08,0.904,10.02,Less,Less,False,8.0,Win,0.8547008547008547,Win,0.8547008547008547
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,18,Jordan Goodwin,PR,14.5,13.23,0.947,12.52,Less,Less,False,9.0,Win,0.8403361344537815,Win,0.8403361344537815
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,18,Jordan Goodwin,PRA,16.5,15.69,0.936,14.69,Less,Less,False,11.0,Win,,Win,
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,18,Jordan Goodwin,PTS,8.5,8.61,0.912,7.85,More,Less,True,6.0,Loss,,Win,
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,18,Jordan Goodwin,RA,7.5,7.08,0.966,6.84,Less,Less,False,5.0,Win,,Win,
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,18,Jordan Goodwin,REB,5.5,4.62,1.01,4.67,Less,Less,False,3.0,Win,0.8064516129032258,Win,0.8064516129032258
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,19,Kelly Oubre Jr.,3PM,1.5,1.64,0.691,1.13,More,Less,True,1.0,Loss,-1.0,Win,0.8
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,19,Kelly Oubre Jr.,PA,13.5,14.38,0.969,13.93,More,More,False,6.0,Loss,,Loss,
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,19,Kelly Oubre Jr.,PR,16.5,16.75,1.008,16.88,More,More,False,13.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,19,Kelly Oubre Jr.,PRA,17.5,18.12,0.985,17.86,More,More,False,13.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,19,Kelly Oubre Jr.,PTS,12.5,13.01,0.995,12.94,More,More,False,6.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,19,Kelly Oubre Jr.,RA,5.5,5.11,0.959,4.9,Less,Less,False,7.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,19,Kelly Oubre Jr.,REB,4.5,3.74,1.06,3.97,Less,Less,False,7.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,23,Khaman Maluach,3PM,0.5,0.16,1.6,0.26,Less,Less,False,0.0,Win,0.13003901170351106,Win,0.13003901170351106
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,23,Khaman Maluach,PA,9.5,8.92,0.951,8.48,Less,Less,False,4.0,Win,0.8771929824561403,Win,0.8771929824561403
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,23,Khaman Maluach,PR,16.5,15.34,1.013,15.54,Less,Less,False,8.0,Win,0.7692307692307693,Win,0.7692307692307693
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,23,Khaman Maluach,PRA,16.5,16.15,0.992,16.02,Less,Less,False,8.0,Win,0.8064516129032258,Win,0.8064516129032258
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,23,Khaman Maluach,PTS,8.5,8.11,0.986,8.0,Less,Less,False,4.0,Win,0.8333333333333334,Win,0.8333333333333334
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,23,Khaman Maluach,RA,8.5,8.05,0.998,8.04,Less,Less,False,4.0,Win,0.819672131147541,Win,0.819672131147541
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,23,Khaman Maluach,REB,7.5,7.23,1.045,7.55,Less,More,True,4.0,Win,0.7692307692307693,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,18,Obi Toppin,3PM,1.5,1.63,0.898,1.46,More,Less,True,5.0,Win,1.15,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,18,Obi Toppin,PA,11.5,12.49,0.976,12.19,More,More,False,25.0,Win,0.8620689655172413,Win,0.8620689655172413
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,18,Obi Toppin,PR,14.5,14.46,0.933,13.5,Less,Less,False,30.0,Loss,,Loss,
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,18,Obi Toppin,PRA,16.5,16.4,0.968,15.87,Less,Less,False,30.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,18,Obi Toppin,PTS,10.5,10.56,0.93,9.82,More,Less,True,25.0,Win,,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,18,Obi Toppin,RA,5.5,5.84,1.055,6.16,More,More,False,5.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,18,Obi Toppin,REB,4.5,3.91,0.943,3.69,Less,Less,False,5.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,28,Oso Ighodaro,AST,2.5,2.6,1.159,3.01,More,More,False,3.0,Win,1.25,Win,1.25
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,28,Oso Ighodaro,PA,9.5,8.79,1.101,9.68,Less,More,True,7.0,Win,0.8064516129032258,Loss,
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,28,Oso Ighodaro,PR,12.5,11.43,1.029,11.76,Less,Less,False,8.0,Win,,Win,
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,28,Oso Ighodaro,PRA,15.5,14.03,1.052,14.76,Less,Less,False,11.0,Win,0.8771929824561403,Win,0.8771929824561403
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,28,Oso Ighodaro,PTS,6.5,6.19,1.078,6.67,Less,More,True,4.0,Win,0.8333333333333334,Loss,
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,28,Oso Ighodaro,RA,8.5,7.84,1.03,8.08,Less,Less,False,7.0,Win,,Win,
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,28,Oso Ighodaro,REB,6.5,5.24,0.971,5.09,Less,Less,False,4.0,Win,0.819672131147541,Win,0.819672131147541
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,20,Pascal Siakam,3PM,1.5,1.74,0.753,1.31,More,Less,True,1.0,Loss,-1.0,Win,1.05
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,20,Pascal Siakam,AST,3.5,3.74,0.883,3.3,More,Less,True,1.0,Loss,-1.0,Win,0.6896551724137931
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,20,Pascal Siakam,PA,25.5,26.3,0.883,23.23,More,Less,True,21.0,Loss,-1.0,Win,0.8695652173913043
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,20,Pascal Siakam,PR,27.5,27.8,0.894,24.86,More,Less,True,28.0,Win,0.8333333333333334,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,20,Pascal Siakam,PRA,30.5,31.54,0.893,28.16,More,Less,True,29.0,Loss,-1.0,Win,0.9523809523809523
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,20,Pascal Siakam,PTS,22.5,22.56,0.883,19.93,More,Less,True,20.0,Loss,-1.0,Win,0.8
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,20,Pascal Siakam,RA,8.5,8.98,0.919,8.25,More,Less,True,9.0,Win,0.8333333333333334,Loss,-1.0
+2026-12-23,IND@PHX,IND,Tyrese Haliburton,3,20,Pascal Siakam,REB,5.5,5.24,0.943,4.94,Less,Less,False,8.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,25,Ryan Dunn,3PM,0.5,0.74,1.176,0.87,More,More,False,0.0,Loss,-1.0,Loss,-1.0
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,25,Ryan Dunn,PR,9.5,9.28,1.14,10.58,Less,More,True,11.0,Loss,-1.0,Win,1.0
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,25,Ryan Dunn,PRA,10.5,10.47,1.115,11.68,Less,More,True,11.0,Loss,,Win,
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,25,Ryan Dunn,PTS,4.5,5.0,1.243,6.21,More,More,False,6.0,Win,0.9090909090909091,Win,0.9090909090909091
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,25,Ryan Dunn,RA,5.5,5.47,1.005,5.5,Less,More,True,5.0,Win,,Loss,-1.0
+2026-12-23,IND@PHX,PHX,Dillon Brooks,2,25,Ryan Dunn,REB,4.5,4.28,1.021,4.37,Less,Less,False,5.0,Loss,-1.0,Loss,-1.0
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,5,Kel'el Ware,3PM,1.5,1.18,1.021,1.2,Less,Less,False,1.0,Win,0.5405405405405406,Win,0.5405405405405406
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,5,Kel'el Ware,PA,15.5,17.03,1.153,19.64,More,More,False,21.0,Win,,Win,
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,5,Kel'el Ware,PR,24.5,25.09,1.077,27.02,More,More,False,38.0,Win,0.8695652173913043,Win,0.8695652173913043
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,5,Kel'el Ware,PRA,25.5,26.68,1.068,28.49,More,More,False,40.0,Win,,Win,
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,5,Kel'el Ware,PTS,14.5,15.44,1.181,18.23,More,More,False,19.0,Win,0.9433962264150944,Win,0.9433962264150944
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,5,Kel'el Ware,RA,10.5,11.24,0.945,10.62,More,More,False,21.0,Win,0.8620689655172413,Win,0.8620689655172413
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,5,Kel'el Ware,REB,9.5,9.65,0.945,9.12,More,Less,True,19.0,Win,0.8264462809917356,Loss,-1.0
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,3,Kyle Kuzma,3PM,1.5,1.56,0.891,1.39,More,Less,True,1.0,Loss,-1.0,Win,0.7407407407407407
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,3,Kyle Kuzma,AST,2.5,2.57,1.159,2.98,More,More,False,4.0,Win,1.15,Win,1.15
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,3,Kyle Kuzma,PA,15.5,16.94,0.966,16.37,More,More,False,27.0,Win,0.9090909090909091,Win,0.9090909090909091
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,3,Kyle Kuzma,PR,17.5,19.02,0.945,17.98,More,More,False,29.0,Win,0.8928571428571429,Win,0.8928571428571429
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,3,Kyle Kuzma,PRA,20.5,21.59,0.969,20.93,More,More,False,33.0,Win,1.0,Win,1.0
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,3,Kyle Kuzma,PTS,12.5,14.36,0.933,13.39,More,More,False,23.0,Win,0.8,Win,0.8
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,3,Kyle Kuzma,RA,6.5,7.23,1.035,7.48,More,More,False,10.0,Win,0.7633587786259542,Win,0.7633587786259542
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,3,Kyle Kuzma,REB,4.5,4.66,0.978,4.56,More,More,False,6.0,Win,0.9523809523809523,Win,0.9523809523809523
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,5,Ryan Rollins,3PM,1.5,2.15,1.431,3.08,More,More,False,2.0,Win,0.5813953488372093,Win,0.5813953488372093
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,5,Ryan Rollins,AST,5.5,5.57,0.995,5.54,More,More,False,4.0,Loss,-1.0,Loss,-1.0
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,5,Ryan Rollins,PA,21.5,22.25,1.124,25.01,More,More,False,25.0,Win,0.9433962264150944,Win,0.9433962264150944
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,5,Ryan Rollins,PR,20.5,21.27,1.12,23.82,More,More,False,26.0,Win,0.8695652173913043,Win,0.8695652173913043
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,5,Ryan Rollins,PRA,25.5,26.84,1.092,29.32,More,More,False,30.0,Win,0.8333333333333334,Win,0.8333333333333334
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,5,Ryan Rollins,PTS,15.5,16.68,1.174,19.58,More,More,False,21.0,Win,0.8,Win,0.8
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,5,Ryan Rollins,RA,9.5,10.16,0.985,10.01,More,More,False,9.0,Loss,-1.0,Loss,-1.0
+2026-12-23,MIN@MIL,MIL,Tyler Herro,3,5,Ryan Rollins,REB,4.5,4.59,0.976,4.48,More,Less,True,5.0,Win,1.06,Loss,-1.0
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,4,Aday Mara,PR,20.5,21.27,0.948,20.17,More,Less,True,32.0,Win,0.004166666666666667,Loss,-1.0
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,4,Aday Mara,PTS,13.5,12.78,0.991,12.67,Less,Less,False,25.0,Loss,,Loss,
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,4,Aday Mara,REB,8.5,8.49,0.89,7.56,Less,Less,False,7.0,Win,0.0202757502027575,Win,0.0202757502027575
+2026-12-23,OKC@NO,NO,Zion Williamson,0,23,Derik Queen,3PM,0.5,0.37,0.6,0.22,Less,Less,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,NO,Zion Williamson,0,23,Derik Queen,AST,2.5,2.14,1.006,2.15,Less,Less,False,3.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,NO,Zion Williamson,0,23,Derik Queen,PA,12.5,12.72,1.116,14.2,More,More,False,10.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,NO,Zion Williamson,0,23,Derik Queen,PR,15.5,17.56,1.077,18.91,More,More,False,13.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,NO,Zion Williamson,0,23,Derik Queen,PRA,24.5,19.7,1.066,21.0,Less,Less,False,16.0,Win,0.819672131147541,Win,0.819672131147541
+2026-12-23,OKC@NO,NO,Zion Williamson,0,23,Derik Queen,PTS,13.5,10.58,1.148,12.15,Less,Less,False,7.0,Win,0.9433962264150944,Win,0.9433962264150944
+2026-12-23,OKC@NO,NO,Zion Williamson,0,23,Derik Queen,RA,9.5,9.12,0.979,8.93,Less,Less,False,9.0,Win,0.008372404554588079,Win,0.008372404554588079
+2026-12-23,OKC@NO,NO,Zion Williamson,0,23,Derik Queen,REB,7.5,6.98,0.967,6.75,Less,Less,False,6.0,Win,1.05,Win,1.05
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,23,Isaiah Hartenstein,3PM,0.5,0.12,1.6,0.19,Less,Less,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,23,Isaiah Hartenstein,AST,3.5,3.83,1.201,4.6,More,More,False,6.0,Win,0.9615384615384616,Win,0.9615384615384616
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,23,Isaiah Hartenstein,PA,12.5,13.42,1.207,16.2,More,More,False,19.0,Win,0.8064516129032258,Win,0.8064516129032258
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,23,Isaiah Hartenstein,PR,20.5,21.19,1.069,22.66,More,More,False,24.0,Win,0.8403361344537815,Win,0.8403361344537815
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,23,Isaiah Hartenstein,PRA,24.5,25.03,1.089,27.25,More,More,False,30.0,Win,0.9433962264150944,Win,0.9433962264150944
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,23,Isaiah Hartenstein,PTS,9.5,9.59,1.209,11.6,More,More,False,13.0,Win,1.0,Win,1.0
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,23,Isaiah Hartenstein,RA,14.5,15.44,1.012,15.63,More,More,False,17.0,Win,0.7575757575757576,Win,0.7575757575757576
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,23,Isaiah Hartenstein,REB,11.5,11.6,0.952,11.04,More,Less,True,11.0,Loss,,Win,0.78125
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,24,Jared McCain,3PM,2.5,3.17,1.092,3.46,More,More,False,4.0,Win,0.020161290322580645,Win,0.020161290322580645
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,24,Jared McCain,AST,2.5,2.14,1.017,2.18,Less,Less,False,3.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,24,Jared McCain,PA,22.5,20.6,1.015,20.91,Less,Less,False,25.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,24,Jared McCain,PR,23.5,21.85,1.03,22.52,Less,Less,False,27.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,24,Jared McCain,PRA,26.5,23.99,1.029,24.7,Less,Less,False,30.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,24,Jared McCain,PTS,20.5,18.46,1.015,18.73,Less,Less,False,22.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,24,Jared McCain,RA,5.5,5.53,1.081,5.98,More,More,False,8.0,Win,1.16,Win,1.16
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,24,Jared McCain,REB,3.5,3.39,1.116,3.78,Less,More,True,5.0,Loss,-1.0,Win,1.48
+2026-12-23,OKC@NO,NO,Zion Williamson,0,23,Jeremiah Fears,3PM,1.5,1.29,0.938,1.21,Less,Less,False,2.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,NO,Zion Williamson,0,23,Jeremiah Fears,AST,5.5,4.61,0.892,4.11,Less,Less,False,6.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,NO,Zion Williamson,0,23,Jeremiah Fears,PA,22.5,19.28,1.115,21.49,Less,Less,False,30.0,Loss,,Loss,
+2026-12-23,OKC@NO,NO,Zion Williamson,0,23,Jeremiah Fears,PR,18.5,18.95,1.116,21.14,More,More,False,29.0,Win,0.004166666666666667,Win,0.004166666666666667
+2026-12-23,OKC@NO,NO,Zion Williamson,0,23,Jeremiah Fears,PRA,26.5,23.56,1.074,25.31,Less,Less,False,35.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,NO,Zion Williamson,0,23,Jeremiah Fears,PTS,16.5,14.67,1.18,17.31,Less,More,True,24.0,Loss,-1.0,Win,0.847457627118644
+2026-12-23,OKC@NO,NO,Zion Williamson,0,23,Jeremiah Fears,RA,9.5,8.89,0.894,7.95,Less,Less,False,11.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,NO,Zion Williamson,0,23,Jeremiah Fears,REB,3.5,4.28,0.897,3.84,More,More,False,5.0,Win,0.6329113924050633,Win,0.6329113924050633
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,32,Kenrich Williams,3PM,1.5,1.75,0.944,1.65,More,More,False,2.0,Win,0.9523809523809523,Win,0.9523809523809523
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,32,Kenrich Williams,AST,2.5,1.97,0.998,1.97,Less,Less,False,5.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,32,Kenrich Williams,PA,12.5,12.32,1.092,13.45,Less,More,True,15.0,Loss,-1.0,Win,0.9433962264150944
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,32,Kenrich Williams,PR,15.5,15.0,1.081,16.22,Less,More,True,18.0,Loss,-1.0,Win,0.008370302167908262
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,32,Kenrich Williams,PRA,17.5,16.96,1.072,18.18,Less,More,True,23.0,Loss,-1.0,Win,1.0
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,32,Kenrich Williams,PTS,10.5,10.35,1.11,11.49,Less,More,True,10.0,Win,0.8547008547008547,Loss,
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,32,Kenrich Williams,RA,7.5,6.61,1.018,6.73,Less,Less,False,13.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,32,Kenrich Williams,REB,4.5,4.65,1.025,4.77,More,More,False,8.0,Win,0.4716981132075472,Win,0.4716981132075472
+2026-12-23,OKC@NO,NO,Zion Williamson,0,19,Saddiq Bey,3PM,1.5,1.78,0.866,1.54,More,More,False,2.0,Win,0.6666666666666666,Win,0.6666666666666666
+2026-12-23,OKC@NO,NO,Zion Williamson,0,19,Saddiq Bey,AST,2.5,1.82,1.077,1.96,Less,Less,False,2.0,Win,0.7407407407407407,Win,0.7407407407407407
+2026-12-23,OKC@NO,NO,Zion Williamson,0,19,Saddiq Bey,PA,9.5,13.8,0.938,12.94,More,More,False,18.0,Win,0.004,Win,0.004
+2026-12-23,OKC@NO,NO,Zion Williamson,0,19,Saddiq Bey,PR,14.5,15.94,0.965,15.38,More,More,False,22.0,Win,0.008368200836820083,Win,0.008368200836820083
+2026-12-23,OKC@NO,NO,Zion Williamson,0,19,Saddiq Bey,PRA,20.5,17.75,0.976,17.32,Less,Less,False,24.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,NO,Zion Williamson,0,19,Saddiq Bey,PTS,13.5,11.98,0.918,11.0,Less,Less,False,16.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,NO,Zion Williamson,0,19,Saddiq Bey,RA,7.5,5.78,1.108,6.41,Less,Less,False,8.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,NO,Zion Williamson,0,19,Saddiq Bey,REB,3.5,3.96,1.123,4.45,More,More,False,6.0,Win,0.6410256410256411,Win,0.6410256410256411
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,21,Shai Gilgeous-Alexander,3PM,1.5,2.12,0.6,1.27,More,Less,True,3.0,Win,0.5813953488372093,Loss,-1.0
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,21,Shai Gilgeous-Alexander,AST,5.5,5.85,0.984,5.75,More,More,False,4.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,21,Shai Gilgeous-Alexander,PA,37.5,39.14,0.96,37.58,More,More,False,24.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,21,Shai Gilgeous-Alexander,PR,36.5,37.46,0.958,35.9,More,Less,True,24.0,Loss,-1.0,Win,0.78125
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,21,Shai Gilgeous-Alexander,PRA,42.5,43.31,0.962,41.68,More,Less,True,28.0,Loss,-1.0,Win,0.8695652173913043
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,21,Shai Gilgeous-Alexander,PTS,32.5,33.3,0.955,31.81,More,Less,True,20.0,Loss,-1.0,Win,0.9090909090909091
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,21,Shai Gilgeous-Alexander,RA,9.5,10.01,0.983,9.84,More,More,False,8.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,OKC,Ajay Mitchell,2,21,Shai Gilgeous-Alexander,REB,4.5,4.16,0.982,4.09,Less,Less,False,4.0,Win,0.6666666666666666,Win,0.6666666666666666
+2026-12-23,OKC@NO,NO,Zion Williamson,0,13,Yves Missi,AST,1.5,0.92,1.028,0.95,Less,Less,False,4.0,Loss,-1.0,Loss,-1.0
+2026-12-23,OKC@NO,NO,Zion Williamson,0,13,Yves Missi,PA,6.5,6.04,0.959,5.79,Less,Less,False,6.0,Win,0.004,Win,0.004
+2026-12-23,OKC@NO,NO,Zion Williamson,0,13,Yves Missi,PR,14.5,11.4,0.949,10.82,Less,Less,False,8.0,Win,0.008368200836820083,Win,0.008368200836820083
+2026-12-23,OKC@NO,NO,Zion Williamson,0,13,Yves Missi,PRA,14.5,12.32,0.957,11.79,Less,Less,False,12.0,Win,,Win,
+2026-12-23,OKC@NO,NO,Zion Williamson,0,13,Yves Missi,PTS,6.5,5.12,0.943,4.83,Less,Less,False,2.0,Win,0.8849557522123894,Win,0.8849557522123894
+2026-12-23,OKC@NO,NO,Zion Williamson,0,13,Yves Missi,RA,4.5,7.2,0.967,6.96,More,More,False,10.0,Win,0.004,Win,0.004
+2026-12-23,OKC@NO,NO,Zion Williamson,0,13,Yves Missi,REB,7.5,6.28,0.954,5.99,Less,Less,False,6.0,Win,0.746268656716418,Win,0.746268656716418
+2026-12-23,POR@BOS,POR,Ja Morant,0,13,Deni Avdija,3PM,1.5,2.16,1.232,2.66,More,More,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,POR@BOS,POR,Ja Morant,0,13,Deni Avdija,AST,6.5,6.38,0.954,6.08,Less,Less,False,9.0,Loss,-1.0,Loss,-1.0
+2026-12-23,POR@BOS,POR,Ja Morant,0,13,Deni Avdija,PA,30.5,30.86,1.073,33.11,More,More,False,36.0,Win,0.9259259259259259,Win,0.9259259259259259
+2026-12-23,POR@BOS,POR,Ja Morant,0,13,Deni Avdija,PR,30.5,31.33,1.037,32.48,More,More,False,39.0,Win,0.819672131147541,Win,0.819672131147541
+2026-12-23,POR@BOS,POR,Ja Morant,0,13,Deni Avdija,PRA,37.5,37.72,1.022,38.54,More,More,False,48.0,Win,0.8620689655172413,Win,0.8620689655172413
+2026-12-23,POR@BOS,POR,Ja Morant,0,13,Deni Avdija,PTS,23.5,24.48,1.11,27.16,More,More,False,27.0,Win,0.8620689655172413,Win,0.8620689655172413
+2026-12-23,POR@BOS,POR,Ja Morant,0,13,Deni Avdija,RA,13.5,13.24,0.897,11.88,Less,Less,False,21.0,Loss,-1.0,Loss,-1.0
+2026-12-23,POR@BOS,POR,Ja Morant,0,13,Deni Avdija,REB,7.5,6.85,0.854,5.85,Less,Less,False,12.0,Loss,-1.0,Loss,-1.0
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Donovan Clingan,3PM,0.5,0.82,1.251,1.03,More,More,False,1.0,Win,0.5555555555555556,Win,0.5555555555555556
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Donovan Clingan,AST,2.5,2.06,1.095,2.26,Less,Less,False,1.0,Win,0.5235602094240838,Win,0.5235602094240838
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Donovan Clingan,PA,12.5,12.88,1.097,14.13,More,More,False,10.0,Loss,-1.0,Loss,-1.0
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Donovan Clingan,PR,20.5,21.05,1.119,23.55,More,More,False,15.0,Loss,-1.0,Loss,-1.0
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Donovan Clingan,PRA,23.5,23.11,1.117,25.81,Less,More,True,16.0,Win,0.7407407407407407,Loss,-1.0
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Donovan Clingan,PTS,10.5,10.82,1.098,11.88,More,More,False,9.0,Loss,-1.0,Loss,-1.0
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Donovan Clingan,RA,12.5,12.29,1.133,13.93,Less,More,True,7.0,Win,0.8403361344537815,Loss,-1.0
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Donovan Clingan,REB,10.5,10.23,1.141,11.67,Less,More,True,6.0,Win,0.7692307692307693,Loss,-1.0
+2026-12-23,POR@BOS,POR,Ja Morant,0,9,Jayson Kent,3PM,1.5,1.66,0.928,1.54,More,More,False,0.0,Loss,-1.0,Loss,-1.0
+2026-12-23,POR@BOS,POR,Ja Morant,0,9,Jayson Kent,PR,9.5,9.33,0.935,8.72,Less,Less,False,2.0,Win,,Win,
+2026-12-23,POR@BOS,POR,Ja Morant,0,9,Jayson Kent,PRA,10.5,10.04,0.954,9.57,Less,Less,False,3.0,Win,0.8771929824561403,Win,0.8771929824561403
+2026-12-23,POR@BOS,POR,Ja Morant,0,9,Jayson Kent,PTS,6.5,6.92,0.955,6.61,More,More,False,0.0,Loss,,Loss,
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Jrue Holiday,3PM,2.5,2.45,1.295,3.17,Less,More,True,2.0,Win,0.5,Loss,-1.0
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Jrue Holiday,AST,5.5,4.96,1.07,5.31,Less,Less,False,5.0,Win,0.6666666666666666,Win,0.6666666666666666
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Jrue Holiday,PA,19.5,18.89,1.075,20.31,Less,More,True,20.0,Loss,-1.0,Win,0.8620689655172413
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Jrue Holiday,PR,18.5,17.82,1.045,18.61,Less,More,True,17.0,Win,0.9090909090909091,Loss,-1.0
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Jrue Holiday,PRA,23.5,22.78,1.05,23.91,Less,More,True,22.0,Win,0.8849557522123894,Loss,-1.0
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Jrue Holiday,PTS,14.5,13.93,1.077,15.01,Less,More,True,15.0,Loss,-1.0,Win,0.9615384615384616
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Jrue Holiday,RA,9.5,8.85,1.009,8.93,Less,Less,False,7.0,Win,0.8,Win,0.8
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Jrue Holiday,REB,4.5,3.89,0.946,3.68,Less,Less,False,2.0,Win,0.6578947368421053,Win,0.6578947368421053
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Scoot Henderson,3PM,2.5,2.16,0.872,1.88,Less,Less,False,1.0,Win,0.5494505494505495,Win,0.5494505494505495
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Scoot Henderson,AST,2.5,2.82,0.927,2.62,More,More,False,4.0,Win,0.819672131147541,Win,0.819672131147541
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Scoot Henderson,PA,17.5,16.87,0.95,16.02,Less,Less,False,11.0,Win,0.8,Win,0.8
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Scoot Henderson,PR,17.5,16.84,0.954,16.07,Less,Less,False,11.0,Win,0.8,Win,0.8
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Scoot Henderson,PRA,20.5,19.66,0.951,18.69,Less,Less,False,15.0,Win,0.8,Win,0.8
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Scoot Henderson,PTS,14.5,14.05,0.954,13.4,Less,Less,False,7.0,Win,0.8333333333333334,Win,0.8333333333333334
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Scoot Henderson,RA,5.5,5.61,0.943,5.29,More,Less,True,8.0,Win,0.9900990099009901,Loss,-1.0
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Scoot Henderson,REB,2.5,2.79,0.955,2.66,More,More,False,4.0,Win,0.7246376811594203,Win,0.7246376811594203
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Sidy Cissoko,3PM,1.5,1.29,1.517,1.96,Less,More,True,3.0,Loss,-1.0,Win,1.6
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Sidy Cissoko,AST,1.5,1.74,0.897,1.56,More,More,False,2.0,Win,0.8333333333333334,Win,0.8333333333333334
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Sidy Cissoko,PA,8.5,8.85,1.087,9.62,More,More,False,13.0,Win,0.8403361344537815,Win,0.8403361344537815
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Sidy Cissoko,PR,10.5,10.16,1.041,10.58,Less,More,True,12.0,Loss,-1.0,Win,0.8695652173913043
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Sidy Cissoko,PRA,12.5,11.9,1.019,12.13,Less,Less,False,14.0,Loss,-1.0,Loss,-1.0
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Sidy Cissoko,PTS,6.5,7.11,1.143,8.13,More,More,False,11.0,Win,0.8,Win,0.8
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Sidy Cissoko,REB,3.5,3.05,0.88,2.68,Less,Less,False,1.0,Win,0.8130081300813008,Win,0.8130081300813008
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Toumani Camara,3PM,2.5,3.05,0.731,2.23,More,Less,True,6.0,Win,0.6944444444444444,Loss,-1.0
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Toumani Camara,AST,1.5,1.72,1.032,1.77,More,More,False,2.0,Win,0.8,Win,0.8
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Toumani Camara,PA,15.5,15.34,0.85,13.05,Less,Less,False,27.0,Loss,-1.0,Loss,-1.0
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Toumani Camara,PR,17.5,18.07,0.889,16.07,More,Less,True,32.0,Win,0.8,Loss,-1.0
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Toumani Camara,PRA,19.5,19.79,0.899,17.8,More,Less,True,34.0,Win,0.8333333333333334,Loss,-1.0
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Toumani Camara,PTS,13.5,13.61,0.833,11.34,More,Less,True,25.0,Win,0.9259259259259259,Loss,-1.0
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Toumani Camara,RA,6.5,6.18,1.089,6.73,Less,More,True,9.0,Loss,-1.0,Win,1.16
+2026-12-23,POR@BOS,POR,Ja Morant,0,15,Toumani Camara,REB,4.5,4.46,1.111,4.96,Less,More,True,7.0,Loss,-1.0,Win,0.8620689655172413
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,9,Allen Graves,3PM,0.5,1.04,1.039,1.08,More,More,False,0.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,9,Allen Graves,PR,13.5,14.03,1.046,14.67,More,More,False,11.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,9,Allen Graves,PRA,13.5,14.78,1.031,15.24,More,More,False,12.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,9,Allen Graves,PTS,8.5,8.25,1.083,8.93,Less,More,True,3.0,Win,0.8695652173913043,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,9,Allen Graves,RA,5.5,6.53,0.971,6.34,More,More,False,9.0,Win,0.8064516129032258,Win,0.8064516129032258
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,9,Allen Graves,REB,4.5,5.78,0.992,5.74,More,More,False,8.0,Win,0.6666666666666666,Win,0.6666666666666666
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,8,Collin Murray-Boyles,3PM,0.5,0.6,1.027,0.62,More,More,False,1.0,Win,,Win,
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,8,Collin Murray-Boyles,AST,2.5,2.12,1.256,2.66,Less,More,True,4.0,Loss,-1.0,Win,0.9009009009009009
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,8,Collin Murray-Boyles,PA,17.5,16.82,1.175,19.77,Less,More,True,18.0,Loss,-1.0,Win,0.8264462809917356
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,8,Collin Murray-Boyles,PR,22.5,22.51,1.076,24.21,More,More,False,20.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,8,Collin Murray-Boyles,PRA,24.5,24.63,1.097,27.03,More,More,False,24.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,8,Collin Murray-Boyles,PTS,14.5,14.7,1.157,17.01,More,More,False,14.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,8,Collin Murray-Boyles,RA,9.5,9.93,1.026,10.19,More,More,False,10.0,Win,0.8333333333333334,Win,0.8333333333333334
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,8,Collin Murray-Boyles,REB,6.5,7.81,0.942,7.36,More,More,False,6.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,7,Immanuel Quickley,3PM,2.5,2.91,1.14,3.32,More,More,False,2.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,7,Immanuel Quickley,AST,6.5,6.53,1.022,6.67,More,More,False,4.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,7,Immanuel Quickley,PA,25.5,27.08,1.131,30.64,More,More,False,16.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,7,Immanuel Quickley,PR,22.5,25.21,1.104,27.83,More,More,False,16.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,7,Immanuel Quickley,PRA,29.5,31.74,1.085,34.43,More,More,False,20.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,7,Immanuel Quickley,PTS,18.5,20.55,1.173,24.11,More,More,False,12.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,7,Immanuel Quickley,RA,10.5,11.19,0.947,10.59,More,More,False,8.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,7,Immanuel Quickley,REB,3.5,4.66,0.834,3.89,More,More,False,4.0,Win,0.8,Win,0.8
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,10,Ja'Kobe Walter,3PM,1.5,2.25,1.145,2.58,More,More,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,10,Ja'Kobe Walter,AST,1.5,1.85,0.929,1.72,More,More,False,0.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,10,Ja'Kobe Walter,PA,12.5,14.09,1.058,14.91,More,More,False,5.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,10,Ja'Kobe Walter,PR,14.5,16.9,1.115,18.84,More,More,False,5.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,10,Ja'Kobe Walter,PRA,16.5,18.75,1.092,20.47,More,More,False,5.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,10,Ja'Kobe Walter,PTS,10.5,12.23,1.083,13.24,More,More,False,5.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,10,Ja'Kobe Walter,RA,5.5,6.52,1.11,7.24,More,More,False,0.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,10,Ja'Kobe Walter,REB,3.5,4.66,1.212,5.65,More,More,False,0.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,10,Jamal Shead,3PM,1.5,1.28,0.99,1.27,Less,Less,False,1.0,Win,0.4166666666666667,Win,0.4166666666666667
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,10,Jamal Shead,AST,5.5,6.05,1.057,6.39,More,More,False,4.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,10,Jamal Shead,PA,15.5,16.31,1.103,17.99,More,More,False,18.0,Win,0.9090909090909091,Win,0.9090909090909091
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,10,Jamal Shead,PR,11.5,12.81,1.083,13.87,More,More,False,16.0,Win,,Win,
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,10,Jamal Shead,PRA,17.5,18.85,1.073,20.22,More,More,False,20.0,Win,0.9523809523809523,Win,0.9523809523809523
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,10,Jamal Shead,PTS,8.5,10.26,1.139,11.69,More,More,False,14.0,Win,0.819672131147541,Win,0.819672131147541
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,10,Jamal Shead,RA,8.5,8.59,1.011,8.69,More,More,False,6.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,10,Jamal Shead,REB,2.5,2.54,0.885,2.25,More,Less,True,2.0,Loss,-1.0,Win,0.46511627906976744
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,8,R.J. Barrett,3PM,1.5,1.69,0.814,1.38,More,Less,True,2.0,Win,0.9803921568627451,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,8,R.J. Barrett,AST,3.5,3.43,1.066,3.66,Less,More,True,3.0,Win,1.04,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,8,R.J. Barrett,PA,24.5,26.22,0.968,25.38,More,More,False,22.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,8,R.J. Barrett,PR,26.5,29.65,0.981,29.09,More,More,False,22.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,8,R.J. Barrett,PRA,30.5,33.08,0.992,32.82,More,More,False,25.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,8,R.J. Barrett,PTS,20.5,22.78,0.949,21.63,More,More,False,19.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,8,R.J. Barrett,RA,9.5,10.3,1.083,11.16,More,More,False,6.0,Loss,-1.0,Loss,-1.0
+2026-12-23,TOR@MEM,TOR,Scottie Barnes,3,8,R.J. Barrett,REB,5.5,6.87,1.096,7.53,More,More,False,3.0,Loss,-1.0,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Ace Bailey,3PM,1.5,2.05,1.175,2.41,More,More,False,2.0,Win,0.6097560975609756,Win,0.6097560975609756
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Ace Bailey,AST,1.5,1.84,1.003,1.85,More,More,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Ace Bailey,PA,15.5,15.56,1.06,16.5,More,More,False,23.0,Win,0.8771929824561403,Win,0.8771929824561403
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Ace Bailey,PR,18.5,18.49,1.013,18.72,Less,More,True,25.0,Loss,-1.0,Win,0.9523809523809523
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Ace Bailey,PRA,20.5,20.33,1.012,20.57,Less,More,True,26.0,Loss,-1.0,Win,0.9345794392523364
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Ace Bailey,PTS,13.5,13.72,1.068,14.65,More,More,False,22.0,Win,0.8928571428571429,Win,0.8928571428571429
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Ace Bailey,RA,6.5,6.62,0.907,6.01,More,Less,True,4.0,Loss,-1.0,Win,0.8403361344537815
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Ace Bailey,REB,4.5,4.77,0.875,4.17,More,Less,True,3.0,Loss,-1.0,Win,0.8620689655172413
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Brice Sensabaugh,3PM,1.5,2.08,0.945,1.96,More,More,False,2.0,Win,0.6369426751592356,Win,0.6369426751592356
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Brice Sensabaugh,PA,13.5,14.06,1.009,14.18,More,More,False,8.0,Loss,,Loss,
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Brice Sensabaugh,PR,14.5,16.07,1.041,16.72,More,More,False,10.0,Loss,-1.0,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Brice Sensabaugh,PRA,17.5,17.77,1.026,18.23,More,More,False,10.0,Loss,,Loss,
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Brice Sensabaugh,PTS,10.5,12.36,1.026,12.68,More,More,False,8.0,Loss,-1.0,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Brice Sensabaugh,RA,5.5,5.4,1.025,5.54,Less,More,True,2.0,Win,,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Brice Sensabaugh,REB,3.5,3.71,1.089,4.04,More,More,False,2.0,Loss,-1.0,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Jaren Jackson Jr,3PM,0.5,1.04,0.942,0.98,More,More,False,0.0,Loss,-1.0,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Jaren Jackson Jr,AST,1.5,1.2,0.924,1.11,Less,Less,False,1.0,Win,0.6578947368421053,Win,0.6578947368421053
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Jaren Jackson Jr,PA,14.5,12.9,1.016,13.11,Less,Less,False,9.0,Win,0.9523809523809523,Win,0.9523809523809523
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Jaren Jackson Jr,PR,17.5,15.15,1.018,15.42,Less,Less,False,13.0,Win,0.8771929824561403,Win,0.8771929824561403
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Jaren Jackson Jr,PRA,19.5,16.35,1.009,16.5,Less,Less,False,14.0,Win,0.8264462809917356,Win,0.8264462809917356
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Jaren Jackson Jr,PTS,13.5,11.71,1.028,12.03,Less,Less,False,8.0,Win,0.8333333333333334,Win,0.8333333333333334
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Jaren Jackson Jr,RA,5.5,4.64,0.967,4.49,Less,Less,False,6.0,Loss,-1.0,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Jaren Jackson Jr,REB,4.5,3.44,0.985,3.39,Less,Less,False,5.0,Loss,-1.0,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Jaxson Hayes,PA,9.5,9.32,0.977,9.1,Less,Less,False,12.0,Loss,-1.0,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Jaxson Hayes,PR,12.5,13.47,0.959,12.92,More,More,False,17.0,Win,0.7692307692307693,Win,0.7692307692307693
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Jaxson Hayes,PRA,15.5,14.87,0.97,14.42,Less,Less,False,18.0,Loss,-1.0,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Jaxson Hayes,PTS,7.5,7.92,0.961,7.61,More,More,False,11.0,Win,0.8403361344537815,Win,0.8403361344537815
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Jaxson Hayes,RA,7.5,6.95,0.98,6.81,Less,Less,False,7.0,Win,0.8403361344537815,Win,0.8403361344537815
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Jaxson Hayes,REB,5.5,5.55,0.957,5.31,More,Less,True,6.0,Win,1.05,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Jusuf Nurkic,3PM,0.5,0.42,0.883,0.37,Less,Less,False,0.0,Win,0.7092198581560284,Win,0.7092198581560284
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Jusuf Nurkic,AST,5.5,4.5,0.921,4.15,Less,Less,False,6.0,Loss,-1.0,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Jusuf Nurkic,PA,12.5,11.87,0.935,11.1,Less,Less,False,12.0,Win,0.8849557522123894,Win,0.8849557522123894
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Jusuf Nurkic,PR,15.5,15.05,0.964,14.5,Less,Less,False,8.0,Win,0.8,Win,0.8
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Jusuf Nurkic,PRA,20.5,19.55,0.95,18.58,Less,Less,False,14.0,Win,0.8695652173913043,Win,0.8695652173913043
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Jusuf Nurkic,PTS,6.5,7.37,0.95,7.0,More,More,False,6.0,Loss,-1.0,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Jusuf Nurkic,RA,13.5,12.18,0.95,11.58,Less,Less,False,8.0,Win,0.8695652173913043,Win,0.8695652173913043
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Jusuf Nurkic,REB,8.5,7.68,0.976,7.49,Less,Less,False,2.0,Win,0.684931506849315,Win,0.684931506849315
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Keyonte George,3PM,2.5,2.42,0.992,2.4,Less,Less,False,1.0,Win,0.6172839506172839,Win,0.6172839506172839
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Keyonte George,AST,6.5,6.16,1.015,6.26,Less,Less,False,17.0,Loss,-1.0,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Keyonte George,PA,24.5,25.56,0.977,24.97,More,More,False,34.0,Win,0.8064516129032258,Win,0.8064516129032258
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Keyonte George,PR,21.5,22.88,0.966,22.1,More,More,False,23.0,Win,0.8,Win,0.8
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Keyonte George,PRA,28.5,29.05,0.977,28.37,More,Less,True,40.0,Win,0.8333333333333334,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Keyonte George,PTS,17.5,19.4,0.964,18.71,More,More,False,17.0,Loss,-1.0,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Keyonte George,RA,10.5,9.64,1.001,9.65,Less,Less,False,23.0,Loss,-1.0,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Keyonte George,REB,3.5,3.48,0.975,3.39,Less,Less,False,6.0,Loss,-1.0,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Lauri Markkanen,3PM,2.5,2.83,0.988,2.8,More,More,False,7.0,Win,0.6024096385542169,Win,0.6024096385542169
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Lauri Markkanen,AST,1.5,1.57,1.11,1.74,More,More,False,1.0,Loss,-1.0,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Lauri Markkanen,PA,20.5,19.58,0.978,19.14,Less,Less,False,31.0,Loss,-1.0,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Lauri Markkanen,PR,25.5,23.74,0.978,23.22,Less,Less,False,35.0,Loss,-1.0,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Lauri Markkanen,PRA,27.5,25.31,0.986,24.97,Less,Less,False,36.0,Loss,-1.0,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Lauri Markkanen,PTS,18.5,18.01,0.966,17.39,Less,Less,False,30.0,Loss,-1.0,Loss,-1.0
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Lauri Markkanen,RA,8.5,7.3,1.034,7.54,Less,Less,False,6.0,Win,0.6896551724137931,Win,0.6896551724137931
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Lauri Markkanen,REB,6.5,5.73,1.014,5.81,Less,Less,False,5.0,Win,0.6666666666666666,Win,0.6666666666666666
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Svi Mykhailiuk,3PM,1.5,1.6,0.955,1.53,More,More,False,2.0,Win,0.9090909090909091,Win,0.9090909090909091
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Svi Mykhailiuk,PRA,10.5,10.65,0.913,9.72,More,Less,True,10.0,Loss,,Win,0.8620689655172413
+2026-12-23,UTAH@NY,UTAH,Darryn Peterson,3,3,Svi Mykhailiuk,PTS,6.5,6.94,0.896,6.22,More,Less,True,6.0,Loss,-1.0,Win,0.8695652173913043
