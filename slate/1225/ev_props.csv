@@ -10,7 +10,7 @@ price                        100
 ev                         0.206
 mean                        9.21
 where     Kalshi / Novig / books
-Name: 13, dtype: object>",Kalshi / Novig / books,105,08:21,0.216,toward,EV+ now
+Name: 10, dtype: object>",Kalshi / Novig / books,105,08:21,0.216,toward,EV+ now
 DEN@GS,DEN,Jamal Murray,AST,6.5,Less,0.627,-114.0,0.177,"<bound method Series.mean of game                     DEN@GS
 team                        DEN
 player             Jamal Murray
@@ -22,45 +22,31 @@ price                      -114
 ev                        0.177
 mean                       5.26
 where     PrizePicks / Underdog
-Name: 8, dtype: object>",PrizePicks / Underdog,-106,08:21,0.18,toward,EV+ now
-SA@NY,NY,Mikal Bridges,BLK,0.5,More,0.472,142.0,0.143,"<bound method Series.mean of game                       SA@NY
-team                          NY
-player             Mikal Bridges
-stat                         BLK
+Name: 5, dtype: object>",PrizePicks / Underdog,-106,08:21,0.18,toward,EV+ now
+DEN@GS,DEN,Nikola Jokic,RA,19.5,Less,0.565,100.0,0.13,"<bound method Series.mean of game                      DEN@GS
+team                         DEN
+player              Nikola Jokic
+stat                          RA
+line                        19.5
+side                        Less
+p                          0.565
+price                        100
+ev                          0.13
+mean                        18.4
+where     Kalshi / Novig / books
+Name: 11, dtype: object>",Kalshi / Novig / books,100,15:23,0.13,flat,EV+ now
+DEN@GS,GS,Charles Bassey,STL,0.5,More,0.397,182.0,0.12,"<bound method Series.mean of game                      DEN@GS
+team                          GS
+player            Charles Bassey
+stat                         STL
 line                         0.5
 side                        More
-p                          0.472
-price                        142
-ev                         0.143
-mean                        0.71
+p                          0.397
+price                        182
+ev                          0.12
+mean                        0.57
 where     Kalshi / Novig / books
-Name: 3, dtype: object>",Kalshi / Novig / books,145,08:21,0.143,toward,EV+ now
-SA@NY,NY,OG Anunoby,BLK,0.5,More,0.531,115.0,0.141,"<bound method Series.mean of game                       SA@NY
-team                          NY
-player                OG Anunoby
-stat                         BLK
-line                         0.5
-side                        More
-p                          0.531
-price                        115
-ev                         0.141
-mean                        0.82
-where     Kalshi / Novig / books
-Name: 2, dtype: object>",Kalshi / Novig / books,116,08:21,0.136,flat,EV+ now
-DEN@GS,DEN,Nikola Jokic,RA,19.5,Less,0.565,100.0,0.13,18.4,Kalshi / Novig / books,100,15:23,0.13,flat,EV+ now
-MIA@BOS,BOS,Derrick White,BLK,0.5,More,0.449,148.0,0.114,"<bound method Series.mean of game                     MIA@BOS
-team                         BOS
-player             Derrick White
-stat                         BLK
-line                         0.5
-side                        More
-p                          0.449
-price                        148
-ev                         0.114
-mean                        0.66
-where     Kalshi / Novig / books
-Name: 2, dtype: object>",Kalshi / Novig / books,146,08:21,0.124,flat,EV+ now
-DEN@GS,GS,Charles Bassey,STL,0.5,More,0.397,182.0,0.12,0.57,Kalshi / Novig / books,182,15:23,0.12,flat,EV+ now
+Name: 13, dtype: object>",Kalshi / Novig / books,182,15:23,0.12,flat,EV+ now
 OKC@MIN,MIN,Jaden McDaniels,BLK,0.5,More,0.645,-135.0,0.123,"<bound method Series.mean of game                OKC@MIN
 team                    MIN
 player      Jaden McDaniels
@@ -72,7 +58,7 @@ price                  -135
 ev                    0.123
 mean                   1.39
 where     Kalshi / Underdog
-Name: 7, dtype: object>",Kalshi / Underdog,-137,09:31,0.114,flat,EV+ now
+Name: 4, dtype: object>",Kalshi / Underdog,-137,09:31,0.114,flat,EV+ now
 OKC@MIN,MIN,Ayo Dosunmu,BLK,0.5,More,0.416,164.0,0.099,0.59,Kalshi / Novig / books,164,13:23,0.099,flat,EV+ now
 PHI@LAL,LAL,Jake LaRavia,RA,6.5,More,0.555,-101.0,0.104,7.47,PrizePicks / Underdog,-101,13:23,0.098,flat,EV+ now
 OKC@MIN,MIN,Jonathan Kuminga,BLK,0.5,More,0.514,,,"<bound method Series.mean of game                     OKC@MIN
@@ -87,6 +73,43 @@ ev                         0.204
 mean                        0.76
 where     Kalshi / Novig / books
 Name: 13, dtype: object>",Kalshi / Novig / books,138,08:21,0.226,off,kept
+SA@NY,NY,Mikal Bridges,BLK,0.5,More,0.472,,,"<bound method Series.mean of game                       SA@NY
+team                          NY
+player             Mikal Bridges
+stat                         BLK
+line                         0.5
+side                        More
+p                          0.472
+price                        142
+ev                         0.143
+mean                        0.71
+where     Kalshi / Novig / books
+Name: 3, dtype: object>",Kalshi / Novig / books,145,08:21,0.143,off,kept
+SA@NY,NY,OG Anunoby,BLK,0.5,More,0.531,,,"<bound method Series.mean of game                       SA@NY
+team                          NY
+player                OG Anunoby
+stat                         BLK
+line                         0.5
+side                        More
+p                          0.531
+price                        115
+ev                         0.141
+mean                        0.82
+where     Kalshi / Novig / books
+Name: 2, dtype: object>",Kalshi / Novig / books,116,08:21,0.136,off,kept
+MIA@BOS,BOS,Derrick White,BLK,0.5,More,0.449,,,"<bound method Series.mean of game                     MIA@BOS
+team                         BOS
+player             Derrick White
+stat                         BLK
+line                         0.5
+side                        More
+p                          0.449
+price                        148
+ev                         0.114
+mean                        0.66
+where     Kalshi / Novig / books
+Name: 2, dtype: object>",Kalshi / Novig / books,146,08:21,0.124,off,kept
+SA@NY,NY,Josh Hart,RA,11.5,Less,0.553,,,10.84,Kalshi / Novig / books,104,08:21,0.113,off,kept
 DEN@GS,DEN,Nikola Jokic,REB,10.5,Less,0.563,104.0,0.149,"<bound method Series.mean of game                      DEN@GS
 team                         DEN
 player              Nikola Jokic
@@ -98,5 +121,4 @@ price                        104
 ev                         0.149
 mean                        9.78
 where     Kalshi / Novig / books
-Name: 11, dtype: object>",Kalshi / Novig / books,100,08:21,0.148,against,EV+ now
-SA@NY,NY,Josh Hart,RA,11.5,Less,0.553,0.0,,10.84,Kalshi / Novig / books,104,08:21,0.113,against,kept
+Name: 8, dtype: object>",Kalshi / Novig / books,100,08:21,0.148,against,EV+ now
