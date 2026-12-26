@@ -30,7 +30,8 @@ function startCourt(card,res,extras=[],led=[],calls={}){
   const A=rec(led), B=rec(led.filter(r=>r.date>=RULE));
   const slot=(title,r,x,line)=>r?{title,name:last(r.player),line,big:pct(r.kind?r.model:chance(r)),res:x&&x.result||''}:{title,name:'None yet',line:'',big:'',res:''};
   court.board={rec:led.length?[A[0]+' this season',A[1],B[0]+' since Dec 17',B[1],head]:[head],
-    a:slot(pending?'Top play, pending review':'Top play',top,top&&res[top.player+top.stat],top?call(top):''),b:slot('30-point watch',boom,boom,'30+ points'),ai:top?rows.indexOf(top):-1,bi:boom?rows.indexOf(boom):-1};
+    a:slot(pending?'Top play, pending review':'Top play',top,top&&res[top.player+top.stat],top?call(top):''),b:slot('30-point watch',boom,boom,'30+ points'),ai:top?rows.indexOf(top):-1,bi:boom?rows.indexOf(boom):-1,off:NO_NBA!==null&&NO_NBA===day};
+  if(court.board.off) $('#ht').textContent='There is no NBA today, enjoy your day :)';
   try{ court.ready||build(); court.jumbo.draw(); layout(rows,g,skip); }catch(e){ console.warn('court off',e); labs.textContent=''; }
   court.pick=pick; pick(0);
 }
@@ -345,13 +346,15 @@ function jumbotron(T,S){
   const screen=add(10,3.44,0,-.46,.01,flat({map:tm}),0),strip=add(10,.86,0,1.75,.01,flat({map:tt}),0);add(10,.05,0,1.29,.02,flat({color:'#f5b52e'}),0);
   const fit=(x,t,w,s,wt=900)=>{do{x.font=`${wt} ${s}px ${F}`;s-=3}while(x.measureText(t).width>w&&s>24)};
   const draw=()=>{const B=court.board;if(!B)return;let x=main.getContext('2d');x.textBaseline='alphabetic';
-    [[B.a,0,'#a30d33'],[B.b,640,'#191113']].forEach(([p,X,bg])=>{x.fillStyle=bg;x.fillRect(X,0,640,440);x.fillStyle='#ffd98a';x.textAlign='left';fit(x,p.title,560,62,700);x.fillText(p.title,X+34,74);
+    if(B.off){x.fillStyle='#191113';x.fillRect(0,0,1280,440);x.textAlign='center';x.fillStyle='#fff';fit(x,'There is no NBA today',1180,170);x.fillText('There is no NBA today',640,200);
+      x.fillStyle='#f5b52e';fit(x,'enjoy your day :)',1100,130);x.fillText('enjoy your day :)',640,360);tm.needsUpdate=true}else
+    {[[B.a,0,'#a30d33'],[B.b,640,'#191113']].forEach(([p,X,bg])=>{x.fillStyle=bg;x.fillRect(X,0,640,440);x.fillStyle='#ffd98a';x.textAlign='left';fit(x,p.title,560,62,700);x.fillText(p.title,X+34,74);
       x.fillStyle='#fff';fit(x,p.name,572,130);x.fillText(p.name,X+34,192);
       x.fillStyle='#fff';fit(x,p.line,572,78,700);x.fillText(p.line,X+34,280);
       if(p.res==='Win'||p.res==='Loss'){x.fillStyle=p.res==='Win'?'#ffd75e':'#ffc4b8';x.font=`900 84px ${F}`;x.fillText(p.res==='Win'?'Made it':'Missed',X+34,406)}
       else if(p.big){x.fillStyle='#f3e6e3';x.font=`700 54px ${F}`;x.fillText(p.res?'Did not play':'Model chance',X+34,400)}
       if(p.big){x.fillStyle='#f5b52e';x.textAlign='right';x.font=`900 142px ${F}`;x.fillText(p.big,X+610,408)}});
-    x.fillStyle='#0d090a';x.fillRect(636,0,8,440);tm.needsUpdate=true;
+    x.fillStyle='#0d090a';x.fillRect(636,0,8,440);tm.needsUpdate=true}
     x=good.getContext('2d');x.fillStyle='#f5b52e';x.fillRect(0,0,1280,440);x.fillStyle='#1a0f05';x.textAlign='center';x.font=`900 330px ${F}`;x.fillText("IT'S GOOD",640,338);tg.needsUpdate=true;
     x=tick.getContext('2d');x.fillStyle='#0d090a';x.fillRect(0,0,2048,96);x.textAlign='left';x.textBaseline='middle';
     let s=84,W;const gap=46;do{x.font=`900 ${s}px ${F}`;W=B.rec.reduce((a,t)=>a+x.measureText(t).width+gap*(/^[+−]/.test(t)?.6:1.6),0);s-=2}while(W>2048);

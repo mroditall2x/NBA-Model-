@@ -97,7 +97,7 @@ footer{padding:22px 16px 30px;text-align:center;font-size:14px;color:#d6c6c4}
 <footer>Model output, not a promise. Every graded pick stays on the record.</footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="court.js?v=8"></script>
+<script src="court.js?v=9"></script>
 <script>
 const REPO='mroditall2x/NBA-Model-', LIVE=/github\.io$/.test(location.hostname), RAW=LIVE?`https://raw.githubusercontent.com/${REPO}/main/`:'data/'; // off GitHub it reads the saved copy in data/
 const RULE='2026-12-17'; // first card under the new rules
@@ -376,7 +376,16 @@ function go(t,push){tab=t; const g=GROUPS.find(x=>x[1].some(y=>y[0]===t))||GROUP
 document.addEventListener('click',e=>{const b=e.target.closest('#nav button,#sub button');if(b)go(b.dataset.t,true)});
 addEventListener('hashchange',()=>{const t=location.hash.slice(1);if(t!==tab&&GROUPS.some(g=>g[1].some(y=>y[0]===t)))go(t)});
 $('#day').onchange=e=>{day=e.target.value;render()};
-days().then(ds=>{$('#day').innerHTML=ds.map(d=>`<option value="${d}">${label(d)}</option>`).join('');day=ds[0];const t=location.hash.slice(1);go(GROUPS.some(g=>g[1].some(y=>y[0]===t))?t:'card')})
+// No NBA today (Deon 12/26): no slate folder for today and ESPN's scoreboard has no games = the Jumbotron says so.
+let NO_NBA=null;
+async function noNbaToday(latest){
+  try{const t=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Chicago',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()).replace(/-/g,'');
+    if(latest===t.slice(4)) return false;
+    const r=await fetch(`https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=${t}`); if(!r.ok) return false;
+    const j=await r.json(); return Array.isArray(j.events)&&j.events.length===0;
+  }catch(e){return false}
+}
+days().then(async ds=>{$('#day').innerHTML=ds.map(d=>`<option value="${d}">${label(d)}</option>`).join('');day=ds[0];if(LIVE&&await noNbaToday(ds[0]))NO_NBA=ds[0];const t=location.hash.slice(1);go(GROUPS.some(g=>g[1].some(y=>y[0]===t))?t:'card')})
   .catch(e=>{console.error(e);V.innerHTML='<div class="empty">Could not reach GitHub. Try again in a minute.</div>'});
 </script>
 </body>
