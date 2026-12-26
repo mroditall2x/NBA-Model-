@@ -203,6 +203,13 @@ try:
     for _g in json.load(open(f'{D}/lines.json'))['games']:
         if _dt.datetime.fromisoformat(_g['commence'].replace('Z','+00:00'))<_dt.datetime.now(_dt.timezone.utc): _started.add(f"{_g['away']}@{_g['home']}")
 except Exception: pass
+# 12/26 fix: a finished game drops out of the odds feed (lines.json), so it was never marked started and its
+# posted picks fell off card.csv (Will Riley PTS O8.5, POR@WSH, vanished at 16:46 and was not graded).
+# Any game on the posted card that is no longer in the feed counts as started, so its rows are kept.
+try:
+    _live={f"{_g['away']}@{_g['home']}" for _g in json.load(open(f'{D}/lines.json'))['games']}
+    if os.path.exists(f'{D}/card.csv'): _started|=set(pd.read_csv(f'{D}/card.csv').game)-_live
+except Exception: pass
 # 12/11 shadow tag: 'pass' / 'skip' = would the shadow rule (market + k*(model-market)) still take this pick. Tracking only.
 try:
     from shadow import tag as _stag; card['shadow']=_stag(card).values
