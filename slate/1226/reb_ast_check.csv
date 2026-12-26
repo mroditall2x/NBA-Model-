@@ -130,7 +130,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-26,MEM@LAC,LAC,Brandon Ingram,RA,8.5,Less,10,5.0,8.7,0.538,F,MEM,0.975,False,False,OK,,cleared 8.5 RA in 5 of last 10
 2026-12-26,MEM@LAC,LAC,Aaron Gordon,RA,8.5,Less,10,4.0,7.8,0.36,F,MEM,0.975,False,False,OK,,cleared 8.5 RA in 4 of last 10
 2026-12-26,MEM@LAC,LAC,Keaton Wagler,RA,7.5,Less,10,1.0,5.4,0.286,G,MEM,0.929,False,False,OK,,cleared 7.5 RA in 1 of last 10
-2026-12-26,MEM@LAC,MEM,Kris Murray,RA,5.5,Less,10,7.0,7.4,0.357,F,LAC,1.109,True,False,SKIP,clears this line often: 7 of 10; LAC gives up a lot of REB to Fs (lean against Under),cleared 5.5 RA in 7 of last 10
+2026-12-26,MEM@LAC,MEM,Kris Murray,RA,5.5,More,10,7.0,7.4,0.357,F,LAC,1.109,True,False,,,cleared 5.5 RA in 7 of last 10
 2026-12-26,MEM@LAC,LAC,Brook Lopez,RA,5.5,Less,10,5.0,6.1,0.621,C,MEM,0.88,False,False,OK,,cleared 5.5 RA in 5 of last 10
 2026-12-26,MEM@LAC,LAC,Kobe Sanders,RA,4.5,Less,10,2.0,3.1,0.321,G,MEM,0.929,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 4.5 RA in 2 of last 10
 2026-12-26,MEM@LAC,MEM,Jaylen Wells,RA,4.5,Less,10,6.0,4.8,0.562,F,LAC,1.109,True,False,SKIP,clears this line often: 6 of 10; LAC gives up a lot of REB to Fs (lean against Under),cleared 4.5 RA in 6 of last 10
@@ -141,40 +141,6 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-26,MEM@LAC,MEM,Kris Murray,AST,1.5,More,10,6.0,2.3,0.393,F,LAC,1.109,True,False,,,cleared 1.5 AST in 6 of last 10
 2026-12-26,MEM@LAC,MEM,Jerami Grant,REB,1.5,More,10,4.0,1.6,0.5,F,LAC,1.109,True,False,,,cleared 1.5 REB in 4 of last 10
 2026-12-26,MEM@LAC,LAC,Brook Lopez,AST,1.5,Less,10,5.0,1.5,0.414,C,MEM,0.88,False,False,OK,,cleared 1.5 AST in 5 of last 10
-2026-12-26,POR@WSH,WSH,Trae Young,AST,8.5,More,10,7.0,9.2,0.581,G,POR,0.947,False,False,,,cleared 8.5 AST in 7 of last 10
-2026-12-26,POR@WSH,POR,Deni Avdija,AST,6.5,Less,10,6.0,7.4,0.5,F,WSH,1.013,False,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 6.5 AST in 6 of last 10
-2026-12-26,POR@WSH,POR,Ja Morant,AST,5.5,Less,10,4.0,5.4,0.429,G,WSH,1.082,True,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 5.5 AST in 4 of last 10
-2026-12-26,POR@WSH,POR,Jrue Holiday,AST,4.5,Less,10,8.0,5.3,0.6,G,WSH,1.082,True,True,SKIP,clears this line often: 8 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 4.5 AST in 8 of last 10
-2026-12-26,POR@WSH,WSH,AJ Dybantsa,AST,3.5,Less,10,5.0,3.3,0.37,F,POR,1.012,False,False,OK,,cleared 3.5 AST in 5 of last 10
-2026-12-26,POR@WSH,POR,Scoot Henderson,AST,2.5,Less,10,5.0,2.5,0.367,G,WSH,1.082,True,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 2.5 AST in 5 of last 10
-2026-12-26,POR@WSH,POR,Donovan Clingan,AST,1.5,More,10,6.0,2.0,0.633,C,WSH,1.107,True,True,,,cleared 1.5 AST in 6 of last 10
-2026-12-26,POR@WSH,WSH,Alex Sarr,AST,1.5,More,10,8.0,2.0,0.567,C,POR,1.037,False,True,,,cleared 1.5 AST in 8 of last 10
-2026-12-26,POR@WSH,POR,Toumani Camara,AST,1.5,Less,10,6.0,1.6,0.467,F,WSH,1.013,False,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 1.5 AST in 6 of last 10
-2026-12-26,POR@WSH,POR,Donovan Clingan,REB,10.5,Less,10,3.0,9.7,0.533,C,WSH,1.107,True,True,OK,WSH gives up a lot of REB to Cs (lean against Under),cleared 10.5 REB in 3 of last 10
-2026-12-26,POR@WSH,POR,Deni Avdija,REB,7.5,Less,10,8.0,9.2,0.5,F,WSH,1.013,False,True,SKIP,clears this line often: 8 of 10,cleared 7.5 REB in 8 of last 10
-2026-12-26,POR@WSH,WSH,Alex Sarr,REB,7.5,Less,10,2.0,5.5,0.4,C,POR,1.037,False,True,OK,,cleared 7.5 REB in 2 of last 10
-2026-12-26,POR@WSH,WSH,AJ Dybantsa,REB,7.5,More,10,5.0,7.7,0.444,F,POR,1.012,False,False,,,cleared 7.5 REB in 5 of last 10
-2026-12-26,POR@WSH,POR,Toumani Camara,REB,4.5,Less,10,5.0,5.1,0.467,F,WSH,1.013,False,True,OK,,cleared 4.5 REB in 5 of last 10
-2026-12-26,POR@WSH,POR,Jrue Holiday,REB,3.5,More,10,5.0,4.6,0.56,G,WSH,1.082,True,True,,,cleared 3.5 REB in 5 of last 10
-2026-12-26,POR@WSH,POR,Ja Morant,REB,2.5,More,10,7.0,3.1,0.643,G,WSH,1.082,True,True,,,cleared 2.5 REB in 7 of last 10
-2026-12-26,POR@WSH,POR,Sidy Cissoko,REB,2.5,More,10,6.0,3.3,0.733,G,WSH,1.082,True,True,,,cleared 2.5 REB in 6 of last 10
-2026-12-26,POR@WSH,POR,Scoot Henderson,REB,2.5,More,10,9.0,3.0,0.533,G,WSH,1.082,True,True,,,cleared 2.5 REB in 9 of last 10
-2026-12-26,POR@WSH,WSH,Trae Young,REB,2.5,More,10,5.0,2.7,0.452,G,POR,0.947,False,False,,,cleared 2.5 REB in 5 of last 10
-2026-12-26,POR@WSH,POR,Deni Avdija,RA,14.5,Less,10,6.0,16.6,0.357,F,WSH,1.013,False,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 14.5 RA in 6 of last 10
-2026-12-26,POR@WSH,POR,Donovan Clingan,RA,12.5,Less,10,5.0,11.7,0.533,C,WSH,1.107,True,True,OK,WSH gives up a lot of REB to Cs (lean against Under); teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 12.5 RA in 5 of last 10
-2026-12-26,POR@WSH,WSH,Trae Young,RA,11.5,More,10,7.0,11.9,0.613,G,POR,0.947,False,False,,,cleared 11.5 RA in 7 of last 10
-2026-12-26,POR@WSH,WSH,AJ Dybantsa,RA,10.5,More,10,5.0,11.0,0.407,F,POR,1.012,False,False,,,cleared 10.5 RA in 5 of last 10
-2026-12-26,POR@WSH,WSH,Alex Sarr,RA,9.5,Less,10,1.0,7.5,0.267,C,POR,1.037,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 9.5 RA in 1 of last 10
-2026-12-26,POR@WSH,POR,Ja Morant,RA,9.5,Less,10,4.0,8.5,0.429,G,WSH,1.082,True,True,OK,WSH gives up a lot of REB to Gs (lean against Under); teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 9.5 RA in 4 of last 10
-2026-12-26,POR@WSH,POR,Jrue Holiday,RA,8.5,Less,10,6.0,9.9,0.48,G,WSH,1.082,True,True,SKIP,clears this line often: 6 of 10; WSH gives up a lot of REB to Gs (lean against Under); teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 8.5 RA in 6 of last 10
-2026-12-26,POR@WSH,POR,Toumani Camara,RA,6.5,Less,10,4.0,6.7,0.333,F,WSH,1.013,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 6.5 RA in 4 of last 10
-2026-12-26,POR@WSH,POR,Scoot Henderson,RA,5.5,Less,10,5.0,5.5,0.333,G,WSH,1.082,True,True,OK,WSH gives up a lot of REB to Gs (lean against Under); teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 5.5 RA in 5 of last 10
-2026-12-26,POR@WSH,WSH,Tre Johnson,REB,2.5,Less,10,2.0,1.5,0.214,G,POR,0.947,False,False,OK,,cleared 2.5 REB in 2 of last 10
-2026-12-26,POR@WSH,WSH,Bilal Coulibaly,RA,5.5,Less,10,1.0,3.4,0.233,G,POR,0.947,False,False,OK,,cleared 5.5 RA in 1 of last 10
-2026-12-26,POR@WSH,WSH,Will Riley,REB,3.5,Less,10,1.0,1.7,0.036,G,POR,0.947,False,False,OK,,cleared 3.5 REB in 1 of last 10
-2026-12-26,POR@WSH,WSH,Bilal Coulibaly,REB,4.5,Less,10,1.0,2.6,0.367,G,POR,0.947,False,False,OK,,cleared 4.5 REB in 1 of last 10
-2026-12-26,POR@WSH,POR,Sidy Cissoko,RA,4.5,Less,10,5.0,5.2,0.633,G,WSH,1.082,True,True,OK,WSH gives up a lot of REB to Gs (lean against Under); teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 4.5 RA in 5 of last 10
-2026-12-26,POR@WSH,WSH,Will Riley,RA,4.5,Less,10,1.0,3.0,0.036,G,POR,0.947,False,False,OK,,cleared 4.5 RA in 1 of last 10
 2026-12-26,DET@CHI,DET,Isaiah Joe,AST,2.5,More,10,6.0,4.4,0.474,G,CHI,0.979,False,False,,,cleared 2.5 AST in 6 of last 10
 2026-12-26,DET@CHI,CHI,Josh Giddey,AST,7.5,More,10,4.0,8.2,0.5,G,DET,0.947,False,False,,,cleared 7.5 AST in 4 of last 10
 2026-12-26,DET@CHI,CHI,Tre Jones,AST,4.5,More,10,5.0,4.7,0.433,G,DET,0.947,False,False,,,cleared 4.5 AST in 5 of last 10
@@ -212,13 +178,13 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-26,CHA@ATL,ATL,Dyson Daniels,AST,6.5,Less,10,4.0,6.0,0.379,G,CHA,0.989,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 6.5 AST in 4 of last 10
 2026-12-26,CHA@ATL,ATL,Kingston Flemings,AST,5.5,More,10,5.0,6.4,0.4,G,CHA,0.989,False,True,,,cleared 5.5 AST in 5 of last 10
 2026-12-26,CHA@ATL,CHA,Dennis Schroder,AST,4.5,More,10,1.0,3.2,0.389,G,ATL,0.935,False,False,,,cleared 4.5 AST in 1 of last 10
-2026-12-26,CHA@ATL,CHA,Brandon Miller,AST,3.5,More,10,4.0,3.3,0.407,F,ATL,1.028,True,False,,,cleared 3.5 AST in 4 of last 10
+2026-12-26,CHA@ATL,CHA,Brandon Miller,AST,3.5,Less,10,4.0,3.3,0.407,F,ATL,1.028,True,False,OK,,cleared 3.5 AST in 4 of last 10
 2026-12-26,CHA@ATL,ATL,Nickeil Alexander-Walker,AST,2.5,More,10,7.0,3.4,0.621,G,CHA,0.989,False,False,,,cleared 2.5 AST in 7 of last 10
 2026-12-26,CHA@ATL,CHA,Naz Reid,AST,2.5,More,10,6.0,2.7,0.483,C,ATL,1.044,True,False,,,cleared 2.5 AST in 6 of last 10
 2026-12-26,CHA@ATL,ATL,Onyeka Okongwu,AST,2.5,More,10,4.0,3.0,0.379,F,CHA,0.922,False,True,,,cleared 2.5 AST in 4 of last 10
-2026-12-26,CHA@ATL,ATL,Corey Kispert,AST,1.5,More,10,3.0,1.3,0.273,F,CHA,0.922,False,False,,,cleared 1.5 AST in 3 of last 10
+2026-12-26,CHA@ATL,ATL,Corey Kispert,AST,1.5,Less,10,3.0,1.3,0.273,F,CHA,0.922,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 1.5 AST in 3 of last 10
 2026-12-26,CHA@ATL,CHA,Ryan Kalkbrenner,AST,1.5,More,10,5.0,1.7,0.393,C,ATL,1.044,True,False,,,cleared 1.5 AST in 5 of last 10
-2026-12-26,CHA@ATL,ATL,Luguentz Dort,AST,1.5,More,10,3.0,1.5,0.407,G,CHA,0.989,False,False,,,cleared 1.5 AST in 3 of last 10
+2026-12-26,CHA@ATL,ATL,Luguentz Dort,AST,1.5,Less,10,3.0,1.5,0.407,G,CHA,0.989,False,False,OK,,cleared 1.5 AST in 3 of last 10
 2026-12-26,CHA@ATL,CHA,Naz Reid,REB,8.5,More,10,5.0,9.5,0.483,C,ATL,1.044,True,False,,,cleared 8.5 REB in 5 of last 10
 2026-12-26,CHA@ATL,CHA,Ryan Kalkbrenner,REB,7.5,More,10,3.0,6.1,0.143,C,ATL,1.044,True,False,,,cleared 7.5 REB in 3 of last 10
 2026-12-26,CHA@ATL,ATL,Dyson Daniels,REB,8.5,Less,10,6.0,8.7,0.552,G,CHA,0.989,False,True,OK,,cleared 8.5 REB in 6 of last 10
@@ -226,9 +192,9 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-26,CHA@ATL,CHA,Brandon Miller,REB,5.5,Less,10,2.0,5.3,0.259,F,ATL,1.028,True,False,OK,ATL gives up a lot of REB to Fs (lean against Under),cleared 5.5 REB in 2 of last 10
 2026-12-26,CHA@ATL,ATL,Luguentz Dort,REB,3.5,More,10,6.0,3.8,0.407,G,CHA,0.989,False,False,,,cleared 3.5 REB in 6 of last 10
 2026-12-26,CHA@ATL,ATL,Kingston Flemings,REB,3.5,More,10,6.0,3.7,0.4,G,CHA,0.989,False,True,,,cleared 3.5 REB in 6 of last 10
-2026-12-26,CHA@ATL,ATL,Corey Kispert,REB,3.5,Less,10,5.0,4.0,0.318,F,CHA,0.922,False,False,OK,,cleared 3.5 REB in 5 of last 10
+2026-12-26,CHA@ATL,ATL,Corey Kispert,REB,3.5,Less,10,5.0,4.0,0.318,F,CHA,0.922,False,True,OK,,cleared 3.5 REB in 5 of last 10
 2026-12-26,CHA@ATL,ATL,Nickeil Alexander-Walker,REB,3.5,Less,10,3.0,3.3,0.448,G,CHA,0.989,False,False,OK,,cleared 3.5 REB in 3 of last 10
-2026-12-26,CHA@ATL,CHA,Dennis Schroder,REB,2.5,Less,10,3.0,2.2,0.444,G,ATL,0.935,False,False,OK,,cleared 2.5 REB in 3 of last 10
+2026-12-26,CHA@ATL,CHA,Dennis Schroder,REB,2.5,More,10,3.0,2.2,0.444,G,ATL,0.935,False,False,,,cleared 2.5 REB in 3 of last 10
 2026-12-26,CHA@ATL,ATL,Dyson Daniels,RA,14.5,Less,10,3.0,14.7,0.345,G,CHA,0.989,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 14.5 RA in 3 of last 10
 2026-12-26,CHA@ATL,CHA,Naz Reid,RA,11.5,More,10,6.0,12.2,0.448,C,ATL,1.044,True,False,,,cleared 11.5 RA in 6 of last 10
 2026-12-26,CHA@ATL,CHA,Ryan Kalkbrenner,RA,10.5,Less,10,2.0,7.8,0.107,C,ATL,1.044,True,False,OK,ATL gives up a lot of REB to Cs (lean against Under),cleared 10.5 RA in 2 of last 10
@@ -237,8 +203,8 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-26,CHA@ATL,CHA,Brandon Miller,RA,8.5,More,10,3.0,8.6,0.333,F,ATL,1.028,True,False,,,cleared 8.5 RA in 3 of last 10
 2026-12-26,CHA@ATL,CHA,Dennis Schroder,RA,7.5,Less,10,2.0,5.4,0.389,G,ATL,0.935,False,False,OK,,cleared 7.5 RA in 2 of last 10
 2026-12-26,CHA@ATL,ATL,Nickeil Alexander-Walker,RA,6.5,More,10,4.0,6.7,0.483,G,CHA,0.989,False,False,,,cleared 6.5 RA in 4 of last 10
-2026-12-26,CHA@ATL,ATL,Luguentz Dort,RA,5.5,More,10,4.0,5.3,0.333,G,CHA,0.989,False,False,,,cleared 5.5 RA in 4 of last 10
-2026-12-26,CHA@ATL,ATL,Corey Kispert,RA,5.5,Less,10,5.0,5.3,0.318,F,CHA,0.922,False,False,OK,,cleared 5.5 RA in 5 of last 10
+2026-12-26,CHA@ATL,ATL,Luguentz Dort,RA,5.5,Less,10,4.0,5.3,0.333,G,CHA,0.989,False,False,OK,,cleared 5.5 RA in 4 of last 10
+2026-12-26,CHA@ATL,ATL,Corey Kispert,RA,5.5,Less,10,5.0,5.3,0.318,F,CHA,0.922,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 5.5 RA in 5 of last 10
 2026-12-26,CHA@ATL,CHA,Tidjane Salaun,REB,3.5,Less,10,2.0,2.6,0.32,F,ATL,1.028,True,False,OK,ATL gives up a lot of REB to Fs (lean against Under),cleared 3.5 REB in 2 of last 10
 2026-12-26,CHA@ATL,ATL,Jock Landale,REB,4.5,Less,10,6.0,4.0,0.625,C,CHA,0.741,False,False,OK,,cleared 4.5 REB in 6 of last 10
 2026-12-26,CHA@ATL,CHA,Grant Williams,REB,3.5,Less,10,4.0,2.1,0.438,F,ATL,1.028,True,False,OK,ATL gives up a lot of REB to Fs (lean against Under),cleared 3.5 REB in 4 of last 10
@@ -248,13 +214,13 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-26,CHA@ATL,ATL,Zuby Ejiofor,RA,5.5,Less,10,6.0,5.8,0.435,F,CHA,0.922,False,False,SKIP,clears this line often: 6 of 10,cleared 5.5 RA in 6 of last 10
 2026-12-26,CHA@ATL,CHA,Grant Williams,RA,4.5,Less,10,4.0,3.0,0.312,F,ATL,1.028,True,False,OK,ATL gives up a lot of REB to Fs (lean against Under),cleared 4.5 RA in 4 of last 10
 2026-12-26,IND@UTAH,IND,Andrew Nembhard,AST,8.5,Less,10,6.0,8.0,0.462,G,UTAH,1.019,True,False,SKIP,clears this line often: 6 of 10,cleared 8.5 AST in 6 of last 10
-2026-12-26,IND@UTAH,UTAH,Keyonte George,AST,7.5,More,10,5.0,8.0,0.433,G,IND,1.0,False,False,,,cleared 7.5 AST in 5 of last 10
+2026-12-26,IND@UTAH,UTAH,Keyonte George,AST,7.5,Less,10,5.0,8.0,0.433,G,IND,1.0,False,False,OK,,cleared 7.5 AST in 5 of last 10
 2026-12-26,IND@UTAH,IND,T.J. McConnell,AST,4.5,More,10,5.0,4.6,0.562,G,UTAH,1.019,True,False,,,cleared 4.5 AST in 5 of last 10
 2026-12-26,IND@UTAH,IND,Pascal Siakam,AST,3.5,Less,10,2.0,2.7,0.379,F,UTAH,0.968,False,False,OK,,cleared 3.5 AST in 2 of last 10
 2026-12-26,IND@UTAH,IND,Aaron Nesmith,AST,2.5,Less,10,5.0,2.7,0.37,G,UTAH,1.019,True,False,OK,,cleared 2.5 AST in 5 of last 10
 2026-12-26,IND@UTAH,UTAH,Brice Sensabaugh,AST,2.5,Less,10,4.0,1.5,0.258,F,IND,1.045,True,False,OK,,cleared 2.5 AST in 4 of last 10
 2026-12-26,IND@UTAH,UTAH,Ace Bailey,AST,1.5,More,10,4.0,1.6,0.548,G,IND,1.0,False,False,,,cleared 1.5 AST in 4 of last 10
-2026-12-26,IND@UTAH,UTAH,Lauri Markkanen,AST,1.5,More,10,6.0,1.8,0.533,F,IND,1.045,True,False,,,cleared 1.5 AST in 6 of last 10
+2026-12-26,IND@UTAH,UTAH,Lauri Markkanen,AST,1.5,Less,10,6.0,1.8,0.533,F,IND,1.045,True,False,SKIP,clears this line often: 6 of 10,cleared 1.5 AST in 6 of last 10
 2026-12-26,IND@UTAH,IND,Ivica Zubac,AST,1.5,More,10,5.0,1.7,0.56,C,UTAH,1.009,False,False,,,cleared 1.5 AST in 5 of last 10
 2026-12-26,IND@UTAH,IND,Ivica Zubac,REB,10.5,Less,10,5.0,10.4,0.56,C,UTAH,1.009,False,False,OK,,cleared 10.5 REB in 5 of last 10
 2026-12-26,IND@UTAH,UTAH,Lauri Markkanen,REB,6.5,Less,10,4.0,6.4,0.4,F,IND,1.045,True,False,OK,IND gives up a lot of REB to Fs (lean against Under),cleared 6.5 REB in 4 of last 10
@@ -268,7 +234,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-26,IND@UTAH,UTAH,Brice Sensabaugh,REB,3.5,More,10,5.0,4.4,0.355,F,IND,1.045,True,False,,,cleared 3.5 REB in 5 of last 10
 2026-12-26,IND@UTAH,IND,Andrew Nembhard,REB,2.5,Less,10,5.0,3.2,0.423,G,UTAH,1.019,True,False,OK,UTAH gives up a lot of REB to Gs (lean against Under),cleared 2.5 REB in 5 of last 10
 2026-12-26,IND@UTAH,IND,Ivica Zubac,RA,12.5,Less,10,4.0,12.1,0.52,C,UTAH,1.009,False,False,OK,,cleared 12.5 RA in 4 of last 10
-2026-12-26,IND@UTAH,UTAH,Keyonte George,RA,11.5,More,10,4.0,11.5,0.367,G,IND,1.0,False,False,,,cleared 11.5 RA in 4 of last 10
+2026-12-26,IND@UTAH,UTAH,Keyonte George,RA,11.5,Less,10,4.0,11.5,0.367,G,IND,1.0,False,False,OK,,cleared 11.5 RA in 4 of last 10
 2026-12-26,IND@UTAH,IND,Andrew Nembhard,RA,10.5,Less,10,6.0,11.2,0.462,G,UTAH,1.019,True,False,SKIP,clears this line often: 6 of 10; UTAH gives up a lot of REB to Gs (lean against Under),cleared 10.5 RA in 6 of last 10
 2026-12-26,IND@UTAH,IND,Pascal Siakam,RA,8.5,Less,10,3.0,7.0,0.483,F,UTAH,0.968,False,False,OK,,cleared 8.5 RA in 3 of last 10
 2026-12-26,IND@UTAH,UTAH,Lauri Markkanen,RA,8.5,Less,10,4.0,8.2,0.4,F,IND,1.045,True,False,OK,IND gives up a lot of REB to Fs (lean against Under),cleared 8.5 RA in 4 of last 10
