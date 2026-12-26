@@ -10,7 +10,7 @@ price                        100
 ev                         0.206
 mean                        9.21
 where     Kalshi / Novig / books
-Name: 10, dtype: object>",Kalshi / Novig / books,105,08:21,0.216,toward,EV+ now
+Name: 11, dtype: object>",Kalshi / Novig / books,105,08:21,0.216,toward,EV+ now
 DEN@GS,DEN,Jamal Murray,AST,6.5,Less,0.627,-114.0,0.177,"<bound method Series.mean of game                     DEN@GS
 team                        DEN
 player             Jamal Murray
@@ -22,7 +22,7 @@ price                      -114
 ev                        0.177
 mean                       5.26
 where     PrizePicks / Underdog
-Name: 5, dtype: object>",PrizePicks / Underdog,-106,08:21,0.18,toward,EV+ now
+Name: 6, dtype: object>",PrizePicks / Underdog,-106,08:21,0.18,toward,EV+ now
 DEN@GS,DEN,Nikola Jokic,RA,19.5,Less,0.565,100.0,0.13,"<bound method Series.mean of game                      DEN@GS
 team                         DEN
 player              Nikola Jokic
@@ -34,7 +34,7 @@ price                        100
 ev                          0.13
 mean                        18.4
 where     Kalshi / Novig / books
-Name: 11, dtype: object>",Kalshi / Novig / books,100,15:23,0.13,flat,EV+ now
+Name: 12, dtype: object>",Kalshi / Novig / books,100,15:23,0.13,flat,EV+ now
 DEN@GS,GS,Charles Bassey,STL,0.5,More,0.397,182.0,0.12,"<bound method Series.mean of game                      DEN@GS
 team                          GS
 player            Charles Bassey
@@ -46,7 +46,7 @@ price                        182
 ev                          0.12
 mean                        0.57
 where     Kalshi / Novig / books
-Name: 13, dtype: object>",Kalshi / Novig / books,182,15:23,0.12,flat,EV+ now
+Name: 14, dtype: object>",Kalshi / Novig / books,182,15:23,0.12,flat,EV+ now
 OKC@MIN,MIN,Jaden McDaniels,BLK,0.5,More,0.645,-135.0,0.123,"<bound method Series.mean of game                OKC@MIN
 team                    MIN
 player      Jaden McDaniels
@@ -58,8 +58,8 @@ price                  -135
 ev                    0.123
 mean                   1.39
 where     Kalshi / Underdog
-Name: 4, dtype: object>",Kalshi / Underdog,-137,09:31,0.114,flat,EV+ now
-OKC@MIN,MIN,Ayo Dosunmu,BLK,0.5,More,0.416,164.0,0.099,0.59,Kalshi / Novig / books,164,13:23,0.099,flat,EV+ now
+Name: 5, dtype: object>",Kalshi / Underdog,-137,09:31,0.114,flat,EV+ now
+OKC@MIN,MIN,Ayo Dosunmu,BLK,0.5,More,0.407,164.0,0.073,0.57,Kalshi / Novig / books,164,13:23,0.099,flat,kept
 PHI@LAL,LAL,Jake LaRavia,RA,6.5,More,0.555,-101.0,0.104,7.47,PrizePicks / Underdog,-101,13:23,0.098,flat,EV+ now
 OKC@MIN,MIN,Jonathan Kuminga,BLK,0.5,More,0.514,,,"<bound method Series.mean of game                     OKC@MIN
 team                         MIN
@@ -121,4 +121,4 @@ price                        104
 ev                         0.149
 mean                        9.78
 where     Kalshi / Novig / books
-Name: 8, dtype: object>",Kalshi / Novig / books,100,08:21,0.148,against,EV+ now
+Name: 9, dtype: object>",Kalshi / Novig / books,100,08:21,0.148,against,EV+ now
