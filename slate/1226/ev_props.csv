@@ -1,9 +1,97 @@
 game,team,player,stat,line,side,p,price,ev,mean,where,first_price,first_seen,first_ev,move,status
-PHX@DAL,PHX,Jordan Goodwin,AST,3.5,Less,0.654,110,0.373,2.47,Kalshi / Novig / books,110,09:32,0.373,flat,EV+ now
-TOR@ORL,TOR,Collin Murray-Boyles,STL,1.5,More,0.54,150,0.349,1.94,Kalshi / Novig / books,150,09:32,0.349,flat,EV+ now
-CHA@ATL,CHA,Tidjane Salaun,3PM,0.5,Less,0.446,198,0.328,0.92,Kalshi / Novig / books,198,09:32,0.328,flat,EV+ now
-NO@BKN,NO,Derik Queen,BLK,0.5,Less,0.52,149,0.296,0.64,Kalshi / Novig / books,149,09:32,0.296,flat,EV+ now
-IND@UTAH,IND,Kelly Oubre Jr.,BLK,0.5,Less,0.506,147,0.25,0.68,Kalshi / Novig / books,147,09:32,0.25,flat,EV+ now
-PHX@DAL,DAL,Cooper Flagg,BLK,0.5,Less,0.454,172,0.235,0.74,Kalshi / Novig / books,172,09:32,0.235,flat,EV+ now
-NO@BKN,BKN,Egor Demin,BLK,0.5,More,0.349,254,0.234,0.47,Kalshi / Novig / books,254,09:32,0.234,flat,EV+ now
-CHA@ATL,ATL,Jock Landale,3PM,0.5,Less,0.537,124,0.202,0.7,Kalshi / Novig / books,124,09:32,0.202,flat,EV+ now
+PHX@DAL,PHX,Jordan Goodwin,AST,3.5,Less,0.651,110,0.366,"<bound method Series.mean of game                     PHX@DAL
+team                         PHX
+player            Jordan Goodwin
+stat                         AST
+line                         3.5
+side                        Less
+p                          0.651
+price                        110
+ev                         0.366
+mean                        2.49
+where     Kalshi / Novig / books
+Name: 46, dtype: object>",Kalshi / Novig / books,110,09:32,0.373,flat,EV+ now
+TOR@ORL,TOR,Collin Murray-Boyles,STL,1.5,More,0.534,150,0.336,"<bound method Series.mean of game                     TOR@ORL
+team                         TOR
+player      Collin Murray-Boyles
+stat                         STL
+line                         1.5
+side                        More
+p                          0.534
+price                        150
+ev                         0.336
+mean                        1.93
+where     Kalshi / Novig / books
+Name: 38, dtype: object>",Kalshi / Novig / books,150,09:32,0.349,flat,EV+ now
+CHA@ATL,CHA,Tidjane Salaun,3PM,0.5,Less,0.452,198,0.348,"<bound method Series.mean of game                     CHA@ATL
+team                         CHA
+player            Tidjane Salaun
+stat                         3PM
+line                         0.5
+side                        Less
+p                          0.452
+price                        198
+ev                         0.348
+mean                        0.89
+where     Kalshi / Novig / books
+Name: 5, dtype: object>",Kalshi / Novig / books,198,09:32,0.328,flat,EV+ now
+NO@BKN,NO,Derik Queen,BLK,0.5,Less,0.516,149,0.285,"<bound method Series.mean of game                      NO@BKN
+team                          NO
+player               Derik Queen
+stat                         BLK
+line                         0.5
+side                        Less
+p                          0.516
+price                        149
+ev                         0.285
+mean                        0.65
+where     Kalshi / Novig / books
+Name: 33, dtype: object>",Kalshi / Novig / books,149,09:32,0.296,flat,EV+ now
+IND@UTAH,IND,Kelly Oubre Jr.,BLK,0.5,Less,0.506,147,0.25,"<bound method Series.mean of game                    IND@UTAH
+team                         IND
+player           Kelly Oubre Jr.
+stat                         BLK
+line                         0.5
+side                        Less
+p                          0.506
+price                        147
+ev                          0.25
+mean                        0.68
+where     Kalshi / Novig / books
+Name: 12, dtype: object>",Kalshi / Novig / books,147,09:32,0.25,flat,EV+ now
+PHX@DAL,DAL,Cooper Flagg,BLK,0.5,Less,0.462,172,0.256,"<bound method Series.mean of game                     PHX@DAL
+team                         DAL
+player              Cooper Flagg
+stat                         BLK
+line                         0.5
+side                        Less
+p                          0.462
+price                        172
+ev                         0.256
+mean                        0.74
+where     Kalshi / Novig / books
+Name: 44, dtype: object>",Kalshi / Novig / books,172,09:32,0.235,flat,EV+ now
+NO@BKN,BKN,Egor Demin,BLK,0.5,More,0.345,254,0.221,"<bound method Series.mean of game                      NO@BKN
+team                         BKN
+player                Egor Demin
+stat                         BLK
+line                         0.5
+side                        More
+p                          0.345
+price                        254
+ev                         0.221
+mean                        0.47
+where     Kalshi / Novig / books
+Name: 34, dtype: object>",Kalshi / Novig / books,254,09:32,0.234,flat,EV+ now
+CHA@ATL,ATL,Jock Landale,3PM,0.5,Less,0.54,124,0.209,"<bound method Series.mean of game                     CHA@ATL
+team                         ATL
+player              Jock Landale
+stat                         3PM
+line                         0.5
+side                        Less
+p                           0.54
+price                        124
+ev                         0.209
+mean                         0.7
+where     Kalshi / Novig / books
+Name: 6, dtype: object>",Kalshi / Novig / books,124,09:32,0.202,flat,EV+ now
