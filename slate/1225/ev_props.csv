@@ -1,40 +1,40 @@
 game,team,player,stat,line,side,p,price,ev,mean,where,first_price,first_seen,first_ev,move,status
-DEN@GS,DEN,Jamal Murray,RA,10.5,Less,0.603,100.0,0.206,"<bound method Series.mean of game                      DEN@GS
+DEN@GS,DEN,Jamal Murray,RA,10.5,Less,0.597,100.0,0.193,"<bound method Series.mean of game                      DEN@GS
 team                         DEN
 player              Jamal Murray
 stat                          RA
 line                        10.5
 side                        Less
-p                          0.603
+p                          0.597
 price                        100
-ev                         0.206
-mean                        9.21
+ev                         0.193
+mean                        9.26
 where     Kalshi / Novig / books
-Name: 11, dtype: object>",Kalshi / Novig / books,105,08:21,0.216,toward,EV+ now
-DEN@GS,DEN,Jamal Murray,AST,6.5,Less,0.627,-114.0,0.177,"<bound method Series.mean of game                     DEN@GS
+Name: 9, dtype: object>",Kalshi / Novig / books,105,08:21,0.216,toward,EV+ now
+DEN@GS,DEN,Jamal Murray,AST,6.5,Less,0.624,-114.0,0.171,"<bound method Series.mean of game                     DEN@GS
 team                        DEN
 player             Jamal Murray
 stat                        AST
 line                        6.5
 side                       Less
-p                         0.627
+p                         0.624
 price                      -114
-ev                        0.177
-mean                       5.26
+ev                        0.171
+mean                       5.29
 where     PrizePicks / Underdog
-Name: 6, dtype: object>",PrizePicks / Underdog,-106,08:21,0.18,toward,EV+ now
-DEN@GS,DEN,Nikola Jokic,RA,19.5,Less,0.565,100.0,0.13,"<bound method Series.mean of game                      DEN@GS
+Name: 4, dtype: object>",PrizePicks / Underdog,-106,08:21,0.18,toward,EV+ now
+DEN@GS,DEN,Nikola Jokic,RA,19.5,Less,0.562,100.0,0.124,"<bound method Series.mean of game                      DEN@GS
 team                         DEN
 player              Nikola Jokic
 stat                          RA
 line                        19.5
 side                        Less
-p                          0.565
+p                          0.562
 price                        100
-ev                          0.13
-mean                        18.4
+ev                         0.124
+mean                       18.43
 where     Kalshi / Novig / books
-Name: 12, dtype: object>",Kalshi / Novig / books,100,15:23,0.13,flat,EV+ now
+Name: 10, dtype: object>",Kalshi / Novig / books,100,15:23,0.13,flat,EV+ now
 DEN@GS,GS,Charles Bassey,STL,0.5,More,0.397,182.0,0.12,"<bound method Series.mean of game                      DEN@GS
 team                          GS
 player            Charles Bassey
@@ -46,7 +46,7 @@ price                        182
 ev                          0.12
 mean                        0.57
 where     Kalshi / Novig / books
-Name: 14, dtype: object>",Kalshi / Novig / books,182,15:23,0.12,flat,EV+ now
+Name: 13, dtype: object>",Kalshi / Novig / books,182,15:23,0.12,flat,EV+ now
 OKC@MIN,MIN,Jaden McDaniels,BLK,0.5,More,0.645,-135.0,0.123,"<bound method Series.mean of game                OKC@MIN
 team                    MIN
 player      Jaden McDaniels
@@ -119,6 +119,6 @@ side                        Less
 p                          0.563
 price                        104
 ev                         0.149
-mean                        9.78
+mean                        9.82
 where     Kalshi / Novig / books
-Name: 9, dtype: object>",Kalshi / Novig / books,100,08:21,0.148,against,EV+ now
+Name: 8, dtype: object>",Kalshi / Novig / books,100,08:21,0.148,against,EV+ now
