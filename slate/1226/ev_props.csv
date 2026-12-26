@@ -22,32 +22,20 @@ price                        110
 ev                         0.379
 mean                        2.45
 where     Kalshi / Novig / books
-Name: 31, dtype: object>",Kalshi / Novig / books,110,09:32,0.373,flat,EV+ now
-TOR@ORL,TOR,Collin Murray-Boyles,STL,1.5,More,0.534,150.0,0.336,"<bound method Series.mean of game                     TOR@ORL
+Name: 22, dtype: object>",Kalshi / Novig / books,110,09:32,0.373,flat,EV+ now
+TOR@ORL,TOR,Collin Murray-Boyles,STL,1.5,More,0.535,150.0,0.337,"<bound method Series.mean of game                     TOR@ORL
 team                         TOR
 player      Collin Murray-Boyles
 stat                         STL
 line                         1.5
 side                        More
-p                          0.534
+p                          0.535
 price                        150
-ev                         0.336
-mean                        1.93
+ev                         0.337
+mean                        1.92
 where     Kalshi / Novig / books
-Name: 25, dtype: object>",Kalshi / Novig / books,150,09:32,0.349,flat,EV+ now
+Name: 16, dtype: object>",Kalshi / Novig / books,150,09:32,0.349,flat,EV+ now
 NO@BKN,NO,Derik Queen,BLK,0.5,Less,0.518,149.0,0.29,0.65,Kalshi / Novig / books,149,09:32,0.296,flat,EV+ now
-IND@UTAH,IND,Kelly Oubre Jr.,BLK,0.5,Less,0.501,147.0,0.238,"<bound method Series.mean of game                    IND@UTAH
-team                         IND
-player           Kelly Oubre Jr.
-stat                         BLK
-line                         0.5
-side                        Less
-p                          0.501
-price                        147
-ev                         0.238
-mean                         0.7
-where     Kalshi / Novig / books
-Name: 5, dtype: object>",Kalshi / Novig / books,147,09:32,0.25,flat,EV+ now
 PHX@DAL,DAL,Cooper Flagg,BLK,0.5,Less,0.459,172.0,0.248,"<bound method Series.mean of game                     PHX@DAL
 team                         DAL
 player              Cooper Flagg
@@ -59,7 +47,7 @@ price                        172
 ev                         0.248
 mean                        0.73
 where     Kalshi / Novig / books
-Name: 29, dtype: object>",Kalshi / Novig / books,172,09:32,0.235,flat,EV+ now
+Name: 20, dtype: object>",Kalshi / Novig / books,172,09:32,0.235,flat,EV+ now
 NO@BKN,BKN,Egor Demin,BLK,0.5,More,0.351,254.0,0.241,"<bound method Series.mean of game                      NO@BKN
 team                         BKN
 player                Egor Demin
@@ -71,8 +59,8 @@ price                        254
 ev                         0.241
 mean                        0.47
 where     Kalshi / Novig / books
-Name: 20, dtype: object>",Kalshi / Novig / books,254,09:32,0.234,flat,EV+ now
-IND@UTAH,IND,T.J. McConnell,PRA,15.5,Less,0.552,112.0,0.171,14.79,Kalshi / Novig / books,112,13:24,0.171,flat,EV+ now
+Name: 11, dtype: object>",Kalshi / Novig / books,254,09:32,0.234,flat,EV+ now
+IND@UTAH,UTAH,Jaren Jackson Jr,BLK,0.5,Less,0.415,188.0,0.196,0.85,Kalshi / Novig / books,188,15:23,0.196,flat,EV+ now
 CHA@ATL,CHA,Tidjane Salaun,3PM,0.5,Less,0.452,,,"<bound method Series.mean of game                     CHA@ATL
 team                         CHA
 player            Tidjane Salaun
@@ -85,3 +73,16 @@ ev                         0.348
 mean                        0.89
 where     Kalshi / Novig / books
 Name: 5, dtype: object>",Kalshi / Novig / books,198,09:32,0.328,off,kept
+IND@UTAH,IND,T.J. McConnell,PRA,15.5,Less,0.552,,,14.79,Kalshi / Novig / books,112,13:24,0.171,off,kept
+IND@UTAH,IND,Kelly Oubre Jr.,BLK,0.5,Less,0.501,149.0,0.248,"<bound method Series.mean of game                    IND@UTAH
+team                         IND
+player           Kelly Oubre Jr.
+stat                         BLK
+line                         0.5
+side                        Less
+p                          0.501
+price                        149
+ev                         0.248
+mean                         0.7
+where     Kalshi / Novig / books
+Name: 42, dtype: object>",Kalshi / Novig / books,147,09:32,0.25,against,EV+ now
