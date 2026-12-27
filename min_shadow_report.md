@@ -4,19 +4,19 @@ Shadow: model minutes pulled 60% toward last 5 games played, then the same 50/50
 
 | measure | live | shadow |
 |---|---|---|
-| players graded (minutes) | 4093 | 4093 |
-| minutes MAE | 4.299 | 4.188 |
-| minutes bias (proj - actual) | 0.09084 | 0.05881 |
-| props graded | 2.548e+04 | 2.548e+04 |
-| Brier vs result (lower = better; market 0.2507) | 0.2519 | 0.2505 |
-| avg P(over)  (actual 0.480) | 0.4669 | 0.466 |
-| stat bias, proj - actual | -0.03733 | -0.05247 |
+| players graded (minutes) | 4106 | 4106 |
+| minutes MAE | 4.294 | 4.185 |
+| minutes bias (proj - actual) | 0.09815 | 0.06629 |
+| props graded | 2.556e+04 | 2.556e+04 |
+| Brier vs result (lower = better; market 0.2507) | 0.2518 | 0.2504 |
+| avg P(over)  (actual 0.479) | 0.4669 | 0.466 |
+| stat bias, proj - actual | -0.03253 | -0.04758 |
 
 Shadow minus live Brier: -0.0014 (95% by day -0.0022 to -0.0006; below 0 = shadow better)
 
 | props | n | live Brier | shadow Brier |
 |---|---|---|---|
-| live leans Over | 9107 | 0.2508 | 0.2498 |
-| live leans Under | 16368 | 0.2525 | 0.2508 |
+| live leans Over | 9142 | 0.2509 | 0.2499 |
+| live leans Under | 16413 | 0.2523 | 0.2507 |
 
 Switch live only if minutes MAE AND Brier both stay better over 2+ more weeks of live (not backfilled) slates.
