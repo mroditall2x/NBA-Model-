@@ -14,8 +14,14 @@ if cmd == 'snap':
 o = {f"{g['away']}@{g['home']}": g for g in json.load(open(f'{D}/lines.json.open'))['games']}
 n = {f"{g['away']}@{g['home']}": g for g in json.load(open(f'{D}/lines.json'))['games']}
 G = pd.read_csv(f'{D}/games.csv').set_index('game'); rows = []
+# 12/27: after tip the feed has LIVE lines, so a started game's moves are frozen at their last pregame value
+import os, datetime as _dt
+_now = _dt.datetime.now(_dt.timezone.utc)
+started = {k for k, g in n.items() if _dt.datetime.fromisoformat(g['commence'].replace('Z', '+00:00')) < _now}
+_oldm = pd.read_csv(f'{D}/moves.csv') if os.path.exists(f'{D}/moves.csv') else pd.DataFrame(columns=['game', 'market', 'open', 'now', 'vs_model'])
+_oldm = _oldm[_oldm.game.isin(started) | ~_oldm.game.isin(n.keys())]
 for k, g in n.items():
-    if k not in o or k not in G.index: continue
+    if k not in o or k not in G.index or k in started: continue
     m = G.loc[k]
     ds = g['home_spread'] - o[k]['home_spread']            # + = moved toward away team
     model_home = m.p_home_cover > 0.5
@@ -39,5 +45,5 @@ C['line_move'] = ['' if pd.isna(mv) or abs(mv) < t else ('toward' if (mv > 0) ==
 # for anyone who already bet the posted line: 'toward' = they hold a better number than the market now offers
 C['keep'] = C.line_move != 'against'
 C.to_csv(f'{D}/card.csv', index=False)
-pd.DataFrame(rows, columns=['game', 'market', 'open', 'now', 'vs_model']).to_csv(f'{D}/moves.csv', index=False)
+pd.concat([_oldm, pd.DataFrame(rows, columns=['game', 'market', 'open', 'now', 'vs_model'])], ignore_index=True).to_csv(f'{D}/moves.csv', index=False)
 print(pd.read_csv(f'{D}/moves.csv').to_string(index=False)); print(C[C.line_move != ''][['player', 'stat', 'side', 'line_open', 'line_now', 'line_move']].to_string(index=False))

@@ -9,6 +9,10 @@ def sh(c): print('$',c); subprocess.run(c,shell=True,check=True)
 if os.path.isdir('repo/.git') and not os.environ.get('CI'): sh('cd repo && git pull -q')
 os.makedirs(D, exist_ok=True)
 if not os.path.exists(f'{D}/lines.json'): print('no lines for this date (no games?) - nothing to build'); sys.exit(0)
+# 12/27 Deon: once a game tips, the odds feed sends LIVE lines, and the rebuild compared the pregame model to them
+# (OKC@HOU flipped from OKC +17.5 / Over 219.5 to "HOU +14 77%"). Keep the games.csv rows from before this run;
+# started (or finished, gone from the feed) games keep that pregame row at the end of the run (see games.csv write).
+_G_pre=pd.read_csv(f'{D}/games.csv') if os.path.exists(f'{D}/games.csv') else None
 # injuries (ESPN public feed) -> outs + questionable
 _inj_ok=True
 try:
@@ -269,6 +273,16 @@ def _ev(r):   # moneyline EV+ tag: calibrated model win% beats market by 3+ pts;
         if c-m>=0.03 and m>=0.5 and c>=0.65: out.append(f"EV+ {team} ML ({'fav' if m>=0.5 else 'dog'}) {round(c*100)}% vs mkt {round(m*100)}%")
     return '; '.join(out)
 G['ev_tag']=[_ev(r) for r in G.itertuples()]
+# 12/27: started games keep their last pregame row (never re-priced against live lines); finished games that left the feed stay listed
+if _G_pre is not None and len(_G_pre):
+    _fz=_G_pre[_G_pre.game.isin(_started)|~_G_pre.game.isin(G.game)].copy()
+    if len(_fz):
+        _fz['locked']=_fz['locked'].fillna('') if 'locked' in _fz else ''
+        _fz.loc[_fz.locked=='','locked']='pregame line, locked at tip'
+        _order=list(G.game)+[g for g in _fz.game if g not in set(G.game)]
+        G=pd.concat([G[~G.game.isin(_fz.game)],_fz],ignore_index=True)
+        G=G.set_index('game').loc[_order].reset_index()
+        print('full-game rows locked at tip:',list(_fz.game))
 G.to_csv(f'{D}/games.csv',index=False)
 print(card.head(30).to_string(index=False))
 # ---- by-team list: up to 4 a team at the card's price and edge rules (team_card.py); card picks shown as 'card'
