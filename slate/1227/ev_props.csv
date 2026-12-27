@@ -25,16 +25,16 @@ where     Kalshi / Novig / books
 Name: 39, dtype: object>",Kalshi / Novig / books,136,08:30,0.245,toward,EV+ now
 IND@DEN,IND,Kelly Oubre Jr.,BLK,0.5,Less,0.513,131.0,0.184,0.66,Kalshi / Novig / books,134,08:30,0.191,toward,EV+ now
 CHA@MIA,MIA,Pelle Larsson,3PM,0.5,Less,0.407,178.0,0.13,1.02,Kalshi / Novig / books,191,08:30,0.191,toward,EV+ now
-PHI@LAC,PHI,Kentavious Caldwell-Pope,BLK,0.5,More,0.27,378.0,0.29,"<bound method Series.mean of game                       PHI@LAC
+PHI@LAC,PHI,Kentavious Caldwell-Pope,BLK,0.5,More,0.273,378.0,0.303,"<bound method Series.mean of game                       PHI@LAC
 team                           PHI
 player    Kentavious Caldwell-Pope
 stat                           BLK
 line                           0.5
 side                          More
-p                             0.27
+p                            0.273
 price                          378
-ev                            0.29
-mean                          0.34
+ev                           0.303
+mean                          0.35
 where       Kalshi / Novig / books
 Name: 46, dtype: object>",Kalshi / Novig / books,378,15:24,0.267,flat,EV+ now
 MIN@GS,GS,Brandon Williams,3PM,0.5,Less,0.525,134.0,0.229,"<bound method Series.mean of game                      MIN@GS
@@ -74,8 +74,19 @@ ev                         0.155
 mean                        6.67
 where     Kalshi / Novig / books
 Name: 20, dtype: object>",Kalshi / Novig / books,129,15:24,0.159,flat,EV+ now
-PHI@LAC,PHI,Dominick Barlow,RA,4.5,More,0.508,126.0,0.148,4.92,Kalshi / Novig / books,126,15:24,0.156,flat,EV+ now
-ATL@SA,SA,Carter Bryant,RA,4.5,More,0.537,115.0,0.155,5.35,Kalshi / Novig / books,115,16:48,0.155,flat,EV+ now
+PHI@LAC,PHI,Dominick Barlow,RA,4.5,More,0.507,126.0,0.146,4.92,Kalshi / Novig / books,126,15:24,0.156,flat,EV+ now
+ATL@SA,SA,Carter Bryant,RA,4.5,More,0.537,115.0,0.155,"<bound method Series.mean of game                      ATL@SA
+team                          SA
+player             Carter Bryant
+stat                          RA
+line                         4.5
+side                        More
+p                          0.537
+price                        115
+ev                         0.155
+mean                        5.35
+where     Kalshi / Novig / books
+Name: 75, dtype: object>",Kalshi / Novig / books,115,16:48,0.155,flat,EV+ now
 PHI@LAC,LAC,Darius Garland,PA,23.5,Less,0.613,,,"<bound method Series.mean of game                     PHI@LAC
 team                         LAC
 player            Darius Garland
