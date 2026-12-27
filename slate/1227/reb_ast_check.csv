@@ -140,7 +140,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-27,WSH@CLE,CLE,Jarrett Allen,RA,9.5,More,10,6.0,10.1,0.536,C,WSH,1.13,True,False,,,cleared 9.5 RA in 6 of last 10
 2026-12-27,WSH@CLE,CLE,Peyton Watson,RA,5.5,Less,10,3.0,4.9,0.577,G,WSH,1.087,True,False,OK,WSH gives up a lot of REB to Gs (lean against Under),cleared 5.5 RA in 3 of last 10
 2026-12-27,MIL@ORL,MIL,Tyler Herro,AST,4.5,Less,10,6.0,5.0,0.423,G,ORL,0.945,False,False,SKIP,clears this line often: 6 of 10,cleared 4.5 AST in 6 of last 10
-2026-12-27,MIL@ORL,ORL,Anthony Black,AST,4.5,Less,10,5.0,4.6,0.654,G,MIL,1.066,True,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 4.5 AST in 5 of last 10
+2026-12-27,MIL@ORL,ORL,Anthony Black,AST,4.5,More,10,5.0,4.6,0.654,G,MIL,1.066,True,True,,,cleared 4.5 AST in 5 of last 10
 2026-12-27,MIL@ORL,MIL,Ryan Rollins,AST,4.5,More,10,6.0,4.6,0.5,G,ORL,0.945,False,True,,,cleared 4.5 AST in 6 of last 10
 2026-12-27,MIL@ORL,ORL,Jalen Suggs,AST,6.5,Less,10,5.0,5.5,0.273,G,MIL,1.066,True,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 6.5 AST in 5 of last 10
 2026-12-27,MIL@ORL,ORL,Desmond Bane,AST,4.5,Less,10,1.0,3.6,0.207,G,MIL,1.066,True,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 4.5 AST in 1 of last 10
@@ -149,21 +149,24 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-27,MIL@ORL,MIL,Ryan Rollins,REB,4.5,Less,10,4.0,3.4,0.4,G,ORL,0.945,False,True,OK,,cleared 4.5 REB in 4 of last 10
 2026-12-27,MIL@ORL,ORL,Anthony Black,REB,4.5,More,10,6.0,5.1,0.577,G,MIL,1.066,True,True,,,cleared 4.5 REB in 6 of last 10
 2026-12-27,MIL@ORL,ORL,Tristan da Silva,REB,4.5,More,10,2.0,3.4,0.25,F,MIL,1.063,True,False,,,cleared 4.5 REB in 2 of last 10
-2026-12-27,MIL@ORL,MIL,Tyler Herro,REB,3.5,More,10,5.0,3.4,0.538,G,ORL,0.945,False,False,,,cleared 3.5 REB in 5 of last 10
+2026-12-27,MIL@ORL,MIL,Tyler Herro,REB,3.5,Less,10,5.0,3.4,0.538,G,ORL,0.945,False,False,OK,,cleared 3.5 REB in 5 of last 10
 2026-12-27,MIL@ORL,ORL,Wendell Carter Jr,REB,9.5,Less,0,,,,,MIL,,False,False,NO DATA,,no recent games
 2026-12-27,MIL@ORL,ORL,Desmond Bane,REB,4.5,Less,10,1.0,2.9,0.31,G,MIL,1.066,True,True,OK,MIL gives up a lot of REB to Gs (lean against Under),cleared 4.5 REB in 1 of last 10
+2026-12-27,MIL@ORL,MIL,Caris LeVert,REB,2.5,Less,10,3.0,1.3,0.364,G,ORL,0.945,False,False,OK,,cleared 2.5 REB in 3 of last 10
 2026-12-27,MIL@ORL,MIL,Kel'el Ware,REB,10.5,Less,10,2.0,10.1,0.25,C,ORL,0.968,False,True,OK,,cleared 10.5 REB in 2 of last 10
 2026-12-27,MIL@ORL,ORL,Desmond Bane,RA,8.5,Less,10,1.0,6.5,0.138,G,MIL,1.066,True,True,OK,MIL gives up a lot of REB to Gs (lean against Under); teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 8.5 RA in 1 of last 10
-2026-12-27,MIL@ORL,MIL,Tyler Herro,RA,7.5,More,10,4.0,8.4,0.538,G,ORL,0.945,False,False,,,cleared 7.5 RA in 4 of last 10
+2026-12-27,MIL@ORL,MIL,Tyler Herro,RA,7.5,Less,10,4.0,8.4,0.538,G,ORL,0.945,False,False,OK,,cleared 7.5 RA in 4 of last 10
 2026-12-27,MIL@ORL,ORL,Jalen Suggs,RA,11.5,Less,10,5.0,11.6,0.455,G,MIL,1.066,True,True,OK,MIL gives up a lot of REB to Gs (lean against Under); teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 11.5 RA in 5 of last 10
 2026-12-27,MIL@ORL,MIL,Ryan Rollins,RA,9.5,Less,10,3.0,8.0,0.4,G,ORL,0.945,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 9.5 RA in 3 of last 10
-2026-12-27,MIL@ORL,ORL,Anthony Black,RA,9.5,Less,10,6.0,9.7,0.538,G,MIL,1.066,True,True,SKIP,clears this line often: 6 of 10; MIL gives up a lot of REB to Gs (lean against Under); teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 9.5 RA in 6 of last 10
+2026-12-27,MIL@ORL,ORL,Anthony Black,RA,9.5,More,10,6.0,9.7,0.538,G,MIL,1.066,True,True,,,cleared 9.5 RA in 6 of last 10
+2026-12-27,MIL@ORL,MIL,Caris LeVert,AST,2.5,Less,10,0.0,0.8,0.0,G,ORL,0.945,False,False,OK,,cleared 2.5 AST in 0 of last 10
+2026-12-27,MIL@ORL,MIL,Caris LeVert,RA,4.5,Less,10,1.0,2.1,0.182,G,ORL,0.945,False,False,OK,,cleared 4.5 RA in 1 of last 10
 2026-12-27,MIL@ORL,MIL,Pete Nance,REB,4.5,Less,10,2.0,2.8,0.2,F,ORL,0.895,False,False,OK,,cleared 4.5 REB in 2 of last 10
 2026-12-27,MIL@ORL,ORL,Tristan da Silva,AST,2.5,Less,10,2.0,1.6,0.179,F,MIL,1.063,True,False,OK,,cleared 2.5 AST in 2 of last 10
 2026-12-27,MIL@ORL,ORL,Nikola Vucevic,AST,2.5,Less,10,3.0,2.1,0.185,C,MIL,1.135,True,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 2.5 AST in 3 of last 10
 2026-12-27,MIL@ORL,ORL,Wendell Carter Jr,AST,2.5,Less,0,,,,,MIL,,False,False,NO DATA,,no recent games
 2026-12-27,MIL@ORL,MIL,Brayden Burries,AST,3.5,Less,10,6.0,3.3,0.375,G,ORL,0.945,False,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 3.5 AST in 6 of last 10
-2026-12-27,MIL@ORL,MIL,Brayden Burries,REB,5.5,More,10,6.0,5.6,0.5,G,ORL,0.945,False,True,,,cleared 5.5 REB in 6 of last 10
+2026-12-27,MIL@ORL,MIL,Brayden Burries,REB,5.5,Less,10,6.0,5.6,0.5,G,ORL,0.945,False,True,OK,,cleared 5.5 REB in 6 of last 10
 2026-12-27,MIL@ORL,ORL,Nikola Vucevic,RA,11.5,Less,10,3.0,8.8,0.111,C,MIL,1.135,True,True,OK,MIL gives up a lot of REB to Cs (lean against Under); teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 11.5 RA in 3 of last 10
 2026-12-27,MIL@ORL,ORL,Tristan da Silva,RA,6.5,Less,10,2.0,5.0,0.286,F,MIL,1.063,True,False,OK,MIL gives up a lot of REB to Fs (lean against Under),cleared 6.5 RA in 2 of last 10
 2026-12-27,MIL@ORL,ORL,Wendell Carter Jr,RA,11.5,Less,0,,,,,MIL,,False,False,NO DATA,,no recent games
