@@ -58,7 +58,7 @@ _Built by `main_out.py`. Every board prop on a teammate of a main starter who wa
 
 | lift_band | record | over % | units | ROI |
 |---|---|---|---|---|
-| 0-15% up | 769-760 | 50.3% | -50.2 | -3.4% |
+| 0-15% up | 768-761 | 50.2% | -52.2 | -3.6% |
 | 15-30% up | 526-502 | 51.2% | -22.8 | -2.3% |
 | 30%+ up | 410-489 | 45.6% | -69.3 | -8.1% |
 | down | 793-854 | 48.1% | -95.6 | -6.1% |

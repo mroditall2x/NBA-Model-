@@ -17,6 +17,6 @@ Shadow minus live Brier: -0.0014 (95% by day -0.0022 to -0.0006; below 0 = shado
 | props | n | live Brier | shadow Brier |
 |---|---|---|---|
 | live leans Over | 9107 | 0.2508 | 0.2498 |
-| live leans Under | 16368 | 0.2525 | 0.2509 |
+| live leans Under | 16368 | 0.2525 | 0.2508 |
 
 Switch live only if minutes MAE AND Brier both stay better over 2+ more weeks of live (not backfilled) slates.
