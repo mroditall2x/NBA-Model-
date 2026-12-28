@@ -61,7 +61,7 @@ _Built by `main_out.py`. Every board prop on a teammate of a main starter who wa
 | 0-15% up | 885-893 | 49.8% | -80.5 | -4.7% |
 | 15-30% up | 619-600 | 50.8% | -40.9 | -3.5% |
 | 30%+ up | 496-575 | 46.3% | -74.3 | -7.3% |
-| down | 918-1022 | 47.3% | -142.9 | -7.8% |
+| down | 917-1023 | 47.3% | -145.7 | -8.0% |
 
 ### Rate up 15%+: by what the model said
 
