@@ -24,8 +24,30 @@ ev                         0.156
 mean                       12.08
 where     Kalshi / Novig / books
 Name: 2, dtype: object>",Kalshi / Novig / books,113,09:31,0.157,flat,EV+ now
-MIN@DEN,DEN,Christian Braun,PTS,10.5,Less,0.6,-108.0,0.155,8.75,PrizePicks / Underdog,-108,14:23,0.155,flat,EV+ now
-MIN@DEN,DEN,Christian Braun,PRA,17.5,Less,0.634,-122.0,0.154,14.09,PrizePicks / Underdog,-122,14:23,0.154,flat,EV+ now
+MIN@DEN,DEN,Christian Braun,PTS,10.5,Less,0.6,-108.0,0.155,"<bound method Series.mean of game                    MIN@DEN
+team                        DEN
+player          Christian Braun
+stat                        PTS
+line                       10.5
+side                       Less
+p                           0.6
+price                      -108
+ev                        0.155
+mean                       8.75
+where     PrizePicks / Underdog
+Name: 20, dtype: object>",PrizePicks / Underdog,-108,14:23,0.155,flat,EV+ now
+MIN@DEN,DEN,Christian Braun,PRA,17.5,Less,0.634,-122.0,0.154,"<bound method Series.mean of game                    MIN@DEN
+team                        DEN
+player          Christian Braun
+stat                        PRA
+line                       17.5
+side                       Less
+p                         0.634
+price                      -122
+ev                        0.154
+mean                      14.09
+where     PrizePicks / Underdog
+Name: 23, dtype: object>",PrizePicks / Underdog,-122,14:23,0.154,flat,EV+ now
 CLE@BOS,BOS,Neemias Queta,RA,10.5,Less,0.558,106.0,0.15,"<bound method Series.mean of game                     CLE@BOS
 team                         BOS
 player             Neemias Queta
@@ -50,7 +72,18 @@ ev                         0.139
 mean                         0.7
 where     Kalshi / Novig / books
 Name: 10, dtype: object>",Kalshi / Novig / books,126,08:29,0.142,flat,EV+ now
-MIN@DEN,DEN,Christian Braun,PR,15.5,Less,0.639,-132.0,0.123,12.16,PrizePicks / Underdog,-132,14:23,0.123,flat,EV+ now
+MIN@DEN,DEN,Christian Braun,PR,15.5,Less,0.639,-132.0,0.123,"<bound method Series.mean of game                    MIN@DEN
+team                        DEN
+player          Christian Braun
+stat                         PR
+line                       15.5
+side                       Less
+p                         0.639
+price                      -132
+ev                        0.123
+mean                      12.16
+where     PrizePicks / Underdog
+Name: 22, dtype: object>",PrizePicks / Underdog,-132,14:23,0.123,flat,EV+ now
 MIN@DEN,MIN,LaMelo Ball,STL,1.5,More,0.459,148.0,0.138,1.65,Kalshi / Novig / books,146,08:29,0.122,flat,EV+ now
 NO@TOR,NO,Derik Queen,STL,0.5,Less,0.511,118.0,0.114,"<bound method Series.mean of game                      NO@TOR
 team                          NO
