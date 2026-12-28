@@ -1,6 +1,6 @@
 # Model error report
 
-_Updated 2026-12-28 01:00 CT. 567 graded picks with a model probability (2026-10-21 to 2026-12-27). Report only: nothing here changes the model._
+_Updated 2026-12-28 01:15 CT. 567 graded picks with a model probability (2026-10-21 to 2026-12-27). Report only: nothing here changes the model._
 
 **Overall:** model said 61.9%, picks hit 57.8% (328-239). z = -2.0 -> LIKELY REAL (model too high).
 
