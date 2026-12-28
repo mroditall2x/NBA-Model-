@@ -77,3 +77,9 @@ Adds to the message; it does not replace any rule.
 - Then, under "🏀🏀 DOUBLE-DOUBLE WATCH": the top 3 by p_dd (player, likeliest pair, chance, fair price as multiplier then American odds, lineup status) and any player with p_td >= 5% as a triple-double watch. Tell him "take it only if the app pays more than fair; tracking, no units". Leave the section out if the file is missing or empty.
 - Never AGREE, SKIP or add units because of it, and do not log it in review_log.csv: dd.py grades it into `dd_report.md`. Add its "Top 3 a night" record and the value-picks record to the tracker line once they exist.
 - Suggest units only after 30+ nights where the calibration table in dd_report.md holds up, and only if Deon says yes.
+
+## Morning lock test (TRACKING ONLY, Deon 12/28: working people take the morning picks, so a posted pick must not vanish)
+- `slate/MMDD/morning_lock.csv` from `morning_lock.py`: group `lock` = steady Overs from the morning card (line and price frozen, graded no matter what), `late` = added inside 2 hours of tip, `watch` = rest of the morning card (comparison only). `note` and `lineup` say what changed; show UNVERIFIED as is.
+- In the review you may show the locks under "🔒 TRACKING: morning locks" with their note. Say "tracking, no units". Never drop a lock from the list because the live card dropped it.
+- Never AGREE, SKIP or add units because of it, and do not log it in review_log.csv: it is graded into `morning_lock_report.md`. Only the Live section counts; the rule was picked after looking at the replay days.
+- Suggest turning it on only after 100+ graded live locks with a positive ROI, and only if Deon says yes.
