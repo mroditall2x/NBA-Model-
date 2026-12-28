@@ -1,7 +1,8 @@
 """python3 card_diff.py slate/MMDD
 Runs after an injury rebuild. Compares the card from before the rebuild (*.prev, saved by injury_watch.py) with the new one
-for the games that had a status change and haven't tipped, then pushes the new picks to Deon's phone through ntfy."""
-import sys, os, json, urllib.request, pandas as pd
+for the games that had a status change and haven't tipped, then adds the NEW / PULLED picks to the injury-alert email
+(alerts_out.txt -> GitHub issue). Deon does not use ntfy (12/28), so nothing is pushed there."""
+import sys, os, json, pandas as pd
 D = sys.argv[1]
 if not os.path.exists(f'{D}/watch_changes.json'): sys.exit('no changes file')
 W = json.load(open(f'{D}/watch_changes.json'))
@@ -18,6 +19,7 @@ Gp = pd.read_csv(f'{D}/games.csv.prev').set_index('game') if os.path.exists(f'{D
 FB = pd.read_csv(f'{D}/fb_priced.csv') if os.path.exists(f'{D}/fb_priced.csv') else None
 tag = lambda t, g: '' if t is None or g not in t.index or pd.isna(t.loc[g, 'ev_tag']) else str(t.loc[g, 'ev_tag'])
 out = []
+changed = False
 for g in W['games']:
     o, n = old[old.game == g], new[new.game == g]
     ko, kn = key(o), key(n)
@@ -32,6 +34,7 @@ for g in W['games']:
     if keep: b.append('KEPT: ' + ' | '.join(keep))
     if not (add or gone or keep): b.append('No props on the card for this game.')
     t0, t1 = tag(Gp, g), tag(G, g)
+    if add or gone or t0 != t1: changed = True
     if t0 != t1: b.append(f"Full game: {t1 or 'EV+ tag removed'}" + (f" (was: {t0})" if t0 else ''))
     if FB is not None and 'ev' in FB:
         f = FB[(FB.game == g) & (FB.ev >= 0.10)].sort_values('ev', ascending=False)
@@ -39,10 +42,6 @@ for g in W['games']:
     out.append('\n'.join(b))
 msg = '\n\n'.join(out)[:3800]
 print(msg)
-topic = os.environ.get('NTFY_TOPIC')
-if topic and msg:
-    try:
-        urllib.request.urlopen(urllib.request.Request(f'https://ntfy.sh/{topic}', data=msg.encode(),
-                                                      headers={'Title': 'NBA card updated', 'Tags': 'rotating_light', 'Priority': '4'}), timeout=20)
-        print('push sent')
-    except Exception as e: print('push failed:', e)
+if msg and changed:   # only email when the rebuild actually added or pulled something
+    open('alerts_out.txt', 'a').write('## Card changed after the rebuild (NEW = added to the card, PULLED = taken off)\n' + msg + '\n\n')
+    print('added to the alert email')
