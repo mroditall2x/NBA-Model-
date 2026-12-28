@@ -1,5 +1,5 @@
 game,team,player,stat,line,side,p,price,ev,mean,where,first_price,first_seen,first_ev,move,status
-MEM@LAL,LAL,Walker Kessler,STL,0.5,Less,0.42,190.0,0.218,0.85,Kalshi / Novig / books,194,08:30,0.346,toward,EV+ now
+MEM@LAL,LAL,Walker Kessler,STL,0.5,Less,0.417,190.0,0.209,0.86,Kalshi / Novig / books,194,08:30,0.346,toward,EV+ now
 MIN@GS,MIN,Jaden McDaniels,STL,1.5,More,0.53,134.0,0.24,"<bound method Series.mean of game                      MIN@GS
 team                         MIN
 player           Jaden McDaniels
@@ -39,7 +39,18 @@ mean                        0.73
 where     Kalshi / Novig / books
 Name: 34, dtype: object>",Kalshi / Novig / books,133,08:30,0.232,flat,EV+ now
 IND@DEN,DEN,Nikola Jokic,REB,10.5,Less,0.52,105.0,0.067,10.41,Kalshi / Novig / books,105,14:25,0.176,flat,kept
-MEM@LAL,MEM,Cam Spencer,STL,1.5,More,0.511,125.0,0.151,1.77,Kalshi / Novig / books,125,15:24,0.16,flat,EV+ now
+MEM@LAL,MEM,Cam Spencer,STL,1.5,More,0.517,125.0,0.163,"<bound method Series.mean of game                     MEM@LAL
+team                         MEM
+player               Cam Spencer
+stat                         STL
+line                         1.5
+side                        More
+p                          0.517
+price                        125
+ev                         0.163
+mean                         1.8
+where     Kalshi / Novig / books
+Name: 47, dtype: object>",Kalshi / Novig / books,125,15:24,0.16,flat,EV+ now
 MIL@ORL,ORL,Tristan da Silva,RA,6.5,Less,0.504,129.0,0.155,"<bound method Series.mean of game                     MIL@ORL
 team                         ORL
 player          Tristan da Silva
@@ -53,7 +64,18 @@ mean                        6.67
 where     Kalshi / Novig / books
 Name: 20, dtype: object>",Kalshi / Novig / books,129,15:24,0.159,flat,EV+ now
 PHI@LAC,PHI,Dominick Barlow,RA,4.5,More,0.507,126.0,0.145,4.91,Kalshi / Novig / books,126,15:24,0.156,flat,EV+ now
-PHI@LAC,PHI,Dominick Barlow,BLK,0.5,More,0.514,125.0,0.156,0.76,Kalshi / Novig / books,125,18:24,0.156,flat,EV+ now
+PHI@LAC,PHI,Dominick Barlow,BLK,0.5,More,0.514,125.0,0.156,"<bound method Series.mean of game                     PHI@LAC
+team                         PHI
+player           Dominick Barlow
+stat                         BLK
+line                         0.5
+side                        More
+p                          0.514
+price                        125
+ev                         0.156
+mean                        0.76
+where     Kalshi / Novig / books
+Name: 36, dtype: object>",Kalshi / Novig / books,125,18:24,0.156,flat,EV+ now
 ATL@SA,SA,Carter Bryant,RA,4.5,More,0.537,115.0,0.155,"<bound method Series.mean of game                      ATL@SA
 team                          SA
 player             Carter Bryant
