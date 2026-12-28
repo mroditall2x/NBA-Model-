@@ -2,23 +2,25 @@
 
 _Built by `dd.py` from `dd_log.csv`. Model chance from the game sims vs what happened. No units: turn into plays only after the calibration below holds up (30+ nights) and Deon says yes. Fair-odds units: 1u at fair = 0 by definition, so the test is calibration._
 
-3 nights, 69 players graded
+4 nights, 94 players graded
 
 ## Double-double: is a 60% DD really 60%?
 
 | model chance | n | model says | hit | gap |
 |---|---|---|---|---|
-| <30% | 42 | 22.1% | 28.6% | +6.5 |
-| 30-45% | 17 | 36.8% | 29.4% | -7.4 |
-| 45-60% | 4 | 50.5% | 50.0% | -0.5 |
-| 60-75% | 5 | 68.2% | 60.0% | -8.2 |
-| 75%+ | 1 | 75.6% | 100.0% | +24.4 |
+| <30% | 51 | 22.3% | 27.5% | +5.2 |
+| 30-45% | 29 | 36.4% | 37.9% | +1.5 |
+| 45-60% | 6 | 51.0% | 66.7% | +15.7 |
+| 60-75% | 6 | 68.1% | 66.7% | -1.4 |
+| 75%+ | 2 | 75.6% | 100.0% | +24.4 |
 
-**Double-double value picks (book price beats the model's fair price by 5%+), flat 1u at the best book price:** 2-6, +0.02u (ROI +0.3%)
+**Double-double value picks (book price beats the model's fair price by 5%+), flat 1u at the best book price:** 4-12, -1.21u (ROI -7.6%)
 
-**Top 3 a night:** 5-4 (55.6%; model said 57.4%)
+**Triple-double value picks (book price beats the model's fair price by 5%+), flat 1u at the best book price:** 0-1, -1.00u (ROI -100.0%)
+
+**Top 3 a night:** 8-4 (66.7%; model said 59.4%)
 
 ## Triple-double
 
-Players with a TD chance of 2%+: 16, model expected 1.0 TDs, actual 1.
+Players with a TD chance of 2%+: 22, model expected 1.2 TDs, actual 1.
 
