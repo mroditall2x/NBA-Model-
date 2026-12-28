@@ -1,5 +1,16 @@
 game,team,player,stat,line,side,p,price,ev,mean,where,first_price,first_seen,first_ev,move,status
-GS@PHX,GS,Will Richard,PR,9.5,Less,0.574,-108.0,0.105,8.59,PrizePicks / Underdog,-105,08:29,0.116,toward,EV+ now
+GS@PHX,GS,Will Richard,PR,9.5,Less,0.574,-108.0,0.105,"<bound method Series.mean of game                     GS@PHX
+team                         GS
+player             Will Richard
+stat                         PR
+line                        9.5
+side                       Less
+p                         0.574
+price                      -108
+ev                        0.105
+mean                       8.59
+where     PrizePicks / Underdog
+Name: 15, dtype: object>",PrizePicks / Underdog,-105,08:29,0.116,toward,EV+ now
 GS@PHX,PHX,Oso Ighodaro,RA,8.5,Less,0.617,-110.0,0.178,"<bound method Series.mean of game                     GS@PHX
 team                        PHX
 player             Oso Ighodaro
@@ -12,7 +23,18 @@ ev                        0.178
 mean                       7.16
 where     PrizePicks / Underdog
 Name: 19, dtype: object>",PrizePicks / Underdog,-109,08:29,0.181,flat,EV+ now
-NO@TOR,NO,Saddiq Bey,PA,12.5,Less,0.543,113.0,0.157,12.1,Kalshi / Novig / books,113,09:31,0.157,flat,EV+ now
+NO@TOR,NO,Saddiq Bey,PA,12.5,Less,0.543,113.0,0.157,"<bound method Series.mean of game                      NO@TOR
+team                          NO
+player                Saddiq Bey
+stat                          PA
+line                        12.5
+side                        Less
+p                          0.543
+price                        113
+ev                         0.157
+mean                        12.1
+where     Kalshi / Novig / books
+Name: 3, dtype: object>",Kalshi / Novig / books,113,09:31,0.157,flat,EV+ now
 CLE@BOS,BOS,Neemias Queta,RA,10.5,Less,0.556,106.0,0.146,"<bound method Series.mean of game                     CLE@BOS
 team                         BOS
 player             Neemias Queta
@@ -37,8 +59,19 @@ ev                         0.142
 mean                         0.7
 where     Kalshi / Novig / books
 Name: 11, dtype: object>",Kalshi / Novig / books,126,08:29,0.142,flat,EV+ now
-MIN@DEN,MIN,Ayo Dosunmu,STL,1.5,More,0.362,213.0,0.133,1.33,Kalshi / Novig / books,213,09:31,0.133,flat,EV+ now
-NO@TOR,NO,Derik Queen,STL,0.5,Less,0.51,118.0,0.111,0.69,Kalshi / Novig / books,118,09:31,0.111,flat,EV+ now
+MIN@DEN,MIN,Ayo Dosunmu,STL,1.5,More,0.348,213.0,0.088,1.28,Kalshi / Novig / books,213,09:31,0.133,flat,EV+ now
+NO@TOR,NO,Derik Queen,STL,0.5,Less,0.51,118.0,0.111,"<bound method Series.mean of game                      NO@TOR
+team                          NO
+player               Derik Queen
+stat                         STL
+line                         0.5
+side                        Less
+p                           0.51
+price                        118
+ev                         0.111
+mean                        0.69
+where     Kalshi / Novig / books
+Name: 4, dtype: object>",Kalshi / Novig / books,118,09:31,0.111,flat,EV+ now
 GS@PHX,GS,Will Richard,PRA,10.5,Less,0.544,104.0,0.109,"<bound method Series.mean of game                      GS@PHX
 team                          GS
 player              Will Richard
@@ -64,4 +97,4 @@ mean                       5.85
 where     PrizePicks / Underdog
 Name: 12, dtype: object>",PrizePicks / Underdog,-125,08:29,0.104,flat,EV+ now
 NO@TOR,NO,Saddiq Bey,AST,3.5,Less,0.735,,,1.69,Kalshi / Underdog,-165,08:29,0.181,off,kept
-MIN@DEN,MIN,LaMelo Ball,STL,1.5,More,0.391,150.0,-0.022,1.42,Kalshi / Novig / books,146,08:29,0.122,against,kept
+MIN@DEN,MIN,LaMelo Ball,STL,1.5,More,0.365,150.0,-0.088,1.35,Kalshi / Novig / books,146,08:29,0.122,against,kept
