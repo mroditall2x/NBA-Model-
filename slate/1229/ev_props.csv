@@ -1,9 +1,67 @@
 game,team,player,stat,line,side,p,price,ev,mean,where,first_price,first_seen,first_ev,move,status
-MIA@DAL,DAL,Cooper Flagg,BLK,0.5,Less,0.459,186,0.312,0.74,Kalshi / Novig / books,186,08:30,0.312,flat,EV+ now
-SA@MEM,MEM,Scotty Pippen Jr,3PM,0.5,Less,0.463,169,0.245,0.86,Kalshi / Novig / books,169,08:30,0.245,flat,EV+ now
-MIL@OKC,MIL,Ryan Rollins,BLK,0.5,More,0.328,275,0.229,0.43,Kalshi / Novig / books,275,08:30,0.229,flat,EV+ now
-HOU@LAL,HOU,Kevin Durant,STL,0.5,Less,0.502,143,0.221,0.71,Kalshi / Novig / books,143,08:30,0.221,flat,EV+ now
-MIL@OKC,OKC,Jared McCain,STL,0.5,Less,0.423,180,0.184,0.84,Kalshi / Novig / books,180,08:30,0.184,flat,EV+ now
-BKN@POR,POR,Toumani Camara,AST,1.5,Less,0.513,129,0.175,1.66,Kalshi / Novig / books,129,08:30,0.175,flat,EV+ now
-ORL@CHA,CHA,Naz Reid,BLK,0.5,More,0.539,117,0.17,0.85,Kalshi / Novig / books,117,08:30,0.17,flat,EV+ now
-PHI@SAC,SAC,Domantas Sabonis,STL,0.5,More,0.505,130,0.161,0.74,Kalshi / Novig / books,130,08:30,0.161,flat,EV+ now
+BKN@POR,POR,Toumani Camara,AST,1.5,Less,0.513,120,0.129,1.66,Kalshi / Novig / books,129,08:30,0.175,toward,EV+ now
+PHI@SAC,SAC,Domantas Sabonis,STL,0.5,More,0.503,127,0.142,0.73,Kalshi / Novig / books,130,08:30,0.161,toward,EV+ now
+SA@MEM,MEM,Scotty Pippen Jr,3PM,0.5,Less,0.463,168,0.24,"<bound method Series.mean of game                      SA@MEM
+team                         MEM
+player          Scotty Pippen Jr
+stat                         3PM
+line                         0.5
+side                        Less
+p                          0.463
+price                        168
+ev                          0.24
+mean                        0.86
+where     Kalshi / Novig / books
+Name: 23, dtype: object>",Kalshi / Novig / books,169,08:30,0.245,flat,EV+ now
+ORL@CHA,ORL,Kevin Porter Jr.,3PM,0.5,Less,0.541,130,0.244,0.69,Kalshi / Novig / books,130,09:32,0.244,flat,EV+ now
+MIL@OKC,MIL,Ryan Rollins,BLK,0.5,More,0.32,275,0.201,"<bound method Series.mean of game                     MIL@OKC
+team                         MIL
+player              Ryan Rollins
+stat                         BLK
+line                         0.5
+side                        More
+p                           0.32
+price                        275
+ev                         0.201
+mean                        0.42
+where     Kalshi / Novig / books
+Name: 25, dtype: object>",Kalshi / Novig / books,275,08:30,0.229,flat,EV+ now
+MIA@DAL,MIA,Giannis Antetokounmpo,BLK,1.5,Less,0.544,120,0.196,1.47,Kalshi / Novig / books,120,09:32,0.196,flat,EV+ now
+HOU@LAL,LAL,Jake LaRavia,3PM,0.5,Less,0.502,135,0.179,0.82,Kalshi / Novig / books,135,09:32,0.179,flat,EV+ now
+MIA@DAL,DAL,Cooper Flagg,BLK,0.5,Less,0.456,191,0.327,"<bound method Series.mean of game                     MIA@DAL
+team                         DAL
+player              Cooper Flagg
+stat                         BLK
+line                         0.5
+side                        Less
+p                          0.456
+price                        191
+ev                         0.327
+mean                        0.74
+where     Kalshi / Novig / books
+Name: 11, dtype: object>",Kalshi / Novig / books,186,08:30,0.312,against,EV+ now
+HOU@LAL,HOU,Kevin Durant,STL,0.5,Less,0.501,147,0.238,"<bound method Series.mean of game                     HOU@LAL
+team                         HOU
+player              Kevin Durant
+stat                         STL
+line                         0.5
+side                        Less
+p                          0.501
+price                        147
+ev                         0.238
+mean                        0.71
+where     Kalshi / Novig / books
+Name: 40, dtype: object>",Kalshi / Novig / books,143,08:30,0.221,against,EV+ now
+MIL@OKC,OKC,Jared McCain,STL,0.5,Less,0.417,184,0.184,"<bound method Series.mean of game                     MIL@OKC
+team                         OKC
+player              Jared McCain
+stat                         STL
+line                         0.5
+side                        Less
+p                          0.417
+price                        184
+ev                         0.184
+mean                        0.85
+where     Kalshi / Novig / books
+Name: 27, dtype: object>",Kalshi / Novig / books,180,08:30,0.184,against,EV+ now
+ORL@CHA,CHA,Naz Reid,BLK,0.5,More,0.536,-6,,0.84,Kalshi / Novig / books,117,08:30,0.17,against,kept
