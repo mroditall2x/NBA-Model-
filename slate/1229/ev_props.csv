@@ -13,7 +13,18 @@ ev                          0.24
 mean                        0.86
 where     Kalshi / Novig / books
 Name: 23, dtype: object>",Kalshi / Novig / books,169,08:30,0.245,flat,EV+ now
-ORL@CHA,ORL,Kevin Porter Jr.,3PM,0.5,Less,0.541,130,0.244,0.69,Kalshi / Novig / books,130,09:32,0.244,flat,EV+ now
+ORL@CHA,ORL,Kevin Porter Jr.,3PM,0.5,Less,0.541,130,0.244,"<bound method Series.mean of game                     ORL@CHA
+team                         ORL
+player          Kevin Porter Jr.
+stat                         3PM
+line                         0.5
+side                        Less
+p                          0.541
+price                        130
+ev                         0.244
+mean                        0.69
+where     Kalshi / Novig / books
+Name: 6, dtype: object>",Kalshi / Novig / books,130,09:32,0.244,flat,EV+ now
 MIL@OKC,MIL,Ryan Rollins,BLK,0.5,More,0.32,275,0.201,"<bound method Series.mean of game                     MIL@OKC
 team                         MIL
 player              Ryan Rollins
@@ -26,8 +37,30 @@ ev                         0.201
 mean                        0.42
 where     Kalshi / Novig / books
 Name: 25, dtype: object>",Kalshi / Novig / books,275,08:30,0.229,flat,EV+ now
-MIA@DAL,MIA,Giannis Antetokounmpo,BLK,1.5,Less,0.544,120,0.196,1.47,Kalshi / Novig / books,120,09:32,0.196,flat,EV+ now
-HOU@LAL,LAL,Jake LaRavia,3PM,0.5,Less,0.502,135,0.179,0.82,Kalshi / Novig / books,135,09:32,0.179,flat,EV+ now
+MIA@DAL,MIA,Giannis Antetokounmpo,BLK,1.5,Less,0.544,120,0.196,"<bound method Series.mean of game                     MIA@DAL
+team                         MIA
+player     Giannis Antetokounmpo
+stat                         BLK
+line                         1.5
+side                        Less
+p                          0.544
+price                        120
+ev                         0.196
+mean                        1.47
+where     Kalshi / Novig / books
+Name: 12, dtype: object>",Kalshi / Novig / books,120,09:32,0.196,flat,EV+ now
+HOU@LAL,LAL,Jake LaRavia,3PM,0.5,Less,0.502,135,0.179,"<bound method Series.mean of game                     HOU@LAL
+team                         LAL
+player              Jake LaRavia
+stat                         3PM
+line                         0.5
+side                        Less
+p                          0.502
+price                        135
+ev                         0.179
+mean                        0.82
+where     Kalshi / Novig / books
+Name: 38, dtype: object>",Kalshi / Novig / books,135,09:32,0.179,flat,EV+ now
 MIA@DAL,DAL,Cooper Flagg,BLK,0.5,Less,0.456,191,0.327,"<bound method Series.mean of game                     MIA@DAL
 team                         DAL
 player              Cooper Flagg
