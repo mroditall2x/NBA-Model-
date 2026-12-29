@@ -83,3 +83,10 @@ Adds to the message; it does not replace any rule.
 - In the review you may show the locks under "🔒 TRACKING: morning locks" with their note. Say "tracking, no units". Never drop a lock from the list because the live card dropped it.
 - Never AGREE, SKIP or add units because of it, and do not log it in review_log.csv: it is graded into `morning_lock_report.md`. Only the Live section counts; the rule was picked after looking at the replay days.
 - Suggest turning it on only after 100+ graded live locks with a positive ROI, and only if Deon says yes.
+
+## Upset watch (TRACKING ONLY, Deon 12/29: "if you had said take the Wolves moneyline I would have, for a bigger payout")
+- `slate/MMDD/upset_watch.csv` from `upset_watch.py`: market underdogs where the model's spread is 6+ points friendlier to the dog (`gap`). group `watch` = dog of +9.5 or less (the record); `big_dog` = +10 or more (comparison only: 2 of 21 won outright in the replay, so never feature them).
+- In the review, show the watch rows under "🐶 TRACKING: upset watch": dog, spread, moneyline as multiplier then American odds (`ml_book`, and `ml_kalshi` / `ml_novig` when present), the market's chance (`mkt_win`) and the model's (`model_win`), plus any late news on either team (a big gap often means the model is missing an injury: check injury_report.json and say so). Say "tracking, no units". Leave the section out if there are none.
+- Moneyline vs spread: the report grades both at 1u. Tell him the moneyline pays more but hits less, and give the live record for each once it exists. The rule 3h ban on spreads still stands for real plays.
+- Never AGREE, SKIP or add units because of it, and do not log it in review_log.csv: `upset_watch.py grade` grades it into `upset_watch_report.md`. Only the Live section counts (from 12/29); the replay (10/28-12/28, watch 14-20 outright, +5.3u on the ML) was picked after looking.
+- Suggest units only after 30+ graded live watch games with a positive ROI, and only if Deon says yes.
