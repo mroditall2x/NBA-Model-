@@ -1,5 +1,8 @@
 game,team,player,stat,line,side,p,price,ev,mean,where,first_price,first_seen,first_ev,move,status
 GS@PHX,GS,Will Richard,PR,9.5,Less,0.578,-108.0,0.113,8.53,PrizePicks / Underdog,-105,08:29,0.116,toward,EV+ now
+MIN@DEN,DEN,Nikola Jokic,PRA,45.5,Less,0.644,-110.0,0.229,39.5,PrizePicks / Underdog,-110,20:47,0.229,flat,EV+ now
+MIN@DEN,DEN,Nikola Jokic,PR,36.5,Less,0.634,-110.0,0.211,31.49,PrizePicks / Underdog,-110,20:47,0.211,flat,EV+ now
+MIN@DEN,DEN,Nikola Jokic,PA,34.5,Less,0.629,-110.0,0.201,29.82,PrizePicks / Underdog,-110,20:47,0.201,flat,EV+ now
 GS@PHX,PHX,Oso Ighodaro,RA,8.5,Less,0.614,-110.0,0.172,"<bound method Series.mean of game                     GS@PHX
 team                        PHX
 player             Oso Ighodaro
@@ -12,6 +15,7 @@ ev                        0.172
 mean                       7.17
 where     PrizePicks / Underdog
 Name: 19, dtype: object>",PrizePicks / Underdog,-109,08:29,0.181,flat,EV+ now
+MIN@DEN,DEN,Nikola Jokic,RA,20.5,Less,0.641,-120.0,0.175,17.68,PrizePicks / Underdog,-120,20:47,0.175,flat,EV+ now
 NO@TOR,NO,Saddiq Bey,PA,12.5,Less,0.543,113.0,0.157,"<bound method Series.mean of game                      NO@TOR
 team                          NO
 player                Saddiq Bey
@@ -24,30 +28,8 @@ ev                         0.157
 mean                       12.08
 where     Kalshi / Novig / books
 Name: 3, dtype: object>",Kalshi / Novig / books,113,09:31,0.157,flat,EV+ now
-MIN@DEN,DEN,Christian Braun,PTS,10.5,Less,0.595,-108.0,0.147,"<bound method Series.mean of game                    MIN@DEN
-team                        DEN
-player          Christian Braun
-stat                        PTS
-line                       10.5
-side                       Less
-p                         0.595
-price                      -108
-ev                        0.147
-mean                       8.84
-where     PrizePicks / Underdog
-Name: 20, dtype: object>",PrizePicks / Underdog,-108,14:23,0.155,flat,EV+ now
-MIN@DEN,DEN,Christian Braun,PRA,17.5,Less,0.633,-122.0,0.152,"<bound method Series.mean of game                    MIN@DEN
-team                        DEN
-player          Christian Braun
-stat                        PRA
-line                       17.5
-side                       Less
-p                         0.633
-price                      -122
-ev                        0.152
-mean                      14.19
-where     PrizePicks / Underdog
-Name: 23, dtype: object>",PrizePicks / Underdog,-122,14:23,0.154,flat,EV+ now
+MIN@DEN,DEN,Christian Braun,PTS,10.5,Less,0.574,-106.0,0.115,9.34,PrizePicks / Underdog,-108,14:23,0.155,flat,EV+ now
+MIN@DEN,DEN,Christian Braun,PRA,17.5,Less,0.61,-122.0,0.111,14.87,PrizePicks / Underdog,-122,14:23,0.154,flat,EV+ now
 CLE@BOS,BOS,Neemias Queta,RA,10.5,Less,0.561,106.0,0.155,"<bound method Series.mean of game                     CLE@BOS
 team                         BOS
 player             Neemias Queta
@@ -72,19 +54,6 @@ ev                         0.142
 mean                         0.7
 where     Kalshi / Novig / books
 Name: 12, dtype: object>",Kalshi / Novig / books,126,08:29,0.142,flat,EV+ now
-MIN@DEN,DEN,Christian Braun,PR,15.5,Less,0.639,-132.0,0.122,"<bound method Series.mean of game                    MIN@DEN
-team                        DEN
-player          Christian Braun
-stat                         PR
-line                       15.5
-side                       Less
-p                         0.639
-price                      -132
-ev                        0.122
-mean                      12.24
-where     PrizePicks / Underdog
-Name: 22, dtype: object>",PrizePicks / Underdog,-132,14:23,0.123,flat,EV+ now
-MIN@DEN,MIN,LaMelo Ball,STL,1.5,More,0.464,148.0,0.15,1.66,Kalshi / Novig / books,146,08:29,0.122,flat,EV+ now
 NO@TOR,NO,Derik Queen,STL,0.5,Less,0.513,118.0,0.117,0.68,Kalshi / Novig / books,118,09:31,0.111,flat,EV+ now
 GS@PHX,GS,Will Richard,PRA,10.5,Less,0.549,104.0,0.119,"<bound method Series.mean of game                      GS@PHX
 team                          GS
@@ -101,3 +70,5 @@ Name: 17, dtype: object>",Kalshi / Novig / books,103,08:29,0.105,flat,EV+ now
 GS@PHX,GS,Will Richard,PTS,7.5,Less,0.619,-125.0,0.114,5.79,PrizePicks / Underdog,-125,08:29,0.104,flat,EV+ now
 NO@TOR,NO,Saddiq Bey,AST,3.5,Less,0.735,,,1.69,Kalshi / Underdog,-165,08:29,0.181,off,kept
 MIN@DEN,MIN,Ayo Dosunmu,STL,1.5,More,0.348,,,1.28,Kalshi / Novig / books,213,09:31,0.133,off,kept
+MIN@DEN,DEN,Christian Braun,PR,15.5,Less,0.61,-120.0,0.119,13.01,PrizePicks / Underdog,-132,14:23,0.123,against,EV+ now
+MIN@DEN,MIN,LaMelo Ball,STL,1.5,More,0.465,153.0,0.178,1.67,Kalshi / Novig / books,146,08:29,0.122,against,EV+ now
