@@ -11,7 +11,7 @@ price                        120
 ev                         0.203
 mean                        1.48
 where     Kalshi / Novig / books
-Name: 27, dtype: object>",Kalshi / Novig / books,129,08:30,0.175,toward,EV+ now
+Name: 26, dtype: object>",Kalshi / Novig / books,129,08:30,0.175,toward,EV+ now
 PHI@SAC,SAC,Maxime Raynaud,BLK,0.5,More,0.285,311.0,0.171,0.37,Kalshi / Novig / books,315,12:24,0.171,toward,EV+ now
 PHI@SAC,SAC,Domantas Sabonis,STL,0.5,More,0.473,119.0,0.036,0.72,Kalshi / Novig / books,130,08:30,0.161,toward,kept
 SA@MEM,MEM,Scotty Pippen Jr,3PM,0.5,Less,0.448,168.0,0.202,"<bound method Series.mean of game                      SA@MEM
@@ -25,7 +25,7 @@ price                        168
 ev                         0.202
 mean                        0.89
 where     Kalshi / Novig / books
-Name: 23, dtype: object>",Kalshi / Novig / books,169,08:30,0.245,flat,EV+ now
+Name: 22, dtype: object>",Kalshi / Novig / books,169,08:30,0.245,flat,EV+ now
 ORL@CHA,ORL,Kevin Porter Jr.,3PM,0.5,Less,0.543,130.0,0.249,"<bound method Series.mean of game                     ORL@CHA
 team                         ORL
 player          Kevin Porter Jr.
@@ -37,8 +37,19 @@ price                        130
 ev                         0.249
 mean                        0.69
 where     Kalshi / Novig / books
-Name: 8, dtype: object>",Kalshi / Novig / books,130,09:32,0.244,flat,EV+ now
-ORL@CHA,ORL,Tristan da Silva,STL,0.5,Less,0.502,140.0,0.204,0.7,Kalshi / Novig / books,140,15:24,0.204,flat,EV+ now
+Name: 7, dtype: object>",Kalshi / Novig / books,130,09:32,0.244,flat,EV+ now
+ORL@CHA,ORL,Tristan da Silva,STL,0.5,Less,0.502,140.0,0.204,"<bound method Series.mean of game                     ORL@CHA
+team                         ORL
+player          Tristan da Silva
+stat                         STL
+line                         0.5
+side                        Less
+p                          0.502
+price                        140
+ev                         0.204
+mean                         0.7
+where     Kalshi / Novig / books
+Name: 4, dtype: object>",Kalshi / Novig / books,140,15:24,0.204,flat,EV+ now
 MIA@DAL,MIA,Giannis Antetokounmpo,BLK,1.5,Less,0.543,120.0,0.194,"<bound method Series.mean of game                     MIA@DAL
 team                         MIA
 player     Giannis Antetokounmpo
@@ -50,9 +61,20 @@ price                        120
 ev                         0.194
 mean                        1.47
 where     Kalshi / Novig / books
-Name: 14, dtype: object>",Kalshi / Novig / books,120,09:32,0.196,flat,EV+ now
+Name: 13, dtype: object>",Kalshi / Novig / books,120,09:32,0.196,flat,EV+ now
 ORL@CHA,ORL,Wendell Carter Jr,STL,0.5,Less,0.511,133.0,0.19,0.67,Kalshi / Novig / books,133,13:24,0.194,flat,EV+ now
-ORL@CHA,ORL,Kevin Porter Jr.,STL,0.5,Less,0.422,183.0,0.194,0.88,Kalshi / Novig / books,183,15:24,0.194,flat,EV+ now
+ORL@CHA,ORL,Kevin Porter Jr.,STL,0.5,Less,0.422,183.0,0.194,"<bound method Series.mean of game                     ORL@CHA
+team                         ORL
+player          Kevin Porter Jr.
+stat                         STL
+line                         0.5
+side                        Less
+p                          0.422
+price                        183
+ev                         0.194
+mean                        0.88
+where     Kalshi / Novig / books
+Name: 6, dtype: object>",Kalshi / Novig / books,183,15:24,0.194,flat,EV+ now
 HOU@LAL,LAL,Jake LaRavia,3PM,0.5,Less,0.501,135.0,0.176,0.83,Kalshi / Novig / books,135,09:32,0.179,flat,EV+ now
 ORL@CHA,ORL,Wendell Carter Jr,3PM,0.5,Less,0.505,130.0,0.162,0.78,Kalshi / Novig / books,130,13:24,0.175,flat,EV+ now
 ORL@CHA,CHA,Naz Reid,REB,8.5,More,0.53,116.0,0.145,9.13,Kalshi / Novig / books,116,12:24,0.15,flat,EV+ now
@@ -79,7 +101,7 @@ price                        191
 ev                         0.346
 mean                        0.73
 where     Kalshi / Novig / books
-Name: 13, dtype: object>",Kalshi / Novig / books,186,08:30,0.312,against,EV+ now
+Name: 12, dtype: object>",Kalshi / Novig / books,186,08:30,0.312,against,EV+ now
 HOU@LAL,HOU,Kevin Durant,STL,0.5,Less,0.505,147.0,0.247,"<bound method Series.mean of game                     HOU@LAL
 team                         HOU
 player              Kevin Durant
@@ -91,5 +113,5 @@ price                        147
 ev                         0.247
 mean                         0.7
 where     Kalshi / Novig / books
-Name: 34, dtype: object>",Kalshi / Novig / books,143,08:30,0.221,against,EV+ now
+Name: 33, dtype: object>",Kalshi / Novig / books,143,08:30,0.221,against,EV+ now
 ORL@CHA,CHA,Naz Reid,BLK,0.5,More,0.54,-6.0,,0.85,Kalshi / Novig / books,117,08:30,0.17,against,kept
