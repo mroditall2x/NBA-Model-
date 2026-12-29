@@ -4,12 +4,12 @@ _Built by `soft_plus.py`. Tracking only, no units. Flat 1u at the median book pr
 
 ## Live (from 12/16/26)
 
-9 nights with a match
+10 nights with a match
 
 | group | record | win % | units | ROI |
 |---|---|---|---|---|
-| **one per player (the record)** | 7-16 | 30.4% | -8.3 | -36.1% |
-| all matches | 8-21 | 27.6% | -12.2 | -42.2% |
+| **one per player (the record)** | 8-16 | 33.3% | -7.3 | -30.4% |
+| all matches | 9-21 | 30.0% | -11.2 | -37.5% |
 | 3PM | 2-0 | 100.0% | +2.3 | +117.0% |
 | AST | 1-2 | 33.3% | -0.9 | -31.0% |
 | BLK | 0-2 | 0.0% | -2.0 | -100.0% |
@@ -17,7 +17,7 @@ _Built by `soft_plus.py`. Tracking only, no units. Flat 1u at the median book pr
 | PRA | 2-2 | 50.0% | +0.2 | +4.0% |
 | RA | 0-7 | 0.0% | -7.0 | -100.0% |
 | REB | 1-5 | 16.7% | -4.0 | -65.8% |
-| STL | 2-2 | 50.0% | +0.1 | +3.5% |
+| STL | 3-2 | 60.0% | +1.1 | +22.8% |
 
 ## Backfill (past slates; the idea was picked after looking at these)
 

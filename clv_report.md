@@ -2,9 +2,9 @@
 
 | card | side | picks | moved toward | moved against | flat | avg CLV (pts, same line) |
 |---|---|---|---|---|---|---|
-| live | Less | 202 | 9% | 17% | 74% | +0.08 |
-| live | More | 44 | 18% | 11% | 70% | +0.48 |
-| shadow | Less | 210 | 10% | 16% | 74% | -0.02 |
-| shadow | More | 62 | 24% | 10% | 66% | +0.32 |
+| live | Less | 205 | 9% | 17% | 74% | +0.06 |
+| live | More | 45 | 18% | 13% | 69% | +0.45 |
+| shadow | Less | 218 | 9% | 17% | 74% | -0.02 |
+| shadow | More | 63 | 24% | 11% | 65% | +0.28 |
 
 A real edge shows up as "toward" clearly beating "against" over a few hundred picks.
