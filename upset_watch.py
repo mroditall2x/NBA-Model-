@@ -70,8 +70,34 @@ def find(D):
     return pd.DataFrame(out, columns=COLS)
 
 
+def started_games(D):
+    """games that have tipped, or left the odds feed (finished), per lines.json and the last saved file"""
+    import datetime as dt
+    now, st, live = dt.datetime.now(dt.timezone.utc), set(), set()
+    try:
+        for g in json.load(open(f'{D}/lines.json')).get('games', []):
+            k = f"{g['away']}@{g['home']}"; live.add(k)
+            if dt.datetime.fromisoformat(g['commence'].replace('Z', '+00:00')) < now: st.add(k)
+    except Exception:
+        pass
+    return st, live
+
+
 def run(D):
-    c = find(D); c.to_csv(f'{D}/upset_watch.csv', index=False)
+    c = find(D)
+    # 12/30 fix: runs after tip read IN-GAME lines (12/29 night: IND +1860, MEM +26.5 showed up as 'dogs'). Like the card,
+    # a game that has tipped (or left the feed) keeps its last pre-tip rows and never gets new ones.
+    f = f'{D}/upset_watch.csv'; st, live = started_games(D)
+    if os.path.exists(f):
+        try:
+            old = pd.read_csv(f)
+            st |= set(old.game) - live
+            c = pd.concat([old[old.game.isin(st)], c[~c.game.isin(st)]])[COLS]
+        except Exception as e:
+            print('upset_watch: old file unreadable, rebuilt:', e)
+    else:
+        c = c[~c.game.isin(st)]
+    c.to_csv(f, index=False)
     print(f'{len(c)} upset-watch candidates ({(c.group == "watch").sum()} watch)')
 
 
