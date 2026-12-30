@@ -107,6 +107,16 @@ if MERGE and os.path.exists(f'{D}/lines.json'):      # finished games drop off t
     out += [g for g in json.load(open(f'{D}/lines.json'))['games'] if (g['away'], g['home']) not in have]
 json.dump({'games': out}, open(f'{D}/lines.json', 'w'), indent=1)
 print(f'{len(out)} games ->', f'{D}/lines.json')
+# 12/30 Deon: after tip the feed sends IN-GAME lines (12/29: DAL -20.25, ORL@CHA total 182.5) and the spread / total grading
+#  used them. lines_pretip.json keeps each game's last line pulled BEFORE its tip; ats_grade.py and upset_watch.py grade from it.
+try:
+    import datetime as _dtp
+    _now = _dtp.datetime.now(_dtp.timezone.utc)
+    _pt = {f"{g['away']}@{g['home']}": g for g in json.load(open(f'{D}/lines_pretip.json'))['games']} if os.path.exists(f'{D}/lines_pretip.json') else {}
+    for g in out:
+        if _dtp.datetime.fromisoformat(g['commence'].replace('Z', '+00:00')) > _now: _pt[f"{g['away']}@{g['home']}"] = g
+    json.dump({'games': list(_pt.values())}, open(f'{D}/lines_pretip.json', 'w'), indent=1)
+except Exception as _e: print('lines_pretip skipped:', _e)
 
 # 12/13 free-plan mode: props_teams.json "AUTO" = Rockets + the 2 games most likely to have soft prop lines, ~50 credits/pull.
 # Edge pick (free data only): minutes vacated by Out/Doubtful rotation players (books are slowest on role changes, and

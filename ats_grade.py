@@ -39,8 +39,14 @@ def grade(date):
     if not os.path.exists(f'{D}/lines.json'):
         print(date, 'no lines'); return []
     L = json.load(open(f'{D}/lines.json'))['games']
+    # 12/30: grade against the last line pulled BEFORE tip (lines_pretip.json; backfilled from git history by pretip_backfill.py).
+    #  lines.json can hold in-game lines saved after tip (12/29: DAL -20.25, IND +9.5, ORL@CHA total 182.5).
+    PT = {f"{g['away']}@{g['home']}": g for g in json.load(open(f'{D}/lines_pretip.json'))['games']} if os.path.exists(f'{D}/lines_pretip.json') else {}
+    L = [dict(PT[k], _src='pretip') if (k := f"{g['away']}@{g['home']}") in PT else dict(g, _src='last_pull') for g in L] + \
+        [dict(g, _src='pretip') for k, g in PT.items() if k not in {f"{x['away']}@{x['home']}" for x in L}]
     O = {f"{g['away']}@{g['home']}": g for g in json.load(open(f'{D}/lines.json.open'))['games']} if os.path.exists(f'{D}/lines.json.open') else {}
-    G = pd.read_csv(f'{D}/games.csv').set_index('game') if os.path.exists(f'{D}/games.csv') else pd.DataFrame()
+    _gf = f'{D}/games_pretip.csv' if os.path.exists(f'{D}/games_pretip.csv') else f'{D}/games.csv'   # 12/30: pre-tip model rows when backfilled
+    G = pd.read_csv(_gf).drop_duplicates('game', keep='last').set_index('game') if os.path.exists(_gf) else pd.DataFrame()
     S, src = scores(date, D); rest = rest_days(date)
     rows = []
     for g in L:
@@ -53,7 +59,7 @@ def grade(date):
         m = G.loc[gk] if gk in G.index else None
         model_side, model_edge, model_res = '', None, ''
         if m is not None and pd.notna(m.get('model_spread_home')):
-            model_edge = round(float(m['mkt_spread_home']) - float(m['model_spread_home']), 1)   # >0 model likes home
+            model_edge = round(sp - float(m['model_spread_home']), 1)   # >0 model likes home (12/30: vs the graded pre-tip line)
             if model_edge != 0:
                 model_side = 'home' if model_edge > 0 else 'away'
                 model_res = 'push' if res == 'push' else ('W' if res == model_side else 'L')
@@ -96,7 +102,8 @@ def grade(date):
                          skip_note=(m.get('full_game_note') if m is not None and pd.notna(m.get('full_game_note')) else ''), src=src,
                          model_price=model_price, model_u=model_u, model_clv=model_clv,
                          total_side=t_side, total_res=t_res, total_price=t_price, total_u=t_u, total_clv=t_clv,
-                         app_price=app_price, app_book=app_book, total_app_price=t_app_price, total_app_book=t_app_book))
+                         app_price=app_price, app_book=app_book, total_app_price=t_app_price, total_app_book=t_app_book,
+                         line_src=g.get('_src', 'last_pull')))   # 12/30: pretip = last line pulled before tip; last_pull may be in-game
     print(date, len(rows), 'games graded', f'({src})' if src else '')
     return rows
 

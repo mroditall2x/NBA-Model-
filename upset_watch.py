@@ -33,6 +33,8 @@ def slate_date(D):
 
 def find(D):
     gf, lf = f'{D}/games.csv', f'{D}/lines.json'
+    if os.path.exists(f'{D}/lines_pretip.json'): lf = f'{D}/lines_pretip.json'      # 12/30: last pre-tip line per game
+    if os.path.exists(f'{D}/games_pretip.csv'): gf = f'{D}/games_pretip.csv'
     if not (os.path.exists(gf) and os.path.exists(lf)): return pd.DataFrame(columns=COLS)
     G = pd.read_csv(gf)
     if not {'model_spread_home', 'mkt_spread_home', 'mkt_home_win', 'p_home_win'} <= set(G.columns): return pd.DataFrame(columns=COLS)
