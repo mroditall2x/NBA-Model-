@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>De Game</title>
-<meta name="claude:search" content="De Game, an NBA betting model dashboard. The first screen is a 3D half court at night where each pick is a basketball in the air; graded picks drop in or rim out. Below are pick cards, game lines, big swings and a unit-by-unit results tracker, in red, black and gold.">
+<meta name="claude:search" content="De Game, an NBA betting model dashboard. The first screen is a 3D half court at night where each pick is a basketball in the air; graded picks drop in or rim out. Below are pick cards, game lines, big swings and a unit-by-unit results tracker, in slate, navy and ice blue.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏀</text></svg>">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -90,37 +90,37 @@ main{max-width:1080px;margin:0 auto;padding:16px;min-height:40vh}
 details.nt{border-top:1px solid var(--line)}details.nt:first-child{border-top:0}details.nt .kv{border-top:0}details.nt summary{cursor:pointer;min-height:44px}details.nt summary::-webkit-details-marker{display:none}details.nt[open] summary{background:var(--panel2);font-weight:600}
 .kv.in{font-size:14px;padding:7px 14px;background:#fbf8f7}.old{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border-top:1px solid var(--line);background:var(--panel2);font-weight:600}.old select{height:44px;border:1px solid var(--dim);border-radius:8px;background:#fff;color:var(--ink);padding:0 10px;font-size:16px}
 footer{padding:22px 16px 30px;text-align:center;font-size:14px;color:#d6c6c4}
-/* 12/30 Deon: whole-site layout in the same dark system (lime accent) */
-:root{--bg:#0b0c0e;--deep:#111317;--sky:#c6f432}
+/* 12/30 Deon: whole-site layout in the same dark system (ice blue accent) */
+:root{--bg:#0b0c0e;--deep:#111317;--sky:#bfe6ff}
 body{background:#0b0c0e;color:#f2f3f5}
 header{background:#111317;border-bottom:1px solid #262a30}header h1{color:#f2f3f5}
 #day{background:#1e2228;color:#f2f3f5;border:1px solid #3a4250}
 #hint{background:#111317;color:#a3a8b3;border-bottom:1px solid #262a30}
-#lower{background:#17191d;color:#f2f3f5;border:1px solid #2a2e35;border-radius:16px}#lower button{background:#c6f432;color:#0b0c0e}#lower span{color:#a3a8b3}
-.lab{background:#111317e6;color:#f2f3f5;border:1px solid #2a2e35}.lab.on{background:#c6f432;color:#0b0c0e;border-color:#c6f432}
-nav{background:#111317;border-top:1px solid #262a30}nav button{color:#8d93a0}nav button.on{color:#c6f432;border-color:#c6f432;background:#17191d}
+#lower{background:#17191d;color:#f2f3f5;border:1px solid #2a2e35;border-radius:16px}#lower button{background:#bfe6ff;color:#0b0c0e}#lower span{color:#a3a8b3}
+.lab{background:#111317e6;color:#f2f3f5;border:1px solid #2a2e35}.lab.on{background:#bfe6ff;color:#0b0c0e;border-color:#bfe6ff}
+nav{background:#111317;border-top:1px solid #262a30}nav button{color:#8d93a0}nav button.on{color:#bfe6ff;border-color:#bfe6ff;background:#17191d}
 @media(min-width:900px){nav{border-top:0;border-bottom:1px solid #262a30}}
 #sub button{background:#1e2228;color:#e6e8ec}.chip{background:#1e2228;color:#e6e8ec}
 .sec{color:#f2f3f5}.sec small{color:#a3a8b3}.legend,.empty{color:#a3a8b3}footer{color:#6b717d;border-top:1px solid #1e2228}
 /* 12/30 Deon: every other panel in the same dark look as the new cards (scoped color tokens re-tuned for dark) */
-.game,.pc,.curve{--green:#5fd47e;--lime:#c6f432;--amber:#ffb15c;--orange:#ff8a5c;--red:#ff8a8a;--gold:#ffd23f;--cyan:#4fd1e8;--blue:#7fb8ff;--violet:#ff8a5c;--muted:#a3a8b3;--ink:#f2f3f5;--panel2:#23272e;--panel3:#2a2f37;--line:#262a30;--dim:#8d93a0;--maple:#4a5160}
+.game,.pc,.curve{--green:#5fd47e;--lime:#bfe6ff;--amber:#ffb15c;--orange:#ff8a5c;--red:#ff8a8a;--gold:#ffd23f;--cyan:#4fd1e8;--blue:#7fb8ff;--violet:#ff8a5c;--muted:#a3a8b3;--ink:#f2f3f5;--panel2:#23272e;--panel3:#2a2f37;--line:#262a30;--dim:#8d93a0;--maple:#4a5160}
 .game,.pc:not(.nc),.curve{background:#17191d;color:#f2f3f5;border:1px solid #2a2e35;border-radius:20px}
 .ghead{background:#1c1f24;color:#f2f3f5}.ghead small{color:#a3a8b3}
-.pc .call.o,.o{color:#c6f432}.u{color:#e6e8ec}.side{background:#2a2f37}.px{background:#2a2f37;color:#e6e8ec}.more{color:#c6f432}.less{color:#ff8a8a}
-.tag{background:#2a2f37;color:#c3c7cf}.t-even{color:#c6f432}.t-star{color:#ffd23f}.t-value{color:#4fd1e8}.t-gob{color:#7fb8ff}
+.pc .call.o,.o{color:#bfe6ff}.u{color:#e6e8ec}.side{background:#2a2f37}.px{background:#2a2f37;color:#e6e8ec}.more{color:#bfe6ff}.less{color:#ff8a8a}
+.tag{background:#2a2f37;color:#c3c7cf}.t-even{color:#bfe6ff}.t-star{color:#ffd23f}.t-value{color:#4fd1e8}.t-gob{color:#7fb8ff}
 .t-ev{background:#2e2a12;color:#ffd23f}.t-warn{background:#3a2614;color:#ffb15c}.t-top{background:#f2f3f5;color:#0b0c0e}
-.t-win{background:#c6f432;color:#0b0c0e}.t-loss{background:#3a1e22;color:#ff8a8a}.t-loss.res{background:#D2042D;color:#fff}.t-hot{background:#3a2614;color:#ff8a5c}.t-cold{background:#1b2a3a;color:#7fb8ff}
-.vs em{color:#0b0c0e}.vs i{background:#c6f432}.vs.no i{background:#6b717d}.vs.no em{color:#f2f3f5}
+.t-win{background:#bfe6ff;color:#0b0c0e}.t-loss{background:#3a1e22;color:#ff8a8a}.t-loss.res{background:#D2042D;color:#fff}.t-hot{background:#3a2614;color:#ff8a5c}.t-cold{background:#1b2a3a;color:#7fb8ff}
+.vs em{color:#0b0c0e}.vs i{background:#bfe6ff}.vs.no i{background:#6b717d}.vs.no em{color:#f2f3f5}
 .kv.in{background:#1e2228}.old select{background:#23272e;color:#f2f3f5;border-color:#3a4250}
-.chip.on{background:#c6f432;color:#0b0c0e}#sub button.on{background:#c6f432;color:#0b0c0e}
-/* 12/30 Deon: new pick cards (dark, one accent per kind: lime plays, red-orange long shots, gold 30+, cyan first basket) */
+.chip.on{background:#bfe6ff;color:#0b0c0e}#sub button.on{background:#bfe6ff;color:#0b0c0e}
+/* 12/30 Deon: new pick cards (dark, one accent per kind: ice blue plays, red-orange long shots, gold 30+, cyan first basket) */
 .nc{background:#17191d;color:#f2f3f5;border:1px solid #2a2e35;border-radius:20px;padding:0;gap:0;overflow:hidden}
 .nc .hd{background:#1c1f24;padding:16px;display:flex;flex-direction:column;gap:14px}
 .nc .chips{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.nc .chips>span:first-child{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .nc .kd{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;background:#2a2f37;font:600 13px Figtree,sans-serif;color:#e6e8ec}.nc .kd i{width:8px;height:8px;border-radius:50%;background:var(--ac)}
 .nc .meta{font-size:13px;color:#a3a8b3}
 .nc .rb{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:999px;font:700 13px Figtree,sans-serif;white-space:nowrap}
-.nc .rb.hit{background:#c6f432;color:#0b0c0e}.nc .rb.miss{background:#D2042D;border:1px solid #D2042D;color:#fff}.nc .rb.pend{background:#23272e;border:1px solid #3a4250;color:#e6e8ec}
+.nc .rb.hit{background:#bfe6ff;color:#0b0c0e}.nc .rb.miss{background:#D2042D;border:1px solid #D2042D;color:#fff}.nc .rb.pend{background:#23272e;border:1px solid #3a4250;color:#e6e8ec}
 .nc .who{display:flex;align-items:center;gap:12px}.nc .who h3{margin:0;font:700 20px/1.2 Figtree,sans-serif;color:#f2f3f5}.nc .who span{font-size:13px;color:#a3a8b3}
 .nc .jer{width:54px;height:80px}
 .nc .bet{display:flex;gap:10px;align-items:stretch}
@@ -129,18 +129,18 @@ nav{background:#111317;border-top:1px solid #262a30}nav button{color:#8d93a0}nav
 .nc .pxb{width:108px;flex:none;border-radius:14px;padding:10px 12px;background:#23272e}.nc .pxb small{color:#a3a8b3}.nc .pxb b{display:block;font:900 28px/1 var(--head)}.nc .pxb span{font-size:12px;color:#a3a8b3}
 .nc .sx{padding:14px 16px;border-top:1px solid #262a30;display:flex;flex-direction:column;gap:10px}.nc .sx.dk{background:#141619}
 .nc .sh{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px}.nc .sh>b{font-weight:600;color:#e6e8ec}.nc .sh>span{color:#a3a8b3}
-.nc .up{color:#c6f432;font-weight:700}.nc .dn{color:#ffb15c;font-weight:700}
+.nc .up{color:#bfe6ff;font-weight:700}.nc .dn{color:#ffb15c;font-weight:700}
 .nc .nl{position:relative;height:56px}.nc .nl>*{position:absolute}
-.nc .nl .tr{left:0;right:0;top:22px;height:8px;border-radius:999px;background:#262a30}.nc .nl .rg{top:22px;height:8px;border-radius:999px;background:#3a4250}.nc .nl .zn{top:22px;height:8px;background:#6e8a1f}
+.nc .nl .tr{left:0;right:0;top:22px;height:8px;border-radius:999px;background:#262a30}.nc .nl .rg{top:22px;height:8px;border-radius:999px;background:#3a4250}.nc .nl .zn{top:22px;height:8px;background:#4e7f9e}
 .nc .nl .tk{top:12px;width:2px;height:28px;margin-left:-1px;background:#f2f3f5}.nc .nl .dt{top:18px;width:16px;height:16px;margin-left:-8px;border-radius:50%;border:3px solid #17191d;box-sizing:border-box}
 .nc .nl .lt,.nc .nl .lb{transform:translateX(-50%);font-size:11px;font-weight:600;white-space:nowrap}.nc .nl .lt{top:0}.nc .nl .lb{top:42px;color:#8d93a0}
 .nc .duo{display:flex;gap:20px;align-items:baseline}.nc .duo div{display:flex;flex-direction:column}.nc .duo b{font:900 38px/1 var(--head)}.nc .duo span{font-size:12px;color:#a3a8b3}
 .nc .mt{position:relative;height:12px;border-radius:999px;background:#262a30}.nc .mt i{position:absolute;left:0;top:0;bottom:0;border-radius:999px}.nc .mt u{position:absolute;top:-5px;width:3px;height:22px;margin-left:-1.5px;border-radius:2px}
 .nc .fine{margin:0;font-size:12px;line-height:1.5;color:#a3a8b3}
 .nc .pl{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;font:800 12px Figtree,sans-serif;white-space:nowrap;text-transform:uppercase}
-.nc .pl.warn{background:#3a2614;border:1px solid #ffb15c;color:#ffb15c}.nc .pl.ok{background:#1e2a12;border:1px solid #6e8a1f;color:#c6f432}.nc .pl.neu{background:#23272e;border:1px solid #3a4250;color:#e6e8ec}.nc .pl.ac{background:#23272e;border:1px solid var(--ac);color:var(--ac)}
+.nc .pl.warn{background:#3a2614;border:1px solid #ffb15c;color:#ffb15c}.nc .pl.ok{background:#12304a;border:1px solid #4e7f9e;color:#bfe6ff}.nc .pl.neu{background:#23272e;border:1px solid #3a4250;color:#e6e8ec}.nc .pl.ac{background:#23272e;border:1px solid var(--ac);color:var(--ac)}
 .nc .tl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.nc .tl>div{border-radius:12px;background:#1e2228;padding:10px;display:flex;flex-direction:column;gap:3px}
-.nc .tl small{font:600 11px Figtree,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#a3a8b3}.nc .tl b{font:900 22px/1 var(--head)}.nc .tl span{font-size:12px;color:#a3a8b3}.nc .tl span.g{color:#c6f432;font-weight:600}
+.nc .tl small{font:600 11px Figtree,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#a3a8b3}.nc .tl b{font:900 22px/1 var(--head)}.nc .tl span{font-size:12px;color:#a3a8b3}.nc .tl span.g{color:#bfe6ff;font-weight:600}
 .nc .ft{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;color:#a3a8b3}.nc .ft b{color:#e6e8ec;font-weight:500}
 .nc .tg{display:flex;flex-wrap:wrap;gap:6px}
 .nc .lg{display:flex;flex-direction:column;gap:6px}.nc .lg .sh{font-size:13px}
@@ -157,7 +157,7 @@ nav{background:#111317;border-top:1px solid #262a30}nav button{color:#8d93a0}nav
 <footer>Model output, not a promise. Every graded pick stays on the record.</footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="court.js?v=9"></script>
+<script src="court.js?v=10"></script>
 <script>
 const REPO='mroditall2x/NBA-Model-', LIVE=/github\.io$/.test(location.hostname), RAW=LIVE?`https://raw.githubusercontent.com/${REPO}/main/`:'data/'; // off GitHub it reads the saved copy in data/
 const RULE='2026-12-17'; // first card under the new rules
@@ -259,8 +259,8 @@ function flagTags(f){
 const chance=r=>num(r.model)?+r.model:+r.p, needs=r=>num(r.need)?+r.need:need(r.price);
 const edgeTxt=e=>{const n=Math.round(e*100);return n===0?'Right at the price':Math.abs(n)+(Math.abs(n)===1?' pt ':' pts ')+(n>0?'better than the price':'short of the price')};
 // ---- 12/30 Deon: new pick cards. One build for every kind: jersey, the pick in a colored block, a picture of the numbers, three tiles, a footer.
-const AC={lime:'#c6f432',fire:'#ff5f2e',gold:'#ffd23f',cyan:'#4fd1e8'};
-const TIER={even:['Exchange',AC.lime],star:['Starter out',AC.lime],value:['Fair price',AC.lime],goblin:['Goblin',AC.lime],standard:['Pick',AC.lime]};
+const AC={ice:'#bfe6ff',sky:'#6fb7e6',navy:'#12304a',fire:'#ff5f2e',gold:'#ffd23f',cyan:'#4fd1e8'};
+const TIER={even:['Exchange',AC.ice],star:['Starter out',AC.ice],value:['Fair price',AC.ice],goblin:['Goblin',AC.ice],standard:['Pick',AC.ice]};
 const xm=a=>num(a)?mult(+a).toFixed(2)+'x':'1.84x', am=a=>num(a)?(+a>0?'+':'')+Math.round(+a):'-119';
 let TIPS={};
 async function loadTips(D){TIPS={};try{const r=await fetch(RAW+D+'lines.json?t='+Date.now());if(r.ok)(await r.json()).games.forEach(g=>TIPS[g.away+'@'+g.home]=g.commence)}catch(e){}}
@@ -287,8 +287,8 @@ function numLine(lo,hi,line,mean,side,act){
     <div class="tr"></div>${num(lo)?`<div class="rg" style="left:${P(lo)}%;width:${P(hi)-P(lo)}%"></div>`:''}<div class="zn" style="left:${zl}%;width:${Math.max(0,zr-zl)}%"></div>
     <div class="tk" style="left:${P(line)}%"></div><div class="lt" style="left:${P(line)}%">Line ${esc(line)}</div>
     ${g?`<div class="dt" style="left:${P(mean)}%;width:10px;height:10px;top:21px;margin-left:-5px;border:0;background:#8d93a0"></div>`:''}
-    <div class="dt" style="left:${fl}%;background:${g?(won?AC.lime:'#D2042D'):'#f2f3f5'}"></div>
-    <div class="lb" style="left:${fl}%;color:${g?(won?AC.lime:'#D2042D'):'#e6e8ec'}">${g?'Final '+esc(act):'Proj '+(+mean).toFixed(1)}</div>
+    <div class="dt" style="left:${fl}%;background:${g?(won?AC.ice:'#D2042D'):'#f2f3f5'}"></div>
+    <div class="lb" style="left:${fl}%;color:${g?(won?AC.ice:'#D2042D'):'#e6e8ec'}">${g?'Final '+esc(act):'Proj '+(+mean).toFixed(1)}</div>
     ${num(lo)&&far(P(lo))?`<div class="lb" style="left:${P(lo)}%">${esc(lo)}</div>`:''}${num(hi)&&far(P(hi))?`<div class="lb" style="left:${P(hi)}%">${esc(hi)}</div>`:''}</div>`;
 }
 const tile=(lab,big,small,good)=>`<div><small>${lab}</small><b>${big}</b><span class="${good?'g':''}">${small}</span></div>`;
@@ -311,8 +311,8 @@ function cardPick(r,i,extra,x){
     ${head(kind,ac,r.game,badgeR(x,r.game),r.player,r.team,num(r.min)?(+r.min).toFixed(1)+' projected min':'',r.tier==='goblin'?'Goblin':'The pick',`${ov?'Over':'Under'} ${esc(r.line)} ${esc(r.stat)}`,'Price',xm(px),am(px)+cents,(extra||'')+flagTags(r.flags))}
     <div class="sx"><div class="sh"><b>Projection</b><span><b style="font:900 20px var(--head);color:#f2f3f5">${num(r.mean)?(+r.mean).toFixed(1):'–'}</b> ${esc((STAT[r.stat]||r.stat).toLowerCase())}${num(r.lo)?` · typical ${r.lo} to ${r.hi}`:''}</span></div>${numLine(r.lo,r.hi,r.line,r.mean,r.side,x&&num(x.actual)?x.actual:null)}</div>
     <div class="sx"><div class="sh"><b>Model vs price</b><span class="${n>=0?'up':'dn'}">${n===0?'Right at the price':Math.abs(n)+(Math.abs(n)===1?' pt ':' pts ')+(n>0?'over the price':'short')}</span></div>
-      <div class="duo"><div><b style="color:${n>=0?AC.lime:'#f2f3f5'}">${pct(m)}</b><span>model chance</span></div><div><b style="color:#8d93a0">${pct(nd)}</b><span>needed at ${xm(px)}</span></div></div>
-      <div class="mt" role="img" aria-label="Model ${pct(m)}, price needs ${pct(nd)}"><i style="width:${(m*100).toFixed(1)}%;background:${n>=0?AC.lime:'#e6e8ec'}"></i><u style="left:${(nd*100).toFixed(1)}%;background:${n>=0?'#f2f3f5':'#ffb15c'}"></u></div>
+      <div class="duo"><div><b style="color:${n>=0?AC.ice:'#f2f3f5'}">${pct(m)}</b><span>model chance</span></div><div><b style="color:#8d93a0">${pct(nd)}</b><span>needed at ${xm(px)}</span></div></div>
+      <div class="mt" role="img" aria-label="Model ${pct(m)}, price needs ${pct(nd)}"><i style="width:${(m*100).toFixed(1)}%;background:${n>=0?AC.ice:'#e6e8ec'}"></i><u style="left:${(nd*100).toFixed(1)}%;background:${n>=0?'#f2f3f5':'#ffb15c'}"></u></div>
       ${fine?`<p class="fine">${fine}</p>`:''}</div>
     <div class="sx dk">${why}<div class="ft"><b>${streak}</b><span>${esc(r.where||'')}</span></div></div></article>`;
 }
@@ -338,7 +338,7 @@ function longCard(r,i,b,id){
   return `<article class="pc nc" id="${id||'l'+i}" style="--ac:${AC.fire}">
     ${head('Long shot',AC.fire,r.game,badgeR(res,r.game),r.player,r.team,`${esc(r.min)} projected min`,'The combo',esc(String(r.combo).toUpperCase()),'Fair',fo!==null?xm(fo):'–',fo!==null?am(fo):'')}
     <div class="sx"><div class="sh"><b>${b?'Both legs':'Each leg'}</b><span>${b?'Final':'His average vs what it needs'}</span></div>
-      ${legs.map(l=>{const v=b?+b[l.k]:avg[l.k], ok=num(v)&&v>=l.n;return `<div class="lg"><div class="sh"><b>${STAT[l.k]||l.k} <span style="color:#a3a8b3;font-weight:500">· needs ${l.n}</span></b><span style="font-weight:700;color:${b?(ok?AC.lime:'#ff8a8a'):'#e6e8ec'}">${num(v)?v:'–'}${b?(ok?' · cleared':' · '+(l.n-v)+' short'):' avg'}</span></div><div class="mt"><i style="width:${num(v)?Math.min(100,v/l.n*100):0}%;background:${b?(ok?AC.lime:'#6b717d'):AC.fire}"></i></div></div>`}).join('')}</div>
+      ${legs.map(l=>{const v=b?+b[l.k]:avg[l.k], ok=num(v)&&v>=l.n;return `<div class="lg"><div class="sh"><b>${STAT[l.k]||l.k} <span style="color:#a3a8b3;font-weight:500">· needs ${l.n}</span></b><span style="font-weight:700;color:${b?(ok?AC.ice:'#ff8a8a'):'#e6e8ec'}">${num(v)?v:'–'}${b?(ok?' · cleared':' · '+(l.n-v)+' short'):' avg'}</span></div><div class="mt"><i style="width:${num(v)?Math.min(100,v/l.n*100):0}%;background:${b?(ok?AC.ice:'#6b717d'):AC.fire}"></i></div></div>`}).join('')}</div>
     <div class="sx"><div class="sh"><b>Odds</b><span class="up" style="color:${AC.fire}">0.25u max</span></div>
       <div class="duo"><div><b style="color:${AC.fire}">${pct(r.chance)}</b><span>model chance</span></div><div><b>1 in ${Math.round(odds)}</b><span>nights like this</span></div></div>
       <p class="fine">Take it only if your app pays more than ${fo!==null?xm(fo)+' ('+am(fo)+')':'fair'}. As a single or a 2-leg max.</p></div>
@@ -362,7 +362,7 @@ function fbCard(g,gr,i,first){
       <div class="bet"><div class="blk"><small>${best?'EV+ pick':'No EV+ pick'}</small><b>${best?esc(best.player):'Pass'}</b></div><div class="pxb"><small>Book</small><b>${best?xm(best.book):'–'}</b><span>${best?am(best.book):''}</span></div></div></div>
     <div class="sx"><div class="sh"><b>Top 2 per team</b><span>Chance · fair · book</span></div>
       ${top.map(r=>{const on=best&&r.player===best.player, tag=+r.ev>=0.1?`EV +${Math.round(r.ev*100)}%`:+r.ev>0?`Thin +${Math.round(r.ev*100)}%`:'Pass';
-        return `<div class="fbr ${on?'on':''}"><div><span style="color:#f2f3f5;font-size:13px;font-weight:${on?700:600}"><span style="font-size:11px;font-weight:700;color:${on?AC.cyan:'#8d93a0'}">${esc(r.team)}</span>&nbsp; ${esc(r.player)}${first===r.player?' <i style="color:'+AC.lime+'">· SCORED 1ST</i>':''}</span><i style="color:${+r.ev>=0.1?AC.cyan:'#8d93a0'}">${tag}</i></div><span><b style="color:#f2f3f5">${pct(r.p_first_fg)}</b> chance · fair ${fx(r.fair_odds)} · book ${fx(r.book)}</span></div>`}).join('')}</div>
+        return `<div class="fbr ${on?'on':''}"><div><span style="color:#f2f3f5;font-size:13px;font-weight:${on?700:600}"><span style="font-size:11px;font-weight:700;color:${on?AC.cyan:'#8d93a0'}">${esc(r.team)}</span>&nbsp; ${esc(r.player)}${first===r.player?' <i style="color:'+AC.ice+'">· SCORED 1ST</i>':''}</span><i style="color:${+r.ev>=0.1?AC.cyan:'#8d93a0'}">${tag}</i></div><span><b style="color:#f2f3f5">${pct(r.p_first_fg)}</b> chance · fair ${fx(r.fair_odds)} · book ${fx(r.book)}</span></div>`}).join('')}</div>
     <div class="sx dk"><div class="sh"><b>How to read it</b><span class="pl ac">EV+ = book beats fair by 10%</span></div>
       <p class="fine">Even the best first-basket pick lands about 1 night in 7, so a miss is the normal result. Play it small, only on confirmed starters, and only when the book pays more than fair.</p></div></article>`;
 }
@@ -371,19 +371,19 @@ function upsetCard(r,i,sc){
   const fin=sc&&num(sc[r.dog])&&num(sc[r.fav]), mg=fin?sc[r.dog]-sc[r.fav]:null, won=fin&&mg>0, cov=fin&&mg+ +r.dog_spread>0;
   const best=[[r.ml_kalshi,'Kalshi'],[r.ml_novig,'Novig'],[r.ml_book,'book']].filter(x=>num(x[0])).sort((x,y)=>y[0]-x[0])[0]||[null,''];
   const lo=Math.min(-r.dog_spread,-r.model_spread_dog,fin?mg:0,0)-3, hi=Math.max(-r.dog_spread,-r.model_spread_dog,fin?mg:0,0)+3, P=v=>((v-lo)/(hi-lo)*100).toFixed(1);
-  return `<article class="pc nc" id="u${i}" style="--ac:${AC.lime}">
+  return `<article class="pc nc" id="u${i}" style="--ac:${AC.ice}">
     <div class="hd"><div class="chips"><span><span class="kd"><i></i>Tracking · no units</span><span class="meta">${tipTxt(r.game)}</span></span>${fin?`<span class="rb ${won?'hit':'miss'}">${won?'✓ Dog won':'✕ Fav won'}</span>`:badgeR(null,r.game)}</div>
       <div class="vsx"><div>${jersey('',r.fav)}<div style="flex-direction:column;display:flex"><span>Favorite</span><b style="color:#8d93a0">${fin?sc[r.fav]:esc(r.fav)}</b></div></div>${fin?'<span style="font-weight:700;color:#8d93a0">FINAL</span>':''}
-        <div><div style="flex-direction:column;align-items:flex-end;display:flex"><span style="color:${AC.lime};font-weight:700">Dog</span><b>${fin?sc[r.dog]:esc(r.dog)}</b></div>${jersey('',r.dog)}</div></div>
+        <div><div style="flex-direction:column;align-items:flex-end;display:flex"><span style="color:${AC.ice};font-weight:700">Dog</span><b>${fin?sc[r.dog]:esc(r.dog)}</b></div>${jersey('',r.dog)}</div></div>
       <div class="bet"><div class="blk"><small>The lean</small><b>${esc(r.dog)} moneyline</b></div><div class="pxb"><small>Best</small><b>${best[0]!==null?xm(best[0]):'–'}</b><span>${best[0]!==null?am(best[0])+' '+best[1]:''}</span></div></div></div>
     <div class="sx"><div class="sh"><b>Win chance</b><span class="up">Model +${Math.round((r.model_win-r.mkt_win)*100)} pts on the dog</span></div>
-      <div class="lad"><b style="font:600 12px Figtree,sans-serif;color:#a3a8b3">Model</b><div class="mt"><i style="width:${r.model_win*100}%;background:${AC.lime}"></i><u style="left:50%;background:#5a606b"></u></div><em class="on">${pct(r.model_win)}</em>
+      <div class="lad"><b style="font:600 12px Figtree,sans-serif;color:#a3a8b3">Model</b><div class="mt"><i style="width:${r.model_win*100}%;background:${AC.ice}"></i><u style="left:50%;background:#5a606b"></u></div><em class="on">${pct(r.model_win)}</em>
       <b style="font:600 12px Figtree,sans-serif;color:#a3a8b3">Market</b><div class="mt"><i style="width:${r.mkt_win*100}%;background:#8d93a0"></i><u style="left:50%;background:#5a606b"></u></div><em>${pct(r.mkt_win)}</em></div>
       <p class="fine">Book ${xm(r.ml_book)} (${am(r.ml_book)})${num(r.ml_kalshi)?` · Kalshi ${xm(r.ml_kalshi)}`:''}${num(r.ml_novig)?` · Novig ${xm(r.ml_novig)}`:''}. The moneyline pays more than the spread but hits less.</p></div>
     <div class="sx"><div class="sh"><b>Spread · ${esc(r.dog)} margin</b><span class="up">${(+r.gap).toFixed(1)}-pt gap</span></div>
       <div class="nl"><div class="tr"></div><div class="zn" style="left:${P(-r.dog_spread)}%;width:${P(-r.model_spread_dog)-P(-r.dog_spread)}%"></div><div class="tk" style="left:${P(0)}%;background:#5a606b"></div>
         <div class="dt" style="left:${P(-r.dog_spread)}%;background:#8d93a0;border-radius:4px"></div><div class="lt" style="left:${P(-r.dog_spread)}%;color:#a3a8b3">Market +${esc(r.dog_spread)}</div>
-        <div class="dt" style="left:${P(-r.model_spread_dog)}%;background:${AC.lime};border-radius:4px"></div><div class="lt" style="left:${P(-r.model_spread_dog)}%;color:${AC.lime}">Model ${+r.model_spread_dog<0?esc(r.dog)+' by '+(-r.model_spread_dog):'+'+r.model_spread_dog}</div>
+        <div class="dt" style="left:${P(-r.model_spread_dog)}%;background:${AC.ice};border-radius:4px"></div><div class="lt" style="left:${P(-r.model_spread_dog)}%;color:${AC.ice}">Model ${+r.model_spread_dog<0?esc(r.dog)+' by '+(-r.model_spread_dog):'+'+r.model_spread_dog}</div>
         ${fin?`<div class="dt" style="left:${P(mg)}%;background:#f2f3f5"></div><div class="lb" style="left:${P(mg)}%;color:#f2f3f5">${mg>0?'Won by '+mg:'Lost by '+(-mg)}</div>`:''}<div class="lb" style="left:${P(0)}%">0</div></div></div>
     <div class="sx dk"><div class="sh"><b>How each side did</b><span class="pl warn">⚠ Check injuries: gap 6+</span></div>
       <div class="tl">${tile('Moneyline',esc(r.dog),fin?(won?'Hit':'Missed'):'Pending',won)}${tile('Spread',esc(r.dog)+' +'+esc(r.dog_spread),fin?(cov?'Covered':'Missed'):'Pending',cov)}${tile('Win chance',pct(r.model_win),'Model')}</div>
@@ -391,7 +391,7 @@ function upsetCard(r,i,sc){
 }
 // ---- 12/30 Deon: game card (every game on Lines), EV+ prop, early card and matchup views in the same build
 const fmtS=x=>(+x>0?'+':'')+(+x);
-function mvLine(m,lab){if(!m) return '';const tw=m.vs_model==='toward';return `<div class="ft"><span>Morning <b>${esc(lab(m.open))}</b> → tip <b>${esc(lab(m.now))}</b></span><span style="font-weight:700;color:${tw?AC.lime:'#ffb15c'}">${tw?'Toward the model':'Against the model'}</span></div>`}
+function mvLine(m,lab){if(!m) return '';const tw=m.vs_model==='toward';return `<div class="ft"><span>Morning <b>${esc(lab(m.open))}</b> → tip <b>${esc(lab(m.now))}</b></span><span style="font-weight:700;color:${tw?AC.ice:'#ffb15c'}">${tw?'Toward the model':'Against the model'}</span></div>`}
 let LP={}, LO={};
 async function loadLines(D){LP={};LO={};const get=async f=>{try{const x=await fetch(RAW+D+f+'?t='+Date.now());return x.ok?(await x.json()).games||[]:[]}catch(e){return[]}};
   const [p,l,o]=await Promise.all([get('lines_pretip.json'),get('lines.json'),get('lines.json.open')]);
@@ -412,7 +412,7 @@ function moveOf(mvRow,o,n,model,lab){
   if(!num(o)||!num(n)||+o===+n) return num(n)?{o:n,n,flat:true,lab}:null;
   return {o,n,tw:Math.abs(+n-+model)<Math.abs(+o-+model),lab};
 }
-const mvRowHtml=m=>!m?'':m.flat?`<div class="ft"><span>Morning <b>${esc(m.lab(m.o))}</b> → tip <b>${esc(m.lab(m.n))}</b></span><span>No move</span></div>`:`<div class="ft"><span>Morning <b>${esc(m.lab(m.o))}</b> → tip <b>${esc(m.lab(m.n))}</b></span><span style="font-weight:700;color:${m.tw?AC.lime:'#ffb15c'}">${m.tw?'Toward the model':'Against the model'}</span></div>`;
+const mvRowHtml=m=>!m?'':m.flat?`<div class="ft"><span>Morning <b>${esc(m.lab(m.o))}</b> → tip <b>${esc(m.lab(m.n))}</b></span><span>No move</span></div>`:`<div class="ft"><span>Morning <b>${esc(m.lab(m.o))}</b> → tip <b>${esc(m.lab(m.n))}</b></span><span style="font-weight:700;color:${m.tw?AC.ice:'#ffb15c'}">${m.tw?'Toward the model':'Against the model'}</span></div>`;
 function gameCard(r,sc,mv,inj){
   const [a,h]=r.game.split('@'), g=LP[r.game], o=LO[r.game], sp=+r.mkt_spread_home, ms=+r.model_spread_home, fin=sc&&num(sc[a])&&num(sc[h]);
   const hs=fin?sc[h]:null, as=fin?sc[a]:null, mg=fin?hs-as:null, ft=fin?hs+as:null;
@@ -425,7 +425,7 @@ function gameCard(r,sc,mv,inj){
   const vH=+r.p_home_win>+r.mkt_home_win, vT=vH?h:a, vM=vH?+r.p_home_win:1-r.p_home_win, vK=vH?+r.mkt_home_win:1-r.mkt_home_win, vPx=prices(g,'ml',vH?0:1);
   // the lean: spread or total, whichever the model likes more
   const lean=sP>=tP?{lab:'Spread',txt:sSide,p:sP,px:sPx,res:sRes}:{lab:'Total',txt:(ov?'Over ':'Under ')+r.mkt_total,p:tP,px:tPx,res:tRes};
-  const mk=(lab,big,p,px,res)=>`<div style="border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;gap:2px;background:${res==='L'?'#D2042D':AC.lime};color:${res==='L'?'#fff':'#0b0c0e'}"><small style="font:700 11px Figtree,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:inherit">${lab}</small><b style="font:900 22px/1 var(--head);color:inherit;white-space:nowrap">${big}</b><span style="font-size:12px;font-weight:700;color:inherit">${pct(p)}${px.length?' · '+xm(px[0][0]):''}${res?' · '+(res==='W'?'✓':res==='L'?'✕':'push'):''}</span></div>`;
+  const mk=(lab,big,p,px,res)=>`<div style="border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;gap:2px;background:${res==='L'?'#D2042D':AC.ice};color:${res==='L'?'#fff':'#0b0c0e'}"><small style="font:700 11px Figtree,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:inherit">${lab}</small><b style="font:900 22px/1 var(--head);color:inherit;white-space:nowrap">${big}</b><span style="font-size:12px;font-weight:700;color:inherit">${pct(p)}${px.length?' · '+xm(px[0][0]):''}${res?' · '+(res==='W'?'✓':res==='L'?'✕':'push'):''}</span></div>`;
   const homeFav=sp<0, fav=homeFav?h:a, mM=Math.abs(sp), mMod=homeFav?-ms:ms, mF=fin?(homeFav?mg:-mg):null;
   const sv=[0,mM,mMod].concat(fin?[mF]:[]), lo=Math.min(...sv)-1.5, hi=Math.max(...sv)+1.5, P=v=>((v-lo)/(hi-lo)*100).toFixed(1);
   const tv=[+r.mkt_total,+r.model_total].concat(fin?[ft]:[]), tlo=Math.min(...tv)-3, thi=Math.max(...tv)+3, T=v=>((v-tlo)/(thi-tlo)*100).toFixed(1);
@@ -439,7 +439,7 @@ function gameCard(r,sc,mv,inj){
   const resLine=t=>fin?`<div class="ft"><b>Result: ${t}</b><span></span></div>`:'';
   const byTeam={}; (inj||[]).forEach(i=>{(byTeam[i.team]=byTeam[i.team]||{o:[],q:[]})[/out/i.test(i.status)?'o':'q'].push(String(i.player))});
   const sideTeam=cHome?h:a, sMargin=cHome?cov:-cov;
-  return `<article class="pc nc" style="--ac:${AC.lime}">
+  return `<article class="pc nc" style="--ac:${AC.ice}">
     <div class="hd"><div class="chips"><span><span class="kd"><i></i>Full game</span><span class="meta">${tipTxt(r.game)}${r.locked?' · locked at tip':''}</span></span>${fin?`<span class="rb ${hits>=2?'hit':'miss'}">${hits} of 3 hit</span>`:badgeR(null,r.game)}</div>
       <div class="vsx"><div>${jersey('',a)}<div style="flex-direction:column;display:flex"><span>Away</span><b style="color:${fin&&as<hs?'#8d93a0':'#f2f3f5'}">${fin?as:esc(a)}</b></div></div>${fin?'<span style="font-weight:700;color:#8d93a0">FINAL</span>':''}
         <div><div style="flex-direction:column;align-items:flex-end;display:flex"><span>Home</span><b style="color:${fin&&hs<as?'#8d93a0':'#f2f3f5'}">${fin?hs:esc(h)}</b></div>${jersey('',h)}</div></div>
@@ -447,15 +447,15 @@ function gameCard(r,sc,mv,inj){
       <div class="tl">${mk('Spread',sSide,sP,sPx,sRes)}${mk(ov?'Total · Over':'Total · Under',r.mkt_total,tP,tPx,tRes)}${mk('To win',wH?h:a,wP,wPx,wRes)}</div></div>
     <div class="sx"><div class="sh"><b>Spread · ${esc(fav)} winning margin</b><span class="${edge>=0.5?'up':''}">Model ${edge.toFixed(1)} pts ${mMod<mM?'kinder to '+esc(fav===h?a:h):'higher on '+esc(fav)}</span></div>
       <div class="nl"><div class="tr"></div><div class="zn" style="left:${Math.min(P(mM),P(mMod))}%;width:${Math.abs(P(mM)-P(mMod))}%"></div><div class="tk" style="left:${P(0)}%;background:#5a606b"></div>
-        ${mark(P(mM),'Market '+mM,'#a3a8b3',!fin||Math.abs(P(mM)-P(mF))>14)}${mark(P(mMod),'Model '+(+mMod).toFixed(1),AC.lime,false)}${fin?fdot(P(mF),mF>0?'Won by '+mF:mF<0?'Lost by '+(-mF):'Tied'):''}</div>
+        ${mark(P(mM),'Market '+mM,'#a3a8b3',!fin||Math.abs(P(mM)-P(mF))>14)}${mark(P(mMod),'Model '+(+mMod).toFixed(1),AC.ice,false)}${fin?fdot(P(mF),mF>0?'Won by '+mF:mF<0?'Lost by '+(-mF):'Tied'):''}</div>
       ${sPx.length?`<p class="fine">${esc(sSide)}: ${pxLine(sPx)}</p>`:''}${mvRowHtml(sMv)}${resLine(sRes==='P'?'push':`${esc(sideTeam)} ${sMargin>0?'covered by '+sMargin:'missed by '+(-sMargin)}`)}</div>
     <div class="sx"><div class="sh"><b>Total points</b><span class="up">Model ${Math.abs(+r.model_total-+r.mkt_total).toFixed(1)} pts ${+r.model_total>+r.mkt_total?'higher':'lower'}</span></div>
       <div class="nl"><div class="tr"></div><div class="zn" style="left:${Math.min(T(r.mkt_total),T(r.model_total))}%;width:${Math.abs(T(r.mkt_total)-T(r.model_total))}%"></div>
-        ${mark(T(r.mkt_total),'Line '+r.mkt_total,'#a3a8b3',!fin||Math.abs(T(r.mkt_total)-T(ft))>14)}${mark(T(r.model_total),'Model '+(+r.model_total).toFixed(1),AC.lime,false)}${fin?fdot(T(ft),'Final '+ft):''}</div>
+        ${mark(T(r.mkt_total),'Line '+r.mkt_total,'#a3a8b3',!fin||Math.abs(T(r.mkt_total)-T(ft))>14)}${mark(T(r.model_total),'Model '+(+r.model_total).toFixed(1),AC.ice,false)}${fin?fdot(T(ft),'Final '+ft):''}</div>
       ${tPx.length?`<p class="fine">${ov?'Over':'Under'} ${esc(r.mkt_total)}: ${pxLine(tPx)}${num(r.poss)?` · pace ${esc(r.poss)}`:''}</p>`:''}${mvRowHtml(tMv)}${resLine(tRes==='P'?'push':`${ft} total, ${ft>+r.mkt_total?'Over':'Under'} by ${Math.abs(ft-+r.mkt_total)}`)}</div>
     <div class="sx"><div class="sh"><b>Moneyline · win chance</b><span>Model ${Math.abs(Math.round((vM-vK)*100))} pts higher on ${esc(vT)}</span></div>
-      <div class="lad"><b style="font:600 12px Figtree,sans-serif;color:#a3a8b3">${esc(h)}</b><div class="mt"><i style="width:${r.p_home_win*100}%;background:${AC.lime}"></i><u style="left:${r.mkt_home_win*100}%;background:#f2f3f5"></u></div><em class="on">${pct(r.p_home_win)}</em>
-      <b style="font:600 12px Figtree,sans-serif;color:#a3a8b3">${esc(a)}</b><div class="mt"><i style="width:${(1-r.p_home_win)*100}%;background:${AC.lime}"></i><u style="left:${(1-r.mkt_home_win)*100}%;background:#f2f3f5"></u></div><em class="on">${pct(1-r.p_home_win)}</em></div>
+      <div class="lad"><b style="font:600 12px Figtree,sans-serif;color:#a3a8b3">${esc(h)}</b><div class="mt"><i style="width:${r.p_home_win*100}%;background:${AC.ice}"></i><u style="left:${r.mkt_home_win*100}%;background:#f2f3f5"></u></div><em class="on">${pct(r.p_home_win)}</em>
+      <b style="font:600 12px Figtree,sans-serif;color:#a3a8b3">${esc(a)}</b><div class="mt"><i style="width:${(1-r.p_home_win)*100}%;background:${AC.ice}"></i><u style="left:${(1-r.mkt_home_win)*100}%;background:#f2f3f5"></u></div><em class="on">${pct(1-r.p_home_win)}</em></div>
       <p class="fine">Bars = model, white tick = market. Favorite ${esc(wH?h:a)}${wPx.length?' '+pxLine(wPx.slice(0,1)):''}. Value side ${esc(vT)}: model ${pct(vM)} vs market ${pct(vK)}${vPx.length?', best '+xm(vPx[0][0])+' ('+am(vPx[0][0])+' '+(vPx[0][1]==='book'?'book':vPx[0][1])+')':''}.</p>
       ${mvRowHtml(wMv)}${resLine(`${esc(mg>0?h:a)} won by ${Math.abs(mg)}${vT===(mg>0?h:a)?' (value side hit)':''}`)}</div>
     <div class="sx dk"><div class="sh"><b>Before you play</b>${note?`<span class="pl warn">${note.startsWith('skip')?'⚠ Model >6 off market':'Follow market'}</span>`:r.ev_tag?'<span class="pl ac">EV+ moneyline</span>':`<span class="pl ${edge>=3?'ok':'neu'}">Edge ${edge>=3?'3+ pts':'under 3 pts'}</span>`}</div>
@@ -467,19 +467,19 @@ function gameCard(r,sc,mv,inj){
 // Slates before 12/30 saved a pandas printout in the mean column; the real average is still inside it.
 const avgOf=v=>num(v)?v:(String(v||'').match(/\bmean\s+([\d.]+)/)||[])[1]||'';
 function evCard(r){
-  const mvC={toward:[AC.lime,'Price moved our way'],against:['#ffb15c','Moved against: skip'],off:['#ffb15c','Line changed or pulled'],flat:['#a3a8b3','Price flat']}[r.move]||['#a3a8b3',''];
+  const mvC={toward:[AC.ice,'Price moved our way'],against:['#ffb15c','Moved against: skip'],off:['#ffb15c','Line changed or pulled'],flat:['#a3a8b3','Price flat']}[r.move]||['#a3a8b3',''];
   const nd=need(r.price), m=+r.p, fp=num(r.first_price)&&+r.first_price!==+r.price;
   return `<article class="pc nc" style="--ac:#e6e8ec"><div class="hd"><div class="chips"><span><span class="kd"><i></i>${r.status==='kept'?'Was EV+':'EV+ prop'}</span><span class="meta">${gameTxt(r.game)}</span></span>${mvC[1]?`<span class="rb pend" style="color:${mvC[0]};border-color:${mvC[0]}">${mvC[1]}</span>`:''}</div>
     <div class="who">${jersey(r.player,r.team)}<div><h3>${esc(r.player)}</h3><span>${avgOf(r.mean)?`avg ${esc(avgOf(r.mean))} · `:''}${esc(r.where)}</span></div></div>
     <div class="bet"><div class="blk"><small>Tracking only</small><b>${r.side==='More'?'Over':'Under'} ${esc(r.line)} ${esc(r.stat)}</b></div><div class="pxb"><small>Now</small><b>${xm(r.price)}</b><span>${am(r.price)}${fp?`<br>was ${xm(r.first_price)}`:''}</span></div></div></div>
     <div class="sx"><div class="sh"><b>Model vs price</b><span class="${+r.ev>=0?'up':'dn'}">EV ${+r.ev>0?'+':''}${Math.round(r.ev*100)}%</span></div>
-      <div class="mt"><i style="width:${m*100}%;background:#e6e8ec"></i><u style="left:${nd*100}%;background:${AC.lime}"></u></div>
+      <div class="mt"><i style="width:${m*100}%;background:#e6e8ec"></i><u style="left:${nd*100}%;background:${AC.ice}"></u></div>
       <div class="ft"><span>Model <b>${pct(m)}</b> · needs <b>${pct(nd)}</b></span><span>Not a bet</span></div></div></article>`;
 }
 // Early card row as a mini card
 function earlyCard(r,x){
-  const st=String(r.status||''), [lab,col]=st.startsWith('Hold')?['Hold',AC.lime]:st==='Lean'?['Lean, go smaller','#ffb15c']:['Pulled','#a3a8b3'];
-  return `<article class="pc nc" style="--ac:${AC.lime}"><div class="hd" style="gap:10px"><div class="chips"><span><span class="kd"><i></i>Early card</span><span class="meta">${gameTxt(r.game)}</span></span>${x?badgeR(x,r.game):`<span class="rb pend" style="color:${col};border-color:${col}">${lab}</span>`}</div>
+  const st=String(r.status||''), [lab,col]=st.startsWith('Hold')?['Hold',AC.ice]:st==='Lean'?['Lean, go smaller','#ffb15c']:['Pulled','#a3a8b3'];
+  return `<article class="pc nc" style="--ac:${AC.ice}"><div class="hd" style="gap:10px"><div class="chips"><span><span class="kd"><i></i>Early card</span><span class="meta">${gameTxt(r.game)}</span></span>${x?badgeR(x,r.game):`<span class="rb pend" style="color:${col};border-color:${col}">${lab}</span>`}</div>
     <div class="who">${jersey(r.player,r.team)}<div><h3>${esc(r.player)}</h3><span>${r.side==='More'?'Over':'Under'} ${esc(r.line)} ${esc(STAT[r.stat]||r.stat)}${num(r.line_now)&&r.line_now!=r.line?` · now ${esc(r.line_now)}`:''}${x?` · <b style="color:${col}">${lab}</b>`:''}</span></div></div>
     <div class="lad"><b style="font:600 12px Figtree,sans-serif;color:#a3a8b3">Posted</b><div class="mt"><i style="width:${r.p*100}%;background:#8d93a0"></i></div><em>${pct(r.p)}</em>
     <b style="font:600 12px Figtree,sans-serif;color:#a3a8b3">Now</b><div class="mt"><i style="width:${r.p_now*100}%;background:${col}"></i></div><em class="on" style="color:${col}">${pct(r.p_now)}</em></div></div></article>`;
@@ -487,9 +487,9 @@ function earlyCard(r,x){
 // Matchups: diverging bars, tonight's opponents marked
 function mxView(rows,label){
   const mx=Math.max(5,...rows.map(r=>Math.abs((r.dvp-1)*100))), tn=new Set(Object.keys(TIPS).flatMap(g=>g.split('@')));
-  return `<article class="pc nc" style="--ac:${AC.lime}"><div class="hd" style="gap:6px"><div class="chips"><span><span class="kd"><i></i>Matchups</span><span class="meta">softest → toughest</span></span></div><h3 style="margin:0;font:900 30px/1 var(--head);color:#f2f3f5">${label}</h3><span class="meta">What each defense allows vs league average. Lime = soft, orange = tough. ● = plays tonight.</span></div>
-    <div class="sx" style="gap:6px">${rows.map((r,i)=>{const v=(r.dvp-1)*100, w=Math.abs(v)/mx*50, soft=i<10, tough=i>=rows.length-10, c=soft?AC.lime:tough?'#ff8a5c':'#6b717d', t=r.opponent_team_abbreviation;
-      return `<div style="display:grid;grid-template-columns:22px 64px minmax(0,1fr) 46px;gap:8px;align-items:center"><b style="font-size:12px;color:#8d93a0">${i+1}</b><span style="display:flex;align-items:center;gap:4px">${tm(t)}${tn.has(t)?`<i style="font-style:normal;color:${AC.lime};font-size:10px">●</i>`:''}</span>
+  return `<article class="pc nc" style="--ac:${AC.ice}"><div class="hd" style="gap:6px"><div class="chips"><span><span class="kd"><i></i>Matchups</span><span class="meta">softest → toughest</span></span></div><h3 style="margin:0;font:900 30px/1 var(--head);color:#f2f3f5">${label}</h3><span class="meta">What each defense allows vs league average. Lime = soft, orange = tough. ● = plays tonight.</span></div>
+    <div class="sx" style="gap:6px">${rows.map((r,i)=>{const v=(r.dvp-1)*100, w=Math.abs(v)/mx*50, soft=i<10, tough=i>=rows.length-10, c=soft?AC.ice:tough?'#ff8a5c':'#6b717d', t=r.opponent_team_abbreviation;
+      return `<div style="display:grid;grid-template-columns:22px 64px minmax(0,1fr) 46px;gap:8px;align-items:center"><b style="font-size:12px;color:#8d93a0">${i+1}</b><span style="display:flex;align-items:center;gap:4px">${tm(t)}${tn.has(t)?`<i style="font-style:normal;color:${AC.ice};font-size:10px">●</i>`:''}</span>
         <div style="position:relative;height:10px;border-radius:999px;background:#1e2228"><div style="position:absolute;top:0;bottom:0;left:${v>=0?50:50-w}%;width:${w}%;background:${c};border-radius:999px"></div><div style="position:absolute;left:50%;top:-3px;width:1px;height:16px;background:#3a4250"></div></div>
         <span style="text-align:right;font-size:13px;font-weight:700;color:${c}">${v>=0?'+':''}${v.toFixed(0)}%</span></div>`}).join('')}</div></article>`;
 }
