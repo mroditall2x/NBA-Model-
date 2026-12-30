@@ -220,6 +220,11 @@ try:
     from shadow import tag as _stag; card['shadow']=_stag(card).values
 except Exception as e: print('shadow tag skipped:',e); card['shadow']=''
 _cols=['game','team','player','stat','tier','line','side','p','price','ev','top','shadow','mean','lo','hi','min','gap','where','vol3','star_note','model','need','edge_be','flags','streak']   # 12/18: flags on the card so the review sees 'traded' / 'rotation settling'
+# 12/30 Deon: once a pick is posted (8:30 AM / 4:55 PM review, AGREE in review_log.csv) it stays on the card; only news about him,
+#  the starter_out Under block or the model no longer clearing at HIS line take it off. New picks are added on top. See posted_card.py.
+try:
+    import posted_card; card=posted_card.apply(D,DATE,card,B,_started,_cols)
+except Exception as e: print('posted_card skipped:',e)
 card=card[~card.game.isin(_started)][[c for c in _cols if c in card]]
 if _started and os.path.exists(f'{D}/card.csv'):          # games already tipped keep the card that was posted before tip
     _old=pd.read_csv(f'{D}/card.csv'); card=pd.concat([_old[_old.game.isin(_started)][[c for c in _cols if c in _old]],card])

@@ -90,3 +90,10 @@ Adds to the message; it does not replace any rule.
 - Moneyline vs spread: the report grades both at 1u. Tell him the moneyline pays more but hits less, and give the live record for each once it exists. The rule 3h ban on spreads still stands for real plays.
 - Never AGREE, SKIP or add units because of it, and do not log it in review_log.csv: `upset_watch.py grade` grades it into `upset_watch_report.md`. Only the Live section counts (from 12/29); the replay (10/28-12/28, watch 14-20 outright, +5.3u on the ML) was picked after looking.
 - Suggest units only after 30+ graded live watch games with a positive ROI, and only if Deon says yes.
+
+## POSTED PICKS STAY (Deon, 12/30: "once a pick is posted it stays"; posted_card.py, from the 12/30 card)
+- Every AGREE card pick the 8:30 AM or 4:55 PM review logged today stays on card.csv at the line and price he was given, even when the hourly rebuild would drop it. New picks from the rebuild are added on top (one per player, posted picks first, 12 max).
+- A posted pick comes off ONLY for news about HIM (out / questionable / doubtful, a minutes limit, confirmed bench when the model had him starting) or the starter_out Under block. Teammate or opponent news and model shifts never remove it (Deon chose this: on 12/29 Nembhard / Nesmith / Naz Reid fell to 34-45% after teammates were cleared and all three went Over).
+- `slate/MMDD/posted_status.csv` says what happened to each posted pick: kept / dropped + reason, model_now at his line. A kept pick the model no longer clears is tagged in flags "⚠️ below break-even now: model X% ...": tell him in the review and lineup checks ("still on the card, model now X%, your call to size down"), never skip it for that.
+- Lineup checks: use posted_status.csv for the DROPPED reason first, git history second.
+- Small evidence (21 traceable drops 12/18-12/29, rule picked after looking): never call it proven. Re-check after 2-3 weeks: kept posted picks vs the rest of the card in card_graded.csv.
