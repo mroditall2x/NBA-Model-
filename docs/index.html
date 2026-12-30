@@ -90,6 +90,43 @@ main{max-width:1080px;margin:0 auto;padding:16px;min-height:40vh}
 details.nt{border-top:1px solid var(--line)}details.nt:first-child{border-top:0}details.nt .kv{border-top:0}details.nt summary{cursor:pointer;min-height:44px}details.nt summary::-webkit-details-marker{display:none}details.nt[open] summary{background:var(--panel2);font-weight:600}
 .kv.in{font-size:14px;padding:7px 14px;background:#fbf8f7}.old{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border-top:1px solid var(--line);background:var(--panel2);font-weight:600}.old select{height:44px;border:1px solid var(--dim);border-radius:8px;background:#fff;color:var(--ink);padding:0 10px;font-size:16px}
 footer{padding:22px 16px 30px;text-align:center;font-size:14px;color:#d6c6c4}
+/* 12/30 Deon: new pick cards (dark, one accent per kind: lime plays, red-orange long shots, gold 30+, cyan first basket) */
+.nc{background:#17191d;color:#f2f3f5;border:1px solid #2a2e35;border-radius:20px;padding:0;gap:0;overflow:hidden}
+.nc .hd{background:#1c1f24;padding:16px;display:flex;flex-direction:column;gap:14px}
+.nc .chips{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.nc .chips>span:first-child{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.nc .kd{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;background:#2a2f37;font:600 13px Figtree,sans-serif;color:#e6e8ec}.nc .kd i{width:8px;height:8px;border-radius:50%;background:var(--ac)}
+.nc .meta{font-size:13px;color:#a3a8b3}
+.nc .rb{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:999px;font:700 13px Figtree,sans-serif;white-space:nowrap}
+.nc .rb.hit{background:#c6f432;color:#0b0c0e}.nc .rb.miss{background:#3a1e22;border:1px solid #ff6b6b;color:#ff8a8a}.nc .rb.pend{background:#23272e;border:1px solid #3a4250;color:#e6e8ec}
+.nc .who{display:flex;align-items:center;gap:12px}.nc .who h3{margin:0;font:700 20px/1.2 Figtree,sans-serif;color:#f2f3f5}.nc .who span{font-size:13px;color:#a3a8b3}
+.nc .jer{width:54px;height:80px}
+.nc .bet{display:flex;gap:10px;align-items:stretch}
+.nc .blk{flex:1;border-radius:14px;padding:10px 12px;background:var(--ac);color:#0b0c0e}.nc .blk small,.nc .pxb small{display:block;font:700 11px Figtree,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.nc .blk b{display:block;font:900 30px/1.05 var(--head);text-transform:uppercase}
+.nc .pxb{width:108px;flex:none;border-radius:14px;padding:10px 12px;background:#23272e}.nc .pxb small{color:#a3a8b3}.nc .pxb b{display:block;font:900 28px/1 var(--head)}.nc .pxb span{font-size:12px;color:#a3a8b3}
+.nc .sx{padding:14px 16px;border-top:1px solid #262a30;display:flex;flex-direction:column;gap:10px}.nc .sx.dk{background:#141619}
+.nc .sh{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px}.nc .sh>b{font-weight:600;color:#e6e8ec}.nc .sh>span{color:#a3a8b3}
+.nc .up{color:#c6f432;font-weight:700}.nc .dn{color:#ffb15c;font-weight:700}
+.nc .nl{position:relative;height:56px}.nc .nl>*{position:absolute}
+.nc .nl .tr{left:0;right:0;top:22px;height:8px;border-radius:999px;background:#262a30}.nc .nl .rg{top:22px;height:8px;border-radius:999px;background:#3a4250}.nc .nl .zn{top:22px;height:8px;background:#6e8a1f}
+.nc .nl .tk{top:12px;width:2px;height:28px;margin-left:-1px;background:#f2f3f5}.nc .nl .dt{top:18px;width:16px;height:16px;margin-left:-8px;border-radius:50%;border:3px solid #17191d;box-sizing:border-box}
+.nc .nl .lt,.nc .nl .lb{transform:translateX(-50%);font-size:11px;font-weight:600;white-space:nowrap}.nc .nl .lt{top:0}.nc .nl .lb{top:42px;color:#8d93a0}
+.nc .duo{display:flex;gap:20px;align-items:baseline}.nc .duo div{display:flex;flex-direction:column}.nc .duo b{font:900 38px/1 var(--head)}.nc .duo span{font-size:12px;color:#a3a8b3}
+.nc .mt{position:relative;height:12px;border-radius:999px;background:#262a30}.nc .mt i{position:absolute;left:0;top:0;bottom:0;border-radius:999px}.nc .mt u{position:absolute;top:-5px;width:3px;height:22px;margin-left:-1.5px;border-radius:2px}
+.nc .fine{margin:0;font-size:12px;line-height:1.5;color:#a3a8b3}
+.nc .pl{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;font:800 12px Figtree,sans-serif;white-space:nowrap;text-transform:uppercase}
+.nc .pl.warn{background:#3a2614;border:1px solid #ffb15c;color:#ffb15c}.nc .pl.ok{background:#1e2a12;border:1px solid #6e8a1f;color:#c6f432}.nc .pl.neu{background:#23272e;border:1px solid #3a4250;color:#e6e8ec}.nc .pl.ac{background:#23272e;border:1px solid var(--ac);color:var(--ac)}
+.nc .tl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.nc .tl>div{border-radius:12px;background:#1e2228;padding:10px;display:flex;flex-direction:column;gap:3px}
+.nc .tl small{font:600 11px Figtree,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#a3a8b3}.nc .tl b{font:900 22px/1 var(--head)}.nc .tl span{font-size:12px;color:#a3a8b3}.nc .tl span.g{color:#c6f432;font-weight:600}
+.nc .ft{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;color:#a3a8b3}.nc .ft b{color:#e6e8ec;font-weight:500}
+.nc .tg{display:flex;flex-wrap:wrap;gap:6px}
+.nc .lg{display:flex;flex-direction:column;gap:6px}.nc .lg .sh{font-size:13px}
+.nc .lad{display:grid;grid-template-columns:36px minmax(0,1fr) 40px;gap:6px 10px;align-items:center}.nc .lad b{font:900 18px var(--head);color:#a3a8b3}.nc .lad em{font-style:normal;text-align:right;font-size:13px;font-weight:600;color:#a3a8b3}.nc .lad .on{color:var(--ac)}
+.nc .fbr{display:flex;flex-direction:column;gap:3px;padding:9px 12px;border-radius:12px;background:#1e2228}.nc .fbr.on{background:#13303a;border:1px solid var(--ac)}
+.nc .fbr div{display:flex;justify-content:space-between;gap:8px;font-size:13px;font-weight:600}.nc .fbr span{font-size:12px;color:#a3a8b3}.nc .fbr i{font-style:normal;font-size:11px;font-weight:800}
+.nc .vsx{display:flex;align-items:center;justify-content:space-between;gap:10px}.nc .vsx>div{display:flex;align-items:center;gap:8px}.nc .vsx b{font:900 26px/1 var(--head)}.nc .vsx span{font-size:12px;color:#a3a8b3}
+.nc .split{display:flex;height:8px;border-radius:999px;overflow:hidden;background:#262a30}
+.grid.ncg{grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));align-items:start}
 </style>
 <nav id="nav" aria-label="Sections"></nav>
 <div id="sub"></div>
@@ -198,14 +235,136 @@ function flagTags(f){
 }
 const chance=r=>num(r.model)?+r.model:+r.p, needs=r=>num(r.need)?+r.need:need(r.price);
 const edgeTxt=e=>{const n=Math.round(e*100);return n===0?'Right at the price':Math.abs(n)+(Math.abs(n)===1?' pt ':' pts ')+(n>0?'better than the price':'short of the price')};
-function cardPick(r,i,extra){
-  const m=chance(r), nd=needs(r), e=m-nd;
-  return `<article class="pc" id="p${i}"><div class="t">${jersey(r.player,r.team)}<div><h3>${esc(r.player)}</h3><span>${esc(String(r.game||'').replace('@',' at '))}</span></div>
-    <div class="call ${r.side==='More'?'o':'u'}">${r.side==='More'?'Over':'Under'} ${esc(r.line)}<small>${STAT[r.stat]||esc(r.stat)}</small></div></div>
-    ${extra||r.flags||r.streak||(e>=0&&+r.ev>=0.05)?`<div>${extra}${e>=0&&+r.ev>=0.05?'<span class="tag t-ev">EV+</span> ':''}${streakTag(r.streak)}${flagTags(r.flags)}</div>`:''}
-    <div><div class="vs ${e<0?'no':''}" role="img" aria-label="Model ${pct(m)}, price needs ${pct(nd)}"><i style="width:${(m*100).toFixed(1)}%"></i><u style="left:${(nd*100).toFixed(1)}%"></u><em>Model ${pct(m)}</em></div>
-    <div class="ex" style="margin-top:5px"><span>${edgeTxt(e)}</span><span>needs <b>${pct(nd)}</b> at ${pxChip(r.price).replace(/<[^>]+>/g,'')}</span></div></div>
-    <div class="ex"><span>Projects <b>${esc(r.mean)}</b>${num(r.lo)?`, range ${r.lo} to ${r.hi}`:''}${num(r.min)?`, ${r.min} min`:''}</span><span>${esc(r.where)}</span></div>${noteBanner(r.star_note)}</article>`;
+// ---- 12/30 Deon: new pick cards. One build for every kind: jersey, the pick in a colored block, a picture of the numbers, three tiles, a footer.
+const AC={lime:'#c6f432',fire:'#ff5f2e',gold:'#ffd23f',cyan:'#4fd1e8'};
+const TIER={even:['Exchange',AC.lime],star:['Starter out',AC.lime],value:['Fair price',AC.lime],goblin:['Goblin',AC.lime],standard:['Pick',AC.lime]};
+const xm=a=>num(a)?mult(+a).toFixed(2)+'x':'1.84x', am=a=>num(a)?(+a>0?'+':'')+Math.round(+a):'-119';
+let TIPS={};
+async function loadTips(D){TIPS={};try{const r=await fetch(RAW+D+'lines.json?t='+Date.now());if(r.ok)(await r.json()).games.forEach(g=>TIPS[g.away+'@'+g.home]=g.commence)}catch(e){}}
+const tipTxt=g=>{const c=TIPS[g];return c?new Date(c).toLocaleTimeString('en-US',{timeZone:'America/Chicago',hour:'numeric',minute:'2-digit'}):''};
+const gameTxt=g=>esc(String(g||'').replace('@',' at '));
+function badgeR(x,g){
+  if(x&&(x.result==='Win'||x.result==='Loss'||x.result==='Push')) return `<span class="rb ${x.result==='Win'?'hit':x.result==='Loss'?'miss':'pend'}">${x.result==='Win'?'✓ Hit':x.result==='Loss'?'✕ Missed':'Push'}${num(x.actual)||x.actual?' · '+esc(x.actual):''}</span>`;
+  if(x&&x.result) return `<span class="rb pend">${esc(x.result)}</span>`;
+  const t=tipTxt(g); return t?`<span class="rb pend">Tips ${t}</span>`:'';
+}
+function head(kind,color,g,badge,player,team,sub,blkLab,blkTxt,pxLab,pxBig,pxSmall,tags=''){
+  return `<div class="hd"><div class="chips"><span><span class="kd"><i></i>${kind}</span><span class="meta">${gameTxt(g)}${tipTxt(g)?' · '+tipTxt(g):''}</span></span>${badge}</div>
+    ${tags?`<div class="tg">${tags}</div>`:''}
+    <div class="who">${jersey(player,team)}<div><h3>${esc(player)}</h3><span>${sub}</span></div></div>
+    <div class="bet"><div class="blk"><small>${blkLab}</small><b>${blkTxt}</b></div><div class="pxb"><small>${pxLab}</small><b>${pxBig}</b><span>${pxSmall}</span></div></div></div>`;
+}
+// Number line: his typical range, the line, the projection and (once graded) the final.
+function numLine(lo,hi,line,mean,side,act){
+  const vals=[lo,hi,line,mean,act].filter(num).map(Number); if(vals.length<3) return '';
+  const a=Math.min(...vals)-1, b=Math.max(...vals)+1, P=v=>((v-a)/(b-a)*100).toFixed(1);
+  const zl=side==='More'?P(line):P(num(lo)?lo:a+1), zr=side==='More'?P(num(hi)?hi:b-1):P(line);
+  const g=num(act), won=g&&(side==='More'?+act>+line:+act<+line), fl=g?P(act):P(mean), far=v=>Math.abs(v-fl)>9;
+  return `<div class="nl" role="img" aria-label="Line ${line}, projection ${mean}${g?', final '+act:''}">
+    <div class="tr"></div>${num(lo)?`<div class="rg" style="left:${P(lo)}%;width:${P(hi)-P(lo)}%"></div>`:''}<div class="zn" style="left:${zl}%;width:${Math.max(0,zr-zl)}%"></div>
+    <div class="tk" style="left:${P(line)}%"></div><div class="lt" style="left:${P(line)}%">Line ${esc(line)}</div>
+    ${g?`<div class="dt" style="left:${P(mean)}%;width:10px;height:10px;top:21px;margin-left:-5px;border:0;background:#8d93a0"></div>`:''}
+    <div class="dt" style="left:${fl}%;background:${g?(won?AC.lime:'#ff8a8a'):'#f2f3f5'}"></div>
+    <div class="lb" style="left:${fl}%;color:${g?(won?AC.lime:'#ff8a8a'):'#e6e8ec'}">${g?'Final '+esc(act):'Proj '+(+mean).toFixed(1)}</div>
+    ${num(lo)&&far(P(lo))?`<div class="lb" style="left:${P(lo)}%">${esc(lo)}</div>`:''}${num(hi)&&far(P(hi))?`<div class="lb" style="left:${P(hi)}%">${esc(hi)}</div>`:''}</div>`;
+}
+const tile=(lab,big,small,good)=>`<div><small>${lab}</small><b>${big}</b><span class="${good?'g':''}">${small}</span></div>`;
+function cardPick(r,i,extra,x){
+  const m=chance(r), nd=needs(r), e=m-nd, n=Math.round(e*100), [kind,ac]=TIER[r.tier||'standard']||TIER.standard, ov=r.side==='More';
+  const mt=String(r.star_note||'').match(/^(\S+) rate ([+-]?\d+)% without (.+?) \((\d+) gp; min (\d+)->(\d+), usage (\d+)->(\d+)%\)$/);
+  const px=num(r.price)?+r.price:null, cents=px!==null&&px>0?` · ${Math.round(100/mult(px))}¢`:'';
+  const floor=Math.max(1.84,1/Math.max(0.01,m-0.06));
+  const fine=r.tier==='even'?'Take it at 2.00x or better. Less than that: post an offer at 2.00x or pass.':r.tier==='star'?'Starter-out picks are played on the split, not the price.':r.tier==='value'?`Lowest price to take: ${floor.toFixed(2)}x.`:'';
+  const st=String(r.streak||''), streak=st.startsWith('hot')?`Hot: ${esc(st.slice(5))}`:st.startsWith('cold')?`Cold: ${esc(st.slice(6))}`:'';
+  let why;
+  if(mt){const [,s,rt,who,gp,m1,m2,u1,u2]=mt, small=+gp<10;
+    why=`<div class="sh"><b>Without ${esc(who)}</b><span class="pl ${small?'warn':'ok'}">${small?'⚠ ':''}${gp} games · ${small?'small':'solid'} sample</span></div>
+      <div class="tl">${tile('Minutes',`<span style="color:#8d93a0">${m1}</span> → ${m2}`,+m2>=2*+m1?'Doubled':(+m2-+m1>=0?'+':'')+(+m2-+m1)+' a night',+m2>+m1)}${tile(esc(s)+' rate',(+rt>0?'+':'')+(+rt)+'%','Per minute',+rt>0)}${tile('Usage',u1===u2?u1+'%':`<span style="color:#8d93a0">${u1}</span> → ${u2}%`,u1===u2?'No change':'Ball in hands',+u2>+u1)}</div>`;
+  }else{const cu=num(r.mean)?(+r.mean-+r.line)*(ov?1:-1):null;
+    why=`<div class="sh"><b>Why it's on the card</b><span class="pl neu">${ov?'Over':'Under'}${!ov?' · max 3 a card':''}</span></div>
+      <div class="tl">${tile('Edge',(n>0?'+':'')+n+' pts',n>=0?'Over the price':'Short of the price',n>0)}${num(cu)?tile('Cushion',Math.abs(cu).toFixed(1),cu>=0?'Proj past the line':'Proj short of line',cu>=0):''}${num(r.min)?tile('Minutes',(+r.min).toFixed(0),'Projected'):''}</div>`;
+  }
+  return `<article class="pc nc" id="p${i}" style="--ac:${ac}">
+    ${head(kind,ac,r.game,badgeR(x,r.game),r.player,r.team,num(r.min)?(+r.min).toFixed(1)+' projected min':'',r.tier==='goblin'?'Goblin':'The pick',`${ov?'Over':'Under'} ${esc(r.line)} ${esc(r.stat)}`,'Price',xm(px),am(px)+cents,(extra||'')+flagTags(r.flags))}
+    <div class="sx"><div class="sh"><b>Projection</b><span><b style="font:900 20px var(--head);color:#f2f3f5">${num(r.mean)?(+r.mean).toFixed(1):'–'}</b> ${esc((STAT[r.stat]||r.stat).toLowerCase())}${num(r.lo)?` · typical ${r.lo} to ${r.hi}`:''}</span></div>${numLine(r.lo,r.hi,r.line,r.mean,r.side,x&&num(x.actual)?x.actual:null)}</div>
+    <div class="sx"><div class="sh"><b>Model vs price</b><span class="${n>=0?'up':'dn'}">${n===0?'Right at the price':Math.abs(n)+(Math.abs(n)===1?' pt ':' pts ')+(n>0?'over the price':'short')}</span></div>
+      <div class="duo"><div><b style="color:${n>=0?AC.lime:'#f2f3f5'}">${pct(m)}</b><span>model chance</span></div><div><b style="color:#8d93a0">${pct(nd)}</b><span>needed at ${xm(px)}</span></div></div>
+      <div class="mt" role="img" aria-label="Model ${pct(m)}, price needs ${pct(nd)}"><i style="width:${(m*100).toFixed(1)}%;background:${n>=0?AC.lime:'#e6e8ec'}"></i><u style="left:${(nd*100).toFixed(1)}%;background:${n>=0?'#f2f3f5':'#ffb15c'}"></u></div>
+      ${fine?`<p class="fine">${fine}</p>`:''}</div>
+    <div class="sx dk">${why}<div class="ft"><b>${streak}</b><span>${esc(r.where||'')}</span></div></div></article>`;
+}
+// 30+ watch card
+function boomCard(r,i,b){
+  const hit=b?(+b.PTS>=30?{result:'Win',actual:b.PTS+' pts'}:{result:'Loss',actual:b.PTS+' pts'}):null, f=String(r.fair_30||''), fo=num(f)?+f:null;
+  const rung=(lab,p,on)=>`<b class="${on?'on':''}">${lab}</b><div class="mt"><i style="width:${Math.round(p*100)}%;background:${on?AC.gold:'#4a5160'}"></i></div><em class="${on?'on':''}">${pct(p)}</em>`;
+  return `<article class="pc nc" id="b${i}" style="--ac:${AC.gold}">
+    ${head('30+ watch',AC.gold,r.game,badgeR(hit,r.game),r.player,r.team,`projects ${(+r.mean).toFixed(1)} pts vs ${esc(r.opp)}`,'The watch','30+ points','Fair',fo!==null?xm(fo):'–',fo!==null?am(fo):'')}
+    <div class="sx"><div class="sh"><b>Scoring ladder</b><span>Model chance to reach</span></div>
+      <div class="lad">${num(r.p20)?rung('20+',+r.p20):''}${rung('25+',+r.p25)}${rung('30+',+r.p30,true)}${rung('35+',+r.p35)}</div>
+      <p class="fine">Take 30+ only if your app pays more than ${fo!==null?xm(fo)+' ('+am(fo)+')':'fair'}. As a single or a 2-leg max.</p></div>
+    <div class="sx dk"><div class="sh"><b>Why tonight</b><span class="pl ${r.spot?'ac':'neu'}">${r.spot?esc(r.spot):'No special spot'}</span></div>
+      <div class="tl">${+r.vacated_fga>0?tile('Open shots',(+r.vacated_fga).toFixed(1),'FGA freed up',true):tile('Avg',(+r.mean).toFixed(1),'Projected pts')}${num(r.line)?tile('Line',esc(r.line),'Over '+pct(r.p_over),+r.p_over>=.5):''}${num(r.dvp)?tile('Matchup',((+r.dvp-1)*100>=0?'+':'')+Math.round((+r.dvp-1)*100)+'%','Pts allowed',+r.dvp>1):''}</div>
+      <div class="ft"><b>${num(r.alt_line)&&+r.alt_ev>0?`Alt ${esc(r.alt_line)}+ at ${am(r.alt_odds)} (${esc(r.alt_book)})`:''}</b><span>Tracking · no units</span></div></div></article>`;
+}
+// Long shot card: one bar per leg
+function longCard(r,i,b){
+  const legs=[...String(r.combo).matchAll(/(\d+)\+ (pts|reb|ast)/g)].map(m=>({n:+m[1],k:m[2].toUpperCase()}));
+  const avg={}; String(r.avg||'').replace(/([\d.]+) (pts|reb|ast)/g,(_,v,k)=>avg[k.toUpperCase()]=+v);
+  const all=b&&legs.every(l=>+b[l.k]>=l.n), res=b?{result:all?'Win':'Loss',actual:legs.map(l=>b[l.k]+' '+l.k.toLowerCase()).join(', ')}:null;
+  const fo=num(r.fair_odds)?+r.fair_odds:null, odds=1/Math.max(+r.chance,.001);
+  return `<article class="pc nc" id="l${i}" style="--ac:${AC.fire}">
+    ${head('Long shot',AC.fire,r.game,badgeR(res,r.game),r.player,r.team,`${esc(r.min)} projected min`,'The combo',esc(String(r.combo).toUpperCase()),'Fair',fo!==null?xm(fo):'–',fo!==null?am(fo):'')}
+    <div class="sx"><div class="sh"><b>${b?'Both legs':'Each leg'}</b><span>${b?'Final':'His average vs what it needs'}</span></div>
+      ${legs.map(l=>{const v=b?+b[l.k]:avg[l.k], ok=num(v)&&v>=l.n;return `<div class="lg"><div class="sh"><b>${STAT[l.k]||l.k} <span style="color:#a3a8b3;font-weight:500">· needs ${l.n}</span></b><span style="font-weight:700;color:${b?(ok?AC.lime:'#ff8a8a'):'#e6e8ec'}">${num(v)?v:'–'}${b?(ok?' · cleared':' · '+(l.n-v)+' short'):' avg'}</span></div><div class="mt"><i style="width:${num(v)?Math.min(100,v/l.n*100):0}%;background:${b?(ok?AC.lime:'#6b717d'):AC.fire}"></i></div></div>`}).join('')}</div>
+    <div class="sx"><div class="sh"><b>Odds</b><span class="up" style="color:${AC.fire}">0.25u max</span></div>
+      <div class="duo"><div><b style="color:${AC.fire}">${pct(r.chance)}</b><span>model chance</span></div><div><b>1 in ${Math.round(odds)}</b><span>nights like this</span></div></div>
+      <p class="fine">Take it only if your app pays more than ${fo!==null?xm(fo)+' ('+am(fo)+')':'fair'}. As a single or a 2-leg max.</p></div>
+    <div class="sx dk"><div class="sh"><b>Why tonight lines up</b>${r.special===true||r.special==='True'?'<span class="pl ac">Bigger role tonight</span>':''}</div>
+      <div class="tl">${tile('Minutes',num(r.min_bump)&&+r.min_bump!==0?(+r.min_bump>0?'+':'')+Math.round(+r.min_bump):Math.round(+r.min),num(r.min_bump)&&+r.min_bump>0?'More than usual':'Projected',+r.min_bump>0)}${legs.slice(0,2).map(l=>tile('Avg '+l.k.toLowerCase(),num(avg[l.k])?avg[l.k]:'–','Needs '+l.n,avg[l.k]>=l.n)).join('')}</div>
+      <div class="ft"><b>${esc(r.why||'')}</b><span>Any app · 0.25u</span></div></div></article>`;
+}
+// First basket card: one per game, top 2 per team
+function fbCard(g,gr,i,first){
+  const [a,h]=g.split('@'), pt=t=>{const x=gr.find(r=>r.team===t);return x&&num(x.p_team_first)?+x.p_team_first:null}, pa=pt(a), ph=pt(h);
+  const jump=gr.filter(r=>/^true$/i.test(String(r.jumper))).map(r=>esc(r.player)).join(' vs ');
+  const top=[...group(gr,'team').values()].flatMap(t=>t.slice(0,2)), best=gr.filter(r=>+r.ev>=0.1).sort((x,y)=>y.ev-x.ev)[0];
+  const res=first&&best?{result:first===best.player?'Win':'Loss',actual:'first: '+first}:first?{result:'Push',actual:''}:null;
+  const fx=o=>num(o)?xm(o)+' ('+am(o)+')':'–';
+  return `<article class="pc nc" id="f${i}" style="--ac:${AC.cyan}">
+    <div class="hd"><div class="chips"><span><span class="kd"><i></i>First basket</span><span class="meta">${gameTxt(g)}${tipTxt(g)?' · '+tipTxt(g):''}</span></span>${first?`<span class="rb ${res&&res.result==='Win'?'hit':best?'miss':'pend'}">${best?(res.result==='Win'?'✓ Hit':'✕ Missed'):'First'}: ${esc(first)}</span>`:badgeR(null,g)}</div>
+      <div class="vsx"><div>${jersey('',a)}<div style="flex-direction:column;align-items:flex-start;display:flex"><b>${pct(pa)}</b><span>score first</span></div></div>
+        <div style="flex-direction:column;text-align:center"><span style="font-weight:700;letter-spacing:.1em;color:#8d93a0">JUMP BALL</span><span style="color:#e6e8ec">${jump||'–'}</span></div>
+        <div><div style="flex-direction:column;align-items:flex-end;display:flex"><b style="color:${AC.cyan}">${pct(ph)}</b><span>score first</span></div>${jersey('',h)}</div></div>
+      ${num(pa)?`<div class="split"><div style="width:${pa*100}%;background:#4a5160"></div><div style="width:${ph*100}%;background:${AC.cyan}"></div></div>`:''}
+      <div class="bet"><div class="blk"><small>${best?'EV+ pick':'No EV+ pick'}</small><b>${best?esc(best.player):'Pass'}</b></div><div class="pxb"><small>Book</small><b>${best?xm(best.book):'–'}</b><span>${best?am(best.book):''}</span></div></div></div>
+    <div class="sx"><div class="sh"><b>Top 2 per team</b><span>Chance · fair · book</span></div>
+      ${top.map(r=>{const on=best&&r.player===best.player, tag=+r.ev>=0.1?`EV +${Math.round(r.ev*100)}%`:+r.ev>0?`Thin +${Math.round(r.ev*100)}%`:'Pass';
+        return `<div class="fbr ${on?'on':''}"><div><span style="color:#f2f3f5;font-size:13px;font-weight:${on?700:600}"><span style="font-size:11px;font-weight:700;color:${on?AC.cyan:'#8d93a0'}">${esc(r.team)}</span>&nbsp; ${esc(r.player)}${first===r.player?' <i style="color:'+AC.lime+'">· SCORED 1ST</i>':''}</span><i style="color:${+r.ev>=0.1?AC.cyan:'#8d93a0'}">${tag}</i></div><span><b style="color:#f2f3f5">${pct(r.p_first_fg)}</b> chance · fair ${fx(r.fair_odds)} · book ${fx(r.book)}</span></div>`}).join('')}</div>
+    <div class="sx dk"><div class="sh"><b>How to read it</b><span class="pl ac">EV+ = book beats fair by 10%</span></div>
+      <p class="fine">Even the best first-basket pick lands about 1 night in 7, so a miss is the normal result. Play it small, only on confirmed starters, and only when the book pays more than fair.</p></div></article>`;
+}
+// Upset watch card (full game): market dog the model likes by 6+
+function upsetCard(r,i,sc){
+  const fin=sc&&num(sc[r.dog])&&num(sc[r.fav]), mg=fin?sc[r.dog]-sc[r.fav]:null, won=fin&&mg>0, cov=fin&&mg+ +r.dog_spread>0;
+  const best=[[r.ml_kalshi,'Kalshi'],[r.ml_novig,'Novig'],[r.ml_book,'book']].filter(x=>num(x[0])).sort((x,y)=>y[0]-x[0])[0]||[null,''];
+  const lo=Math.min(-r.dog_spread,-r.model_spread_dog,fin?mg:0,0)-3, hi=Math.max(-r.dog_spread,-r.model_spread_dog,fin?mg:0,0)+3, P=v=>((v-lo)/(hi-lo)*100).toFixed(1);
+  return `<article class="pc nc" id="u${i}" style="--ac:${AC.lime}">
+    <div class="hd"><div class="chips"><span><span class="kd"><i></i>Tracking · no units</span><span class="meta">${tipTxt(r.game)}</span></span>${fin?`<span class="rb ${won?'hit':'miss'}">${won?'✓ Dog won':'✕ Fav won'}</span>`:badgeR(null,r.game)}</div>
+      <div class="vsx"><div>${jersey('',r.fav)}<div style="flex-direction:column;display:flex"><span>Favorite</span><b style="color:#8d93a0">${fin?sc[r.fav]:esc(r.fav)}</b></div></div>${fin?'<span style="font-weight:700;color:#8d93a0">FINAL</span>':''}
+        <div><div style="flex-direction:column;align-items:flex-end;display:flex"><span style="color:${AC.lime};font-weight:700">Dog</span><b>${fin?sc[r.dog]:esc(r.dog)}</b></div>${jersey('',r.dog)}</div></div>
+      <div class="bet"><div class="blk"><small>The lean</small><b>${esc(r.dog)} moneyline</b></div><div class="pxb"><small>Best</small><b>${best[0]!==null?xm(best[0]):'–'}</b><span>${best[0]!==null?am(best[0])+' '+best[1]:''}</span></div></div></div>
+    <div class="sx"><div class="sh"><b>Win chance</b><span class="up">Model +${Math.round((r.model_win-r.mkt_win)*100)} pts on the dog</span></div>
+      <div class="lad"><b style="font:600 12px Figtree,sans-serif;color:#a3a8b3">Model</b><div class="mt"><i style="width:${r.model_win*100}%;background:${AC.lime}"></i><u style="left:50%;background:#5a606b"></u></div><em class="on">${pct(r.model_win)}</em>
+      <b style="font:600 12px Figtree,sans-serif;color:#a3a8b3">Market</b><div class="mt"><i style="width:${r.mkt_win*100}%;background:#8d93a0"></i><u style="left:50%;background:#5a606b"></u></div><em>${pct(r.mkt_win)}</em></div>
+      <p class="fine">Book ${xm(r.ml_book)} (${am(r.ml_book)})${num(r.ml_kalshi)?` · Kalshi ${xm(r.ml_kalshi)}`:''}${num(r.ml_novig)?` · Novig ${xm(r.ml_novig)}`:''}. The moneyline pays more than the spread but hits less.</p></div>
+    <div class="sx"><div class="sh"><b>Spread · ${esc(r.dog)} margin</b><span class="up">${(+r.gap).toFixed(1)}-pt gap</span></div>
+      <div class="nl"><div class="tr"></div><div class="zn" style="left:${P(-r.dog_spread)}%;width:${P(-r.model_spread_dog)-P(-r.dog_spread)}%"></div><div class="tk" style="left:${P(0)}%;background:#5a606b"></div>
+        <div class="dt" style="left:${P(-r.dog_spread)}%;background:#8d93a0;border-radius:4px"></div><div class="lt" style="left:${P(-r.dog_spread)}%;color:#a3a8b3">Market +${esc(r.dog_spread)}</div>
+        <div class="dt" style="left:${P(-r.model_spread_dog)}%;background:${AC.lime};border-radius:4px"></div><div class="lt" style="left:${P(-r.model_spread_dog)}%;color:${AC.lime}">Model ${+r.model_spread_dog<0?esc(r.dog)+' by '+(-r.model_spread_dog):'+'+r.model_spread_dog}</div>
+        ${fin?`<div class="dt" style="left:${P(mg)}%;background:#f2f3f5"></div><div class="lb" style="left:${P(mg)}%;color:#f2f3f5">${mg>0?'Won by '+mg:'Lost by '+(-mg)}</div>`:''}<div class="lb" style="left:${P(0)}%">0</div></div></div>
+    <div class="sx dk"><div class="sh"><b>How each side did</b><span class="pl warn">⚠ Check injuries: gap 6+</span></div>
+      <div class="tl">${tile('Moneyline',esc(r.dog),fin?(won?'Hit':'Missed'):'Pending',won)}${tile('Spread',esc(r.dog)+' +'+esc(r.dog_spread),fin?(cov?'Covered':'Missed'):'Pending',cov)}${tile('Win chance',pct(r.model_win),'Model')}</div>
+      <div class="ft"><b>A big gap often means the model is missing an injury.</b><span>Tracking</span></div></div></article>`;
 }
 // simple pick (by-team, EV list): one chance number
 function pickRow(r,extra=''){
@@ -237,7 +396,7 @@ async function render(){ const my=++turn;
     const res={}; ((await csv(D+'card_graded.csv'))||[]).forEach(r=>res[r.player+r.stat]=r);
     const egr={}; eg.forEach(r=>egr[r.player+r.stat]=r);
     if(my!==turn) return;
-    const extras=await extraShots(D), led=await ledger(), calls=await reviewCalls(day); if(my!==turn) return;
+    const extras=await extraShots(D), led=await ledger(), calls=await reviewCalls(day); await loadTips(D); if(my!==turn) return;
     startCourt(rows,res,extras,led,calls);
     const skipTag=r=>calls[r.player+r.stat]?.call==='SKIP'?'<span class="tag t-warn">Skipped in review</span> ':'';
     const allTop=rows.length&&rows.every(isTop);
@@ -245,7 +404,7 @@ async function render(){ const my=++turn;
     let h='';
     for(const [t,name,sub] of SECT){
       const list=rows.filter(r=>(r.tier||'standard')===t); if(!list.length) continue;
-      h+=`<h2 class="sec">${name}<small>${sub}</small></h2><div class="grid">`+list.map(r=>cardPick(r,rows.indexOf(r),skipTag(r)+(isTop(r)&&!allTop?'<span class="tag t-top">Top play</span> ':'')+(r.line_move==='toward'?'<span class="tag t-even">Line moved our way</span> ':r.line_move==='against'?'<span class="tag t-loss">Line moved against</span> ':'')+resTag(res[r.player+r.stat]))).join('')+'</div>';
+      h+=`<h2 class="sec">${name}<small>${sub}</small></h2><div class="grid ncg">`+list.map(r=>cardPick(r,rows.indexOf(r),skipTag(r)+(isTop(r)&&!allTop?'<span class="tag t-top">Top play</span> ':'')+(r.line_move==='toward'?'<span class="tag t-even">Line moved our way</span> ':r.line_move==='against'?'<span class="tag t-loss">Line moved against</span> ':''),res[r.player+r.stat])).join('')+'</div>';
     }
     if(extras.length) h+=`<h2 class="sec">Bonus balls<small>For fun, not counted in the record</small></h2><div class="grid">`+extras.map((x,i)=>`<article class="pc" id="p${rows.length+i}"><div class="t">${jersey(x.player,x.team)}<div><h3>${esc(x.player)}</h3><span>${x.kind==='boom'?'Top 30-point player':'Top long shot'}, ${esc(String(x.game).replace('@',' at '))}</span></div><div class="call">${pct(x.model)}<small>chance</small></div></div><div class="ex"><span><b>${esc(x.call)}</b>${x.actual?`, had ${esc(x.actual)}`:''}</span><span>${x.result?resTag(x):`fair price <b>${esc(x.fair)}</b>`}</span></div></article>`).join('')+'</div>';
     if(!rows.length) h='<div class="empty">No card yet for this day. It lands around 4:50 PM CT.</div>';
@@ -261,7 +420,10 @@ async function render(){ const my=++turn;
     let inj={}; try{const r=await fetch(RAW+D+'injury_report.json?t='+Date.now()); if(r.ok) inj=(await r.json()).games||{}}catch(e){}
     if(!rows) return V.innerHTML='<div class="empty">No game lines for this day.</div>';
     const pc=p=>`<span class="heat" style="background:color-mix(in srgb,${pCol(p)} 18%,transparent);color:${pCol(p)}">${pct(p)}</span>`;
-    V.innerHTML=rows.map(r=>{
+    const uw=((await csv(D+'upset_watch.csv'))||[]).filter(r=>r.group==='watch'), bxg=(await csv(D+'espn_box.csv'))||[]; await loadTips(D); if(my!==turn) return;
+    const sc={}; bxg.forEach(r=>{(sc[r.game]=sc[r.game]||{})[r.team]=(sc[r.game][r.team]||0)+(+r.PTS||0)});
+    const up=uw.length?'<h2 class="sec">Upset watch<small>Market dogs the model likes by 6+ points. Tracking, no units.</small></h2><div class="grid ncg">'+uw.map((r,i)=>upsetCard(r,i,sc[r.game])).join('')+'</div><h2 class="sec">All lines</h2>':'';
+    V.innerHTML=up+rows.map(r=>{
       const [a,h]=r.game.split('@'); const sp=r.mkt_spread_home, fmt=x=>(x>0?'+':'')+x;
       const coverHome=r.p_home_cover>=.5, ov=r.p_over>=.5, winHome=r.p_home_win>=.5;
       const m=mv.filter(x=>x.game===r.game).map(x=>`${x.market}: ${x.open} → ${x.now}${x.vs_model?' ('+x.vs_model+')':''}`).join(' · ');
@@ -272,28 +434,19 @@ async function render(){ const my=++turn;
       ${r.ev_tag?`<div class="note"><span class="tag t-ev">EV+ play</span> ${esc(r.ev_tag)}</div>`:''}${m?`<div class="note">Line moves: ${esc(m)}</div>`:''}${(inj[r.game]||[]).length?`<div class="note"><b style="color:var(--red)">Injury report</b><br>${inj[r.game].map(i=>`${tm(i.team)} ${esc(i.player)} · <b style="color:${/out/i.test(i.status)?'var(--red)':'var(--amber)'}">${esc(i.status)}</b>`).join('<br>')}</div>`:''}</div>`}).join('');
   }
   if(tab==='boom'){
-    const rows=await csv(D+'boom.csv');
+    const [rows,bx]=await Promise.all([csv(D+'boom.csv'),csv(D+'espn_box.csv')]); await loadTips(D); if(my!==turn) return;
     if(!rows||!rows.length) return V.innerHTML='<div class="empty">No 30+ watch list for this day.</div>';
-    V.innerHTML='<div class="legend">Chance to hit each mark tonight, after matchup, pace and teammates out.</div><div class="game">'+rows.slice(0,15).map(r=>`
-      <div class="pick"><div class="who">${esc(r.player)} ${tm(r.team)} <span class="sub">vs ${esc(r.opp)}</span>${r.spot?'<span class="tag t-star">30+ spot</span>':''}</div>
-      ${ring(+r.p30,pCol(+r.p30+0.2),'30+')}
-      <div class="line"><span class="heat" style="background:var(--panel3)">25+ ${pct(r.p25)}</span><span class="heat" style="background:var(--panel3)">35+ ${pct(r.p35)}</span>${r.line?`<span class="px">line ${r.line} · Over <b>${pct(r.p_over)}</b></span>`:''}</div>
-      <div class="what">${r.spot?`<span style="color:var(--gold)">${esc(r.spot)}</span> · fair 30+ ${esc(r.fair_30)} · `:''}avg ${r.mean}${r.alt_line?` · <b style="color:var(--green)">alt ${r.alt_line}+ at +${r.alt_odds}</b>`:''}
-      <div class="bar"><i style="width:${Math.round(r.p30*100)}%"></i></div></div></div>`).join('')+'</div>';
+    const box=n=>(bx||[]).find(r=>r.player===n&&+r.minutes>0), ord=[...rows.filter(r=>r.spot),...rows.filter(r=>!r.spot)], top=ord.slice(0,6), rest=ord.slice(6,15);
+    V.innerHTML='<div class="legend">Chance to hit each mark tonight, after matchup, pace and teammates out. Spots first.</div><div class="grid ncg">'+top.map((r,i)=>boomCard(r,i,box(r.player))).join('')+'</div>'+
+      (rest.length?'<h2 class="sec">More 30+ chances</h2><div class="game">'+rest.map(r=>`<div class="pick"><div class="who">${esc(r.player)} ${tm(r.team)} <span class="sub">vs ${esc(r.opp)}</span></div>${ring(+r.p30,pCol(+r.p30+0.2),'30+')}<div class="what">25+ ${pct(r.p25)} · 35+ ${pct(r.p35)} · fair 30+ ${esc(r.fair_30)} · avg ${r.mean}</div></div>`).join('')+'</div>':'');
+    loadNumbers(top.map(r=>r.team));
   }
   if(tab==='fb'){
-    const rows=await csv(D+'fb_priced.csv');
+    const [rows,fg]=await Promise.all([csv(D+'fb_priced.csv'),csv(D+'fb_graded.csv')]); await loadTips(D); if(my!==turn) return;
     if(!rows||!rows.length) return V.innerHTML='<div class="empty">No first-basket odds for this day.</div>';
-    let h='<div class="legend">Chance to score the first field goal (tip-off + who gets first looks). <span class="tag t-ev">EV+</span> = the price pays more than his real chance.</div>';
-    for(const [g,gr] of group(rows,'game')){
-      gr.sort((a,b)=>b.p_first_fg-a.p_first_fg);
-      h+=`<div class="game"><div class="ghead">${matchup(g)}<small>tip: ${gr.filter(r=>String(r.jumper)==='true'||r.jumper===true).map(r=>esc(r.player)).join(' v ')}</small></div>`+
-      [...group(gr,'team').values()].flatMap(t=>t.slice(0,2)).map(r=>`<div class="pick"><div class="who">${esc(r.player)} ${tm(r.team)}${r.ev>=0.1?'<span class="tag t-ev">EV+</span>':''}</div>
-        ${ring(+r.p_first_fg,r.ev>=0.1?'var(--green)':'var(--amber)')}
-        <div class="line"><span class="px">fair <b>+${Math.round(r.fair_odds)}</b></span><span class="px">book <b>+${r.book}</b></span></div>
-        <div class="what">EV <span class="${r.ev>0?'win':'loss'}">${r.ev>0?'+':''}${Math.round(r.ev*100)}%</span></div></div>`).join('')+'</div>';
-    }
-    V.innerHTML=h;
+    const first={}; (fg||[]).forEach(r=>{if(r.first_scorer)first[r.game]=r.first_scorer});
+    V.innerHTML='<div class="legend">Chance to score the first field goal (tip-off + who gets first looks). EV+ = the price pays more than his real chance.</div><div class="grid ncg">'+
+      [...group(rows,'game')].map(([g,gr],i)=>fbCard(g,gr.sort((a,b)=>b.p_first_fg-a.p_first_fg),i,first[g])).join('')+'</div>';
   }
   if(tab==='mx'){
     const SN={pts:'Points',reb:'Rebounds',ast:'Assists',fg3m:'Threes',stl:'Steals',blk:'Blocks'}, PN={G:'Guards',F:'Forwards',C:'Centers'};
@@ -309,13 +462,11 @@ async function render(){ const my=++turn;
         <span class="heat" style="background:color-mix(in srgb,${c} 18%,transparent);color:${c}">${v>=0?'+':''}${v.toFixed(0)}%</span></div>`}).join('')}</div>`;
   }
   if(tab==='ls'){
-    const rows=await csv(D+'longshots.csv');
+    const [rows,bx]=await Promise.all([csv(D+'longshots.csv'),csv(D+'espn_box.csv')]); await loadTips(D); if(my!==turn) return;
     if(!rows||!rows.length) return V.innerHTML='<div class="empty">No situation lines up today, so no long shots. That is the point.</div>';
-    V.innerHTML='<div class="legend">Same-player alt combos (build as an SGP). Chance comes straight from the sims. <b>Only bet if the app pays MORE than fair.</b> Tiny stakes (0.25u). <span class="tag t-star">special</span> = bigger role tonight.</div>'+
-      [...group(rows,'game')].map(([g,gr])=>`<div class="game"><div class="ghead">${matchup(g)}</div>`+gr.map(r=>`<div class="pick"><div class="who">${esc(r.player)} ${tm(r.team)}${(r.special===true||r.special==='True')?'<span class="tag t-star">special</span>':''}</div>
-        ${ring(+r.chance,'var(--violet)','fair '+esc(r.fair_odds))}
-        <div class="line"><b>${esc(r.combo)}</b></div>
-        <div class="what"><span style="color:var(--amber)">${esc(r.why||'')}</span> · ${esc(r.avg)} · ${r.min} min${+r.min_bump>0?` (+${r.min_bump})`:''}</div></div>`).join('')+'</div>').join('');
+    const box=n=>(bx||[]).find(r=>r.player===n&&+r.minutes>0);
+    V.innerHTML='<div class="legend">Same-player alt combos (build as an SGP). Chance comes straight from the sims. <b>Only bet if the app pays MORE than fair.</b> Tiny stakes (0.25u).</div><div class="grid ncg">'+rows.map((r,i)=>longCard(r,i,box(r.player))).join('')+'</div>';
+    loadNumbers(rows.map(r=>r.team));
   }
   if(tab==='dd'){
     const [rows,bx]=await Promise.all([csv(D+'dd.csv'),csv(D+'espn_box.csv')]);
