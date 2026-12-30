@@ -51,7 +51,7 @@ def merge(D, new, B):
         if r['game'] in st: rows.append(r); continue                       # game started: freeze
         n = new[(new.player == r['player']) & (new.stat == r['stat']) & (new.line.astype(float) == k[2]) & (new.side == r['side'])]
         if len(n):
-            n = n.iloc[0]; r.update(p=n.p, price=n.price, ev=n.ev, mean=n.mean, status='EV+ now')
+            n = n.iloc[0]; r.update(p=n.p, price=n.price, ev=n.ev, mean=n['mean'], status='EV+ now')   # n.mean is the pandas method, not the column
         else:
             b = B[(B.player == r['player']) & (B.stat == r['stat']) & (B.line.astype(float) == k[2]) & B.type.isin(['PP standard', 'book line']) & B.p_over.notna()] if {'p_over', 'o', 'u', 'type'} <= set(B.columns) else B.iloc[0:0]
             if len(b):

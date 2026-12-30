@@ -464,11 +464,13 @@ function gameCard(r,sc,mv,inj){
       <div class="ft"><b>Spread watch: edge ${edge>=3?'3+ pts':'under 3 pts'}</b><span>Tracking · no units</span></div></div></article>`;
 }
 // EV+ prop (tracking only): neutral white block so it never reads as a card play
+// Slates before 12/30 saved a pandas printout in the mean column; the real average is still inside it.
+const avgOf=v=>num(v)?v:(String(v||'').match(/\bmean\s+([\d.]+)/)||[])[1]||'';
 function evCard(r){
   const mvC={toward:[AC.lime,'Price moved our way'],against:['#ffb15c','Moved against: skip'],off:['#ffb15c','Line changed or pulled'],flat:['#a3a8b3','Price flat']}[r.move]||['#a3a8b3',''];
   const nd=need(r.price), m=+r.p, fp=num(r.first_price)&&+r.first_price!==+r.price;
   return `<article class="pc nc" style="--ac:#e6e8ec"><div class="hd"><div class="chips"><span><span class="kd"><i></i>${r.status==='kept'?'Was EV+':'EV+ prop'}</span><span class="meta">${gameTxt(r.game)}</span></span>${mvC[1]?`<span class="rb pend" style="color:${mvC[0]};border-color:${mvC[0]}">${mvC[1]}</span>`:''}</div>
-    <div class="who">${jersey(r.player,r.team)}<div><h3>${esc(r.player)}</h3><span>avg ${esc(r.mean)} · ${esc(r.where)}</span></div></div>
+    <div class="who">${jersey(r.player,r.team)}<div><h3>${esc(r.player)}</h3><span>${avgOf(r.mean)?`avg ${esc(avgOf(r.mean))} · `:''}${esc(r.where)}</span></div></div>
     <div class="bet"><div class="blk"><small>Tracking only</small><b>${r.side==='More'?'Over':'Under'} ${esc(r.line)} ${esc(r.stat)}</b></div><div class="pxb"><small>Now</small><b>${xm(r.price)}</b><span>${am(r.price)}${fp?`<br>was ${xm(r.first_price)}`:''}</span></div></div></div>
     <div class="sx"><div class="sh"><b>Model vs price</b><span class="${+r.ev>=0?'up':'dn'}">EV ${+r.ev>0?'+':''}${Math.round(r.ev*100)}%</span></div>
       <div class="mt"><i style="width:${m*100}%;background:#e6e8ec"></i><u style="left:${nd*100}%;background:${AC.lime}"></u></div>
