@@ -1,43 +1,33 @@
 game,team,player,stat,line,side,p,price,ev,mean,where,first_price,first_seen,first_ev,move,status
-WSH@TOR,TOR,Ja'Kobe Walter,RA,5.5,Less,0.528,130.0,0.215,"<bound method Series.mean of game                     WSH@TOR
-team                         TOR
-player            Ja'Kobe Walter
-stat                          RA
-line                         5.5
-side                        Less
-p                          0.528
-price                        130
-ev                         0.215
-mean                        5.43
-where     Kalshi / Novig / books
-Name: 3, dtype: object>",Kalshi / Novig / books,132,08:30,0.224,toward,EV+ now
-PHI@PHX,PHX,Luke Kennard,3PM,0.5,Less,0.375,190.0,0.088,1.12,Kalshi / Novig / books,198,08:30,0.212,toward,EV+ now
-NY@UTAH,NY,Mikal Bridges,STL,1.5,More,0.403,160.0,0.047,1.47,Kalshi / Novig / books,196,08:30,0.192,toward,kept
-PHI@PHX,PHX,Oso Ighodaro,STL,0.5,More,0.444,156.0,0.136,0.65,Kalshi / Novig / books,162,08:30,0.182,toward,EV+ now
-WSH@TOR,TOR,R.J. Barrett,STL,0.5,Less,0.519,150.0,0.298,"<bound method Series.mean of game                     WSH@TOR
+WSH@TOR,TOR,R.J. Barrett,STL,0.5,Less,0.519,129.0,0.188,"<bound method Series.mean of game                     WSH@TOR
 team                         TOR
 player              R.J. Barrett
 stat                         STL
 line                         0.5
 side                        Less
 p                          0.519
-price                        150
-ev                         0.298
+price                        129
+ev                         0.188
 mean                        0.66
 where     Kalshi / Novig / books
-Name: 4, dtype: object>",Kalshi / Novig / books,150,09:32,0.29,flat,EV+ now
-HOU@GS,HOU,Jabari Smith Jr,BLK,0.5,Less,0.514,132.0,0.192,"<bound method Series.mean of game                      HOU@GS
+Name: 39, dtype: object>",Kalshi / Novig / books,150,09:32,0.29,toward,EV+ now
+WSH@TOR,TOR,Ja'Kobe Walter,RA,5.5,Less,0.532,-4688.0,-0.456,5.41,Kalshi / Novig / books,132,08:30,0.224,toward,kept
+PHI@PHX,PHX,Luke Kennard,3PM,0.5,Less,0.372,190.0,0.08,1.13,Kalshi / Novig / books,198,08:30,0.212,toward,EV+ now
+NY@UTAH,NY,Mikal Bridges,STL,1.5,More,0.403,160.0,0.047,1.47,Kalshi / Novig / books,196,08:30,0.192,toward,kept
+PHI@PHX,PHX,Oso Ighodaro,STL,0.5,More,0.445,156.0,0.138,0.65,Kalshi / Novig / books,162,08:30,0.182,toward,EV+ now
+WSH@TOR,TOR,Jamal Shead,REB,3.5,Less,0.684,-120.0,0.254,2.15,Kalshi / Underdog,-120,12:24,0.254,flat,EV+ now
+HOU@GS,HOU,Jabari Smith Jr,BLK,0.5,Less,0.516,132.0,0.196,"<bound method Series.mean of game                      HOU@GS
 team                         HOU
 player           Jabari Smith Jr
 stat                         BLK
 line                         0.5
 side                        Less
-p                          0.514
+p                          0.516
 price                        132
-ev                         0.192
+ev                         0.196
 mean                        0.66
 where     Kalshi / Novig / books
-Name: 26, dtype: object>",Kalshi / Novig / books,132,09:32,0.198,flat,EV+ now
+Name: 22, dtype: object>",Kalshi / Novig / books,132,09:32,0.198,flat,EV+ now
 NY@UTAH,NY,Jose Alvarado,STL,0.5,More,0.507,134.0,0.187,"<bound method Series.mean of game                     NY@UTAH
 team                          NY
 player             Jose Alvarado
@@ -49,22 +39,33 @@ price                        134
 ev                         0.187
 mean                        0.78
 where     Kalshi / Novig / books
-Name: 12, dtype: object>",Kalshi / Novig / books,134,09:32,0.187,flat,EV+ now
-HOU@GS,HOU,Kevin Durant,3PM,1.5,Less,0.537,114.0,0.148,1.55,Kalshi / Novig / books,115,08:30,0.177,flat,EV+ now
-HOU@GS,HOU,Kevin Durant,STL,0.5,Less,0.509,129.0,0.166,"<bound method Series.mean of game                      HOU@GS
+Name: 7, dtype: object>",Kalshi / Novig / books,134,09:32,0.187,flat,EV+ now
+HOU@GS,HOU,Kevin Durant,3PM,1.5,Less,0.532,114.0,0.139,1.57,Kalshi / Novig / books,115,08:30,0.177,flat,EV+ now
+HOU@GS,HOU,Kevin Durant,STL,0.5,Less,0.513,129.0,0.174,"<bound method Series.mean of game                      HOU@GS
 team                         HOU
 player              Kevin Durant
 stat                         STL
 line                         0.5
 side                        Less
-p                          0.509
+p                          0.513
 price                        129
-ev                         0.166
-mean                        0.69
+ev                         0.174
+mean                        0.68
 where     Kalshi / Novig / books
-Name: 27, dtype: object>",Kalshi / Novig / books,129,09:32,0.172,flat,EV+ now
-HOU@GS,HOU,Reed Sheppard,RA,4.5,Less,0.568,104.0,0.16,4.1,Kalshi / Novig / books,104,11:24,0.16,flat,EV+ now
-WSH@TOR,WSH,Bilal Coulibaly,BLK,0.5,Less,0.517,123.0,0.152,0.65,Kalshi / Novig / books,123,11:24,0.152,flat,EV+ now
+Name: 23, dtype: object>",Kalshi / Novig / books,129,09:32,0.172,flat,EV+ now
+HOU@GS,HOU,Reed Sheppard,RA,4.5,Less,0.57,104.0,0.163,"<bound method Series.mean of game                      HOU@GS
+team                         HOU
+player             Reed Sheppard
+stat                          RA
+line                         4.5
+side                        Less
+p                           0.57
+price                        104
+ev                         0.163
+mean                        4.08
+where     Kalshi / Novig / books
+Name: 20, dtype: object>",Kalshi / Novig / books,104,11:24,0.16,flat,EV+ now
+HOU@GS,HOU,Jabari Smith Jr,STL,0.5,Less,0.547,112.0,0.159,0.57,Kalshi / Novig / books,112,12:24,0.159,flat,EV+ now
 NO@DET,NO,Derik Queen,AST,1.5,Less,0.501,,,"<bound method Series.mean of game                      NO@DET
 team                          NO
 player               Derik Queen
@@ -89,15 +90,16 @@ ev                         0.168
 mean                        5.28
 where     Kalshi / Novig / books
 Name: 5, dtype: object>",Kalshi / Novig / books,116,08:30,0.181,off,kept
-PHI@PHX,PHX,Luke Kennard,STL,0.5,More,0.308,310.0,0.262,"<bound method Series.mean of game                     PHI@PHX
+PHI@PHX,PHX,Luke Kennard,STL,0.5,More,0.311,310.0,0.274,"<bound method Series.mean of game                     PHI@PHX
 team                         PHX
 player              Luke Kennard
 stat                         STL
 line                         0.5
 side                        More
-p                          0.308
+p                          0.311
 price                        310
-ev                         0.262
+ev                         0.274
 mean                        0.41
 where     Kalshi / Novig / books
-Name: 17, dtype: object>",Kalshi / Novig / books,305,08:30,0.181,against,EV+ now
+Name: 12, dtype: object>",Kalshi / Novig / books,305,08:30,0.181,against,EV+ now
+WSH@TOR,WSH,Bilal Coulibaly,BLK,0.5,Less,0.424,167.0,0.131,0.84,Kalshi / Novig / books,123,11:24,0.152,against,EV+ now
