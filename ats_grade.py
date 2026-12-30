@@ -150,3 +150,6 @@ if __name__ == '__main__':
                     print(f"{lab}: {(x[r]=='W').sum()}-{(x[r]=='L').sum()}, {x[u].sum():+.2f}u ({x[u].sum()/len(x):+.1%} ROI), "
                           f"line value {x[c].mean():+.2f} pts/game, moved our way {(x[c]>0).sum()} / against {(x[c]<0).sum()}")
         print('\n' + T.to_string(index=False))
+    try:
+        import spread_watch; spread_watch.build()   # 12/30 Deon: spread watch + his own full-game plays (tracking only)
+    except Exception as e: print('spread_watch skipped:', e)
