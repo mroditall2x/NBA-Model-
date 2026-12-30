@@ -392,42 +392,75 @@ function upsetCard(r,i,sc){
 // ---- 12/30 Deon: game card (every game on Lines), EV+ prop, early card and matchup views in the same build
 const fmtS=x=>(+x>0?'+':'')+(+x);
 function mvLine(m,lab){if(!m) return '';const tw=m.vs_model==='toward';return `<div class="ft"><span>Morning <b>${esc(lab(m.open))}</b> → tip <b>${esc(lab(m.now))}</b></span><span style="font-weight:700;color:${tw?AC.lime:'#ffb15c'}">${tw?'Toward the model':'Against the model'}</span></div>`}
+let LP={}, LO={};
+async function loadLines(D){LP={};LO={};const get=async f=>{try{const x=await fetch(RAW+D+f+'?t='+Date.now());return x.ok?(await x.json()).games||[]:[]}catch(e){return[]}};
+  const [p,l,o]=await Promise.all([get('lines_pretip.json'),get('lines.json'),get('lines.json.open')]);
+  l.forEach(g=>LP[g.away+'@'+g.home]=g); p.forEach(g=>LP[g.away+'@'+g.home]=g); o.forEach(g=>LO[g.away+'@'+g.home]=g)}
+// prices for one side: book + Kalshi / Novig at the same number. kind spread|total|ml, i 0 = home/over, 1 = away/under
+function prices(g,kind,i){
+  if(!g) return [];
+  const out=[], add=(p,w)=>{if(num(p)&&Math.abs(+p)>=100)out.push([+p,w])};
+  if(kind==='ml') add(i?g.ml_away:g.ml_home,'book'); else add((kind==='spread'?g.spread_odds:g.total_odds||[])[i],'book');
+  Object.entries(g.apps||{}).forEach(([k,v])=>{const w=k==='kalshi'?'Kalshi':k==='novig'?'Novig':k;
+    if(kind==='ml'&&v.ml) add(v.ml[i],w); else if(v[kind]&&+v[kind][0]===+(kind==='spread'?g.home_spread:g.total)) add(v[kind][1+i],w)});
+  return out.sort((x,y)=>mult(y[0])-mult(x[0]));
+}
+const pxLine=ps=>ps.map(([p,w])=>`${w==='book'?'Book':w} ${xm(p)} (${am(p)})`).join(' · ');
+// morning -> tip, toward / against the model
+function moveOf(mvRow,o,n,model,lab){
+  if(mvRow) return {o:mvRow.open,n:mvRow.now,tw:mvRow.vs_model==='toward',lab};
+  if(!num(o)||!num(n)||+o===+n) return num(n)?{o:n,n,flat:true,lab}:null;
+  return {o,n,tw:Math.abs(+n-+model)<Math.abs(+o-+model),lab};
+}
+const mvRowHtml=m=>!m?'':m.flat?`<div class="ft"><span>Morning <b>${esc(m.lab(m.o))}</b> → tip <b>${esc(m.lab(m.n))}</b></span><span>No move</span></div>`:`<div class="ft"><span>Morning <b>${esc(m.lab(m.o))}</b> → tip <b>${esc(m.lab(m.n))}</b></span><span style="font-weight:700;color:${m.tw?AC.lime:'#ffb15c'}">${m.tw?'Toward the model':'Against the model'}</span></div>`;
 function gameCard(r,sc,mv,inj){
-  const [a,h]=r.game.split('@'), sp=+r.mkt_spread_home, ms=+r.model_spread_home, fin=sc&&num(sc[a])&&num(sc[h]);
-  const hs=fin?sc[h]:null, as=fin?sc[a]:null, mg=fin?hs-as:null;
+  const [a,h]=r.game.split('@'), g=LP[r.game], o=LO[r.game], sp=+r.mkt_spread_home, ms=+r.model_spread_home, fin=sc&&num(sc[a])&&num(sc[h]);
+  const hs=fin?sc[h]:null, as=fin?sc[a]:null, mg=fin?hs-as:null, ft=fin?hs+as:null;
   const cHome=+r.p_home_cover>=.5, sSide=cHome?`${h} ${fmtS(sp)}`:`${a} ${fmtS(-sp)}`, sP=cal(Math.max(+r.p_home_cover,1-r.p_home_cover));
   const ov=+r.p_over>=.5, tP=cal(Math.max(+r.p_over,1-r.p_over)), wH=+r.p_home_win>=.5, wP=cal(Math.max(+r.p_home_win,1-r.p_home_win));
-  const sRes=fin?(mg+sp===0?'P':((mg+sp>0)===cHome?'W':'L')):'', ft=fin?hs+as:null, tRes=fin?(ft===+r.mkt_total?'P':((ft>+r.mkt_total)===ov?'W':'L')):'', wRes=fin?((mg>0)===wH?'W':'L'):'';
+  const cov=fin?mg+sp:null, sRes=fin?(cov===0?'P':((cov>0)===cHome?'W':'L')):'', tRes=fin?(ft===+r.mkt_total?'P':((ft>+r.mkt_total)===ov?'W':'L')):'', wRes=fin?((mg>0)===wH?'W':'L'):'';
   const hits=[sRes,tRes,wRes].filter(x=>x==='W').length;
-  const mk=(lab,big,p,res)=>`<div style="border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;gap:2px;background:${res==='L'?'#23272e':AC.lime};color:${res==='L'?'#e6e8ec':'#0b0c0e'}"><small style="font:700 11px Figtree,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:inherit">${lab}</small><b style="font:900 22px/1 var(--head);color:inherit;white-space:nowrap">${big}</b><span style="font-size:12px;font-weight:700;color:inherit">${pct(p)}${res?' · '+(res==='W'?'✓':res==='L'?'✕':'push'):''}</span></div>`;
-  // spread picture: the market favorite's winning margin
+  const sPx=prices(g,'spread',cHome?0:1), tPx=prices(g,'total',ov?0:1), wPx=prices(g,'ml',wH?0:1);
+  // value side on the moneyline: the team the model rates above the market
+  const vH=+r.p_home_win>+r.mkt_home_win, vT=vH?h:a, vM=vH?+r.p_home_win:1-r.p_home_win, vK=vH?+r.mkt_home_win:1-r.mkt_home_win, vPx=prices(g,'ml',vH?0:1);
+  // the lean: spread or total, whichever the model likes more
+  const lean=sP>=tP?{lab:'Spread',txt:sSide,p:sP,px:sPx,res:sRes}:{lab:'Total',txt:(ov?'Over ':'Under ')+r.mkt_total,p:tP,px:tPx,res:tRes};
+  const mk=(lab,big,p,px,res)=>`<div style="border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;gap:2px;background:${res==='L'?'#23272e':AC.lime};color:${res==='L'?'#e6e8ec':'#0b0c0e'}"><small style="font:700 11px Figtree,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:inherit">${lab}</small><b style="font:900 22px/1 var(--head);color:inherit;white-space:nowrap">${big}</b><span style="font-size:12px;font-weight:700;color:inherit">${pct(p)}${px.length?' · '+xm(px[0][0]):''}${res?' · '+(res==='W'?'✓':res==='L'?'✕':'push'):''}</span></div>`;
   const homeFav=sp<0, fav=homeFav?h:a, mM=Math.abs(sp), mMod=homeFav?-ms:ms, mF=fin?(homeFav?mg:-mg):null;
   const sv=[0,mM,mMod].concat(fin?[mF]:[]), lo=Math.min(...sv)-1.5, hi=Math.max(...sv)+1.5, P=v=>((v-lo)/(hi-lo)*100).toFixed(1);
   const tv=[+r.mkt_total,+r.model_total].concat(fin?[ft]:[]), tlo=Math.min(...tv)-3, thi=Math.max(...tv)+3, T=v=>((v-tlo)/(thi-tlo)*100).toFixed(1);
   const mark=(pos,lab,col,top)=>`<div class="dt" style="left:${pos}%;background:${col};border-radius:4px"></div><div class="${top?'lt':'lb'}" style="left:${pos}%;color:${col}">${lab}</div>`;
   const fdot=(pos,lab)=>`<div class="dt" style="left:${pos}%;background:#f2f3f5"></div><div class="lt" style="left:${pos}%;color:#f2f3f5">${lab}</div>`;
-  const gm=g=>mv.find(x=>x.game===r.game&&x.market===g), note=String(r.full_game_note||''), edge=Math.abs(ms-sp);
+  const gm=k=>mv.find(x=>x.game===r.game&&x.market===k), note=String(r.full_game_note||''), edge=Math.abs(ms-sp);
+  const sMv=moveOf(gm('spread'),o&&o.home_spread,g&&g.home_spread,ms,v=>h+' '+fmtS(v));
+  const tMv=moveOf(gm('total'),o&&o.total,g&&g.total,r.model_total,v=>v);
+  const wMv=(()=>{const x=gm('moneyline');if(x)return moveOf(x,0,0,0,v=>am(v)+' ('+xm(v)+')');const k=wH?'ml_home':'ml_away';if(!o||!g||!num(o[k])||!num(g[k]))return null;
+    const ip=p=>p<0?-p/(-p+100):100/(p+100); return +o[k]===+g[k]?{o:o[k],n:g[k],flat:true,lab:v=>am(v)+' ('+xm(v)+')'}:{o:o[k],n:g[k],tw:ip(+g[k])>ip(+o[k]),lab:v=>am(v)+' ('+xm(v)+')'}})();
+  const resLine=t=>fin?`<div class="ft"><b>Result: ${t}</b><span></span></div>`:'';
   const byTeam={}; (inj||[]).forEach(i=>{(byTeam[i.team]=byTeam[i.team]||{o:[],q:[]})[/out/i.test(i.status)?'o':'q'].push(String(i.player))});
+  const sideTeam=cHome?h:a, sMargin=cHome?cov:-cov;
   return `<article class="pc nc" style="--ac:${AC.lime}">
     <div class="hd"><div class="chips"><span><span class="kd"><i></i>Full game</span><span class="meta">${tipTxt(r.game)}${r.locked?' · locked at tip':''}</span></span>${fin?`<span class="rb ${hits>=2?'hit':'miss'}">${hits} of 3 hit</span>`:badgeR(null,r.game)}</div>
       <div class="vsx"><div>${jersey('',a)}<div style="flex-direction:column;display:flex"><span>Away</span><b style="color:${fin&&as<hs?'#8d93a0':'#f2f3f5'}">${fin?as:esc(a)}</b></div></div>${fin?'<span style="font-weight:700;color:#8d93a0">FINAL</span>':''}
         <div><div style="flex-direction:column;align-items:flex-end;display:flex"><span>Home</span><b style="color:${fin&&hs<as?'#8d93a0':'#f2f3f5'}">${fin?hs:esc(h)}</b></div>${jersey('',h)}</div></div>
-      <div class="tl">${mk('Spread',sSide,sP,sRes)}${mk('Total',(ov?'O ':'U ')+r.mkt_total,tP,tRes)}${mk('To win',wH?h:a,wP,wRes)}</div></div>
-    <div class="sx"><div class="sh"><b>${esc(fav)} winning margin</b><span class="${edge>=0.5?'up':''}">Model ${edge.toFixed(1)} pts ${mMod<mM?'kinder to '+esc(fav===h?a:h):'higher on '+esc(fav)}</span></div>
+      <div class="bet"><div class="blk" style="${lean.res==='L'?'background:#23272e;color:#e6e8ec':''}"><small>The lean · ${lean.lab.toLowerCase()} · ${pct(lean.p)}</small><b>${esc(lean.txt)}${lean.res?' '+(lean.res==='W'?'✓':lean.res==='L'?'✕':''):''}</b></div><div class="pxb"><small>Best</small><b>${lean.px.length?xm(lean.px[0][0]):'–'}</b><span>${lean.px.length?am(lean.px[0][0])+' '+(lean.px[0][1]==='book'?'book':lean.px[0][1]):''}</span></div></div>
+      <div class="tl">${mk('Spread',sSide,sP,sPx,sRes)}${mk('Total',(ov?'O ':'U ')+r.mkt_total,tP,tPx,tRes)}${mk('To win',wH?h:a,wP,wPx,wRes)}</div></div>
+    <div class="sx"><div class="sh"><b>Spread · ${esc(fav)} winning margin</b><span class="${edge>=0.5?'up':''}">Model ${edge.toFixed(1)} pts ${mMod<mM?'kinder to '+esc(fav===h?a:h):'higher on '+esc(fav)}</span></div>
       <div class="nl"><div class="tr"></div><div class="zn" style="left:${Math.min(P(mM),P(mMod))}%;width:${Math.abs(P(mM)-P(mMod))}%"></div><div class="tk" style="left:${P(0)}%;background:#5a606b"></div>
         ${mark(P(mM),'Market '+mM,'#a3a8b3',!fin||Math.abs(P(mM)-P(mF))>14)}${mark(P(mMod),'Model '+(+mMod).toFixed(1),AC.lime,false)}${fin?fdot(P(mF),mF>0?'Won by '+mF:mF<0?'Lost by '+(-mF):'Tied'):''}</div>
-      ${mvLine(gm('spread'),v=>fmtS(v))}</div>
+      ${sPx.length?`<p class="fine">${esc(sSide)}: ${pxLine(sPx)}</p>`:''}${mvRowHtml(sMv)}${resLine(sRes==='P'?'push':`${esc(sideTeam)} ${sMargin>0?'covered by '+sMargin:'missed by '+(-sMargin)}`)}</div>
     <div class="sx"><div class="sh"><b>Total points</b><span class="up">Model ${Math.abs(+r.model_total-+r.mkt_total).toFixed(1)} pts ${+r.model_total>+r.mkt_total?'higher':'lower'}</span></div>
       <div class="nl"><div class="tr"></div><div class="zn" style="left:${Math.min(T(r.mkt_total),T(r.model_total))}%;width:${Math.abs(T(r.mkt_total)-T(r.model_total))}%"></div>
         ${mark(T(r.mkt_total),'Line '+r.mkt_total,'#a3a8b3',!fin||Math.abs(T(r.mkt_total)-T(ft))>14)}${mark(T(r.model_total),'Model '+(+r.model_total).toFixed(1),AC.lime,false)}${fin?fdot(T(ft),'Final '+ft):''}</div>
-      ${mvLine(gm('total'),v=>v)}${num(r.poss)?`<div class="ft"><span>Pace ${esc(r.poss)} possessions</span><span></span></div>`:''}</div>
-    <div class="sx"><div class="sh"><b>${esc(wH?h:a)} win chance</b><span>Model ${Math.abs(Math.round(((wH?+r.p_home_win:1-r.p_home_win)-(wH?+r.mkt_home_win:1-r.mkt_home_win))*100))} pts ${(wH?+r.p_home_win:1-r.p_home_win)>=(wH?+r.mkt_home_win:1-r.mkt_home_win)?'over':'under'} the market</span></div>
-      <div class="lad"><b style="font:600 12px Figtree,sans-serif;color:#a3a8b3">Model</b><div class="mt"><i style="width:${(wH?r.p_home_win:1-r.p_home_win)*100}%;background:${AC.lime}"></i><u style="left:50%;background:#5a606b"></u></div><em class="on">${pct(wH?r.p_home_win:1-r.p_home_win)}</em>
-      <b style="font:600 12px Figtree,sans-serif;color:#a3a8b3">Market</b><div class="mt"><i style="width:${(wH?r.mkt_home_win:1-r.mkt_home_win)*100}%;background:#8d93a0"></i><u style="left:50%;background:#5a606b"></u></div><em>${pct(wH?r.mkt_home_win:1-r.mkt_home_win)}</em></div>
-      ${mvLine(gm('moneyline'),v=>(+v>0?'+':'')+Math.round(+v)+' ('+xm(v)+')')}</div>
-    <div class="sx dk"><div class="sh"><b>Before you play</b>${note?`<span class="pl warn">${note.startsWith('skip')?'⚠ Model >6 off market':'Follow market'}</span>`:r.ev_tag?'<span class="pl ac">EV+ moneyline</span>':''}</div>
+      ${tPx.length?`<p class="fine">${ov?'Over':'Under'} ${esc(r.mkt_total)}: ${pxLine(tPx)}${num(r.poss)?` · pace ${esc(r.poss)}`:''}</p>`:''}${mvRowHtml(tMv)}${resLine(tRes==='P'?'push':`${ft} total, ${ft>+r.mkt_total?'Over':'Under'} by ${Math.abs(ft-+r.mkt_total)}`)}</div>
+    <div class="sx"><div class="sh"><b>Moneyline · win chance</b><span>Model ${Math.abs(Math.round((vM-vK)*100))} pts higher on ${esc(vT)}</span></div>
+      <div class="lad"><b style="font:600 12px Figtree,sans-serif;color:#a3a8b3">${esc(h)}</b><div class="mt"><i style="width:${r.p_home_win*100}%;background:${AC.lime}"></i><u style="left:${r.mkt_home_win*100}%;background:#f2f3f5"></u></div><em class="on">${pct(r.p_home_win)}</em>
+      <b style="font:600 12px Figtree,sans-serif;color:#a3a8b3">${esc(a)}</b><div class="mt"><i style="width:${(1-r.p_home_win)*100}%;background:${AC.lime}"></i><u style="left:${(1-r.mkt_home_win)*100}%;background:#f2f3f5"></u></div><em class="on">${pct(1-r.p_home_win)}</em></div>
+      <p class="fine">Bars = model, white tick = market. Favorite ${esc(wH?h:a)}${wPx.length?' '+pxLine(wPx.slice(0,1)):''}. Value side ${esc(vT)}: model ${pct(vM)} vs market ${pct(vK)}${vPx.length?', best '+xm(vPx[0][0])+' ('+am(vPx[0][0])+' '+(vPx[0][1]==='book'?'book':vPx[0][1])+')':''}.</p>
+      ${mvRowHtml(wMv)}${resLine(`${esc(mg>0?h:a)} won by ${Math.abs(mg)}${vT===(mg>0?h:a)?' (value side hit)':''}`)}</div>
+    <div class="sx dk"><div class="sh"><b>Before you play</b>${note?`<span class="pl warn">${note.startsWith('skip')?'⚠ Model >6 off market':'Follow market'}</span>`:r.ev_tag?'<span class="pl ac">EV+ moneyline</span>':`<span class="pl ${edge>=3?'ok':'neu'}">Edge ${edge>=3?'3+ pts':'under 3 pts'}</span>`}</div>
       ${note?`<p class="fine">${note.startsWith('skip')?'The model is more than 6 points off the market here. That gap often means it is missing an injury: check the report below first.':'The line moved away from the model after the morning, so the model\'s own note says to lean with the market here.'}</p>`:''}${r.ev_tag?`<p class="fine">${esc(r.ev_tag)}</p>`:''}
-      ${Object.entries(byTeam).map(([t,x])=>`<div style="display:flex;align-items:flex-start;gap:10px;padding:9px 12px;border-radius:12px;background:#1e2228">${tm(t)}<span style="font-size:12px;line-height:1.5;color:#e6e8ec">${x.o.length?`<b style="color:#ff8a8a">Out:</b> ${x.o.map(esc).join(', ')}`:''}${x.o.length&&x.q.length?'<br>':''}${x.q.length?`<b style="color:#ffb15c">Day to day:</b> ${x.q.map(esc).join(', ')}`:''}</span></div>`).join('')}
+      ${Object.entries(byTeam).map(([t,x])=>`<div style="display:flex;align-items:flex-start;gap:10px;padding:9px 12px;border-radius:12px;background:#1e2228">${tm(t)}<span style="font-size:12px;line-height:1.5;color:#e6e8ec">${x.o.length?`<b style="color:#ff8a8a">Out:</b> ${x.o.map(esc).join(', ')}`:''}${x.o.length&&x.q.length?'<br>':''}${x.q.length?`<b style="color:#ffb15c">Day to day:</b> ${x.q.map(esc).join(', ')}`:''}</span></div>`).join('')||'<p class="fine">No injuries listed.</p>'}
       <div class="ft"><b>Spread watch: edge ${edge>=3?'3+ pts':'under 3 pts'}</b><span>Tracking · no units</span></div></div></article>`;
 }
 // EV+ prop (tracking only): neutral white block so it never reads as a card play
@@ -512,7 +545,7 @@ async function render(){ const my=++turn;
     let inj={}; try{const r=await fetch(RAW+D+'injury_report.json?t='+Date.now()); if(r.ok) inj=(await r.json()).games||{}}catch(e){}
     if(!rows) return V.innerHTML='<div class="empty">No game lines for this day.</div>';
     const pc=p=>`<span class="heat" style="background:color-mix(in srgb,${pCol(p)} 18%,transparent);color:${pCol(p)}">${pct(p)}</span>`;
-    const uw=((await csv(D+'upset_watch.csv'))||[]).filter(r=>r.group==='watch'), bxg=(await csv(D+'espn_box.csv'))||[]; await loadTips(D); if(my!==turn) return;
+    const uw=((await csv(D+'upset_watch.csv'))||[]).filter(r=>r.group==='watch'), bxg=(await csv(D+'espn_box.csv'))||[]; await loadTips(D); await loadLines(D); if(my!==turn) return;
     const sc={}; bxg.forEach(r=>{(sc[r.game]=sc[r.game]||{})[r.team]=(sc[r.game][r.team]||0)+(+r.PTS||0)});
     const up=uw.length?'<h2 class="sec">Upset watch<small>Market dogs the model likes by 6+ points. Tracking, no units.</small></h2><div class="grid ncg">'+uw.map((r,i)=>upsetCard(r,i,sc[r.game])).join('')+'</div><h2 class="sec">All lines</h2>':'';
     V.innerHTML=up+'<div class="grid ncg">'+rows.map(r=>gameCard(r,sc[r.game],mv,inj[r.game])).join('')+'</div>';
