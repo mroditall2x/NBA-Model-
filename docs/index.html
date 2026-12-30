@@ -346,6 +346,37 @@ function longCard(r,i,b,id){
       <div class="tl">${tile('Minutes',num(r.min_bump)&&+r.min_bump!==0?(+r.min_bump>0?'+':'')+Math.round(+r.min_bump):Math.round(+r.min),num(r.min_bump)&&+r.min_bump>0?'More than usual':'Projected',+r.min_bump>0)}${legs.slice(0,2).map(l=>tile('Avg '+l.k.toLowerCase(),num(avg[l.k])?avg[l.k]:'–','Needs '+l.n,avg[l.k]>=l.n)).join('')}</div>
       <div class="ft"><b>${esc(r.why||'')}</b><span>Any app · 0.25u</span></div></div></article>`;
 }
+// Double-double card: one per player, with his triple-double on the same card when he has a real shot at it (2%+)
+function ddCard(r,bx,rep){
+  const av={}; String(r.avg||'').replace(/([\d.]+) (pts|reb|ast)/g,(_,v,k)=>av[k.toUpperCase()]=+v);
+  const how=String(r.how||'').split('/'), dec=o=>mult(+o), vDD=/DD/.test(r.value||''), vTD=/TD/.test(r.value||''), hasB=num(r.book_dd), hasF=num(r.fair_dd), nd=hasB?need(+r.book_dd):null, ev=num(r.ev_dd)?Math.round(r.ev_dd*100):null, pays=ev!==null&&+r.ev_dd>0;
+  const BN={betmgm:'BetMGM',draftkings:'DraftKings',fanduel:'FanDuel',williamhill_us:'Caesars',espnbet:'ESPN BET',betrivers:'BetRivers',fanatics:'Fanatics'}, bn=x=>BN[x]||esc(x||''), sn=x=>({betmgm:'MGM',draftkings:'DK',fanduel:'FD',williamhill_us:'CZR'})[x]||bn(x);
+  const b=(bx||[]).find(x=>x.player===r.player&&+x.minutes>0), done=!!(bx&&bx.length), n=b?['PTS','REB','AST','STL','BLK'].filter(k=>+b[k]>=10).length:0;
+  const res=!done?null:b?{result:n>=2?'Win':'Loss',actual:`${b.PTS}/${b.REB}/${b.AST}`}:{result:'DNP'};
+  const evB=ev===null?'':`<span class="rb ${vDD?'hit':'pend'}">EV ${ev>0?'+':''}${ev}%</span>`;
+  const keys=[...how,...['PTS','REB','AST'].filter(k=>!how.includes(k))].filter(k=>num(av[k])), top=Math.max(30,...keys.map(k=>av[k]));
+  const leg=k=>{const v=b?+b[k]:av[k], d=Math.round((v-10)*10)/10, on=how.includes(k);
+    return `<div class="lg"><div class="sh"><b>${STAT[k]||k} <span style="color:#a3a8b3;font-weight:500">· projects ${av[k].toFixed(1)}</span></b><span style="font-weight:700;color:${d>=0?AC.ice:on?'#e6e8ec':'#a3a8b3'}">${b?'had '+v:d>=0?d.toFixed(1)+' over':(-d).toFixed(1)+' short'}</span></div>
+      <div class="mt" style="height:10px"><i style="width:${Math.min(100,v/top*100).toFixed(1)}%;background:${on?(d>=0?AC.ice:'#5d8caa'):'#4a5160'}"></i><u style="left:${(1000/top).toFixed(1)}%;top:-4px;width:2px;height:18px;margin-left:-1px;background:#f2f3f5"></u></div></div>`};
+  const low=how.filter(k=>num(av[k])).sort((x,y)=>av[x]-av[y])[0];
+  const swing=!low?'':av[low]>=10?'Both stats project past 10.':`The swing stat is ${(STAT[low]||low).toLowerCase()}: he projects ${av[low]} and needs 10.`;
+  const fair=hasF?`Fair is ${xm(r.fair_dd)} (${am(r.fair_dd)}).`:'';
+  const td=num(r.p_td)&&(+r.p_td>=0.02||vTD), tdEv=num(r.ev_td)?Math.round(r.ev_td*100):null;
+  const list=rep&&rep.games?rep.games[r.game]||[]:null, me=list&&list.find(x=>nkey(x.player)===nkey(r.player)), at=rep&&rep.checked?new Date(rep.checked).toLocaleTimeString('en-US',{timeZone:'America/Chicago',hour:'numeric',minute:'2-digit'}):'';
+  const st=!list?['warn','Unverified','The injury list did not load. Check before you bet.']:me?['warn',esc(me.status),esc(me.note||'')]:['ok','Not on injury list',`Checked ${at} CT. Not a lineup confirmation: check again near tip.`];
+  return `<article class="pc nc" style="--ac:${AC.ice}">
+    <div class="hd"><div class="chips"><span><span class="kd"><i></i>Double-double</span><span class="meta">${gameTxt(r.game)}${tipTxt(r.game)?' · '+tipTxt(r.game):''}</span></span>${res?badgeR(res,r.game):evB}</div>
+      <div class="who">${jersey(r.player,r.team)}<div><h3>${esc(r.player)}</h3><span>${(+r.min).toFixed(1)} projected min${res&&ev!==null?` · EV ${ev>0?'+':''}${ev}%`:''}</span></div></div>
+      <div class="bet"><div class="blk" style="${vDD?'':`background:${AC.navy};color:${AC.ice};box-shadow:inset 0 0 0 1px ${AC.ice}`}"><small>Likely ${how.map(esc).join(' + ')}</small><b>Double-double</b></div><div class="pxb"><small>Book</small><b>${hasB?xm(r.book_dd):'–'}</b><span>${hasB?am(r.book_dd)+' '+sn(r.book_dd_at):'No price yet'}</span></div></div></div>
+    <div class="sx"><div class="sh"><b>Path to 10 and 10</b><span>White mark = 10</span></div>${keys.map(leg).join('')}${swing?`<p class="fine">${swing}</p>`:''}</div>
+    <div class="sx"><div class="sh"><b>Model vs price</b><span class="${pays?'up':''}">${!hasB?'No book price':pays?'Book beats fair':'Book under fair'}</span></div>
+      <div class="duo"><div><b style="color:${AC.ice}">${pct(r.p_dd)}</b><span>model chance</span></div>${hasB?`<div><b style="color:${AC.sky}">${pct(nd)}</b><span>needed at ${xm(r.book_dd)}</span></div>`:''}</div>
+      <div class="mt"><i style="width:${(r.p_dd*100).toFixed(1)}%;background:${AC.ice}"></i>${hasB?`<u style="left:${(nd*100).toFixed(1)}%;background:#f2f3f5"></u>`:''}</div>
+      <p class="fine">${fair} ${!hasB?'Take it only if your app pays more than that.':pays?bn(r.book_dd_at)+' pays more than that. Take it only while your app beats fair.':bn(r.book_dd_at)+' pays less than that, so pass unless your app beats fair.'}</p></div>
+    ${td?`<div class="sx"><div class="sh"><b>Triple-double</b><span class="pl ${vTD?'ok':'neu'}">${b?(n>=3?'Hit':'Missed'):tdEv===null?'No price':(vTD?'Value':tdEv>0?'Thin':'Pass')+' · EV '+(tdEv>0?'+':'')+tdEv+'%'}</span></div>
+      <div class="tl">${tile('Chance',pct(r.p_td),'1 in '+Math.round(num(r.fair_td)?dec(r.fair_td):1/r.p_td)+' nights')}${tile('Fair',num(r.fair_td)?xm(r.fair_td):'–',num(r.fair_td)?am(r.fair_td):'')}${tile('Book',num(r.book_td)?xm(r.book_td):'–',num(r.book_td)?am(r.book_td)+' '+sn(r.book_td_at):'No price')}</div></div>`:''}
+    <div class="sx dk">${done?'':`<div class="sh"><b>Is he playing?</b><span class="pl ${st[0]}">${st[1]}</span></div><p class="fine" style="color:#e6e8ec">${st[2]}</p>`}<div class="ft"><b></b><span>Tracking · no units</span></div></div></article>`;
+}
 // First basket card: one per game, top 2 per team
 function fbCard(g,gr,i,first){
   const [a,h]=g.split('@'), pt=t=>{const x=gr.find(r=>r.team===t);return x&&num(x.p_team_first)?+x.p_team_first:null}, pa=pt(a), ph=pt(h);
@@ -586,27 +617,16 @@ async function render(){ const my=++turn;
     loadNumbers(rows.map(r=>r.team));
   }
   if(tab==='dd'){
-    const [rows,bx]=await Promise.all([csv(D+'dd.csv'),csv(D+'espn_box.csv')]);
+    const [rows,bx]=await Promise.all([csv(D+'dd.csv'),csv(D+'espn_box.csv'),loadTips(D)]);
+    let rep=null; try{const r=await fetch(RAW+D+'injury_report.json?t='+Date.now()); if(r.ok) rep=await r.json()}catch(e){}
+    if(my!==turn) return;
     if(!rows||!rows.length) return V.innerHTML='<div class="empty">No double-double watch for this day.</div>';
-    const box=n=>(bx||[]).find(r=>r.player===n&&+r.minutes>0), cnt=b=>['PTS','REB','AST','STL','BLK'].filter(s=>+b[s]>=10).length;
-    const res=(r,need)=>{const b=box(r.player);if(!bx||!bx.length)return '';if(!b)return ' · DNP';const ok=cnt(b)>=need;return ` · had ${b.PTS}/${b.REB}/${b.AST} <span class="${ok?'win':'loss'}">${ok?'hit':'miss'}</span>`};
-    const td=rows.filter(r=>+r.p_td>=0.02).sort((a,b)=>b.p_td-a.p_td);
-    const am=o=>num(o)?(+o>0?'+':'')+Math.round(+o):'', bk=(r,m)=>num(r['book_'+m])?`<span class="px">book <b>${am(r['book_'+m])}</b> ${esc(r['book_'+m+'_at']||'')}</span>${num(r['ev_'+m])?` <span class="${+r['ev_'+m]>=0.05?'win':'loss'}">EV ${+r['ev_'+m]>0?'+':''}${Math.round(r['ev_'+m]*100)}%</span>`:''}`:'';
-    const val=[...rows.filter(r=>/DD/.test(r.value||'')).map(r=>({r,m:'dd',p:+r.p_dd,ev:+r.ev_dd,lab:'double-double'})),...rows.filter(r=>/TD/.test(r.value||'')).map(r=>({r,m:'td',p:+r.p_td,ev:+r.ev_td,lab:'triple-double'}))].sort((a,b)=>b.ev-a.ev);
-    let h='<div class="legend">Chance of 10+ in two stats (double-double) or three (triple-double), straight from the game sims. Tracking only. <b>Only bet if the app pays MORE than fair.</b> <span class="tag t-ev">value</span> = the best book price beats our fair price by 5%+.</div>';
-    if(val.length) h+='<div class="game"><div class="ghead">Fair value tonight<small>book pays more than fair</small></div>'+val.slice(0,6).map(({r,m,p,lab})=>`<div class="pick"><div class="who">${esc(r.player)} ${tm(r.team)}<span class="tag t-ev">value</span></div>
-      ${ring(p,'var(--green)','fair '+esc(r['fair_'+m]))}
-      <div class="line"><b>${lab}</b> ${bk(r,m)}</div>
-      <div class="what">${esc(r.avg)} · ${r.min} min${res(r,m==='dd'?2:3)}</div></div>`).join('')+'</div>';
-    h+='<div class="game"><div class="ghead">Double-double watch<small>most likely first</small></div>'+rows.slice(0,12).map(r=>`<div class="pick"><div class="who">${esc(r.player)} ${tm(r.team)} <span class="sub">${esc(String(r.game).replace('@',' at '))}</span></div>
-      ${ring(+r.p_dd,'var(--green)','fair '+esc(r.fair_dd))}
-      <div class="line"><b>${esc(r.how)}</b> double-double ${bk(r,'dd')}</div>
-      <div class="what">${esc(r.avg)} · ${r.min} min${res(r,2)}</div></div>`).join('')+'</div>';
-    if(td.length) h+='<div class="game"><div class="ghead">Triple-double watch<small>long shots</small></div>'+td.slice(0,5).map(r=>`<div class="pick"><div class="who">${esc(r.player)} ${tm(r.team)}</div>
-      ${ring(+r.p_td,'var(--violet)','fair '+esc(r.fair_td))}
-      <div class="line">${bk(r,'td')}</div>
-      <div class="what">${esc(r.avg)} · ${r.min} min${res(r,3)}</div></div>`).join('')+'</div>';
-    V.innerHTML=h;
+    const isV=r=>/DD|TD/.test(r.value||''), val=rows.filter(isV).sort((a,b)=>Math.max(+b.ev_dd||-9,/TD/.test(b.value)?+b.ev_td:-9)-Math.max(+a.ev_dd||-9,/TD/.test(a.value)?+a.ev_td:-9));
+    const rest=rows.filter((r,i)=>!isV(r)&&(i<12||+r.p_td>=0.02));
+    const show=(t,sub,l)=>l.length?`<h2 class="sec">${t}<small>${sub}</small></h2><div class="grid ncg">${l.map(r=>ddCard(r,bx,rep)).join('')}</div>`:'';
+    V.innerHTML='<div class="legend">Chance of 10+ in two stats, or three for a triple-double, straight from the game sims. Tracking only. <b>Only bet if the app pays MORE than fair.</b></div>'+
+      (val.length?show('Fair value tonight','The best book price beats our fair price by 5%+',val):'<div class="legend">No fair-value double-doubles tonight.</div>')+show('Double-double watch','Most likely first. The price is at or under fair, so these are to watch',rest);
+    loadNumbers(rows.map(r=>r.team));
   }
   if(tab==='results'){
     const L=await ledger(), u=x=>(x>=0?'+':'−')+Math.abs(x).toFixed(1)+'u';
