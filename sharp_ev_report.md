@@ -7,21 +7,21 @@ _Built by `sharp_ev.py` from `sharp_ev_log.csv` (live since 2026-12-03). EV+ = b
 | sharp | record | win % | units | ROI |
 |---|---|---|---|---|
 | circasports | 0-2 | 0.0% | -2.00 | -100.0% |
-| pinnacle | 1-5 | 16.7% | -2.35 | -39.2% |
+| pinnacle | 1-6 | 14.3% | -3.35 | -47.9% |
 
 ## By sharp book and market
 
 | sharp | market | record | win % | units | ROI |
 |---|---|---|---|---|---|
 | circasports | ML | 0-2 | 0.0% | -2.00 | -100.0% |
-| pinnacle | ML | 1-5 | 16.7% | -2.35 | -39.2% |
+| pinnacle | ML | 1-6 | 14.3% | -3.35 | -47.9% |
 
 ## By EV size (avg method, both sharps)
 
 | ev | record | win % | units | ROI |
 |---|---|---|---|---|
 | 2-3% | 0-2 | 0.0% | -2.00 | -100.0% |
-| 3-5% | 0-3 | 0.0% | -3.00 | -100.0% |
+| 3-5% | 0-4 | 0.0% | -4.00 | -100.0% |
 | 5-10% | 0-2 | 0.0% | -2.00 | -100.0% |
 | 10%+ | 1-0 | 100.0% | +2.65 | +265.0% |
 
@@ -37,3 +37,4 @@ _Built by `sharp_ev.py` from `sharp_ev_log.csv` (live since 2026-12-03). EV+ = b
 | 2026-12-23 | circasports | UTAH@NY | NY ML | -235 (betus) | -289 | +5.9% | Loss | -1.00 |
 | 2026-12-23 | pinnacle | UTAH@NY | UTAH ML | +265 (fanduel) | +218 | +14.9% | Win | +2.65 |
 | 2026-12-27 | pinnacle | BKN@NY | BKN ML | +375 (betrivers) | +365 | +2.2% | Loss | -1.00 |
+| 2026-12-29 | pinnacle | PHI@SAC | SAC ML | +330 (fanduel) | +312 | +4.4% | Loss | -1.00 |

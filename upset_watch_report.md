@@ -5,7 +5,12 @@ Each graded flat 1u on the moneyline and on the spread, so we see which pays mor
 
 ## Live (from 2026-12-29: this is the one that counts)
 
-No graded games yet.
+| group | games | outright | ML at book (ROI) | ML at Kalshi/Novig | spread | spread units (ROI) |
+|---|---|---|---|---|---|---|
+| **watch (the record)** | 1 | 1-0 (100%; market said 46%, model 64%) | +1.1u (+109.0%) | - | 1-0 | +0.9u (+87.7%) |
+| big_dog (comparison) | 0 | - | - | - | - | - |
+
+Watch by dog size: +0-3: 1/1 outright, ATS 1-0
 
 ## Replay (the rule was picked after looking at these, so not proof)
 
@@ -16,5 +21,10 @@ No graded games yet.
 
 Watch by dog size: +0-3: 7/10 outright, ATS 7-3; +3.5-6.5: 2/12 outright, ATS 3-9; +7-9.5: 5/13 outright, ATS 9-4
 
+## Latest live
+
+| date | game | dog | spread | ML | result |
+|---|---|---|---|---|---|
+| 2026-12-29 | MIA@DAL | DAL | +2.5 | 109.0 | won by 16, ATS W |
 
 Suggest units only after 30+ graded live watch games with a positive ROI, and only if Deon says yes.
