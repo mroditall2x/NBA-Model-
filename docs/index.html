@@ -90,6 +90,17 @@ main{max-width:1080px;margin:0 auto;padding:16px;min-height:40vh}
 details.nt{border-top:1px solid var(--line)}details.nt:first-child{border-top:0}details.nt .kv{border-top:0}details.nt summary{cursor:pointer;min-height:44px}details.nt summary::-webkit-details-marker{display:none}details.nt[open] summary{background:var(--panel2);font-weight:600}
 .kv.in{font-size:14px;padding:7px 14px;background:#fbf8f7}.old{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border-top:1px solid var(--line);background:var(--panel2);font-weight:600}.old select{height:44px;border:1px solid var(--dim);border-radius:8px;background:#fff;color:var(--ink);padding:0 10px;font-size:16px}
 footer{padding:22px 16px 30px;text-align:center;font-size:14px;color:#d6c6c4}
+/* 12/30 Deon: every other panel in the same dark look as the new cards (scoped color tokens re-tuned for dark) */
+.game,.pc,.curve{--green:#5fd47e;--lime:#c6f432;--amber:#ffb15c;--orange:#ff8a5c;--red:#ff8a8a;--gold:#ffd23f;--cyan:#4fd1e8;--blue:#7fb8ff;--violet:#ff8a5c;--muted:#a3a8b3;--ink:#f2f3f5;--panel2:#23272e;--panel3:#2a2f37;--line:#262a30;--dim:#8d93a0;--maple:#4a5160}
+.game,.pc:not(.nc),.curve{background:#17191d;color:#f2f3f5;border:1px solid #2a2e35;border-radius:20px}
+.ghead{background:#1c1f24;color:#f2f3f5}.ghead small{color:#a3a8b3}
+.pc .call.o,.o{color:#c6f432}.u{color:#e6e8ec}.side{background:#2a2f37}.px{background:#2a2f37;color:#e6e8ec}.more{color:#c6f432}.less{color:#ff8a8a}
+.tag{background:#2a2f37;color:#c3c7cf}.t-even{color:#c6f432}.t-star{color:#ffd23f}.t-value{color:#4fd1e8}.t-gob{color:#7fb8ff}
+.t-ev{background:#2e2a12;color:#ffd23f}.t-warn{background:#3a2614;color:#ffb15c}.t-top{background:#f2f3f5;color:#0b0c0e}
+.t-win{background:#c6f432;color:#0b0c0e}.t-loss{background:#3a1e22;color:#ff8a8a}.t-loss.res{background:#ff6b6b;color:#0b0c0e}.t-hot{background:#3a2614;color:#ff8a5c}.t-cold{background:#1b2a3a;color:#7fb8ff}
+.vs em{color:#0b0c0e}.vs i{background:#c6f432}.vs.no i{background:#6b717d}.vs.no em{color:#f2f3f5}
+.kv.in{background:#1e2228}.old select{background:#23272e;color:#f2f3f5;border-color:#3a4250}
+.chip.on{background:#c6f432;color:#0b0c0e}#sub button.on{background:#c6f432;color:#0b0c0e}
 /* 12/30 Deon: new pick cards (dark, one accent per kind: lime plays, red-orange long shots, gold 30+, cyan first basket) */
 .nc{background:#17191d;color:#f2f3f5;border:1px solid #2a2e35;border-radius:20px;padding:0;gap:0;overflow:hidden}
 .nc .hd{background:#1c1f24;padding:16px;display:flex;flex-direction:column;gap:14px}
@@ -513,9 +524,9 @@ async function render(){ const my=++turn;
     for(const [id,list] of [['oldN',nights],['oldF',fbn]]){const e=$('#'+id); if(e) e.onchange=()=>{const x=list.find(y=>y.d===e.value),o=$('#'+id+'x'); o.innerHTML=x?x.html:''; if(x) o.firstElementChild.open=true}}
     const svg=$('#cv'), draw=()=>{const W=svg.clientWidth,H=250,lo=Math.min(0,...days.map(d=>d.run))-3,hi=Math.max(0,...days.map(d=>d.run))+3,X=i=>8+i*(W-70)/Math.max(1,days.length-1),Y=v=>12+(hi-v)/(hi-lo)*(H-36);
       const c=days.findIndex(d=>d.d>=RULE), pt=(a,o=0)=>a.map((d,i)=>`${X(i+o).toFixed(1)},${Y(d.run).toFixed(1)}`).join(' '), e=days.length-1;
-      if(e<1) return; svg.innerHTML=`<line x1="0" x2="${W}" y1="${Y(0)}" y2="${Y(0)}" stroke="#978a8c" stroke-dasharray="3 5"/><text x="${W}" y="${Y(0)-6}" text-anchor="end" font-size="13" fill="#6a5b5e">even</text>
-      <polyline points="${pt(days)}" fill="none" stroke="#b3a6a4" stroke-width="4" stroke-linejoin="round"/>${c>0?`<polyline points="${pt(days.slice(c-1),c-1)}" fill="none" stroke="#c98a00" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><line x1="${X(c-1)}" x2="${X(c-1)}" y1="${Y(days[c-1].run)-8}" y2="${Y(0)+34}" stroke="#1a1214"/><text x="${X(c-1)}" y="${Y(0)+26}" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1214">New card rules</text>`:''}
-      <circle cx="${X(e)}" cy="${Y(days[e].run)}" r="7" fill="#c98a00"/><text x="${X(e)+11}" y="${Y(days[e].run)+5}" font-size="15" font-weight="700" fill="#1a1214">${u(days[e].run)}</text><text x="8" y="${H-2}" font-size="13" fill="#6a5b5e">${fd(days[0].d)}</text><text x="${X(e)}" y="${H-2}" text-anchor="end" font-size="13" fill="#6a5b5e">${fd(days[e].d)}</text>`};
+      if(e<1) return; svg.innerHTML=`<line x1="0" x2="${W}" y1="${Y(0)}" y2="${Y(0)}" stroke="#5a606b" stroke-dasharray="3 5"/><text x="${W}" y="${Y(0)-6}" text-anchor="end" font-size="13" fill="#a3a8b3">even</text>
+      <polyline points="${pt(days)}" fill="none" stroke="#4a5160" stroke-width="4" stroke-linejoin="round"/>${c>0?`<polyline points="${pt(days.slice(c-1),c-1)}" fill="none" stroke="#c98a00" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><line x1="${X(c-1)}" x2="${X(c-1)}" y1="${Y(days[c-1].run)-8}" y2="${Y(0)+34}" stroke="#a3a8b3"/><text x="${X(c-1)}" y="${Y(0)+26}" text-anchor="middle" font-size="13" font-weight="700" fill="#f2f3f5">New card rules</text>`:''}
+      <circle cx="${X(e)}" cy="${Y(days[e].run)}" r="7" fill="#c98a00"/><text x="${X(e)+11}" y="${Y(days[e].run)+5}" font-size="15" font-weight="700" fill="#f2f3f5">${u(days[e].run)}</text><text x="8" y="${H-2}" font-size="13" fill="#a3a8b3">${fd(days[0].d)}</text><text x="${X(e)}" y="${H-2}" text-anchor="end" font-size="13" fill="#a3a8b3">${fd(days[e].d)}</text>`};
     draw(); window.__ro&&__ro.disconnect(); window.__ro=new ResizeObserver(draw); __ro.observe(svg);
   }
 }
