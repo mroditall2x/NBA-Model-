@@ -2,24 +2,24 @@
 
 _Built by `usage_shadow.py` from `usage_shadow_log.csv` (live from 12/22/26). Props on teammates of a main starter OUT for 0-3 games in a row. Shadow = model mean x per-minute lift without the starter, shrunk by games without him. Side = projection vs line, flat 1u at the board book price. Never changes picks. Turn on only after 30+ graded FLIPS beat 52.4% with a positive ROI._
 
-7 slates, 1597 props, 335 flips
+8 slates, 1809 props, 367 flips
 
 | group | model record | hit % | units | ROI | shadow record | hit % | units | ROI |
 |---|---|---|---|---|---|---|---|---|
-| all props | 854-743 | 53.5% | -49.4 | -3.2% | 897-700 | 56.2% | +36.3 | +2.4% |
-| FLIPS (the test) | 146-189 | 43.6% | -63.0 | -19.8% | 189-146 | 56.4% | +22.7 | +7.2% |
-| first game out | 273-233 | 54.0% | -14.1 | -2.9% | 278-228 | 54.9% | -1.3 | -0.3% |
-| missed 1-3 | 581-510 | 53.3% | -35.3 | -3.4% | 619-472 | 56.7% | +37.6 | +3.6% |
+| all props | 973-836 | 53.8% | -44.6 | -2.6% | 1014-795 | 56.1% | +36.0 | +2.1% |
+| FLIPS (the test) | 163-204 | 44.4% | -60.9 | -17.5% | 204-163 | 55.6% | +19.6 | +5.7% |
+| first game out | 359-307 | 53.9% | -15.8 | -2.5% | 360-306 | 54.1% | -11.9 | -1.9% |
+| missed 1-3 | 614-529 | 53.7% | -28.8 | -2.6% | 654-489 | 57.2% | +47.9 | +4.4% |
 
 ## Flips by stat
 
 | stat | n | shadow record | hit % | units | ROI |
 |---|---|---|---|---|---|
-| 3PM | 32 | 20-12 | 62.5% | +7.6 | +23.7% |
-| AST | 28 | 16-12 | 57.1% | +2.1 | +7.9% |
-| PA | 42 | 28-14 | 66.7% | +10.5 | +27.5% |
-| PR | 47 | 26-21 | 55.3% | -0.2 | -0.4% |
-| PRA | 52 | 24-28 | 46.2% | -7.7 | -15.7% |
-| PTS | 54 | 29-25 | 53.7% | +4.2 | +8.7% |
-| RA | 43 | 23-20 | 53.5% | -0.0 | -0.0% |
-| REB | 37 | 23-14 | 62.2% | +6.3 | +17.4% |
+| 3PM | 34 | 20-14 | 58.8% | +5.6 | +16.4% |
+| AST | 31 | 18-13 | 58.1% | +2.9 | +9.6% |
+| PA | 44 | 30-14 | 68.2% | +12.4 | +30.9% |
+| PR | 52 | 28-24 | 53.8% | -0.3 | -0.7% |
+| PRA | 55 | 25-30 | 45.5% | -8.7 | -16.8% |
+| PTS | 57 | 30-27 | 52.6% | +3.1 | +6.0% |
+| RA | 52 | 28-24 | 53.8% | -0.4 | -0.8% |
+| REB | 42 | 25-17 | 59.5% | +5.2 | +12.7% |

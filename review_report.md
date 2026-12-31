@@ -1,12 +1,12 @@
 # Review calls: did AGREE / SKIP help?
 
-_Built by `review_grade.py` from `review_log.csv` (logging started 2026-11-30). 359 graded calls, 31 pending. AGREE units use the recommended size; SKIP and LEAN rows are a hypothetical flat 1u on the same price basis (book price on Kalshi/Novig/moneyline, -120 on PrizePicks/Underdog)._
+_Built by `review_grade.py` from `review_log.csv` (logging started 2026-11-30). 375 graded calls, 14 pending. AGREE units use the recommended size; SKIP and LEAN rows are a hypothetical flat 1u on the same price basis (book price on Kalshi/Novig/moneyline, -120 on PrizePicks/Underdog)._
 
 ## The question
 
 | call | record | hit % | units |
 |---|---|---|---|
-| AGREE | 63-46 | 57.8% | +13.94 |
+| AGREE | 66-49 | 57.4% | +13.44 |
 | SKIP | 45-43 | 51.1% | -6.08 |
 | LEAN | 7-6 | 53.8% | +0.01 |
 
@@ -31,8 +31,8 @@ If SKIP keeps hitting as often as AGREE, the skip rules are not adding anything.
 
 | side_kind | record | hit % | units |
 |---|---|---|---|
-| card Less | 26-26 | 50.0% | -0.31 |
-| card More | 33-17 | 66.0% | +14.08 |
+| card Less | 26-28 | 48.1% | -2.31 |
+| card More | 36-18 | 66.7% | +15.58 |
 | offcard Less | 2-0 | 100.0% | +0.83 |
 | offcard More | 1-2 | 33.3% | -0.58 |
 | situation More | 1-1 | 50.0% | -0.08 |
@@ -41,11 +41,11 @@ If SKIP keeps hitting as often as AGREE, the skip rules are not adding anything.
 
 | kc | record | hit % | units |
 |---|---|---|---|
-| boom LEAN | 27-34 | 44.3% | +0.00 |
-| longshot LEAN | 9-42 | 17.6% | +0.00 |
+| boom LEAN | 29-37 | 43.9% | +0.00 |
+| longshot LEAN | 10-45 | 18.2% | +0.00 |
 | ml AGREE | 4-3 | 57.1% | -0.27 |
 | ml SKIP | 1-1 | 50.0% | -0.86 |
-| total LEAN | 15-13 | 53.6% | +0.64 |
+| total LEAN | 15-14 | 51.7% | -0.36 |
 
 ### By day (props, AGREE + SKIP + LEAN together)
 
@@ -75,4 +75,5 @@ If SKIP keeps hitting as often as AGREE, the skip rules are not adding anything.
 | 2026-12-27 | 8-6 | 57.1% | +2.29 |
 | 2026-12-28 | 2-6 | 25.0% | -4.11 |
 | 2026-12-29 | 6-1 | 85.7% | +5.15 |
+| 2026-12-30 | 3-3 | 50.0% | -0.50 |
 

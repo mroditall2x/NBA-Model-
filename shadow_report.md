@@ -1,15 +1,15 @@
 # Shadow card vs live card (standard lines, 1u flat at the posted price; DFS-only lines graded at -119)
 
-Head-to-head 2026-11-14 to 2026-12-29. Shadow rule: market + k*(model - market), k Under 0.25 / Over 0.35 (backfilled days used k fit only on earlier days). Test only.
+Head-to-head 2026-11-14 to 2026-12-30. Shadow rule: market + k*(model - market), k Under 0.25 / Over 0.35 (backfilled days used k fit only on earlier days). Test only.
 
 | card | side | bets | W-L | win % | units | ROI |
 |---|---|---|---|---|---|---|
-| live | Less | 182 | 87-95 | 47.8% | -30.6 | -16.8% |
+| live | Less | 183 | 87-96 | 47.5% | -31.6 | -17.3% |
 | live | More | 57 | 33-24 | 57.9% | -0.7 | -1.1% |
-| shadow | Less | 259 | 127-132 | 49.0% | -20.7 | -8.0% |
-| shadow | More | 79 | 42-37 | 53.2% | -1.8 | -2.3% |
-| live | all | 239 | 120-119 | 50.2% | -31.3 | -13.1% |
-| shadow | all | 338 | 169-169 | 50.0% | -22.6 | -6.7% |
+| shadow | Less | 264 | 130-134 | 49.2% | -20.1 | -7.6% |
+| shadow | More | 82 | 44-38 | 53.7% | -1.3 | -1.5% |
+| live | all | 240 | 120-120 | 50.0% | -32.3 | -13.5% |
+| shadow | all | 346 | 174-172 | 50.3% | -21.4 | -6.2% |
 
 ## Live card picks tagged by the shadow check (tag only, nothing skipped for real)
 
