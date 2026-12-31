@@ -25,7 +25,7 @@ ev                           0.2
 mean                        1.04
 where     Kalshi / Novig / books
 Name: 20, dtype: object>",Kalshi / Novig / books,198,08:30,0.212,flat,EV+ now
-HOU@GS,HOU,Jabari Smith Jr,BLK,0.5,Less,0.51,132.0,0.184,0.67,Kalshi / Novig / books,132,09:32,0.198,flat,EV+ now
+HOU@GS,HOU,Jabari Smith Jr,BLK,0.5,Less,0.461,132.0,0.069,0.74,Kalshi / Novig / books,132,09:32,0.198,flat,kept
 NY@UTAH,NY,Jose Alvarado,STL,0.5,More,0.508,134.0,0.19,"<bound method Series.mean of game                     NY@UTAH
 team                          NY
 player             Jose Alvarado
@@ -50,18 +50,18 @@ ev                         0.168
 mean                        0.66
 where     Kalshi / Novig / books
 Name: 18, dtype: object>",Kalshi / Novig / books,162,08:30,0.182,flat,EV+ now
-HOU@GS,GS,Brandon Williams,BLK,0.5,More,0.286,319.0,0.198,"<bound method Series.mean of game                      HOU@GS
+HOU@GS,GS,Brandon Williams,BLK,0.5,More,0.284,319.0,0.19,"<bound method Series.mean of game                      HOU@GS
 team                          GS
 player          Brandon Williams
 stat                         BLK
 line                         0.5
 side                        More
-p                          0.286
+p                          0.284
 price                        319
-ev                         0.198
+ev                          0.19
 mean                        0.37
 where     Kalshi / Novig / books
-Name: 9, dtype: object>",Kalshi / Novig / books,319,13:23,0.174,flat,EV+ now
+Name: 8, dtype: object>",Kalshi / Novig / books,319,13:23,0.174,flat,EV+ now
 WSH@TOR,TOR,Jakob Poeltl,BLK,0.5,More,0.619,-119.0,0.139,1.23,Kalshi / Underdog,-119,13:23,0.165,flat,EV+ now
 WSH@TOR,TOR,Collin Murray-Boyles,BLK,1.5,More,0.524,122.0,0.163,"<bound method Series.mean of game                     WSH@TOR
 team                         TOR
@@ -75,9 +75,9 @@ ev                         0.163
 mean                        1.82
 where     Kalshi / Novig / books
 Name: 15, dtype: object>",Kalshi / Novig / books,122,17:24,0.163,flat,EV+ now
-HOU@GS,HOU,Reed Sheppard,RA,4.5,Less,0.509,104.0,0.038,4.8,Kalshi / Novig / books,104,11:24,0.16,flat,kept
-HOU@GS,HOU,Jabari Smith Jr,STL,0.5,Less,0.52,112.0,0.103,0.66,Kalshi / Novig / books,112,12:24,0.159,flat,EV+ now
-HOU@GS,GS,Gui Santos,BLK,0.5,More,0.364,195.0,0.073,0.5,Kalshi / Novig / books,195,17:24,0.132,flat,kept
+HOU@GS,HOU,Reed Sheppard,RA,4.5,Less,0.383,104.0,-0.219,5.46,Kalshi / Novig / books,104,11:24,0.16,flat,kept
+HOU@GS,HOU,Jabari Smith Jr,STL,0.5,Less,0.47,112.0,-0.003,0.74,Kalshi / Novig / books,112,12:24,0.159,flat,kept
+HOU@GS,GS,Gui Santos,BLK,0.5,More,0.373,195.0,0.101,0.51,Kalshi / Novig / books,195,17:24,0.132,flat,EV+ now
 PHI@PHX,PHI,Jaylen Brown,STL,0.5,Less,0.381,195.0,0.124,"<bound method Series.mean of game                     PHI@PHX
 team                         PHI
 player              Jaylen Brown
