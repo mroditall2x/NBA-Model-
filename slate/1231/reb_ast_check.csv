@@ -215,24 +215,21 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-31,BKN@SAC,BKN,Danny Wolf,REB,5.5,Less,10,4.0,5.0,0.464,F,SAC,0.986,False,True,OK,,cleared 5.5 REB in 4 of last 10
 2026-12-31,BKN@SAC,BKN,Julius Randle,REB,6.5,Less,10,7.0,8.2,0.455,F,SAC,0.986,False,True,SKIP,clears this line often: 7 of 10,cleared 6.5 REB in 7 of last 10
 2026-12-31,BKN@SAC,SAC,Darius Acuff Jr.,REB,3.5,Less,10,3.0,3.5,0.419,G,BKN,0.97,False,False,OK,,cleared 3.5 REB in 3 of last 10
-2026-12-31,BKN@SAC,SAC,Domantas Sabonis,REB,11.5,Less,10,5.0,11.6,0.667,F,BKN,0.914,False,True,OK,,cleared 11.5 REB in 5 of last 10
+2026-12-31,BKN@SAC,SAC,Domantas Sabonis,REB,11.5,More,10,5.0,11.6,0.667,F,BKN,0.914,False,True,,,cleared 11.5 REB in 5 of last 10
 2026-12-31,BKN@SAC,BKN,Mikel Brown Jr.,REB,2.5,Less,10,3.0,3.0,0.25,G,SAC,1.004,False,True,OK,,cleared 2.5 REB in 3 of last 10
 2026-12-31,BKN@SAC,BKN,Trey Murphy III,REB,4.5,Less,10,6.0,4.2,0.625,F,SAC,0.986,False,True,OK,,cleared 4.5 REB in 6 of last 10
-2026-12-31,BKN@SAC,SAC,De'Andre Hunter,REB,4.5,Less,10,5.0,5.0,0.517,F,BKN,0.914,False,False,OK,,cleared 4.5 REB in 5 of last 10
 2026-12-31,BKN@SAC,BKN,Day'Ron Sharpe,REB,8.5,Less,10,5.0,9.1,0.406,C,SAC,1.07,True,True,OK,SAC gives up a lot of REB to Cs (lean against Under),cleared 8.5 REB in 5 of last 10
 2026-12-31,BKN@SAC,SAC,Zach LaVine,REB,3.5,Less,10,5.0,3.9,0.542,G,BKN,0.97,False,False,OK,,cleared 3.5 REB in 5 of last 10
 2026-12-31,BKN@SAC,BKN,Trey Murphy III,RA,7.5,Less,10,3.0,6.1,0.542,F,SAC,0.986,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 7.5 RA in 3 of last 10
 2026-12-31,BKN@SAC,BKN,Day'Ron Sharpe,RA,12.5,Less,10,6.0,12.9,0.469,C,SAC,1.07,True,True,SKIP,clears this line often: 6 of 10; SAC gives up a lot of REB to Cs (lean against Under); teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 12.5 RA in 6 of last 10
 2026-12-31,BKN@SAC,BKN,Mikel Brown Jr.,RA,6.5,Less,10,5.0,7.1,0.357,G,SAC,1.004,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 6.5 RA in 5 of last 10
-2026-12-31,BKN@SAC,SAC,Zach LaVine,RA,5.5,Less,10,4.0,5.8,0.583,G,BKN,0.97,False,False,OK,,cleared 5.5 RA in 4 of last 10
+2026-12-31,BKN@SAC,SAC,Zach LaVine,RA,5.5,More,10,4.0,5.8,0.583,G,BKN,0.97,False,False,,,cleared 5.5 RA in 4 of last 10
 2026-12-31,BKN@SAC,SAC,Domantas Sabonis,RA,15.5,More,10,4.0,14.4,0.7,F,BKN,0.914,False,True,,,cleared 15.5 RA in 4 of last 10
 2026-12-31,BKN@SAC,BKN,Julius Randle,RA,11.5,Less,10,6.0,11.6,0.455,F,SAC,0.986,False,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 11.5 RA in 6 of last 10
 2026-12-31,BKN@SAC,SAC,Darius Acuff Jr.,RA,10.5,Less,10,5.0,10.9,0.452,G,BKN,0.97,False,False,OK,,cleared 10.5 RA in 5 of last 10
 2026-12-31,BKN@SAC,BKN,Danny Wolf,AST,2.5,Less,10,4.0,2.1,0.357,F,SAC,0.986,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 2.5 AST in 4 of last 10
-2026-12-31,BKN@SAC,SAC,De'Andre Hunter,AST,1.5,More,10,4.0,1.9,0.552,F,BKN,0.914,False,False,,,cleared 1.5 AST in 4 of last 10
 2026-12-31,BKN@SAC,BKN,Egor Demin,AST,2.5,Less,10,4.0,2.5,0.5,G,SAC,1.004,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 2.5 AST in 4 of last 10
 2026-12-31,BKN@SAC,BKN,Egor Demin,REB,1.5,More,10,6.0,1.8,0.615,G,SAC,1.004,False,True,,,cleared 1.5 REB in 6 of last 10
-2026-12-31,BKN@SAC,SAC,De'Andre Hunter,RA,5.5,More,10,6.0,6.9,0.586,F,BKN,0.914,False,False,,,cleared 5.5 RA in 6 of last 10
 2026-12-31,BKN@SAC,BKN,Danny Wolf,RA,7.5,Less,10,4.0,7.1,0.5,F,SAC,0.986,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 7.5 RA in 4 of last 10
 2026-12-31,BKN@SAC,BKN,Egor Demin,RA,4.5,Less,10,3.0,4.3,0.538,G,SAC,1.004,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 4.5 RA in 3 of last 10
 2026-12-31,LAL@NO,LAL,Austin Reaves,AST,5.5,Less,10,8.0,6.9,0.481,G,NO,0.941,False,False,SKIP,clears this line often: 8 of 10,cleared 5.5 AST in 8 of last 10
@@ -245,7 +242,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2026-12-31,LAL@NO,NO,Jeremiah Fears,REB,3.5,More,10,6.0,4.1,0.686,G,LAL,1.0,False,True,,,cleared 3.5 REB in 6 of last 10
 2026-12-31,LAL@NO,NO,Michael Porter Jr.,REB,5.5,Less,10,7.0,7.2,0.742,F,LAL,0.967,False,True,SKIP,clears this line often: 7 of 10,cleared 5.5 REB in 7 of last 10
 2026-12-31,LAL@NO,LAL,Austin Reaves,REB,4.5,Less,10,3.0,4.3,0.296,G,NO,0.941,False,False,OK,,cleared 4.5 REB in 3 of last 10
-2026-12-31,LAL@NO,LAL,Walker Kessler,REB,11.5,More,10,6.0,11.9,0.5,C,NO,1.069,True,False,,,cleared 11.5 REB in 6 of last 10
+2026-12-31,LAL@NO,LAL,Walker Kessler,REB,11.5,Less,10,6.0,11.9,0.5,C,NO,1.069,True,False,OK,NO gives up a lot of REB to Cs (lean against Under),cleared 11.5 REB in 6 of last 10
 2026-12-31,LAL@NO,LAL,Luka Doncic,REB,6.5,Less,10,4.0,5.9,0.462,G,NO,0.941,False,False,OK,,cleared 6.5 REB in 4 of last 10
 2026-12-31,LAL@NO,LAL,Jake LaRavia,REB,3.5,More,10,7.0,4.1,0.562,F,NO,1.142,True,False,,,cleared 3.5 REB in 7 of last 10
 2026-12-31,LAL@NO,NO,Zion Williamson,REB,5.5,Less,10,1.0,4.3,0.387,F,LAL,0.967,False,True,OK,,cleared 5.5 REB in 1 of last 10
