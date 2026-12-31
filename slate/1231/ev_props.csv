@@ -1,5 +1,45 @@
 game,team,player,stat,line,side,p,price,ev,mean,where,first_price,first_seen,first_ev,move,status
-SA@CHA,SA,Luke Kornet,RA,4.5,More,0.568,128.0,0.295,"<bound method Series.mean of game                      SA@CHA
+MIA@OKC,OKC,Kenrich Williams,RA,6.5,Less,0.577,126.0,0.305,"<bound method Series.mean of game                     MIA@OKC
+team                         OKC
+player          Kenrich Williams
+stat                          RA
+line                         6.5
+side                        Less
+p                          0.577
+price                        126
+ev                         0.305
+mean                        5.84
+where     Kalshi / Novig / books
+Name: 24, dtype: object>",Kalshi / Novig / books,126,08:30,0.301,flat,EV+ now
+NY@PHX,PHX,Oso Ighodaro,REB,4.5,Less,0.541,134.0,0.267,"<bound method Series.mean of game                      NY@PHX
+team                         PHX
+player              Oso Ighodaro
+stat                         REB
+line                         4.5
+side                        Less
+p                          0.541
+price                        134
+ev                         0.267
+mean                        4.36
+where     Kalshi / Novig / books
+Name: 33, dtype: object>",Kalshi / Novig / books,134,08:30,0.26,flat,EV+ now
+DEN@MIN,MIN,Ayo Dosunmu,STL,1.5,More,0.405,197.0,0.202,1.47,Kalshi / Novig / books,197,09:32,0.219,flat,EV+ now
+NY@PHX,PHX,Oso Ighodaro,RA,6.5,Less,0.54,124.0,0.209,"<bound method Series.mean of game                      NY@PHX
+team                         PHX
+player              Oso Ighodaro
+stat                          RA
+line                         6.5
+side                        Less
+p                           0.54
+price                        124
+ev                         0.209
+mean                         6.3
+where     Kalshi / Novig / books
+Name: 31, dtype: object>",Kalshi / Novig / books,124,13:23,0.203,flat,EV+ now
+NY@PHX,PHX,Oso Ighodaro,PR,9.5,Less,0.556,106.0,0.146,9.03,Kalshi / Novig / books,106,16:46,0.146,flat,EV+ now
+NY@PHX,PHX,Oso Ighodaro,PRA,11.5,Less,0.553,106.0,0.139,10.98,Kalshi / Novig / books,106,16:46,0.139,flat,EV+ now
+MIA@OKC,MIA,Klay Thompson,BLK,0.5,More,0.534,111.0,0.126,0.83,Kalshi / Novig / books,111,16:46,0.126,flat,EV+ now
+SA@CHA,SA,Luke Kornet,RA,4.5,More,0.568,,,"<bound method Series.mean of game                      SA@CHA
 team                          SA
 player               Luke Kornet
 stat                          RA
@@ -10,9 +50,8 @@ price                        128
 ev                         0.295
 mean                        5.78
 where     Kalshi / Novig / books
-Name: 4, dtype: object>",Kalshi / Novig / books,132,08:30,0.328,toward,EV+ now
-SA@CHA,CHA,Ryan Kalkbrenner,BLK,0.5,More,0.627,-149.0,0.048,1.3,Kalshi / Novig / books,102,08:30,0.238,toward,kept
-ORL@IND,IND,Kelly Oubre Jr.,BLK,0.5,Less,0.469,178.0,0.305,"<bound method Series.mean of game                     ORL@IND
+Name: 4, dtype: object>",Kalshi / Novig / books,132,08:30,0.328,off,kept
+ORL@IND,IND,Kelly Oubre Jr.,BLK,0.5,Less,0.469,,,"<bound method Series.mean of game                     ORL@IND
 team                         IND
 player           Kelly Oubre Jr.
 stat                         BLK
@@ -23,20 +62,8 @@ price                        178
 ev                         0.305
 mean                        0.72
 where     Kalshi / Novig / books
-Name: 10, dtype: object>",Kalshi / Novig / books,180,08:30,0.319,flat,EV+ now
-MIA@OKC,OKC,Kenrich Williams,RA,6.5,Less,0.583,126.0,0.317,"<bound method Series.mean of game                     MIA@OKC
-team                         OKC
-player          Kenrich Williams
-stat                          RA
-line                         6.5
-side                        Less
-p                          0.583
-price                        126
-ev                         0.317
-mean                        5.78
-where     Kalshi / Novig / books
-Name: 49, dtype: object>",Kalshi / Novig / books,126,08:30,0.301,flat,EV+ now
-ORL@IND,ORL,Kevin Porter Jr.,3PM,0.5,Less,0.523,140.0,0.255,"<bound method Series.mean of game                     ORL@IND
+Name: 10, dtype: object>",Kalshi / Novig / books,180,08:30,0.319,off,kept
+ORL@IND,ORL,Kevin Porter Jr.,3PM,0.5,Less,0.523,,,"<bound method Series.mean of game                     ORL@IND
 team                         ORL
 player          Kevin Porter Jr.
 stat                         3PM
@@ -47,21 +74,11 @@ price                        140
 ev                         0.255
 mean                        0.75
 where     Kalshi / Novig / books
-Name: 12, dtype: object>",Kalshi / Novig / books,140,08:30,0.269,flat,EV+ now
-NY@PHX,PHX,Oso Ighodaro,REB,4.5,Less,0.545,134.0,0.275,"<bound method Series.mean of game                      NY@PHX
-team                         PHX
-player              Oso Ighodaro
-stat                         REB
-line                         4.5
-side                        Less
-p                          0.545
-price                        134
-ev                         0.275
-mean                        4.32
-where     Kalshi / Novig / books
-Name: 59, dtype: object>",Kalshi / Novig / books,134,08:30,0.26,flat,EV+ now
-DEN@MIN,MIN,Ayo Dosunmu,STL,1.5,More,0.405,197.0,0.202,1.47,Kalshi / Novig / books,197,09:32,0.219,flat,EV+ now
-SA@CHA,SA,Luke Kornet,REB,3.5,More,0.558,118.0,0.216,"<bound method Series.mean of game                      SA@CHA
+Name: 12, dtype: object>",Kalshi / Novig / books,140,08:30,0.269,off,kept
+SA@CHA,CHA,Ryan Kalkbrenner,RA,4.5,More,0.65,,,6.83,Kalshi / Underdog,-108,08:30,0.252,off,kept
+MIL@ATL,MIL,A.J. Green,STL,0.5,Less,0.557,,,0.54,Kalshi / Novig / books,120,08:30,0.247,off,kept
+SA@CHA,CHA,Ryan Kalkbrenner,BLK,0.5,More,0.627,,,1.3,Kalshi / Novig / books,102,08:30,0.238,off,kept
+SA@CHA,SA,Luke Kornet,REB,3.5,More,0.558,,,"<bound method Series.mean of game                      SA@CHA
 team                          SA
 player               Luke Kornet
 stat                         REB
@@ -72,18 +89,4 @@ price                        118
 ev                         0.216
 mean                        4.46
 where     Kalshi / Novig / books
-Name: 1, dtype: object>",Kalshi / Novig / books,118,09:32,0.216,flat,EV+ now
-NY@PHX,PHX,Oso Ighodaro,RA,6.5,Less,0.543,124.0,0.217,"<bound method Series.mean of game                      NY@PHX
-team                         PHX
-player              Oso Ighodaro
-stat                          RA
-line                         6.5
-side                        Less
-p                          0.543
-price                        124
-ev                         0.217
-mean                        6.25
-where     Kalshi / Novig / books
-Name: 58, dtype: object>",Kalshi / Novig / books,124,13:23,0.203,flat,EV+ now
-SA@CHA,CHA,Ryan Kalkbrenner,RA,4.5,More,0.65,,,6.83,Kalshi / Underdog,-108,08:30,0.252,off,kept
-MIL@ATL,MIL,A.J. Green,STL,0.5,Less,0.557,0.0,,0.54,Kalshi / Novig / books,120,08:30,0.247,against,kept
+Name: 1, dtype: object>",Kalshi / Novig / books,118,09:32,0.216,off,kept
