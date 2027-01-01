@@ -103,36 +103,6 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2027-01-01,DAL@HOU,HOU,Marcus Smart,AST,2.5,Less,10,6.0,2.9,0.556,G,DAL,0.997,False,False,SKIP,clears this line often: 6 of 10,cleared 2.5 AST in 6 of last 10
 2027-01-01,DAL@HOU,HOU,Marcus Smart,RA,4.5,More,10,7.0,5.6,0.63,G,DAL,0.997,False,False,,,cleared 4.5 RA in 7 of last 10
 2027-01-01,DAL@HOU,HOU,Reed Sheppard,RA,4.5,Less,10,4.0,3.5,0.4,G,DAL,0.997,False,False,OK,,cleared 4.5 RA in 4 of last 10
-2027-01-01,SA@WSH,WSH,Trae Young,AST,7.5,More,10,7.0,9.0,0.706,G,SA,1.117,True,False,,,cleared 7.5 AST in 7 of last 10
-2027-01-01,SA@WSH,WSH,AJ Dybantsa,AST,3.5,Less,10,6.0,3.6,0.367,F,SA,0.971,False,False,SKIP,clears this line often: 6 of 10,cleared 3.5 AST in 6 of last 10
-2027-01-01,SA@WSH,SA,Devin Vassell,AST,3.5,More,10,3.0,2.9,0.294,G,WSH,1.091,True,False,,,cleared 3.5 AST in 3 of last 10
-2027-01-01,SA@WSH,SA,Dylan Harper,AST,6.5,More,10,7.0,6.4,0.333,G,WSH,1.091,True,True,,,cleared 6.5 AST in 7 of last 10
-2027-01-01,SA@WSH,SA,Victor Wembanyama,AST,2.5,More,10,5.0,2.4,0.545,F,WSH,1.008,False,True,,,cleared 2.5 AST in 5 of last 10
-2027-01-01,SA@WSH,SA,Dylan Harper,REB,5.5,Less,10,4.0,5.0,0.367,G,WSH,1.091,True,True,OK,WSH gives up a lot of REB to Gs (lean against Under),cleared 5.5 REB in 4 of last 10
-2027-01-01,SA@WSH,WSH,AJ Dybantsa,REB,6.5,Less,10,3.0,5.9,0.5,F,SA,0.971,False,False,OK,,cleared 6.5 REB in 3 of last 10
-2027-01-01,SA@WSH,SA,Carter Bryant,REB,5.5,Less,10,2.0,3.5,0.167,F,WSH,1.008,False,False,OK,,cleared 5.5 REB in 2 of last 10
-2027-01-01,SA@WSH,SA,Tobias Harris,REB,6.5,Less,9,5.0,6.56,0.556,F,WSH,1.008,False,False,OK,,cleared 6.5 REB in 5 of last 9
-2027-01-01,SA@WSH,WSH,Tre Johnson,REB,2.5,Less,10,3.0,1.9,0.226,G,SA,1.117,True,False,OK,SA gives up a lot of REB to Gs (lean against Under),cleared 2.5 REB in 3 of last 10
-2027-01-01,SA@WSH,SA,Devin Vassell,REB,3.5,More,10,5.0,4.3,0.559,G,WSH,1.091,True,False,,,cleared 3.5 REB in 5 of last 10
-2027-01-01,SA@WSH,WSH,Trae Young,REB,2.5,Less,10,6.0,2.9,0.471,G,SA,1.117,True,False,OK,SA gives up a lot of REB to Gs (lean against Under),cleared 2.5 REB in 6 of last 10
-2027-01-01,SA@WSH,WSH,Alex Sarr,REB,6.5,Less,10,3.0,5.7,0.394,C,SA,0.917,False,True,OK,,cleared 6.5 REB in 3 of last 10
-2027-01-01,SA@WSH,WSH,Bilal Coulibaly,REB,3.5,Less,10,2.0,2.4,0.424,G,SA,1.117,True,False,OK,SA gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 2 of last 10
-2027-01-01,SA@WSH,WSH,Will Riley,REB,2.5,Less,10,2.0,2.4,0.167,G,SA,1.117,True,False,OK,SA gives up a lot of REB to Gs (lean against Under),cleared 2.5 REB in 2 of last 10
-2027-01-01,SA@WSH,SA,Victor Wembanyama,REB,11.5,More,10,9.0,13.4,0.606,F,WSH,1.008,False,True,,,cleared 11.5 REB in 9 of last 10
-2027-01-01,SA@WSH,SA,Dylan Harper,RA,12.5,More,10,2.0,11.4,0.233,G,WSH,1.091,True,True,,,cleared 12.5 RA in 2 of last 10
-2027-01-01,SA@WSH,SA,Devin Vassell,RA,7.5,More,10,5.0,7.2,0.441,G,WSH,1.091,True,False,,,cleared 7.5 RA in 5 of last 10
-2027-01-01,SA@WSH,WSH,AJ Dybantsa,RA,9.5,Less,10,3.0,9.5,0.433,F,SA,0.971,False,False,OK,,cleared 9.5 RA in 3 of last 10
-2027-01-01,SA@WSH,SA,Victor Wembanyama,RA,14.5,More,10,6.0,15.8,0.606,F,WSH,1.008,False,True,,,cleared 14.5 RA in 6 of last 10
-2027-01-01,SA@WSH,WSH,Trae Young,RA,10.5,More,10,6.0,11.9,0.618,G,SA,1.117,True,False,,,cleared 10.5 RA in 6 of last 10
-2027-01-01,SA@WSH,WSH,Alex Sarr,AST,1.5,Less,10,5.0,1.6,0.515,C,SA,0.917,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 1.5 AST in 5 of last 10
-2027-01-01,SA@WSH,WSH,Bilal Coulibaly,AST,3.5,Less,10,1.0,1.2,0.03,G,SA,1.117,True,False,OK,,cleared 3.5 AST in 1 of last 10
-2027-01-01,SA@WSH,SA,Tobias Harris,AST,2.5,Less,9,2.0,1.67,0.222,F,WSH,1.008,False,False,OK,,cleared 2.5 AST in 2 of last 9
-2027-01-01,SA@WSH,WSH,Alex Sarr,RA,8.5,Less,10,3.0,7.3,0.333,C,SA,0.917,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 8.5 RA in 3 of last 10
-2027-01-01,SA@WSH,WSH,Bilal Coulibaly,RA,5.5,Less,10,1.0,3.6,0.212,G,SA,1.117,True,False,OK,SA gives up a lot of REB to Gs (lean against Under),cleared 5.5 RA in 1 of last 10
-2027-01-01,SA@WSH,WSH,Tre Johnson,RA,4.5,Less,10,3.0,3.4,0.194,G,SA,1.117,True,False,OK,SA gives up a lot of REB to Gs (lean against Under),cleared 4.5 RA in 3 of last 10
-2027-01-01,SA@WSH,SA,Carter Bryant,RA,6.5,Less,10,2.0,4.7,0.167,F,WSH,1.008,False,False,OK,,cleared 6.5 RA in 2 of last 10
-2027-01-01,SA@WSH,WSH,Will Riley,RA,4.5,Less,10,3.0,3.8,0.1,G,SA,1.117,True,False,OK,SA gives up a lot of REB to Gs (lean against Under),cleared 4.5 RA in 3 of last 10
-2027-01-01,SA@WSH,SA,Tobias Harris,RA,7.5,More,9,6.0,8.22,0.667,F,WSH,1.008,False,False,,,cleared 7.5 RA in 6 of last 9
 2027-01-01,LAC@TOR,TOR,Immanuel Quickley,AST,7.5,Less,10,3.0,6.9,0.31,G,LAC,1.017,True,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 7.5 AST in 3 of last 10
 2027-01-01,LAC@TOR,LAC,Keaton Wagler,AST,2.5,More,10,3.0,2.4,0.469,G,TOR,0.96,False,False,,,cleared 2.5 AST in 3 of last 10
 2027-01-01,LAC@TOR,LAC,Brandon Ingram,AST,3.5,Less,10,4.0,3.4,0.562,F,TOR,0.923,False,False,OK,,cleared 3.5 AST in 4 of last 10
@@ -201,3 +171,30 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2027-01-01,BOS@UTAH,BOS,Jordan Walsh,RA,4.5,Less,10,4.0,4.5,0.312,G,UTAH,1.012,False,False,OK,,cleared 4.5 RA in 4 of last 10
 2027-01-01,BOS@UTAH,BOS,Sam Hauser,RA,5.5,Less,10,1.0,3.8,0.176,F,UTAH,0.983,False,False,OK,,cleared 5.5 RA in 1 of last 10
 2027-01-01,BOS@UTAH,UTAH,Mo Bamba,RA,7.0,Less,10,5.0,6.8,0.5,C,BOS,0.797,False,False,OK,,cleared 7 RA in 5 of last 10
+2027-01-01,SA@WSH,SA,Tobias Harris,AST,1.5,More,9,4.0,1.67,0.444,F,WSH,1.008,False,False,,,cleared 1.5 AST in 4 of last 9
+2027-01-01,SA@WSH,SA,Devin Vassell,AST,3.5,More,10,3.0,2.9,0.294,G,WSH,1.091,True,False,,,cleared 3.5 AST in 3 of last 10
+2027-01-01,SA@WSH,SA,Dylan Harper,AST,7.5,More,10,2.0,6.4,0.167,G,WSH,1.091,True,True,,,cleared 7.5 AST in 2 of last 10
+2027-01-01,SA@WSH,SA,Victor Wembanyama,AST,3.5,More,10,2.0,2.4,0.273,F,WSH,1.008,False,True,,,cleared 3.5 AST in 2 of last 10
+2027-01-01,SA@WSH,WSH,Trae Young,AST,7.5,More,10,7.0,9.0,0.706,G,SA,1.117,True,False,,,cleared 7.5 AST in 7 of last 10
+2027-01-01,SA@WSH,WSH,AJ Dybantsa,AST,3.5,Less,10,6.0,3.6,0.367,F,SA,0.971,False,False,SKIP,clears this line often: 6 of 10,cleared 3.5 AST in 6 of last 10
+2027-01-01,SA@WSH,SA,Dylan Harper,REB,5.5,Less,10,4.0,5.0,0.367,G,WSH,1.091,True,True,OK,WSH gives up a lot of REB to Gs (lean against Under),cleared 5.5 REB in 4 of last 10
+2027-01-01,SA@WSH,WSH,AJ Dybantsa,REB,6.5,Less,10,3.0,5.9,0.5,F,SA,0.971,False,False,OK,,cleared 6.5 REB in 3 of last 10
+2027-01-01,SA@WSH,SA,Carter Bryant,REB,5.5,Less,10,2.0,3.5,0.167,F,WSH,1.008,False,False,OK,,cleared 5.5 REB in 2 of last 10
+2027-01-01,SA@WSH,SA,Tobias Harris,REB,5.5,More,9,6.0,6.56,0.667,F,WSH,1.008,False,False,,,cleared 5.5 REB in 6 of last 9
+2027-01-01,SA@WSH,WSH,Tre Johnson,REB,2.5,Less,10,3.0,1.9,0.226,G,SA,1.117,True,False,OK,SA gives up a lot of REB to Gs (lean against Under),cleared 2.5 REB in 3 of last 10
+2027-01-01,SA@WSH,SA,Devin Vassell,REB,4.5,Less,10,5.0,4.3,0.382,G,WSH,1.091,True,False,OK,WSH gives up a lot of REB to Gs (lean against Under),cleared 4.5 REB in 5 of last 10
+2027-01-01,SA@WSH,WSH,Trae Young,REB,2.5,Less,10,6.0,2.9,0.471,G,SA,1.117,True,False,OK,SA gives up a lot of REB to Gs (lean against Under),cleared 2.5 REB in 6 of last 10
+2027-01-01,SA@WSH,WSH,Alex Sarr,REB,6.5,Less,10,3.0,5.7,0.394,C,SA,0.917,False,True,OK,,cleared 6.5 REB in 3 of last 10
+2027-01-01,SA@WSH,WSH,Bilal Coulibaly,REB,3.5,Less,10,2.0,2.4,0.424,G,SA,1.117,True,False,OK,SA gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 2 of last 10
+2027-01-01,SA@WSH,SA,Victor Wembanyama,REB,11.5,More,10,9.0,13.4,0.606,F,WSH,1.008,False,True,,,cleared 11.5 REB in 9 of last 10
+2027-01-01,SA@WSH,SA,Dylan Harper,RA,12.5,More,10,2.0,11.4,0.233,G,WSH,1.091,True,True,,,cleared 12.5 RA in 2 of last 10
+2027-01-01,SA@WSH,SA,Tobias Harris,RA,7.5,More,9,6.0,8.22,0.667,F,WSH,1.008,False,False,,,cleared 7.5 RA in 6 of last 9
+2027-01-01,SA@WSH,SA,Devin Vassell,RA,7.5,More,10,5.0,7.2,0.441,G,WSH,1.091,True,False,,,cleared 7.5 RA in 5 of last 10
+2027-01-01,SA@WSH,WSH,AJ Dybantsa,RA,10.5,Less,10,3.0,9.5,0.367,F,SA,0.971,False,False,OK,,cleared 10.5 RA in 3 of last 10
+2027-01-01,SA@WSH,SA,Victor Wembanyama,RA,15.5,More,10,5.0,15.8,0.515,F,WSH,1.008,False,True,,,cleared 15.5 RA in 5 of last 10
+2027-01-01,SA@WSH,WSH,Trae Young,RA,10.5,More,10,6.0,11.9,0.618,G,SA,1.117,True,False,,,cleared 10.5 RA in 6 of last 10
+2027-01-01,SA@WSH,WSH,Bilal Coulibaly,RA,5.5,Less,10,1.0,3.6,0.212,G,SA,1.117,True,False,OK,SA gives up a lot of REB to Gs (lean against Under),cleared 5.5 RA in 1 of last 10
+2027-01-01,SA@WSH,WSH,Alex Sarr,AST,1.5,More,10,5.0,1.6,0.515,C,SA,0.917,False,True,,,cleared 1.5 AST in 5 of last 10
+2027-01-01,SA@WSH,WSH,Alex Sarr,RA,8.5,Less,10,3.0,7.3,0.333,C,SA,0.917,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 8.5 RA in 3 of last 10
+2027-01-01,SA@WSH,WSH,Tre Johnson,RA,4.5,Less,10,3.0,3.4,0.194,G,SA,1.117,True,False,OK,SA gives up a lot of REB to Gs (lean against Under),cleared 4.5 RA in 3 of last 10
+2027-01-01,SA@WSH,SA,Carter Bryant,RA,7.5,Less,10,2.0,4.7,0.139,F,WSH,1.008,False,False,OK,,cleared 7.5 RA in 2 of last 10
