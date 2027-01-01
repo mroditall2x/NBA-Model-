@@ -1,515 +1,526 @@
-game,team,player,stat,line,mean,p_over,mkt_over,edge,pp,exp_min,games,new_team,note
-SA@WSH,SA,Devin Vassell,AST,2.5,2.99,0.552,0.527,0.025,False,30.9,166.0,False,
-SA@WSH,SA,Stephon Castle,AST,7.5,7.93,0.537,0.506,0.031,False,32.4,187.0,False,
-SA@WSH,,Carlton Carrington,AST,2.5,,,,,,,,,not modeled
-SA@WSH,SA,Dylan Harper,AST,5.5,5.44,0.46,0.567,-0.107,False,31.8,100.0,False,
-SA@WSH,SA,Victor Wembanyama,AST,2.5,2.83,0.517,0.503,0.014,False,31.1,146.0,False,
-SA@WSH,WSH,Trae Young,AST,7.5,8.51,0.604,0.518,0.086,False,30.8,127.0,False,
-SA@WSH,WSH,AJ Dybantsa,AST,3.5,2.78,0.307,0.425,-0.118,False,32.1,30.0,False,
-SA@WSH,WSH,Alex Sarr,PTS,13.5,11.9,0.361,0.495,-0.134,False,29.1,148.0,False,
-SA@WSH,,Carlton Carrington,PTS,6.5,,,,,,,,,not modeled
-SA@WSH,SA,Dylan Harper,PTS,19.5,18.06,0.396,0.48,-0.083,False,31.8,100.0,False,
-SA@WSH,WSH,Tre Johnson,PTS,11.5,9.95,0.36,0.49,-0.13,False,22.7,91.0,False,
-SA@WSH,WSH,Will Riley,PTS,10.5,8.57,0.321,0.478,-0.157,False,23.5,104.0,False,
-SA@WSH,WSH,AJ Dybantsa,PTS,17.5,15.91,0.379,0.52,-0.142,False,32.1,30.0,False,
-SA@WSH,WSH,Bilal Coulibaly,PTS,7.5,7.34,0.432,0.501,-0.07,False,25.5,148.0,False,
-SA@WSH,SA,Devin Vassell,PTS,11.5,11.65,0.468,0.491,-0.023,False,30.9,166.0,False,
-SA@WSH,SA,Stephon Castle,PTS,18.5,18.01,0.44,0.498,-0.058,False,32.4,187.0,False,
-SA@WSH,WSH,Trae Young,PTS,18.5,15.97,0.339,0.484,-0.144,False,30.8,127.0,False,
-SA@WSH,SA,Julian Champagnie,PTS,10.5,10.56,0.458,0.48,-0.022,False,31.2,202.0,False,
-SA@WSH,SA,Victor Wembanyama,PTS,29.5,29.87,0.496,0.486,0.01,False,31.1,146.0,False,
-SA@WSH,SA,Stephon Castle,PA,26.5,25.94,0.444,0.487,-0.043,False,32.4,187.0,False,
-SA@WSH,SA,Dylan Harper,PA,25.5,23.5,0.379,0.49,-0.111,False,31.8,100.0,False,
-SA@WSH,,Carlton Carrington,PA,8.5,,,,,,,,,not modeled
-SA@WSH,WSH,Trae Young,PA,26.5,24.48,0.381,0.48,-0.099,False,30.8,127.0,False,
-SA@WSH,SA,Victor Wembanyama,PA,31.5,32.7,0.531,0.517,0.014,False,31.1,146.0,False,
-SA@WSH,SA,Devin Vassell,PA,14.5,14.64,0.468,0.49,-0.022,False,30.9,166.0,False,
-SA@WSH,WSH,Alex Sarr,PA,15.5,13.61,0.352,0.494,-0.142,False,29.1,148.0,False,
-SA@WSH,WSH,AJ Dybantsa,PA,21.5,18.69,0.325,0.489,-0.164,False,32.1,30.0,False,
-SA@WSH,SA,Victor Wembanyama,PR,41.5,41.66,0.491,0.498,-0.007,False,31.1,146.0,False,
-SA@WSH,WSH,Bilal Coulibaly,PR,11.5,10.9,0.412,0.5,-0.088,False,25.5,148.0,False,
-SA@WSH,,Carlton Carrington,PR,8.5,,,,,,,,,not modeled
-SA@WSH,SA,Dylan Harper,PR,24.5,22.94,0.399,0.489,-0.089,False,31.8,100.0,False,
-SA@WSH,SA,Stephon Castle,PR,23.5,23.04,0.448,0.513,-0.065,False,32.4,187.0,False,
-SA@WSH,SA,Julian Champagnie,PR,15.5,16.11,0.499,0.514,-0.015,False,31.2,202.0,False,
-SA@WSH,SA,Devin Vassell,PR,15.5,15.6,0.471,0.508,-0.037,False,30.9,166.0,False,
-SA@WSH,WSH,AJ Dybantsa,PR,24.5,22.21,0.357,0.51,-0.153,False,32.1,30.0,False,
-SA@WSH,WSH,Alex Sarr,PR,20.5,18.48,0.361,0.51,-0.149,False,29.1,148.0,False,
-SA@WSH,WSH,Trae Young,PR,20.5,18.45,0.367,0.519,-0.152,False,30.8,127.0,False,
-SA@WSH,WSH,Will Riley,PR,13.5,11.16,0.317,0.48,-0.163,False,23.5,104.0,False,
-SA@WSH,WSH,Tre Johnson,PR,13.5,12.24,0.382,0.518,-0.136,False,22.7,91.0,False,
-SA@WSH,SA,Victor Wembanyama,PRA,44.5,44.48,0.483,0.492,-0.009,False,31.1,146.0,False,
-SA@WSH,SA,Devin Vassell,PRA,18.5,18.58,0.472,0.5,-0.028,False,30.9,166.0,False,
-SA@WSH,WSH,AJ Dybantsa,PRA,28.5,24.99,0.315,0.488,-0.173,False,32.1,30.0,False,
-SA@WSH,WSH,Trae Young,PRA,28.5,26.97,0.404,0.509,-0.105,False,30.8,127.0,False,
-SA@WSH,,Carlton Carrington,PRA,11.5,,,,,,,,,not modeled
-SA@WSH,SA,Dylan Harper,PRA,30.5,28.38,0.385,0.5,-0.115,False,31.8,100.0,False,
-SA@WSH,WSH,Alex Sarr,PRA,22.5,20.2,0.353,0.495,-0.142,False,29.1,148.0,False,
-SA@WSH,SA,Stephon Castle,PRA,31.5,30.97,0.452,0.507,-0.055,False,32.4,187.0,False,
-SA@WSH,WSH,Tre Johnson,REB,2.5,2.29,0.393,0.459,-0.066,False,22.7,91.0,False,
-SA@WSH,WSH,Trae Young,REB,2.5,2.49,0.436,0.519,-0.083,False,30.8,127.0,False,
-SA@WSH,SA,Devin Vassell,REB,3.5,3.94,0.536,0.566,-0.03,False,30.9,166.0,False,
-SA@WSH,WSH,Alex Sarr,REB,7.5,6.59,0.348,0.438,-0.09,False,29.1,148.0,False,
-SA@WSH,SA,Julian Champagnie,REB,5.5,5.54,0.469,0.464,0.005,False,31.2,202.0,False,
-SA@WSH,,Carlton Carrington,REB,2.5,,,,,,,,,not modeled
-SA@WSH,WSH,Bilal Coulibaly,REB,3.5,3.56,0.46,0.535,-0.075,False,25.5,148.0,False,
-SA@WSH,WSH,Will Riley,REB,2.5,2.59,0.458,0.556,-0.098,False,23.5,104.0,False,
-SA@WSH,WSH,AJ Dybantsa,REB,6.5,6.3,0.438,0.51,-0.072,False,32.1,30.0,False,
-SA@WSH,SA,Dylan Harper,REB,5.5,4.87,0.367,0.425,-0.058,False,31.8,100.0,False,
-SA@WSH,SA,Stephon Castle,REB,4.5,5.04,0.546,0.566,-0.02,False,32.4,187.0,False,
-SA@WSH,SA,Victor Wembanyama,REB,11.5,11.78,0.507,0.528,-0.021,False,31.1,146.0,False,
-SA@WSH,SA,Dylan Harper,RA,11.5,10.32,0.35,0.46,-0.11,False,31.8,100.0,False,
-SA@WSH,,Carlton Carrington,RA,4.5,,,,,,,,,not modeled
-SA@WSH,WSH,AJ Dybantsa,RA,9.5,9.08,0.424,0.366,0.058,False,32.1,30.0,False,
-SA@WSH,SA,Victor Wembanyama,RA,14.5,14.61,0.489,0.503,-0.014,False,31.1,146.0,False,
-SA@WSH,WSH,Trae Young,RA,10.5,11.0,0.531,0.491,0.039,False,30.8,127.0,False,
-SA@WSH,SA,Stephon Castle,RA,12.5,12.97,0.524,0.52,0.004,False,32.4,187.0,False,
-SA@WSH,SA,Devin Vassell,RA,6.5,6.93,0.527,0.529,-0.002,False,30.9,166.0,False,
-SA@WSH,SA,Julian Champagnie,PA,12.5,12.38,0.451,0.833,-0.382,False,31.2,202.0,False,
-SA@WSH,WSH,Tre Johnson,PA,13.5,11.44,0.336,0.844,-0.509,False,22.7,91.0,False,
-SA@WSH,SA,Julian Champagnie,PRA,18.5,17.93,0.435,0.487,-0.051,False,31.2,202.0,False,
-SA@WSH,WSH,Bilal Coulibaly,PRA,14.5,12.3,0.318,0.491,-0.173,False,25.5,148.0,False,
-SA@WSH,WSH,Tre Johnson,PRA,16.5,13.72,0.312,0.833,-0.521,False,22.7,91.0,False,
-SA@WSH,WSH,Will Riley,PRA,14.5,12.7,0.354,0.822,-0.469,False,23.5,104.0,False,
-SA@WSH,SA,Julian Champagnie,RA,7.5,7.37,0.45,0.48,-0.029,False,31.2,202.0,False,
-SA@WSH,WSH,Bilal Coulibaly,RA,5.5,4.95,0.372,0.523,-0.151,False,25.5,148.0,False,
-SA@WSH,WSH,Will Riley,PA,11.5,10.11,0.361,0.107,0.254,False,23.5,104.0,False,
-SA@WSH,WSH,Bilal Coulibaly,PA,9.5,8.74,0.391,0.88,-0.49,False,25.5,148.0,False,
-SA@WSH,WSH,Alex Sarr,RA,8.5,8.3,0.445,0.527,-0.082,False,29.1,148.0,False,
-SA@WSH,SA,Carter Bryant,PTS,7.5,6.92,0.387,0.512,-0.125,False,21.7,107.0,False,
-SA@WSH,SA,Carter Bryant,PA,9.5,8.17,0.348,0.48,-0.132,False,21.7,107.0,False,
-SA@WSH,SA,Carter Bryant,PR,12.5,10.64,0.332,0.475,-0.143,False,21.7,107.0,False,
-SA@WSH,SA,Carter Bryant,PRA,13.5,11.89,0.349,0.516,-0.167,False,21.7,107.0,False,
-SA@WSH,SA,Carter Bryant,REB,4.5,3.72,0.322,0.475,-0.153,False,21.7,107.0,False,
-SA@WSH,WSH,Tre Johnson,RA,4.5,3.77,0.337,0.469,-0.133,False,22.7,91.0,False,
-SA@WSH,SA,Carter Bryant,RA,5.5,4.96,0.376,0.566,-0.19,False,21.7,107.0,False,
-SA@WSH,WSH,Will Riley,RA,4.5,4.14,0.393,0.539,-0.147,False,23.5,104.0,False,
-SA@WSH,WSH,Alex Sarr,AST,1.5,1.71,0.491,0.46,0.031,False,29.1,148.0,False,
-ORL@DET,ORL,Jalen Suggs,AST,4.5,4.87,0.527,0.568,-0.04,False,29.6,117.0,False,
-ORL@DET,DET,Ausar Thompson,AST,5.5,5.48,0.465,0.452,0.013,False,30.4,164.0,False,
-ORL@DET,ORL,Kevin Porter Jr.,AST,2.5,3.11,0.566,0.586,-0.021,False,19.5,127.0,False,
-ORL@DET,DET,Daniss Jenkins,AST,4.5,4.97,0.541,0.51,0.031,False,31.3,111.0,False,
-ORL@DET,ORL,Nikola Vucevic,AST,2.5,2.18,0.37,0.425,-0.056,False,24.6,167.0,False,
-ORL@DET,ORL,Desmond Bane,AST,3.5,3.13,0.38,0.416,-0.036,False,34.9,183.0,False,
-ORL@DET,DET,Duncan Robinson,AST,2.5,2.2,0.376,0.396,-0.02,False,29.3,177.0,False,
-ORL@DET,ORL,Anthony Black,AST,4.5,3.99,0.374,0.428,-0.054,False,31.2,171.0,False,
-ORL@DET,DET,Isaiah Joe,AST,2.5,2.91,0.54,0.566,-0.026,False,29.2,168.0,False,
-ORL@DET,DET,Kevin Huerter,AST,3.5,3.23,0.4,0.405,-0.005,False,27.0,170.0,False,
-ORL@DET,ORL,Wendell Carter Jr,PTS,10.5,10.98,0.488,0.473,0.015,False,30.3,178.0,False,
-ORL@DET,DET,Ausar Thompson,PTS,10.5,12.09,0.564,0.511,0.053,False,30.4,164.0,False,
-ORL@DET,DET,Kevin Huerter,PTS,8.5,10.35,0.576,0.528,0.048,False,27.0,170.0,False,
-ORL@DET,ORL,Jalen Suggs,PTS,13.5,13.39,0.45,0.48,-0.029,False,29.6,117.0,False,
-ORL@DET,ORL,Kevin Porter Jr.,PTS,11.5,10.99,0.418,0.493,-0.075,False,19.5,127.0,False,
-ORL@DET,ORL,Anthony Black,PTS,12.5,13.94,0.546,0.499,0.047,False,31.2,171.0,False,
-ORL@DET,,Paul Reed Jr,PTS,9.5,,,,,,,,,not modeled
-ORL@DET,ORL,Nikola Vucevic,PTS,9.5,9.49,0.447,0.482,-0.035,False,24.6,167.0,False,
-ORL@DET,ORL,Tristan da Silva,PTS,12.5,12.23,0.443,0.492,-0.049,False,33.1,182.0,False,
-ORL@DET,DET,Duncan Robinson,PTS,13.5,13.45,0.46,0.48,-0.02,False,29.3,177.0,False,
-ORL@DET,DET,Jalen Duren,PTS,11.5,12.11,0.486,0.51,-0.024,False,18.1,152.0,False,
-ORL@DET,DET,Daniss Jenkins,PTS,13.5,14.46,0.515,0.51,0.005,False,31.3,111.0,False,
-ORL@DET,ORL,Desmond Bane,PTS,18.5,18.43,0.463,0.498,-0.035,False,34.9,183.0,False,
-ORL@DET,DET,Isaiah Joe,PTS,15.5,14.78,0.424,0.487,-0.063,False,29.2,168.0,False,
-ORL@DET,DET,Kevin Huerter,PA,12.5,13.57,0.524,0.486,0.038,False,27.0,170.0,False,
-ORL@DET,ORL,Kevin Porter Jr.,PA,14.5,14.1,0.428,0.516,-0.088,False,19.5,127.0,False,
-ORL@DET,DET,Ausar Thompson,PA,16.5,17.57,0.528,0.49,0.038,False,30.4,164.0,False,
-ORL@DET,ORL,Wendell Carter Jr,PA,11.5,12.47,0.52,0.532,-0.012,False,30.3,178.0,False,
-ORL@DET,ORL,Desmond Bane,PA,21.5,21.56,0.474,0.517,-0.043,False,34.9,183.0,False,
-ORL@DET,DET,Daniss Jenkins,PA,18.5,19.42,0.512,0.5,0.012,False,31.3,111.0,False,
-ORL@DET,DET,Isaiah Joe,PA,18.5,17.69,0.421,0.491,-0.07,False,29.2,168.0,False,
-ORL@DET,DET,Jalen Duren,PA,13.5,13.59,0.458,0.494,-0.036,False,18.1,152.0,False,
-ORL@DET,ORL,Anthony Black,PA,16.5,17.93,0.545,0.523,0.022,False,31.2,171.0,False,
-ORL@DET,DET,Duncan Robinson,PA,15.5,15.65,0.47,0.5,-0.03,False,29.3,177.0,False,
-ORL@DET,ORL,Jalen Suggs,PA,18.5,18.26,0.453,0.494,-0.041,False,29.6,117.0,False,
-ORL@DET,ORL,Nikola Vucevic,PA,11.5,11.67,0.46,0.51,-0.05,False,24.6,167.0,False,
-ORL@DET,DET,Ausar Thompson,PR,18.5,19.64,0.534,0.506,0.028,False,30.4,164.0,False,
-ORL@DET,ORL,Kevin Porter Jr.,PR,14.5,14.41,0.445,0.5,-0.055,False,19.5,127.0,False,
-ORL@DET,DET,Kevin Huerter,PR,12.5,13.53,0.522,0.469,0.054,False,27.0,170.0,False,
-ORL@DET,DET,Isaiah Joe,PR,18.5,17.64,0.424,0.488,-0.064,False,29.2,168.0,False,
-ORL@DET,ORL,Anthony Black,PR,16.5,18.9,0.598,0.52,0.077,False,31.2,171.0,False,
-ORL@DET,ORL,Wendell Carter Jr,PR,17.5,19.33,0.572,0.508,0.064,False,30.3,178.0,False,
-ORL@DET,,Paul Reed Jr,PR,15.5,,,,,,,,,not modeled
-ORL@DET,ORL,Tristan da Silva,PR,16.5,16.84,0.483,0.492,-0.009,False,33.1,182.0,False,
-ORL@DET,ORL,Nikola Vucevic,PR,16.5,17.02,0.485,0.499,-0.014,False,24.6,167.0,False,
-ORL@DET,DET,Duncan Robinson,PR,15.5,15.97,0.49,0.506,-0.016,False,29.3,177.0,False,
-ORL@DET,DET,Jalen Duren,PR,18.5,18.46,0.459,0.52,-0.061,False,18.1,152.0,False,
-ORL@DET,DET,Daniss Jenkins,PR,17.5,17.64,0.474,0.481,-0.007,False,31.3,111.0,False,
-ORL@DET,ORL,Desmond Bane,PR,21.5,22.27,0.506,0.519,-0.013,False,34.9,183.0,False,
-ORL@DET,ORL,Jalen Suggs,PR,17.5,18.32,0.511,0.489,0.022,False,29.6,117.0,False,
-ORL@DET,ORL,Kevin Porter Jr.,PRA,17.5,17.51,0.455,0.507,-0.052,False,19.5,127.0,False,
-ORL@DET,DET,Ausar Thompson,PRA,24.5,25.12,0.504,0.474,0.03,False,30.4,164.0,False,
-ORL@DET,DET,Kevin Huerter,PRA,15.5,16.76,0.536,0.486,0.05,False,27.0,170.0,False,
-ORL@DET,DET,Isaiah Joe,PRA,21.5,20.55,0.421,0.487,-0.066,False,29.2,168.0,False,
-ORL@DET,DET,Daniss Jenkins,PRA,21.5,22.61,0.523,0.498,0.025,False,31.3,111.0,False,
-ORL@DET,ORL,Desmond Bane,PRA,25.5,25.4,0.469,0.487,-0.018,False,34.9,183.0,False,
-ORL@DET,ORL,Wendell Carter Jr,PRA,19.5,20.82,0.54,0.49,0.05,False,30.3,178.0,False,
-ORL@DET,ORL,Anthony Black,PRA,21.5,22.89,0.54,0.481,0.059,False,31.2,171.0,False,
-ORL@DET,ORL,Nikola Vucevic,PRA,18.5,19.21,0.49,0.517,-0.027,False,24.6,167.0,False,
-ORL@DET,DET,Duncan Robinson,PRA,17.5,18.17,0.502,0.506,-0.004,False,29.3,177.0,False,
-ORL@DET,DET,Jalen Duren,PRA,20.5,19.94,0.435,0.504,-0.069,False,18.1,152.0,False,
-ORL@DET,ORL,Jalen Suggs,PRA,22.5,23.19,0.505,0.5,0.005,False,29.6,117.0,False,
-ORL@DET,ORL,Wendell Carter Jr,REB,7.5,8.34,0.571,0.466,0.105,False,30.3,178.0,False,
-ORL@DET,ORL,Tristan da Silva,REB,3.5,4.61,0.64,0.553,0.086,False,33.1,182.0,False,
-ORL@DET,DET,Kevin Huerter,REB,2.5,3.18,0.587,0.569,0.018,False,27.0,170.0,False,
-ORL@DET,ORL,Nikola Vucevic,REB,6.5,7.54,0.581,0.556,0.025,False,24.6,167.0,False,
-ORL@DET,DET,Duncan Robinson,REB,2.5,2.52,0.445,0.432,0.013,False,29.3,177.0,False,
-ORL@DET,ORL,Desmond Bane,REB,3.5,3.84,0.516,0.423,0.093,False,34.9,183.0,False,
-ORL@DET,DET,Isaiah Joe,REB,2.5,2.86,0.523,0.554,-0.03,False,29.2,168.0,False,
-ORL@DET,DET,Ausar Thompson,REB,7.5,7.55,0.473,0.469,0.003,False,30.4,164.0,False,
-ORL@DET,DET,Jalen Duren,REB,7.5,6.35,0.332,0.442,-0.111,False,18.1,152.0,False,
-ORL@DET,ORL,Kevin Porter Jr.,REB,2.5,3.41,0.609,0.559,0.05,False,19.5,127.0,False,
-ORL@DET,DET,Daniss Jenkins,REB,3.5,3.19,0.39,0.406,-0.016,False,31.3,111.0,False,
-ORL@DET,ORL,Jalen Suggs,REB,4.5,4.93,0.528,0.034,0.494,False,29.6,117.0,False,
-ORL@DET,ORL,Anthony Black,REB,4.5,4.95,0.534,0.42,0.115,False,31.2,171.0,False,
-ORL@DET,,Paul Reed Jr,REB,5.5,,,,,,,,,not modeled
-ORL@DET,DET,Isaiah Joe,RA,5.5,5.77,0.501,0.527,-0.026,False,29.2,168.0,False,
-ORL@DET,ORL,Kevin Porter Jr.,RA,5.5,6.52,0.578,0.555,0.023,False,19.5,127.0,False,
-ORL@DET,DET,Ausar Thompson,RA,12.5,13.03,0.526,0.966,-0.441,False,30.4,164.0,False,
-ORL@DET,ORL,Anthony Black,RA,8.5,8.94,0.522,0.469,0.053,False,31.2,171.0,False,
-ORL@DET,DET,Kevin Huerter,RA,6.5,6.41,0.449,0.438,0.011,False,27.0,170.0,False,
-ORL@DET,ORL,Nikola Vucevic,RA,9.5,9.72,0.486,0.48,0.006,False,24.6,167.0,False,
-ORL@DET,DET,Duncan Robinson,RA,4.5,4.72,0.492,0.492,0.0,False,29.3,177.0,False,
-ORL@DET,DET,Daniss Jenkins,RA,7.5,8.15,0.551,0.537,0.015,False,31.3,111.0,False,
-ORL@DET,ORL,Jalen Suggs,RA,9.5,9.8,0.51,0.492,0.018,False,29.6,117.0,False,
-ORL@DET,ORL,Desmond Bane,RA,6.5,6.97,0.528,0.492,0.036,False,34.9,183.0,False,
-ORL@DET,ORL,Wendell Carter Jr,AST,1.5,1.49,0.422,0.519,-0.097,False,30.3,178.0,False,
-ORL@DET,ORL,Wendell Carter Jr,RA,8.5,9.83,0.618,0.546,0.072,False,30.3,178.0,False,
-ORL@DET,DET,Jalen Duren,AST,1.5,1.48,0.406,0.502,-0.096,False,18.1,152.0,False,
-ORL@DET,DET,Jalen Duren,RA,8.5,7.83,0.394,0.5,-0.106,False,18.1,152.0,False,
-ORL@DET,ORL,Tristan da Silva,PRA,18.5,18.35,0.457,0.036,0.421,False,33.1,182.0,False,
-ORL@DET,,Ron Holland,PA,9.5,,,,,,,,,not modeled
-ORL@DET,ORL,Tristan da Silva,PA,14.5,13.74,0.422,0.491,-0.069,False,33.1,182.0,False,
-ORL@DET,,Paul Reed Jr,PA,11.5,,,,,,,,,not modeled
-ORL@DET,,Ron Holland,PR,11.5,,,,,,,,,not modeled
-ORL@DET,,Ron Holland,PRA,13.5,,,,,,,,,not modeled
-ORL@DET,,Paul Reed Jr,PRA,17.5,,,,,,,,,not modeled
-ORL@DET,,Ron Holland,REB,3.5,,,,,,,,,not modeled
-ORL@DET,,Paul Reed Jr,RA,7.5,,,,,,,,,not modeled
-ORL@DET,ORL,Tristan da Silva,RA,5.5,6.11,0.552,0.88,-0.328,False,33.1,182.0,False,
-ORL@DET,,Ron Holland,RA,5.5,,,,,,,,,not modeled
-ORL@DET,,Ron Holland,PTS,7.5,,,,,,,,,not modeled
-LAC@TOR,TOR,Immanuel Quickley,AST,7.5,6.95,0.395,0.446,-0.051,False,31.0,132.0,False,
-LAC@TOR,LAC,Brandon Ingram,AST,3.5,2.89,0.329,0.424,-0.095,False,28.0,111.0,False,
-LAC@TOR,TOR,R.J. Barrett,AST,4.5,4.14,0.395,0.554,-0.159,False,33.0,139.0,False,
-LAC@TOR,TOR,Collin Murray-Boyles,AST,3.5,2.56,0.264,0.431,-0.167,False,28.5,84.0,False,
-LAC@TOR,LAC,Darius Garland,AST,5.5,5.47,0.455,0.566,-0.111,False,27.8,150.0,False,
-LAC@TOR,LAC,Aaron Gordon,AST,2.5,2.22,0.377,0.552,-0.175,False,26.7,116.0,False,
-LAC@TOR,TOR,R.J. Barrett,PTS,23.5,23.65,0.48,0.488,-0.008,False,33.0,139.0,False,
-LAC@TOR,TOR,Collin Murray-Boyles,PTS,15.5,14.19,0.391,0.488,-0.097,False,28.5,84.0,False,
-LAC@TOR,TOR,Jakob Poeltl,PTS,12.5,12.77,0.474,0.473,0.002,False,26.1,131.0,False,
-LAC@TOR,LAC,Aaron Gordon,PTS,12.5,11.56,0.396,0.363,0.034,False,26.7,116.0,False,
-LAC@TOR,LAC,Brandon Ingram,PTS,16.5,16.32,0.458,0.496,-0.038,False,28.0,111.0,False,
-LAC@TOR,LAC,Brook Lopez,PTS,10.5,10.44,0.446,0.493,-0.047,False,23.5,189.0,False,
-LAC@TOR,TOR,Immanuel Quickley,PTS,17.5,18.53,0.521,0.517,0.004,False,31.0,132.0,False,
-LAC@TOR,TOR,Ja'Kobe Walter,PTS,12.5,11.71,0.405,0.493,-0.088,False,31.0,157.0,False,
-LAC@TOR,LAC,Darius Garland,PTS,16.5,16.17,0.441,0.488,-0.047,False,27.8,150.0,False,
-LAC@TOR,TOR,R.J. Barrett,PA,28.5,27.79,0.442,0.493,-0.05,False,33.0,139.0,False,
-LAC@TOR,TOR,Collin Murray-Boyles,PA,18.5,16.75,0.374,0.495,-0.121,False,28.5,84.0,False,
-LAC@TOR,TOR,Jakob Poeltl,PA,14.5,14.63,0.469,0.5,-0.031,False,26.1,131.0,False,
-LAC@TOR,LAC,Brandon Ingram,PA,19.5,19.21,0.456,0.51,-0.054,False,28.0,111.0,False,
-LAC@TOR,LAC,Aaron Gordon,PA,16.5,13.78,0.306,0.496,-0.19,False,26.7,116.0,False,
-LAC@TOR,TOR,Ja'Kobe Walter,PA,14.5,13.71,0.411,0.516,-0.106,False,31.0,157.0,False,
-LAC@TOR,TOR,Immanuel Quickley,PA,25.5,25.49,0.471,0.494,-0.023,False,31.0,132.0,False,
-LAC@TOR,LAC,Darius Garland,PA,22.5,21.64,0.428,0.49,-0.062,False,27.8,150.0,False,
-LAC@TOR,LAC,Darius Garland,PR,18.5,18.25,0.452,0.498,-0.046,False,27.8,150.0,False,
-LAC@TOR,TOR,Jakob Poeltl,PR,20.5,20.46,0.468,0.488,-0.02,False,26.1,131.0,False,
-LAC@TOR,TOR,Collin Murray-Boyles,PR,22.5,21.15,0.399,0.501,-0.102,False,28.5,84.0,False,
-LAC@TOR,LAC,Brandon Ingram,PR,20.5,20.73,0.479,0.51,-0.031,False,28.0,111.0,False,
-LAC@TOR,LAC,Brook Lopez,PR,15.5,15.29,0.445,0.479,-0.033,False,23.5,189.0,False,
-LAC@TOR,LAC,Aaron Gordon,PR,18.5,16.78,0.37,0.52,-0.149,False,26.7,116.0,False,
-LAC@TOR,TOR,R.J. Barrett,PR,29.5,29.76,0.488,0.491,-0.003,False,33.0,139.0,False,
-LAC@TOR,TOR,Immanuel Quickley,PR,21.5,22.47,0.521,0.505,0.016,False,31.0,132.0,False,
-LAC@TOR,TOR,Ja'Kobe Walter,PR,16.5,15.51,0.407,0.506,-0.099,False,31.0,157.0,False,
-LAC@TOR,TOR,Jakob Poeltl,PRA,22.5,22.32,0.46,0.501,-0.041,False,26.1,131.0,False,
-LAC@TOR,TOR,Collin Murray-Boyles,PRA,25.5,23.71,0.386,0.513,-0.127,False,28.5,84.0,False,
-LAC@TOR,LAC,Aaron Gordon,PRA,22.5,19.0,0.294,0.485,-0.191,False,26.7,116.0,False,
-LAC@TOR,LAC,Brandon Ingram,PRA,24.5,23.62,0.432,0.499,-0.067,False,28.0,111.0,False,
-LAC@TOR,TOR,R.J. Barrett,PRA,34.5,33.9,0.45,0.496,-0.046,False,33.0,139.0,False,
-LAC@TOR,TOR,Ja'Kobe Walter,PRA,18.5,17.51,0.41,0.505,-0.095,False,31.0,157.0,False,
-LAC@TOR,TOR,Immanuel Quickley,PRA,29.5,29.42,0.473,0.481,-0.009,False,31.0,132.0,False,
-LAC@TOR,LAC,Darius Garland,PRA,24.5,23.72,0.435,0.507,-0.072,False,27.8,150.0,False,
-LAC@TOR,LAC,Brook Lopez,REB,4.5,4.85,0.515,0.476,0.039,False,23.5,189.0,False,
-LAC@TOR,LAC,Aaron Gordon,REB,5.5,5.22,0.42,0.494,-0.074,False,26.7,116.0,False,
-LAC@TOR,TOR,Immanuel Quickley,REB,3.5,3.94,0.534,0.508,0.026,False,31.0,132.0,False,
-LAC@TOR,TOR,Collin Murray-Boyles,REB,7.5,6.95,0.397,0.45,-0.054,False,28.5,84.0,False,
-LAC@TOR,TOR,R.J. Barrett,REB,5.5,6.11,0.556,0.532,0.024,False,33.0,139.0,False,
-LAC@TOR,TOR,Jakob Poeltl,REB,7.5,7.69,0.489,0.541,-0.052,False,26.1,131.0,False,
-LAC@TOR,TOR,Ja'Kobe Walter,REB,3.5,3.8,0.51,0.556,-0.046,False,31.0,157.0,False,
-LAC@TOR,LAC,Brandon Ingram,REB,4.5,4.42,0.442,0.445,-0.003,False,28.0,111.0,False,
-LAC@TOR,LAC,Darius Garland,REB,2.5,2.08,0.342,0.418,-0.076,False,27.8,150.0,False,
-LAC@TOR,LAC,Darius Garland,RA,8.5,7.55,0.358,0.487,-0.128,False,27.8,150.0,False,
-LAC@TOR,TOR,R.J. Barrett,RA,10.5,10.25,0.448,0.923,-0.474,False,33.0,139.0,False,
-LAC@TOR,TOR,Collin Murray-Boyles,RA,10.5,9.51,0.369,0.49,-0.121,False,28.5,84.0,False,
-LAC@TOR,LAC,Brandon Ingram,RA,7.5,7.31,0.439,0.494,-0.055,False,28.0,111.0,False,
-LAC@TOR,LAC,Aaron Gordon,RA,8.5,7.44,0.346,0.49,-0.144,False,26.7,116.0,False,
-LAC@TOR,TOR,Immanuel Quickley,RA,10.5,10.89,0.519,0.531,-0.012,False,31.0,132.0,False,
-LAC@TOR,LAC,Brook Lopez,PA,12.5,11.72,0.404,0.477,-0.073,False,23.5,189.0,False,
-LAC@TOR,LAC,Brook Lopez,PRA,16.5,16.57,0.467,0.509,-0.042,False,23.5,189.0,False,
-LAC@TOR,TOR,Jakob Poeltl,RA,10.5,9.54,0.369,0.479,-0.11,False,26.1,131.0,False,
-LAC@TOR,LAC,Brook Lopez,RA,5.5,6.13,0.554,0.55,0.004,False,23.5,189.0,False,
-LAC@TOR,TOR,Jakob Poeltl,AST,2.5,1.86,0.291,0.438,-0.146,False,26.1,131.0,False,
-LAC@TOR,TOR,Ja'Kobe Walter,AST,1.5,2.0,0.565,0.572,-0.008,False,31.0,157.0,False,
-LAC@TOR,LAC,Kobe Sanders,AST,1.5,1.72,0.492,0.568,-0.076,False,25.3,100.0,False,
-LAC@TOR,LAC,Kobe Sanders,PTS,8.5,8.09,0.415,0.649,-0.234,False,25.3,100.0,False,
-LAC@TOR,LAC,Kobe Sanders,PA,10.5,9.8,0.401,0.501,-0.1,False,25.3,100.0,False,
-LAC@TOR,LAC,Kobe Sanders,PR,11.5,10.79,0.403,0.501,-0.098,False,25.3,100.0,False,
-LAC@TOR,LAC,Kobe Sanders,PRA,13.5,12.5,0.394,0.826,-0.432,False,25.3,100.0,False,
-LAC@TOR,LAC,Kobe Sanders,REB,2.5,2.7,0.487,0.558,-0.071,False,25.3,100.0,False,
-LAC@TOR,LAC,Kobe Sanders,RA,4.5,4.41,0.441,0.557,-0.115,False,25.3,100.0,False,
-LAC@TOR,TOR,Ja'Kobe Walter,RA,5.5,5.8,0.504,0.567,-0.063,False,31.0,157.0,False,
-PHI@MIL,MIL,Tyler Herro,AST,4.5,4.48,0.456,0.523,-0.067,False,32.5,140.0,False,
-PHI@MIL,PHI,Tyrese Maxey,AST,4.5,5.01,0.55,0.546,0.004,False,33.3,155.0,False,
-PHI@MIL,PHI,VJ Edgecombe,AST,3.5,3.84,0.521,0.512,0.009,False,31.4,108.0,False,
-PHI@MIL,PHI,LeBron James,AST,6.5,5.98,0.393,0.469,-0.076,False,29.9,155.0,False,
-PHI@MIL,PHI,Jaylen Brown,AST,3.5,3.27,0.411,0.497,-0.086,False,29.8,158.0,False,
-PHI@MIL,PHI,Joel Embiid,AST,3.5,3.44,0.44,0.463,-0.023,False,28.9,80.0,False,
-PHI@MIL,MIL,Tyler Herro,PTS,20.5,19.97,0.444,0.481,-0.036,False,32.5,140.0,False,
-PHI@MIL,PHI,LeBron James,PTS,16.5,16.11,0.444,0.48,-0.036,False,29.9,155.0,False,
-PHI@MIL,MIL,Kel'el Ware,PTS,15.5,15.59,0.467,0.518,-0.051,False,31.6,176.0,False,
-PHI@MIL,PHI,Tyrese Maxey,PTS,23.5,22.9,0.442,0.49,-0.048,False,33.3,155.0,False,
-PHI@MIL,PHI,Jaylen Brown,PTS,20.5,20.21,0.454,0.501,-0.047,False,29.8,158.0,False,
-PHI@MIL,PHI,Kentavious Caldwell-Pope,PTS,4.5,4.91,0.447,0.484,-0.037,False,17.8,162.0,False,
-PHI@MIL,PHI,Anfernee Simons,PTS,7.5,10.17,0.598,0.514,0.084,False,20.8,159.0,False,
-PHI@MIL,PHI,Joel Embiid,PTS,21.5,19.8,0.386,0.49,-0.103,False,28.9,80.0,False,
-PHI@MIL,PHI,VJ Edgecombe,PTS,12.5,12.18,0.44,0.496,-0.055,False,31.4,108.0,False,
-PHI@MIL,PHI,Tyrese Maxey,PA,28.5,27.92,0.449,0.49,-0.041,False,33.3,155.0,False,
-PHI@MIL,MIL,Tyler Herro,PA,24.5,24.45,0.469,0.507,-0.037,False,32.5,140.0,False,
-PHI@MIL,PHI,LeBron James,PA,22.5,22.09,0.447,0.509,-0.062,False,29.9,155.0,False,
-PHI@MIL,PHI,Jaylen Brown,PA,24.5,23.49,0.422,0.49,-0.068,False,29.8,158.0,False,
-PHI@MIL,PHI,Joel Embiid,PA,24.5,23.24,0.41,0.52,-0.11,False,28.9,80.0,False,
-PHI@MIL,PHI,VJ Edgecombe,PA,16.5,16.02,0.438,0.486,-0.047,False,31.4,108.0,False,
-PHI@MIL,MIL,Tyler Herro,PR,24.5,24.23,0.462,0.066,0.395,False,32.5,140.0,False,
-PHI@MIL,MIL,Kel'el Ware,PR,25.5,26.3,0.506,0.518,-0.012,False,31.6,176.0,False,
-PHI@MIL,PHI,Tyrese Maxey,PR,26.5,26.41,0.467,0.509,-0.042,False,33.3,155.0,False,
-PHI@MIL,PHI,VJ Edgecombe,PR,17.5,17.34,0.46,0.52,-0.061,False,31.4,108.0,False,
-PHI@MIL,PHI,Jaylen Brown,PR,26.5,25.76,0.439,0.493,-0.054,False,29.8,158.0,False,
-PHI@MIL,PHI,LeBron James,PR,22.5,22.38,0.463,0.507,-0.044,False,29.9,155.0,False,
-PHI@MIL,PHI,Joel Embiid,PR,29.5,28.09,0.412,0.512,-0.1,False,28.9,80.0,False,
-PHI@MIL,PHI,Tyrese Maxey,PRA,31.5,31.43,0.472,0.508,-0.036,False,33.3,155.0,False,
-PHI@MIL,MIL,Tyler Herro,PRA,28.5,28.72,0.486,0.507,-0.021,False,32.5,140.0,False,
-PHI@MIL,PHI,LeBron James,PRA,29.5,28.36,0.419,0.482,-0.063,False,29.9,155.0,False,
-PHI@MIL,PHI,Jaylen Brown,PRA,30.5,29.03,0.407,0.488,-0.081,False,29.8,158.0,False,
-PHI@MIL,PHI,VJ Edgecombe,PRA,21.5,21.18,0.453,0.51,-0.058,False,31.4,108.0,False,
-PHI@MIL,PHI,Joel Embiid,PRA,33.5,31.53,0.391,0.496,-0.105,False,28.9,80.0,False,
-PHI@MIL,PHI,Tyrese Maxey,REB,3.5,3.51,0.451,0.421,0.03,False,33.3,155.0,False,
-PHI@MIL,PHI,Jaylen Brown,REB,5.5,5.54,0.468,0.518,-0.05,False,29.8,158.0,False,
-PHI@MIL,PHI,Joel Embiid,REB,8.5,8.29,0.441,0.475,-0.034,False,28.9,80.0,False,
-PHI@MIL,PHI,VJ Edgecombe,REB,5.5,5.15,0.41,0.454,-0.045,False,31.4,108.0,False,
-PHI@MIL,MIL,Kel'el Ware,REB,9.5,10.71,0.593,0.535,0.057,False,31.6,176.0,False,
-PHI@MIL,PHI,LeBron James,REB,6.5,6.27,0.433,0.017,0.416,False,29.9,155.0,False,
-PHI@MIL,MIL,Tyler Herro,REB,3.5,4.27,0.593,0.556,0.037,False,32.5,140.0,False,
-PHI@MIL,PHI,Tyrese Maxey,RA,8.5,8.52,0.474,0.448,0.026,False,33.3,155.0,False,
-PHI@MIL,MIL,Tyler Herro,RA,8.5,8.75,0.497,0.51,-0.013,False,32.5,140.0,False,
-PHI@MIL,PHI,LeBron James,RA,12.5,12.25,0.453,0.522,-0.069,False,29.9,155.0,False,
-PHI@MIL,PHI,Jaylen Brown,RA,9.5,8.82,0.391,0.48,-0.089,False,29.8,158.0,False,
-PHI@MIL,PHI,Joel Embiid,RA,11.5,11.73,0.495,0.532,-0.037,False,28.9,80.0,False,
-PHI@MIL,PHI,VJ Edgecombe,RA,8.5,9.0,0.531,0.545,-0.014,False,31.4,108.0,False,
-PHI@MIL,MIL,Ryan Rollins,AST,4.5,4.92,0.523,0.555,-0.031,False,30.5,160.0,False,
-PHI@MIL,MIL,A.J. Green,PTS,9.5,10.24,0.477,0.646,-0.169,False,28.7,185.0,False,
-PHI@MIL,MIL,Ryan Rollins,PTS,13.5,15.07,0.543,0.483,0.06,False,30.5,160.0,False,
-PHI@MIL,PHI,Dominick Barlow,PTS,6.5,6.18,0.392,0.458,-0.066,False,18.8,122.0,False,
-PHI@MIL,MIL,Kel'el Ware,PA,18.5,17.34,0.407,0.483,-0.076,False,31.6,176.0,False,
-PHI@MIL,MIL,Ryan Rollins,PA,18.5,19.99,0.533,0.494,0.039,False,30.5,160.0,False,
-PHI@MIL,MIL,A.J. Green,PA,11.5,12.17,0.485,0.515,-0.029,False,28.7,185.0,False,
-PHI@MIL,PHI,Anfernee Simons,PA,10.5,11.64,0.502,0.856,-0.355,False,20.8,159.0,False,
-PHI@MIL,MIL,Ryan Rollins,PR,16.5,19.48,0.612,0.516,0.096,False,30.5,160.0,False,
-PHI@MIL,PHI,Dominick Barlow,PR,9.5,10.22,0.478,0.527,-0.049,False,18.8,122.0,False,
-PHI@MIL,PHI,Anfernee Simons,PR,11.5,12.04,0.469,0.12,0.35,False,20.8,159.0,False,
-PHI@MIL,MIL,A.J. Green,PR,12.5,13.09,0.478,0.489,-0.011,False,28.7,185.0,False,
-PHI@MIL,MIL,Kel'el Ware,PRA,28.5,28.05,0.454,0.487,-0.033,False,31.6,176.0,False,
-PHI@MIL,PHI,Dominick Barlow,PRA,10.5,11.07,0.467,0.533,-0.066,False,18.8,122.0,False,
-PHI@MIL,MIL,Ryan Rollins,PRA,22.5,24.4,0.551,0.475,0.076,False,30.5,160.0,False,
-PHI@MIL,MIL,A.J. Green,PRA,14.5,15.02,0.475,0.496,-0.021,False,28.7,185.0,False,
-PHI@MIL,PHI,Anfernee Simons,PRA,12.5,13.51,0.492,0.822,-0.331,False,20.8,159.0,False,
-PHI@MIL,MIL,Ryan Rollins,REB,3.5,4.42,0.61,0.466,0.144,False,30.5,160.0,False,
-PHI@MIL,PHI,Dominick Barlow,REB,3.5,4.04,0.527,0.505,0.022,False,18.8,122.0,False,
-PHI@MIL,MIL,Kel'el Ware,RA,11.5,12.46,0.559,0.542,0.016,False,31.6,176.0,False,
-PHI@MIL,MIL,Ryan Rollins,RA,8.5,9.34,0.555,0.481,0.074,False,30.5,160.0,False,
-PHI@MIL,MIL,A.J. Green,RA,4.5,4.79,0.498,0.523,-0.024,False,28.7,185.0,False,
-PHI@MIL,PHI,Dominick Barlow,RA,4.5,4.89,0.497,0.509,-0.012,False,18.8,122.0,False,
-DAL@HOU,HOU,Fred VanVleet,AST,4.5,4.58,0.477,0.514,-0.036,False,27.0,87.0,False,
-DAL@HOU,DAL,Naji Marshall,AST,4.5,2.8,0.172,0.44,-0.268,False,25.9,170.0,False,
-DAL@HOU,DAL,Morez Johnson Jr.,AST,2.5,2.08,0.343,0.483,-0.141,False,29.5,30.0,False,
-DAL@HOU,DAL,Santi Aldama,AST,3.5,2.33,0.226,0.397,-0.171,False,27.0,130.0,False,
-DAL@HOU,HOU,Amen Thompson,AST,3.5,3.56,0.469,0.522,-0.053,False,32.6,181.0,False,
-DAL@HOU,HOU,Kevin Durant,AST,3.5,3.6,0.477,0.468,0.009,False,31.8,174.0,False,
-DAL@HOU,HOU,Alperen Sengun,AST,6.5,6.51,0.469,0.515,-0.046,False,32.7,179.0,False,
-DAL@HOU,HOU,Kevin Durant,PTS,20.5,20.26,0.458,0.51,-0.052,False,31.8,174.0,False,
-DAL@HOU,DAL,Naji Marshall,PTS,15.5,11.88,0.259,0.499,-0.24,False,25.9,170.0,False,
-DAL@HOU,HOU,Fred VanVleet,PTS,10.5,10.81,0.474,0.5,-0.026,False,27.0,87.0,False,
-DAL@HOU,HOU,Jabari Smith Jr,PTS,13.5,13.47,0.454,0.5,-0.046,False,29.6,166.0,False,
-DAL@HOU,HOU,Amen Thompson,PTS,15.5,15.8,0.483,0.498,-0.015,False,32.6,181.0,False,
-DAL@HOU,HOU,Tari Eason,PTS,8.5,9.56,0.499,0.519,-0.02,False,22.5,148.0,False,
-DAL@HOU,DAL,Santi Aldama,PTS,15.5,11.5,0.257,0.48,-0.224,False,27.0,130.0,False,
-DAL@HOU,DAL,Max Christie,PTS,11.5,9.1,0.305,0.515,-0.21,False,25.4,183.0,False,
-DAL@HOU,DAL,Morez Johnson Jr.,PTS,12.5,10.61,0.341,0.504,-0.163,False,29.5,30.0,False,
-DAL@HOU,DAL,Zaccharie Risacher,PTS,13.5,11.01,0.311,0.469,-0.158,False,28.8,173.0,False,
-DAL@HOU,HOU,Alperen Sengun,PTS,22.5,22.03,0.45,0.479,-0.029,False,32.7,179.0,False,
-DAL@HOU,DAL,Naji Marshall,PA,20.5,14.67,0.19,0.48,-0.29,False,25.9,170.0,False,
-DAL@HOU,DAL,Morez Johnson Jr.,PA,15.5,12.69,0.306,0.494,-0.188,False,29.5,30.0,False,
-DAL@HOU,HOU,Kevin Durant,PA,24.5,23.86,0.439,0.49,-0.051,False,31.8,174.0,False,
-DAL@HOU,HOU,Amen Thompson,PA,19.5,19.36,0.462,0.486,-0.024,False,32.6,181.0,False,
-DAL@HOU,DAL,Santi Aldama,PA,18.5,13.83,0.244,0.493,-0.25,False,27.0,130.0,False,
-DAL@HOU,HOU,Fred VanVleet,PA,15.5,15.39,0.455,0.483,-0.028,False,27.0,87.0,False,
-DAL@HOU,HOU,Alperen Sengun,PA,28.5,28.54,0.474,0.523,-0.05,False,32.7,179.0,False,
-DAL@HOU,DAL,Zaccharie Risacher,PR,18.5,15.22,0.295,0.49,-0.195,False,28.8,173.0,False,
-DAL@HOU,HOU,Jabari Smith Jr,PR,19.5,19.3,0.452,0.492,-0.04,False,29.6,166.0,False,
-DAL@HOU,DAL,Morez Johnson Jr.,PR,20.5,17.12,0.297,0.499,-0.202,False,29.5,30.0,False,
-DAL@HOU,HOU,Amen Thompson,PR,22.5,22.82,0.488,0.506,-0.018,False,32.6,181.0,False,
-DAL@HOU,HOU,Kevin Durant,PR,25.5,24.85,0.443,0.49,-0.047,False,31.8,174.0,False,
-DAL@HOU,HOU,Fred VanVleet,PR,12.5,13.28,0.505,0.517,-0.011,False,27.0,87.0,False,
-DAL@HOU,DAL,Santi Aldama,PR,21.5,16.33,0.242,0.506,-0.264,False,27.0,130.0,False,
-DAL@HOU,DAL,Max Christie,PR,15.5,11.62,0.245,0.499,-0.254,False,25.4,183.0,False,
-DAL@HOU,HOU,Tari Eason,PR,14.5,15.07,0.468,0.478,-0.01,False,22.5,148.0,False,
-DAL@HOU,HOU,Alperen Sengun,PR,30.5,31.26,0.511,0.52,-0.009,False,32.7,179.0,False,
-DAL@HOU,DAL,Naji Marshall,PR,19.5,14.72,0.228,0.489,-0.261,False,25.9,170.0,False,
-DAL@HOU,DAL,Zaccharie Risacher,PRA,20.5,16.41,0.264,0.484,-0.219,False,28.8,173.0,False,
-DAL@HOU,HOU,Jabari Smith Jr,PRA,21.5,20.76,0.427,0.478,-0.051,False,29.6,166.0,False,
-DAL@HOU,DAL,Morez Johnson Jr.,PRA,23.5,19.2,0.269,0.496,-0.227,False,29.5,30.0,False,
-DAL@HOU,HOU,Amen Thompson,PRA,26.5,26.39,0.468,0.497,-0.029,False,32.6,181.0,False,
-DAL@HOU,DAL,Santi Aldama,PRA,24.5,18.66,0.232,0.509,-0.277,False,27.0,130.0,False,
-DAL@HOU,HOU,Tari Eason,PRA,15.5,16.45,0.485,0.506,-0.021,False,22.5,148.0,False,
-DAL@HOU,DAL,Max Christie,PRA,17.5,12.99,0.224,0.481,-0.257,False,25.4,183.0,False,
-DAL@HOU,HOU,Fred VanVleet,PRA,17.5,17.86,0.485,0.511,-0.026,False,27.0,87.0,False,
-DAL@HOU,HOU,Alperen Sengun,PRA,37.5,37.77,0.488,0.512,-0.024,False,32.7,179.0,False,
-DAL@HOU,HOU,Kevin Durant,PRA,28.5,28.46,0.473,0.506,-0.033,False,31.8,174.0,False,
-DAL@HOU,DAL,Naji Marshall,PRA,23.5,17.52,0.2,0.507,-0.307,False,25.9,170.0,False,
-DAL@HOU,DAL,Zaccharie Risacher,REB,4.5,4.21,0.408,0.565,-0.157,False,28.8,173.0,False,
-DAL@HOU,DAL,Max Christie,REB,3.5,2.53,0.26,0.449,-0.189,False,25.4,183.0,False,
-DAL@HOU,DAL,Morez Johnson Jr.,REB,7.5,6.51,0.343,0.492,-0.149,False,29.5,30.0,False,
-DAL@HOU,HOU,Fred VanVleet,REB,2.5,2.47,0.433,0.46,-0.026,False,27.0,87.0,False,
-DAL@HOU,DAL,Santi Aldama,REB,6.5,4.83,0.246,0.442,-0.197,False,27.0,130.0,False,
-DAL@HOU,HOU,Jabari Smith Jr,REB,5.5,5.83,0.508,0.983,-0.475,False,29.6,166.0,False,
-DAL@HOU,HOU,Kevin Durant,REB,4.5,4.6,0.478,0.455,0.023,False,31.8,174.0,False,
-DAL@HOU,HOU,Amen Thompson,REB,6.5,7.02,0.536,0.545,-0.009,False,32.6,181.0,False,
-DAL@HOU,HOU,Tari Eason,REB,5.5,5.5,0.451,0.432,0.018,False,22.5,148.0,False,
-DAL@HOU,HOU,Alperen Sengun,REB,8.5,9.23,0.555,0.52,0.034,False,32.7,179.0,False,
-DAL@HOU,DAL,Naji Marshall,REB,3.5,2.85,0.324,0.48,-0.155,False,25.9,170.0,False,
-DAL@HOU,DAL,Morez Johnson Jr.,RA,10.5,8.59,0.28,0.462,-0.182,False,29.5,30.0,False,
-DAL@HOU,HOU,Amen Thompson,RA,10.5,10.59,0.483,0.966,-0.483,False,32.6,181.0,False,
-DAL@HOU,HOU,Kevin Durant,RA,7.5,8.2,0.556,0.531,0.025,False,31.8,174.0,False,
-DAL@HOU,HOU,Fred VanVleet,RA,7.5,7.05,0.412,0.456,-0.043,False,27.0,87.0,False,
-DAL@HOU,DAL,Santi Aldama,RA,9.5,7.16,0.235,0.469,-0.234,False,27.0,130.0,False,
-DAL@HOU,HOU,Alperen Sengun,RA,15.5,15.74,0.499,0.49,0.01,False,32.7,179.0,False,
-DAL@HOU,DAL,Naji Marshall,RA,7.5,5.65,0.235,0.518,-0.284,False,25.9,170.0,False,
-DAL@HOU,DAL,Max Christie,AST,1.5,1.36,0.387,0.589,-0.202,False,25.4,183.0,False,
-DAL@HOU,HOU,Jabari Smith Jr,AST,1.5,1.46,0.412,0.465,-0.053,False,29.6,166.0,False,
-DAL@HOU,HOU,Tari Eason,AST,1.5,1.38,0.385,0.447,-0.062,False,22.5,148.0,False,
-DAL@HOU,DAL,Zaccharie Risacher,AST,1.5,1.19,0.326,0.523,-0.197,False,28.8,173.0,False,
-DAL@HOU,HOU,Reed Sheppard,PA,11.5,12.15,0.472,0.523,-0.05,False,19.6,164.0,False,
-DAL@HOU,HOU,Tari Eason,PA,10.5,10.94,0.462,0.506,-0.044,False,22.5,148.0,False,
-DAL@HOU,HOU,Marcus Smart,PR,9.5,10.03,0.464,0.506,-0.042,False,21.5,123.0,False,
-DAL@HOU,HOU,Reed Sheppard,PR,11.5,11.77,0.452,0.487,-0.035,False,19.6,164.0,False,
-DAL@HOU,HOU,Marcus Smart,PRA,12.5,12.58,0.441,0.49,-0.049,False,21.5,123.0,False,
-DAL@HOU,HOU,Reed Sheppard,PRA,13.5,14.09,0.467,0.525,-0.058,False,19.6,164.0,False,
-DAL@HOU,DAL,Walter Clayton Jr.,PRA,17.5,12.25,0.186,0.483,-0.297,False,19.2,99.0,False,
-DAL@HOU,DAL,Zaccharie Risacher,RA,6.5,5.4,0.31,0.526,-0.216,False,28.8,173.0,False,
-DAL@HOU,DAL,Zaccharie Risacher,PA,15.5,12.2,0.276,0.467,-0.191,False,28.8,173.0,False,
-DAL@HOU,DAL,Walter Clayton Jr.,PA,14.5,10.56,0.225,0.526,-0.301,False,19.2,99.0,False,
-DAL@HOU,DAL,Max Christie,PA,13.5,10.46,0.276,0.474,-0.198,False,25.4,183.0,False,
-DAL@HOU,HOU,Marcus Smart,PA,9.5,10.14,0.472,0.538,-0.066,False,21.5,123.0,False,
-DAL@HOU,DAL,Walter Clayton Jr.,PR,12.5,9.02,0.236,0.525,-0.289,False,19.2,99.0,False,
-DAL@HOU,HOU,Jabari Smith Jr,RA,7.5,7.29,0.439,0.548,-0.109,False,29.6,166.0,False,
-DAL@HOU,HOU,Tari Eason,RA,6.5,6.89,0.491,0.528,-0.038,False,22.5,148.0,False,
-DAL@HOU,HOU,Jabari Smith Jr,PA,16.5,14.93,0.377,0.435,-0.058,False,29.6,166.0,False,
-DAL@HOU,DAL,Max Christie,RA,5.5,3.89,0.219,0.438,-0.219,False,25.4,183.0,False,
-DAL@HOU,DAL,Walter Clayton Jr.,AST,4.5,3.23,0.243,0.427,-0.184,False,19.2,99.0,False,
-DAL@HOU,HOU,Reed Sheppard,AST,2.5,2.32,0.395,0.461,-0.066,False,19.6,164.0,False,
-DAL@HOU,HOU,Marcus Smart,AST,2.5,2.55,0.441,0.52,-0.079,False,21.5,123.0,False,
-DAL@HOU,HOU,Marcus Smart,PTS,7.5,7.58,0.435,0.477,-0.043,False,21.5,123.0,False,
-DAL@HOU,HOU,Reed Sheppard,PTS,9.5,9.83,0.448,0.477,-0.03,False,19.6,164.0,False,
-DAL@HOU,DAL,Walter Clayton Jr.,PTS,10.5,7.32,0.236,0.506,-0.27,False,19.2,99.0,False,
-DAL@HOU,HOU,Marcus Smart,RA,4.5,5.0,0.51,0.559,-0.049,False,21.5,123.0,False,
-DAL@HOU,HOU,Reed Sheppard,RA,4.5,4.27,0.401,0.475,-0.074,False,19.6,164.0,False,
-BOS@UTAH,BOS,Derrick White,AST,5.5,5.12,0.406,0.515,-0.109,False,32.5,185.0,False,
-BOS@UTAH,BOS,Payton Pritchard,AST,5.5,4.55,0.308,0.463,-0.155,False,31.7,190.0,False,
-BOS@UTAH,BOS,Paul George,AST,4.5,3.62,0.307,0.479,-0.172,False,32.3,106.0,False,
-BOS@UTAH,BOS,Neemias Queta,AST,2.5,1.96,0.314,0.443,-0.129,False,23.9,167.0,False,
-BOS@UTAH,UTAH,Svi Mykhailiuk,AST,2.5,1.93,0.303,0.397,-0.095,False,25.8,116.0,False,
-BOS@UTAH,UTAH,Keyonte George,AST,7.5,7.16,0.428,0.508,-0.08,False,36.8,155.0,False,
-BOS@UTAH,UTAH,Cam Thomas,AST,2.5,2.53,0.447,0.567,-0.12,False,19.9,80.0,False,
-BOS@UTAH,BOS,Jayson Tatum,AST,7.5,6.16,0.288,0.438,-0.15,False,32.9,121.0,False,
-BOS@UTAH,UTAH,Brice Sensabaugh,AST,2.5,1.71,0.253,0.387,-0.134,False,25.2,179.0,False,
-BOS@UTAH,BOS,Neemias Queta,PTS,11.5,10.92,0.414,0.522,-0.108,False,23.9,167.0,False,
-BOS@UTAH,UTAH,Josh Okogie,PTS,5.5,4.88,0.376,0.504,-0.128,False,20.4,151.0,False,
-BOS@UTAH,UTAH,Svi Mykhailiuk,PTS,8.5,8.5,0.452,0.5,-0.048,False,25.8,116.0,False,
-BOS@UTAH,BOS,Derrick White,PTS,17.5,15.16,0.341,0.491,-0.15,False,32.5,185.0,False,
-BOS@UTAH,UTAH,Brice Sensabaugh,PTS,12.5,12.46,0.449,0.499,-0.05,False,25.2,179.0,False,
-BOS@UTAH,BOS,Payton Pritchard,PTS,18.5,16.2,0.348,0.503,-0.155,False,31.7,190.0,False,
-BOS@UTAH,UTAH,Lauri Markkanen,PTS,19.5,19.81,0.484,0.492,-0.008,False,35.1,107.0,False,
-BOS@UTAH,UTAH,Jaren Jackson Jr,PTS,12.5,12.26,0.444,0.485,-0.041,False,22.2,135.0,False,
-BOS@UTAH,UTAH,Cam Thomas,PTS,12.5,11.4,0.384,0.509,-0.125,False,19.9,80.0,False,
-BOS@UTAH,BOS,Paul George,PTS,21.5,19.09,0.354,0.51,-0.155,False,32.3,106.0,False,
-BOS@UTAH,UTAH,Keyonte George,PTS,18.5,19.64,0.525,0.496,0.029,False,36.8,155.0,False,
-BOS@UTAH,BOS,Jayson Tatum,PTS,27.5,26.98,0.451,0.488,-0.037,False,32.9,121.0,False,
-BOS@UTAH,BOS,Derrick White,PA,23.5,20.28,0.315,0.483,-0.168,False,32.5,185.0,False,
-BOS@UTAH,UTAH,Cam Thomas,PA,15.5,13.92,0.369,0.516,-0.146,False,19.9,80.0,False,
-BOS@UTAH,UTAH,Svi Mykhailiuk,PA,10.5,10.43,0.444,0.516,-0.071,False,25.8,116.0,False,
-BOS@UTAH,UTAH,Brice Sensabaugh,PA,14.5,14.17,0.435,0.519,-0.085,False,25.2,179.0,False,
-BOS@UTAH,BOS,Payton Pritchard,PA,24.5,20.75,0.294,0.48,-0.185,False,31.7,190.0,False,
-BOS@UTAH,BOS,Neemias Queta,PA,14.5,12.89,0.359,0.484,-0.125,False,23.9,167.0,False,
-BOS@UTAH,UTAH,Jaren Jackson Jr,PA,14.5,13.67,0.412,0.478,-0.066,False,22.2,135.0,False,
-BOS@UTAH,BOS,Jayson Tatum,PA,34.5,33.14,0.422,0.5,-0.078,False,32.9,121.0,False,
-BOS@UTAH,BOS,Paul George,PA,26.5,22.71,0.308,0.496,-0.188,False,32.3,106.0,False,
-BOS@UTAH,UTAH,Keyonte George,PA,26.5,26.79,0.486,0.498,-0.012,False,36.8,155.0,False,
-BOS@UTAH,UTAH,Josh Okogie,PR,9.5,8.21,0.34,0.492,-0.153,False,20.4,151.0,False,
-BOS@UTAH,BOS,Derrick White,PR,21.5,19.05,0.349,0.502,-0.153,False,32.5,185.0,False,
-BOS@UTAH,UTAH,Svi Mykhailiuk,PR,11.5,11.4,0.447,0.508,-0.061,False,25.8,116.0,False,
-BOS@UTAH,UTAH,Brice Sensabaugh,PR,16.5,16.74,0.472,0.517,-0.045,False,25.2,179.0,False,
-BOS@UTAH,BOS,Payton Pritchard,PR,22.5,19.45,0.32,0.486,-0.166,False,31.7,190.0,False,
-BOS@UTAH,UTAH,Keyonte George,PR,22.5,23.65,0.526,0.489,0.038,False,36.8,155.0,False,
-BOS@UTAH,UTAH,Lauri Markkanen,PR,26.5,26.95,0.493,0.484,0.009,False,35.1,107.0,False,
-BOS@UTAH,BOS,Neemias Queta,PR,20.5,18.46,0.356,0.508,-0.152,False,23.9,167.0,False,
-BOS@UTAH,UTAH,Cam Thomas,PR,15.5,13.55,0.345,0.482,-0.136,False,19.9,80.0,False,
-BOS@UTAH,BOS,Paul George,PR,27.5,24.16,0.331,0.079,0.252,False,32.3,106.0,False,
-BOS@UTAH,BOS,Jayson Tatum,PR,34.5,33.91,0.451,0.505,-0.053,False,32.9,121.0,False,
-BOS@UTAH,UTAH,Jaren Jackson Jr,PR,16.5,16.7,0.472,0.504,-0.032,False,22.2,135.0,False,
-BOS@UTAH,BOS,Paul George,PRA,31.5,27.78,0.324,0.507,-0.183,False,32.3,106.0,False,
-BOS@UTAH,UTAH,Josh Okogie,PRA,10.5,9.39,0.359,0.512,-0.153,False,20.4,151.0,False,
-BOS@UTAH,BOS,Derrick White,PRA,27.5,24.17,0.321,0.489,-0.168,False,32.5,185.0,False,
-BOS@UTAH,UTAH,Cam Thomas,PRA,18.5,16.07,0.332,0.49,-0.158,False,19.9,80.0,False,
-BOS@UTAH,BOS,Jayson Tatum,PRA,42.5,40.08,0.389,0.492,-0.103,False,32.9,121.0,False,
-BOS@UTAH,UTAH,Svi Mykhailiuk,PRA,13.5,13.33,0.444,0.519,-0.075,False,25.8,116.0,False,
-BOS@UTAH,UTAH,Brice Sensabaugh,PRA,19.5,18.45,0.411,0.481,-0.07,False,25.2,179.0,False,
-BOS@UTAH,BOS,Payton Pritchard,PRA,27.5,23.99,0.311,0.5,-0.189,False,31.7,190.0,False,
-BOS@UTAH,BOS,Neemias Queta,PRA,23.5,20.42,0.317,0.48,-0.162,False,23.9,167.0,False,
-BOS@UTAH,UTAH,Lauri Markkanen,PRA,27.5,28.64,0.521,0.519,0.001,False,35.1,107.0,False,
-BOS@UTAH,UTAH,Jaren Jackson Jr,PRA,18.5,18.1,0.444,0.496,-0.052,False,22.2,135.0,False,
-BOS@UTAH,UTAH,Keyonte George,PRA,29.5,30.8,0.529,0.526,0.003,False,36.8,155.0,False,
-BOS@UTAH,UTAH,Svi Mykhailiuk,REB,2.5,2.9,0.531,0.564,-0.033,False,25.8,116.0,False,
-BOS@UTAH,UTAH,Lauri Markkanen,REB,6.5,7.14,0.546,0.505,0.041,False,35.1,107.0,False,
-BOS@UTAH,BOS,Payton Pritchard,REB,3.5,3.25,0.402,0.453,-0.051,False,31.7,190.0,False,
-BOS@UTAH,BOS,Derrick White,REB,3.5,3.89,0.527,0.561,-0.033,False,32.5,185.0,False,
-BOS@UTAH,BOS,Neemias Queta,REB,8.5,7.53,0.353,0.499,-0.146,False,23.9,167.0,False,
-BOS@UTAH,BOS,Jayson Tatum,REB,7.5,6.93,0.395,0.472,-0.078,False,32.9,121.0,False,
-BOS@UTAH,BOS,Paul George,REB,5.5,5.07,0.399,0.431,-0.032,False,32.3,106.0,False,
-BOS@UTAH,UTAH,Jaren Jackson Jr,REB,4.5,4.44,0.443,0.453,-0.01,False,22.2,135.0,False,
-BOS@UTAH,UTAH,Josh Okogie,REB,3.5,3.33,0.417,0.495,-0.077,False,20.4,151.0,False,
-BOS@UTAH,UTAH,Keyonte George,REB,3.5,4.01,0.543,0.517,0.026,False,36.8,155.0,False,
-BOS@UTAH,UTAH,Cam Thomas,REB,2.5,2.15,0.36,0.444,-0.084,False,19.9,80.0,False,
-BOS@UTAH,UTAH,Brice Sensabaugh,REB,4.5,4.27,0.419,0.434,-0.016,False,25.2,179.0,False,
-BOS@UTAH,UTAH,Svi Mykhailiuk,RA,5.5,4.83,0.356,0.446,-0.09,False,25.8,116.0,False,
-BOS@UTAH,BOS,Derrick White,RA,9.5,9.01,0.418,0.523,-0.105,False,32.5,185.0,False,
-BOS@UTAH,UTAH,Brice Sensabaugh,RA,6.5,5.98,0.394,0.478,-0.084,False,25.2,179.0,False,
-BOS@UTAH,UTAH,Keyonte George,RA,11.5,11.16,0.442,0.493,-0.051,False,36.8,155.0,False,
-BOS@UTAH,BOS,Payton Pritchard,RA,8.5,7.8,0.381,0.52,-0.139,False,31.7,190.0,False,
-BOS@UTAH,BOS,Paul George,RA,9.5,8.69,0.38,0.509,-0.129,False,32.3,106.0,False,
-BOS@UTAH,BOS,Jayson Tatum,RA,14.5,13.1,0.347,0.498,-0.151,False,32.9,121.0,False,
-BOS@UTAH,UTAH,Cam Thomas,RA,5.5,4.68,0.337,0.473,-0.136,False,19.9,80.0,False,
-BOS@UTAH,BOS,Neemias Queta,RA,10.5,9.49,0.363,0.539,-0.176,False,23.9,167.0,False,
-BOS@UTAH,UTAH,Lauri Markkanen,AST,1.5,1.69,0.48,0.532,-0.053,False,35.1,107.0,False,
-BOS@UTAH,UTAH,Lauri Markkanen,PA,20.5,21.5,0.514,0.522,-0.008,False,35.1,107.0,False,
-BOS@UTAH,UTAH,Lauri Markkanen,RA,8.5,8.83,0.508,0.488,0.02,False,35.1,107.0,False,
-BOS@UTAH,BOS,Jordan Walsh,PTS,4.5,5.11,0.466,0.54,-0.074,False,15.3,150.0,False,
-BOS@UTAH,BOS,Mitchell Robinson,PTS,4.5,5.29,0.507,0.486,0.021,False,17.7,105.0,False,
-BOS@UTAH,BOS,Jordan Walsh,REB,3.5,3.01,0.359,0.452,-0.092,False,15.3,150.0,False,
-BOS@UTAH,BOS,Jordan Walsh,PRA,9.5,8.79,0.381,0.469,-0.088,False,15.3,150.0,False,
-BOS@UTAH,BOS,Mitchell Robinson,PR,11.5,11.52,0.45,0.506,-0.056,False,17.7,105.0,False,
-BOS@UTAH,BOS,Mitchell Robinson,PRA,12.5,12.23,0.43,0.251,0.179,False,17.7,105.0,False,
-BOS@UTAH,BOS,Mitchell Robinson,RA,7.5,6.94,0.394,0.523,-0.128,False,17.7,105.0,False,
-BOS@UTAH,UTAH,Mo Bamba,PTS,5.5,4.1,0.302,0.37,-0.068,False,15.4,56.0,False,
-BOS@UTAH,UTAH,Mo Bamba,PR,12.5,9.34,0.263,0.5,-0.237,False,15.4,56.0,False,
-BOS@UTAH,UTAH,Mo Bamba,PRA,12.5,10.01,0.306,0.5,-0.194,False,15.4,56.0,False,
-BOS@UTAH,UTAH,Mo Bamba,REB,6.5,5.24,0.317,0.5,-0.183,False,15.4,56.0,False,
-BOS@UTAH,BOS,Mitchell Robinson,REB,6.5,6.23,0.422,0.068,0.353,False,17.7,105.0,False,
-BOS@UTAH,UTAH,Jaren Jackson Jr,RA,5.5,5.84,0.506,0.557,-0.05,False,22.2,135.0,False,
-BOS@UTAH,BOS,Jordan Walsh,RA,4.5,3.68,0.319,0.43,-0.111,False,15.3,150.0,False,
+game,player,stat,line,note,team,mean,p_over,mkt_over,edge,pp,exp_min,games,new_team
+SA@WSH,Carlton Carrington,AST,2.5,not modeled,,,,,,,,,
+SA@WSH,Trae Young,AST,7.5,,WSH,8.53,0.602,0.52,0.082,False,30.7,127.0,False
+SA@WSH,AJ Dybantsa,AST,3.5,,WSH,2.79,0.313,0.424,-0.112,False,32.1,30.0,False
+SA@WSH,Devin Vassell,AST,3.5,,SA,3.93,0.536,0.437,0.1,False,34.6,166.0,False
+SA@WSH,Dylan Harper,AST,6.5,,SA,7.48,0.604,0.564,0.04,False,36.9,100.0,False
+SA@WSH,Victor Wembanyama,AST,2.5,,SA,3.68,0.681,0.572,0.109,False,34.3,146.0,False
+SA@WSH,Carter Bryant,PTS,9.5,,SA,8.52,0.375,0.49,-0.115,False,25.7,107.0,False
+SA@WSH,Tobias Harris,PTS,11.5,,SA,12.09,0.497,0.51,-0.013,False,27.5,145.0,False
+SA@WSH,Alex Sarr,PTS,13.5,,WSH,11.89,0.363,0.495,-0.131,False,29.1,148.0,False
+SA@WSH,Carlton Carrington,PTS,6.5,not modeled,,,,,,,,,
+SA@WSH,Dylan Harper,PTS,21.5,,SA,21.19,0.459,0.479,-0.019,False,36.9,100.0,False
+SA@WSH,Tre Johnson,PTS,11.5,,WSH,9.74,0.347,0.483,-0.136,False,22.0,91.0,False
+SA@WSH,Will Riley,PTS,10.5,,WSH,8.86,0.339,0.474,-0.135,False,24.3,104.0,False
+SA@WSH,AJ Dybantsa,PTS,17.5,,WSH,15.88,0.375,0.521,-0.146,False,32.1,30.0,False
+SA@WSH,Bilal Coulibaly,PTS,7.5,,WSH,7.44,0.442,0.51,-0.068,False,25.7,148.0,False
+SA@WSH,Devin Vassell,PTS,13.5,,SA,13.78,0.479,0.489,-0.01,False,34.6,166.0,False
+SA@WSH,Trae Young,PTS,17.5,,WSH,15.86,0.38,0.518,-0.138,False,30.7,127.0,False
+SA@WSH,Victor Wembanyama,PTS,30.5,,SA,33.9,0.625,0.481,0.144,False,34.3,146.0,False
+SA@WSH,Tobias Harris,PA,13.5,,SA,14.74,0.538,0.519,0.019,False,27.5,145.0,False
+SA@WSH,Devin Vassell,PA,16.5,,SA,17.71,0.528,0.513,0.016,False,34.6,166.0,False
+SA@WSH,Dylan Harper,PA,28.5,,SA,28.67,0.483,0.491,-0.009,False,36.9,100.0,False
+SA@WSH,Carlton Carrington,PA,8.5,not modeled,,,,,,,,,
+SA@WSH,Trae Young,PA,25.5,,WSH,24.39,0.42,0.514,-0.094,False,30.7,127.0,False
+SA@WSH,Victor Wembanyama,PA,33.5,,SA,37.58,0.647,0.491,0.156,False,34.3,146.0,False
+SA@WSH,Alex Sarr,PA,15.5,,WSH,13.61,0.354,0.492,-0.138,False,29.1,148.0,False
+SA@WSH,AJ Dybantsa,PA,21.5,,WSH,18.66,0.327,0.482,-0.155,False,32.1,30.0,False
+SA@WSH,Tobias Harris,PR,18.5,,SA,17.83,0.424,0.483,-0.059,False,27.5,145.0,False
+SA@WSH,Carlton Carrington,PR,8.5,not modeled,,,,,,,,,
+SA@WSH,Dylan Harper,PR,26.5,,SA,26.68,0.483,0.493,-0.01,False,36.9,100.0,False
+SA@WSH,Carter Bryant,PR,14.5,,SA,12.62,0.348,0.526,-0.179,False,25.7,107.0,False
+SA@WSH,Devin Vassell,PR,17.5,,SA,18.04,0.498,0.5,-0.002,False,34.6,166.0,False
+SA@WSH,Will Riley,PR,13.5,,WSH,11.5,0.335,0.479,-0.143,False,24.3,104.0,False
+SA@WSH,Tre Johnson,PR,13.5,,WSH,11.91,0.364,0.517,-0.154,False,22.0,91.0,False
+SA@WSH,Victor Wembanyama,PR,42.5,,SA,46.41,0.638,0.485,0.153,False,34.3,146.0,False
+SA@WSH,Bilal Coulibaly,PR,11.5,,WSH,10.97,0.419,0.52,-0.102,False,25.7,148.0,False
+SA@WSH,AJ Dybantsa,PR,24.5,,WSH,22.08,0.356,0.506,-0.15,False,32.1,30.0,False
+SA@WSH,Trae Young,PR,20.5,,WSH,18.36,0.36,0.51,-0.15,False,30.7,127.0,False
+SA@WSH,Alex Sarr,PR,20.5,,WSH,18.43,0.36,0.504,-0.144,False,29.1,148.0,False
+SA@WSH,Victor Wembanyama,PRA,45.5,,SA,50.1,0.655,0.49,0.165,False,34.3,146.0,False
+SA@WSH,AJ Dybantsa,PRA,28.5,,WSH,24.87,0.312,0.481,-0.169,False,32.1,30.0,False
+SA@WSH,Tobias Harris,PRA,20.5,,SA,20.48,0.467,0.49,-0.024,False,27.5,145.0,False
+SA@WSH,Devin Vassell,PRA,20.5,,SA,21.97,0.542,0.509,0.033,False,34.6,166.0,False
+SA@WSH,Trae Young,PRA,28.5,,WSH,26.89,0.404,0.51,-0.107,False,30.7,127.0,False
+SA@WSH,Carlton Carrington,PRA,11.5,not modeled,,,,,,,,,
+SA@WSH,Dylan Harper,PRA,33.5,,SA,34.16,0.506,0.509,-0.003,False,36.9,100.0,False
+SA@WSH,Alex Sarr,PRA,22.5,,WSH,20.15,0.351,0.491,-0.14,False,29.1,148.0,False
+SA@WSH,Carlton Carrington,REB,2.5,not modeled,,,,,,,,,
+SA@WSH,Dylan Harper,REB,5.5,,SA,5.49,0.462,0.439,0.023,False,36.9,100.0,False
+SA@WSH,AJ Dybantsa,REB,6.5,,WSH,6.21,0.423,0.5,-0.077,False,32.1,30.0,False
+SA@WSH,Carter Bryant,REB,5.5,,SA,4.11,0.249,0.454,-0.206,False,25.7,107.0,False
+SA@WSH,Tobias Harris,REB,6.5,,SA,5.74,0.36,0.464,-0.104,False,27.5,145.0,False
+SA@WSH,Tre Johnson,REB,2.5,,WSH,2.18,0.367,0.46,-0.093,False,22.0,91.0,False
+SA@WSH,Devin Vassell,REB,3.5,,SA,4.26,0.592,0.551,0.042,False,34.6,166.0,False
+SA@WSH,Trae Young,REB,2.5,,WSH,2.5,0.445,0.519,-0.074,False,30.7,127.0,False
+SA@WSH,Alex Sarr,REB,6.5,,WSH,6.54,0.471,0.552,-0.081,False,29.1,148.0,False
+SA@WSH,Bilal Coulibaly,REB,3.5,,WSH,3.53,0.456,0.525,-0.069,False,25.7,148.0,False
+SA@WSH,Will Riley,REB,2.5,,WSH,2.64,0.465,0.547,-0.082,False,24.3,104.0,False
+SA@WSH,Victor Wembanyama,REB,11.5,,SA,12.51,0.585,0.516,0.069,False,34.3,146.0,False
+SA@WSH,Dylan Harper,RA,12.5,,SA,12.97,0.522,0.487,0.036,False,36.9,100.0,False
+SA@WSH,Devin Vassell,RA,7.5,,SA,8.19,0.558,0.462,0.095,False,34.6,166.0,False
+SA@WSH,Carlton Carrington,RA,4.5,not modeled,,,,,,,,,
+SA@WSH,AJ Dybantsa,RA,9.5,,WSH,8.99,0.415,0.952,-0.536,False,32.1,30.0,False
+SA@WSH,Victor Wembanyama,RA,14.5,,SA,16.2,0.636,0.511,0.125,False,34.3,146.0,False
+SA@WSH,Trae Young,RA,10.5,,WSH,11.03,0.531,0.492,0.039,False,30.7,127.0,False
+SA@WSH,Stephon Castle,AST,9.5,not modeled,,,,,,,,,
+SA@WSH,Alex Sarr,AST,1.5,,WSH,1.72,0.494,0.413,0.081,False,29.1,148.0,False
+SA@WSH,Bilal Coulibaly,AST,3.5,,WSH,1.42,0.074,0.336,-0.262,False,25.7,148.0,False
+SA@WSH,Tobias Harris,AST,2.5,,SA,2.65,0.476,0.491,-0.015,False,27.5,145.0,False
+SA@WSH,Stephon Castle,PTS,19.5,not modeled,,,,,,,,,
+SA@WSH,Julian Champagnie,PTS,9.5,not modeled,,,,,,,,,
+SA@WSH,Stephon Castle,REB,7.5,not modeled,,,,,,,,,
+SA@WSH,Julian Champagnie,REB,5.5,not modeled,,,,,,,,,
+SA@WSH,Bilal Coulibaly,PA,9.5,,WSH,8.86,0.405,0.455,-0.05,False,25.7,148.0,False
+SA@WSH,Tre Johnson,PA,12.5,,WSH,11.16,0.375,0.856,-0.481,False,22.0,91.0,False
+SA@WSH,Will Riley,PA,11.5,,WSH,10.46,0.382,0.5,-0.118,False,24.3,104.0,False
+SA@WSH,Bilal Coulibaly,PRA,14.5,,WSH,12.39,0.32,0.5,-0.18,False,25.7,148.0,False
+SA@WSH,Tre Johnson,PRA,15.5,,WSH,13.34,0.34,0.833,-0.494,False,22.0,91.0,False
+SA@WSH,Will Riley,PRA,15.5,,WSH,13.1,0.325,0.5,-0.175,False,24.3,104.0,False
+SA@WSH,Alex Sarr,RA,8.5,,WSH,8.26,0.441,0.94,-0.499,False,29.1,148.0,False
+SA@WSH,Bilal Coulibaly,RA,5.5,,WSH,4.95,0.374,0.533,-0.159,False,25.7,148.0,False
+SA@WSH,Carter Bryant,PA,10.5,,SA,10.2,0.432,0.534,-0.102,False,25.7,107.0,False
+SA@WSH,Carter Bryant,PRA,15.5,,SA,14.31,0.392,0.531,-0.139,False,25.7,107.0,False
+SA@WSH,Tre Johnson,RA,4.5,,WSH,3.6,0.307,0.443,-0.137,False,22.0,91.0,False
+SA@WSH,Carter Bryant,RA,6.5,,SA,5.79,0.368,0.539,-0.172,False,25.7,107.0,False
+SA@WSH,Will Riley,RA,4.5,,WSH,4.24,0.41,0.562,-0.153,False,24.3,104.0,False
+SA@WSH,Tobias Harris,RA,7.5,,SA,8.39,0.581,0.561,0.02,False,27.5,145.0,False
+SA@WSH,Stephon Castle,PA,24.5,not modeled,,,,,,,,,
+SA@WSH,Stephon Castle,PR,24.5,not modeled,,,,,,,,,
+SA@WSH,Julian Champagnie,PR,16.5,not modeled,,,,,,,,,
+SA@WSH,Stephon Castle,PRA,31.5,not modeled,,,,,,,,,
+SA@WSH,Stephon Castle,RA,12.5,not modeled,,,,,,,,,
+ORL@DET,Jalen Suggs,AST,4.5,,ORL,4.9,0.526,0.568,-0.042,False,29.7,117.0,False
+ORL@DET,Ausar Thompson,AST,5.5,,DET,5.44,0.457,0.452,0.006,False,30.4,164.0,False
+ORL@DET,Kevin Porter Jr.,AST,2.5,,ORL,3.14,0.575,0.586,-0.012,False,19.5,127.0,False
+ORL@DET,Daniss Jenkins,AST,4.5,,DET,5.0,0.549,0.51,0.039,False,31.4,111.0,False
+ORL@DET,Nikola Vucevic,AST,2.5,,ORL,2.19,0.369,0.425,-0.057,False,24.5,167.0,False
+ORL@DET,Desmond Bane,AST,3.5,,ORL,3.12,0.379,0.416,-0.037,False,34.8,183.0,False
+ORL@DET,Duncan Robinson,AST,2.5,,DET,2.19,0.372,0.396,-0.024,False,29.2,177.0,False
+ORL@DET,Anthony Black,AST,4.5,,ORL,4.03,0.38,0.428,-0.048,False,31.3,171.0,False
+ORL@DET,Isaiah Joe,AST,2.5,,DET,2.9,0.538,0.566,-0.028,False,29.3,168.0,False
+ORL@DET,Kevin Huerter,AST,3.5,,DET,3.23,0.398,0.405,-0.007,False,27.0,170.0,False
+ORL@DET,Wendell Carter Jr,PTS,10.5,,ORL,11.05,0.495,0.473,0.022,False,30.4,178.0,False
+ORL@DET,Ausar Thompson,PTS,10.5,,DET,12.04,0.566,0.511,0.055,False,30.4,164.0,False
+ORL@DET,Kevin Huerter,PTS,8.5,,DET,10.38,0.58,0.528,0.052,False,27.0,170.0,False
+ORL@DET,Jalen Suggs,PTS,13.5,,ORL,13.56,0.463,0.48,-0.017,False,29.7,117.0,False
+ORL@DET,Kevin Porter Jr.,PTS,11.5,,ORL,11.08,0.422,0.493,-0.072,False,19.5,127.0,False
+ORL@DET,Anthony Black,PTS,12.5,,ORL,13.98,0.552,0.499,0.053,False,31.3,171.0,False
+ORL@DET,Paul Reed Jr,PTS,9.5,not modeled,,,,,,,,,
+ORL@DET,Nikola Vucevic,PTS,9.5,,ORL,9.47,0.441,0.482,-0.041,False,24.5,167.0,False
+ORL@DET,Tristan da Silva,PTS,12.5,,ORL,12.29,0.442,0.492,-0.05,False,33.0,182.0,False
+ORL@DET,Duncan Robinson,PTS,13.5,,DET,13.45,0.46,0.48,-0.02,False,29.2,177.0,False
+ORL@DET,Jalen Duren,PTS,11.5,,DET,12.02,0.484,0.51,-0.026,False,18.0,152.0,False
+ORL@DET,Daniss Jenkins,PTS,13.5,,DET,14.39,0.512,0.51,0.002,False,31.4,111.0,False
+ORL@DET,Desmond Bane,PTS,18.5,,ORL,18.52,0.469,0.498,-0.029,False,34.8,183.0,False
+ORL@DET,Isaiah Joe,PTS,15.5,,DET,14.85,0.428,0.487,-0.059,False,29.3,168.0,False
+ORL@DET,Kevin Huerter,PA,12.5,,DET,13.61,0.528,0.486,0.042,False,27.0,170.0,False
+ORL@DET,Kevin Porter Jr.,PA,14.5,,ORL,14.21,0.436,0.516,-0.08,False,19.5,127.0,False
+ORL@DET,Ausar Thompson,PA,16.5,,DET,17.49,0.526,0.49,0.036,False,30.4,164.0,False
+ORL@DET,Wendell Carter Jr,PA,11.5,,ORL,12.56,0.527,0.532,-0.005,False,30.4,178.0,False
+ORL@DET,Desmond Bane,PA,21.5,,ORL,21.64,0.48,0.517,-0.037,False,34.8,183.0,False
+ORL@DET,Daniss Jenkins,PA,18.5,,DET,19.4,0.515,0.5,0.015,False,31.4,111.0,False
+ORL@DET,Isaiah Joe,PA,18.5,,DET,17.75,0.428,0.491,-0.063,False,29.3,168.0,False
+ORL@DET,Jalen Duren,PA,13.5,,DET,13.5,0.453,0.494,-0.041,False,18.0,152.0,False
+ORL@DET,Anthony Black,PA,16.5,,ORL,18.01,0.55,0.523,0.027,False,31.3,171.0,False
+ORL@DET,Duncan Robinson,PA,15.5,,DET,15.64,0.471,0.5,-0.029,False,29.2,177.0,False
+ORL@DET,Jalen Suggs,PA,18.5,,ORL,18.46,0.459,0.494,-0.035,False,29.7,117.0,False
+ORL@DET,Nikola Vucevic,PA,11.5,,ORL,11.66,0.454,0.51,-0.056,False,24.5,167.0,False
+ORL@DET,Ausar Thompson,PR,18.5,,DET,19.58,0.535,0.506,0.029,False,30.4,164.0,False
+ORL@DET,Kevin Porter Jr.,PR,14.5,,ORL,14.51,0.453,0.5,-0.047,False,19.5,127.0,False
+ORL@DET,Kevin Huerter,PR,12.5,,DET,13.6,0.526,0.469,0.058,False,27.0,170.0,False
+ORL@DET,Isaiah Joe,PR,18.5,,DET,17.7,0.427,0.488,-0.061,False,29.3,168.0,False
+ORL@DET,Anthony Black,PR,16.5,,ORL,18.93,0.602,0.52,0.082,False,31.3,171.0,False
+ORL@DET,Wendell Carter Jr,PR,17.5,,ORL,19.41,0.579,0.508,0.071,False,30.4,178.0,False
+ORL@DET,Paul Reed Jr,PR,15.5,not modeled,,,,,,,,,
+ORL@DET,Tristan da Silva,PR,16.5,,ORL,16.88,0.485,0.492,-0.008,False,33.0,182.0,False
+ORL@DET,Nikola Vucevic,PR,16.5,,ORL,17.04,0.482,0.499,-0.017,False,24.5,167.0,False
+ORL@DET,Duncan Robinson,PR,15.5,,DET,15.95,0.49,0.506,-0.017,False,29.2,177.0,False
+ORL@DET,Jalen Duren,PR,18.5,,DET,18.32,0.456,0.52,-0.064,False,18.0,152.0,False
+ORL@DET,Daniss Jenkins,PR,17.5,,DET,17.55,0.469,0.481,-0.012,False,31.4,111.0,False
+ORL@DET,Desmond Bane,PR,21.5,,ORL,22.34,0.513,0.519,-0.006,False,34.8,183.0,False
+ORL@DET,Jalen Suggs,PR,17.5,,ORL,18.52,0.52,0.489,0.032,False,29.7,117.0,False
+ORL@DET,Kevin Porter Jr.,PRA,17.5,,ORL,17.65,0.463,0.507,-0.044,False,19.5,127.0,False
+ORL@DET,Ausar Thompson,PRA,24.5,,DET,25.02,0.5,0.474,0.025,False,30.4,164.0,False
+ORL@DET,Kevin Huerter,PRA,15.5,,DET,16.83,0.54,0.486,0.054,False,27.0,170.0,False
+ORL@DET,Isaiah Joe,PRA,21.5,,DET,20.6,0.429,0.487,-0.058,False,29.3,168.0,False
+ORL@DET,Daniss Jenkins,PRA,21.5,,DET,22.55,0.525,0.498,0.027,False,31.4,111.0,False
+ORL@DET,Desmond Bane,PRA,25.5,,ORL,25.47,0.473,0.487,-0.014,False,34.8,183.0,False
+ORL@DET,Wendell Carter Jr,PRA,19.5,,ORL,20.92,0.55,0.49,0.06,False,30.4,178.0,False
+ORL@DET,Anthony Black,PRA,21.5,,ORL,22.96,0.545,0.481,0.064,False,31.3,171.0,False
+ORL@DET,Nikola Vucevic,PRA,18.5,,ORL,19.23,0.49,0.517,-0.027,False,24.5,167.0,False
+ORL@DET,Duncan Robinson,PRA,17.5,,DET,18.14,0.497,0.506,-0.009,False,29.2,177.0,False
+ORL@DET,Jalen Duren,PRA,20.5,,DET,19.81,0.435,0.504,-0.069,False,18.0,152.0,False
+ORL@DET,Jalen Suggs,PRA,22.5,,ORL,23.42,0.512,0.5,0.012,False,29.7,117.0,False
+ORL@DET,Wendell Carter Jr,REB,7.5,,ORL,8.36,0.567,0.466,0.101,False,30.4,178.0,False
+ORL@DET,Tristan da Silva,REB,3.5,,ORL,4.59,0.638,0.553,0.085,False,33.0,182.0,False
+ORL@DET,Kevin Huerter,REB,2.5,,DET,3.22,0.592,0.569,0.023,False,27.0,170.0,False
+ORL@DET,Nikola Vucevic,REB,6.5,,ORL,7.56,0.582,0.556,0.026,False,24.5,167.0,False
+ORL@DET,Duncan Robinson,REB,2.5,,DET,2.5,0.446,0.432,0.014,False,29.2,177.0,False
+ORL@DET,Desmond Bane,REB,3.5,,ORL,3.83,0.511,0.423,0.089,False,34.8,183.0,False
+ORL@DET,Isaiah Joe,REB,2.5,,DET,2.85,0.517,0.554,-0.036,False,29.3,168.0,False
+ORL@DET,Ausar Thompson,REB,7.5,,DET,7.53,0.477,0.469,0.007,False,30.4,164.0,False
+ORL@DET,Jalen Duren,REB,7.5,,DET,6.31,0.331,0.442,-0.111,False,18.0,152.0,False
+ORL@DET,Kevin Porter Jr.,REB,2.5,,ORL,3.43,0.616,0.559,0.057,False,19.5,127.0,False
+ORL@DET,Daniss Jenkins,REB,3.5,,DET,3.15,0.384,0.406,-0.022,False,31.4,111.0,False
+ORL@DET,Jalen Suggs,REB,4.5,,ORL,4.96,0.531,0.034,0.497,False,29.7,117.0,False
+ORL@DET,Anthony Black,REB,4.5,,ORL,4.95,0.527,0.42,0.107,False,31.3,171.0,False
+ORL@DET,Paul Reed Jr,REB,5.5,not modeled,,,,,,,,,
+ORL@DET,Isaiah Joe,RA,5.5,,DET,5.75,0.502,0.527,-0.026,False,29.3,168.0,False
+ORL@DET,Kevin Porter Jr.,RA,5.5,,ORL,6.57,0.585,0.555,0.031,False,19.5,127.0,False
+ORL@DET,Ausar Thompson,RA,12.5,,DET,12.98,0.522,0.966,-0.445,False,30.4,164.0,False
+ORL@DET,Anthony Black,RA,8.5,,ORL,8.98,0.525,0.469,0.056,False,31.3,171.0,False
+ORL@DET,Kevin Huerter,RA,6.5,,DET,6.45,0.461,0.438,0.023,False,27.0,170.0,False
+ORL@DET,Nikola Vucevic,RA,9.5,,ORL,9.75,0.487,0.48,0.007,False,24.5,167.0,False
+ORL@DET,Duncan Robinson,RA,4.5,,DET,4.69,0.492,0.492,0.0,False,29.2,177.0,False
+ORL@DET,Daniss Jenkins,RA,7.5,,DET,8.16,0.553,0.537,0.017,False,31.4,111.0,False
+ORL@DET,Jalen Suggs,RA,9.5,,ORL,9.86,0.515,0.492,0.023,False,29.7,117.0,False
+ORL@DET,Desmond Bane,RA,6.5,,ORL,6.95,0.524,0.492,0.032,False,34.8,183.0,False
+ORL@DET,Wendell Carter Jr,AST,1.5,,ORL,1.5,0.427,0.519,-0.092,False,30.4,178.0,False
+ORL@DET,Wendell Carter Jr,RA,8.5,,ORL,9.86,0.616,0.546,0.07,False,30.4,178.0,False
+ORL@DET,Jalen Duren,AST,1.5,,DET,1.48,0.408,0.502,-0.094,False,18.0,152.0,False
+ORL@DET,Jalen Duren,RA,8.5,,DET,7.79,0.391,0.5,-0.109,False,18.0,152.0,False
+ORL@DET,Tristan da Silva,PRA,18.5,,ORL,18.42,0.459,0.036,0.423,False,33.0,182.0,False
+ORL@DET,Ron Holland,PA,9.5,not modeled,,,,,,,,,
+ORL@DET,Tristan da Silva,PA,14.5,,ORL,13.83,0.419,0.491,-0.072,False,33.0,182.0,False
+ORL@DET,Paul Reed Jr,PA,11.5,not modeled,,,,,,,,,
+ORL@DET,Ron Holland,PR,11.5,not modeled,,,,,,,,,
+ORL@DET,Ron Holland,PRA,13.5,not modeled,,,,,,,,,
+ORL@DET,Paul Reed Jr,PRA,17.5,not modeled,,,,,,,,,
+ORL@DET,Ron Holland,REB,3.5,not modeled,,,,,,,,,
+ORL@DET,Paul Reed Jr,RA,7.5,not modeled,,,,,,,,,
+ORL@DET,Tristan da Silva,RA,5.5,,ORL,6.13,0.551,0.88,-0.33,False,33.0,182.0,False
+ORL@DET,Ron Holland,RA,5.5,not modeled,,,,,,,,,
+ORL@DET,Ron Holland,PTS,7.5,not modeled,,,,,,,,,
+LAC@TOR,Immanuel Quickley,AST,7.5,,TOR,6.98,0.398,0.447,-0.048,False,31.1,132.0,False
+LAC@TOR,Keaton Wagler,AST,2.5,,LAC,3.09,0.577,0.771,-0.194,False,25.9,32.0,False
+LAC@TOR,Brandon Ingram,AST,3.5,,LAC,3.51,0.452,0.469,-0.018,False,28.9,111.0,False
+LAC@TOR,R.J. Barrett,AST,4.5,,TOR,4.07,0.384,0.51,-0.126,False,32.6,139.0,False
+LAC@TOR,Collin Murray-Boyles,AST,3.5,,TOR,2.58,0.267,0.423,-0.156,False,28.6,84.0,False
+LAC@TOR,Kobe Sanders,AST,1.5,,LAC,2.08,0.587,0.592,-0.004,False,25.8,100.0,False
+LAC@TOR,Aaron Gordon,AST,2.5,,LAC,2.72,0.493,0.556,-0.063,False,27.3,116.0,False
+LAC@TOR,R.J. Barrett,PTS,23.5,,TOR,23.33,0.466,0.482,-0.015,False,32.6,139.0,False
+LAC@TOR,Kobe Sanders,PTS,8.5,,LAC,8.7,0.466,0.497,-0.031,False,25.8,100.0,False
+LAC@TOR,Keaton Wagler,PTS,15.5,,LAC,15.7,0.476,0.495,-0.018,False,25.9,32.0,False
+LAC@TOR,Collin Murray-Boyles,PTS,15.5,,TOR,14.28,0.395,0.48,-0.085,False,28.6,84.0,False
+LAC@TOR,Jakob Poeltl,PTS,12.5,,TOR,12.85,0.469,0.469,-0.0,False,26.0,131.0,False
+LAC@TOR,Aaron Gordon,PTS,13.5,,LAC,12.46,0.394,0.504,-0.111,False,27.3,116.0,False
+LAC@TOR,Brandon Ingram,PTS,17.5,,LAC,17.62,0.468,0.502,-0.035,False,28.9,111.0,False
+LAC@TOR,Brook Lopez,PTS,10.5,,LAC,11.7,0.533,0.509,0.024,False,24.9,189.0,False
+LAC@TOR,Immanuel Quickley,PTS,17.5,,TOR,18.56,0.526,0.521,0.005,False,31.1,132.0,False
+LAC@TOR,Ja'Kobe Walter,PTS,12.5,,TOR,11.7,0.407,0.493,-0.086,False,31.1,157.0,False
+LAC@TOR,Kobe Sanders,PA,10.5,,LAC,10.78,0.472,0.504,-0.032,False,25.8,100.0,False
+LAC@TOR,R.J. Barrett,PA,28.5,,TOR,27.4,0.426,0.482,-0.056,False,32.6,139.0,False
+LAC@TOR,Keaton Wagler,PA,17.5,,LAC,18.79,0.536,0.932,-0.396,False,25.9,32.0,False
+LAC@TOR,Collin Murray-Boyles,PA,18.5,,TOR,16.86,0.378,0.504,-0.126,False,28.6,84.0,False
+LAC@TOR,Brandon Ingram,PA,21.5,,LAC,21.13,0.448,0.475,-0.027,False,28.9,111.0,False
+LAC@TOR,Aaron Gordon,PA,16.5,,LAC,15.19,0.387,0.519,-0.132,False,27.3,116.0,False
+LAC@TOR,Immanuel Quickley,PA,25.5,,TOR,25.54,0.477,0.492,-0.015,False,31.1,132.0,False
+LAC@TOR,Jakob Poeltl,PR,20.5,,TOR,20.59,0.458,0.497,-0.04,False,26.0,131.0,False
+LAC@TOR,Kobe Sanders,PR,11.5,,LAC,11.29,0.44,0.503,-0.063,False,25.8,100.0,False
+LAC@TOR,Collin Murray-Boyles,PR,22.5,,TOR,21.27,0.41,0.5,-0.09,False,28.6,84.0,False
+LAC@TOR,Keaton Wagler,PR,19.5,,LAC,19.36,0.459,0.098,0.361,False,25.9,32.0,False
+LAC@TOR,Brandon Ingram,PR,22.5,,LAC,21.88,0.441,0.48,-0.039,False,28.9,111.0,False
+LAC@TOR,Brook Lopez,PR,15.5,,LAC,16.51,0.519,0.506,0.013,False,24.9,189.0,False
+LAC@TOR,Aaron Gordon,PR,19.5,,LAC,17.42,0.353,0.505,-0.152,False,27.3,116.0,False
+LAC@TOR,R.J. Barrett,PR,28.5,,TOR,29.39,0.517,0.525,-0.008,False,32.6,139.0,False
+LAC@TOR,Immanuel Quickley,PR,21.5,,TOR,22.53,0.522,0.508,0.014,False,31.1,132.0,False
+LAC@TOR,Ja'Kobe Walter,PR,16.5,,TOR,15.51,0.406,0.499,-0.093,False,31.1,157.0,False
+LAC@TOR,Keaton Wagler,PRA,22.5,,LAC,22.45,0.466,0.476,-0.01,False,25.9,32.0,False
+LAC@TOR,Kobe Sanders,PRA,13.5,,LAC,13.37,0.45,0.505,-0.055,False,25.8,100.0,False
+LAC@TOR,Jakob Poeltl,PRA,22.5,,TOR,22.48,0.454,0.508,-0.054,False,26.0,131.0,False
+LAC@TOR,Collin Murray-Boyles,PRA,25.5,,TOR,23.85,0.395,0.509,-0.115,False,28.6,84.0,False
+LAC@TOR,Aaron Gordon,PRA,22.5,,LAC,20.14,0.352,0.499,-0.147,False,27.3,116.0,False
+LAC@TOR,Brandon Ingram,PRA,25.5,,LAC,25.38,0.469,0.506,-0.037,False,28.9,111.0,False
+LAC@TOR,R.J. Barrett,PRA,33.5,,TOR,33.45,0.472,0.512,-0.04,False,32.6,139.0,False
+LAC@TOR,Ja'Kobe Walter,PRA,18.5,,TOR,17.48,0.407,0.5,-0.093,False,31.1,157.0,False
+LAC@TOR,Immanuel Quickley,PRA,29.5,,TOR,29.51,0.476,0.481,-0.005,False,31.1,132.0,False
+LAC@TOR,Brook Lopez,REB,4.5,,LAC,4.82,0.51,0.48,0.03,False,24.9,189.0,False
+LAC@TOR,Aaron Gordon,REB,5.5,,LAC,4.95,0.381,0.503,-0.122,False,27.3,116.0,False
+LAC@TOR,Immanuel Quickley,REB,3.5,,TOR,3.97,0.54,0.5,0.039,False,31.1,132.0,False
+LAC@TOR,Collin Murray-Boyles,REB,7.5,,TOR,6.99,0.399,0.449,-0.05,False,28.6,84.0,False
+LAC@TOR,R.J. Barrett,REB,5.5,,TOR,6.05,0.544,0.516,0.028,False,32.6,139.0,False
+LAC@TOR,Keaton Wagler,REB,4.5,,LAC,3.66,0.31,0.435,-0.126,False,25.9,32.0,False
+LAC@TOR,Kobe Sanders,REB,2.5,,LAC,2.59,0.462,0.554,-0.091,False,25.8,100.0,False
+LAC@TOR,Jakob Poeltl,REB,7.5,,TOR,7.74,0.486,0.541,-0.055,False,26.0,131.0,False
+LAC@TOR,Ja'Kobe Walter,REB,3.5,,TOR,3.81,0.51,0.547,-0.037,False,31.1,157.0,False
+LAC@TOR,Brandon Ingram,REB,4.5,,LAC,4.26,0.414,0.472,-0.057,False,28.9,111.0,False
+LAC@TOR,Keaton Wagler,RA,6.5,,LAC,6.75,0.499,0.481,0.019,False,25.9,32.0,False
+LAC@TOR,Kobe Sanders,RA,4.5,,LAC,4.67,0.485,0.559,-0.074,False,25.8,100.0,False
+LAC@TOR,R.J. Barrett,RA,10.5,,TOR,10.12,0.432,0.484,-0.052,False,32.6,139.0,False
+LAC@TOR,Collin Murray-Boyles,RA,10.5,,TOR,9.57,0.375,0.491,-0.117,False,28.6,84.0,False
+LAC@TOR,Brandon Ingram,RA,7.5,,LAC,7.76,0.497,0.533,-0.036,False,28.9,111.0,False
+LAC@TOR,Aaron Gordon,RA,8.5,,LAC,7.67,0.374,0.509,-0.134,False,27.3,116.0,False
+LAC@TOR,Immanuel Quickley,RA,10.5,,TOR,10.95,0.525,0.535,-0.009,False,31.1,132.0,False
+LAC@TOR,Darius Garland,AST,7.5,not modeled,,,,,,,,,
+LAC@TOR,Ja'Kobe Walter,AST,1.5,,TOR,1.97,0.559,0.572,-0.013,False,31.1,157.0,False
+LAC@TOR,Jakob Poeltl,AST,1.5,,TOR,1.89,0.521,0.488,0.033,False,26.0,131.0,False
+LAC@TOR,Brook Lopez,AST,1.5,,LAC,1.61,0.462,0.458,0.004,False,24.9,189.0,False
+LAC@TOR,Darius Garland,PTS,19.5,not modeled,,,,,,,,,
+LAC@TOR,Darius Garland,REB,2.5,not modeled,,,,,,,,,
+LAC@TOR,Ja'Kobe Walter,PA,14.5,,TOR,13.67,0.41,0.516,-0.106,False,31.1,157.0,False
+LAC@TOR,Jakob Poeltl,PA,14.5,,TOR,14.74,0.464,0.511,-0.047,False,26.0,131.0,False
+LAC@TOR,Brook Lopez,PA,12.5,,LAC,13.31,0.503,0.51,-0.007,False,24.9,189.0,False
+LAC@TOR,Brook Lopez,PRA,17.5,,LAC,18.12,0.499,0.494,0.005,False,24.9,189.0,False
+LAC@TOR,Jakob Poeltl,RA,10.5,,TOR,9.63,0.379,0.48,-0.101,False,26.0,131.0,False
+LAC@TOR,Brook Lopez,RA,5.5,,LAC,6.43,0.598,0.551,0.047,False,24.9,189.0,False
+LAC@TOR,Darius Garland,PA,21.5,not modeled,,,,,,,,,
+LAC@TOR,Darius Garland,PRA,24.5,not modeled,,,,,,,,,
+LAC@TOR,Ja'Kobe Walter,RA,5.5,,TOR,5.79,0.505,0.5,0.005,False,31.1,157.0,False
+PHI@MIL,Tyler Herro,AST,4.5,,MIL,4.53,0.466,0.523,-0.057,False,32.4,140.0,False
+PHI@MIL,Tyrese Maxey,AST,4.5,,PHI,5.04,0.553,0.546,0.008,False,33.4,155.0,False
+PHI@MIL,VJ Edgecombe,AST,3.5,,PHI,3.86,0.526,0.512,0.014,False,31.4,108.0,False
+PHI@MIL,LeBron James,AST,6.5,,PHI,6.05,0.404,0.469,-0.066,False,29.8,155.0,False
+PHI@MIL,Jaylen Brown,AST,3.5,,PHI,3.31,0.416,0.497,-0.081,False,29.8,158.0,False
+PHI@MIL,Joel Embiid,AST,3.5,,PHI,3.48,0.455,0.463,-0.008,False,28.9,80.0,False
+PHI@MIL,Tyler Herro,PTS,20.5,,MIL,20.21,0.45,0.481,-0.03,False,32.4,140.0,False
+PHI@MIL,LeBron James,PTS,16.5,,PHI,16.22,0.449,0.48,-0.031,False,29.8,155.0,False
+PHI@MIL,Kel'el Ware,PTS,15.5,,MIL,15.61,0.465,0.518,-0.053,False,31.5,176.0,False
+PHI@MIL,Tyrese Maxey,PTS,23.5,,PHI,23.06,0.451,0.49,-0.039,False,33.4,155.0,False
+PHI@MIL,Jaylen Brown,PTS,20.5,,PHI,20.31,0.461,0.501,-0.04,False,29.8,158.0,False
+PHI@MIL,Kentavious Caldwell-Pope,PTS,4.5,,PHI,4.85,0.441,0.484,-0.043,False,17.7,162.0,False
+PHI@MIL,Anfernee Simons,PTS,7.5,,PHI,10.31,0.602,0.514,0.088,False,20.8,159.0,False
+PHI@MIL,Joel Embiid,PTS,21.5,,PHI,19.95,0.388,0.49,-0.102,False,28.9,80.0,False
+PHI@MIL,VJ Edgecombe,PTS,12.5,,PHI,12.39,0.454,0.496,-0.042,False,31.4,108.0,False
+PHI@MIL,Tyrese Maxey,PA,28.5,,PHI,28.11,0.452,0.49,-0.038,False,33.4,155.0,False
+PHI@MIL,Tyler Herro,PA,24.5,,MIL,24.74,0.478,0.507,-0.029,False,32.4,140.0,False
+PHI@MIL,LeBron James,PA,22.5,,PHI,22.27,0.46,0.509,-0.049,False,29.8,155.0,False
+PHI@MIL,Jaylen Brown,PA,24.5,,PHI,23.62,0.432,0.49,-0.057,False,29.8,158.0,False
+PHI@MIL,Joel Embiid,PA,24.5,,PHI,23.43,0.415,0.52,-0.105,False,28.9,80.0,False
+PHI@MIL,VJ Edgecombe,PA,16.5,,PHI,16.25,0.448,0.486,-0.038,False,31.4,108.0,False
+PHI@MIL,Tyler Herro,PR,24.5,,MIL,24.46,0.467,0.066,0.4,False,32.4,140.0,False
+PHI@MIL,Kel'el Ware,PR,25.5,,MIL,26.28,0.502,0.518,-0.016,False,31.5,176.0,False
+PHI@MIL,Tyrese Maxey,PR,26.5,,PHI,26.57,0.477,0.509,-0.032,False,33.4,155.0,False
+PHI@MIL,VJ Edgecombe,PR,17.5,,PHI,17.55,0.469,0.52,-0.052,False,31.4,108.0,False
+PHI@MIL,Jaylen Brown,PR,26.5,,PHI,25.84,0.446,0.493,-0.047,False,29.8,158.0,False
+PHI@MIL,LeBron James,PR,22.5,,PHI,22.49,0.471,0.507,-0.036,False,29.8,155.0,False
+PHI@MIL,Joel Embiid,PR,29.5,,PHI,28.27,0.421,0.512,-0.091,False,28.9,80.0,False
+PHI@MIL,Tyrese Maxey,PRA,31.5,,PHI,31.61,0.48,0.508,-0.028,False,33.4,155.0,False
+PHI@MIL,Tyler Herro,PRA,28.5,,MIL,28.98,0.491,0.507,-0.016,False,32.4,140.0,False
+PHI@MIL,LeBron James,PRA,29.5,,PHI,28.54,0.432,0.482,-0.05,False,29.8,155.0,False
+PHI@MIL,Jaylen Brown,PRA,30.5,,PHI,29.15,0.419,0.488,-0.069,False,29.8,158.0,False
+PHI@MIL,VJ Edgecombe,PRA,21.5,,PHI,21.41,0.463,0.51,-0.047,False,31.4,108.0,False
+PHI@MIL,Joel Embiid,PRA,33.5,,PHI,31.75,0.399,0.496,-0.097,False,28.9,80.0,False
+PHI@MIL,Tyrese Maxey,REB,3.5,,PHI,3.51,0.452,0.421,0.032,False,33.4,155.0,False
+PHI@MIL,Jaylen Brown,REB,5.5,,PHI,5.53,0.465,0.518,-0.053,False,29.8,158.0,False
+PHI@MIL,Joel Embiid,REB,8.5,,PHI,8.32,0.45,0.475,-0.025,False,28.9,80.0,False
+PHI@MIL,VJ Edgecombe,REB,5.5,,PHI,5.16,0.414,0.454,-0.04,False,31.4,108.0,False
+PHI@MIL,Kel'el Ware,REB,9.5,,MIL,10.67,0.59,0.535,0.054,False,31.5,176.0,False
+PHI@MIL,LeBron James,REB,6.5,,PHI,6.27,0.436,0.017,0.418,False,29.8,155.0,False
+PHI@MIL,Tyler Herro,REB,3.5,,MIL,4.25,0.586,0.556,0.03,False,32.4,140.0,False
+PHI@MIL,Tyrese Maxey,RA,8.5,,PHI,8.55,0.476,0.448,0.028,False,33.4,155.0,False
+PHI@MIL,Tyler Herro,RA,8.5,,MIL,8.77,0.502,0.51,-0.008,False,32.4,140.0,False
+PHI@MIL,LeBron James,RA,12.5,,PHI,12.33,0.464,0.522,-0.058,False,29.8,155.0,False
+PHI@MIL,Jaylen Brown,RA,9.5,,PHI,8.84,0.396,0.48,-0.083,False,29.8,158.0,False
+PHI@MIL,Joel Embiid,RA,11.5,,PHI,11.8,0.507,0.532,-0.025,False,28.9,80.0,False
+PHI@MIL,VJ Edgecombe,RA,8.5,,PHI,9.01,0.535,0.545,-0.011,False,31.4,108.0,False
+PHI@MIL,Ryan Rollins,AST,4.5,,MIL,4.92,0.526,0.555,-0.028,False,30.4,160.0,False
+PHI@MIL,A.J. Green,PTS,9.5,,MIL,10.21,0.476,0.646,-0.17,False,28.7,185.0,False
+PHI@MIL,Ryan Rollins,PTS,13.5,,MIL,15.06,0.539,0.483,0.056,False,30.4,160.0,False
+PHI@MIL,Dominick Barlow,PTS,6.5,,PHI,6.19,0.392,0.458,-0.065,False,18.6,122.0,False
+PHI@MIL,Kel'el Ware,PA,18.5,,MIL,17.34,0.405,0.483,-0.078,False,31.5,176.0,False
+PHI@MIL,Ryan Rollins,PA,18.5,,MIL,19.98,0.53,0.494,0.036,False,30.4,160.0,False
+PHI@MIL,A.J. Green,PA,11.5,,MIL,12.15,0.486,0.515,-0.029,False,28.7,185.0,False
+PHI@MIL,Anfernee Simons,PA,10.5,,PHI,11.8,0.507,0.856,-0.349,False,20.8,159.0,False
+PHI@MIL,Ryan Rollins,PR,16.5,,MIL,19.47,0.606,0.516,0.09,False,30.4,160.0,False
+PHI@MIL,Dominick Barlow,PR,9.5,,PHI,10.16,0.471,0.527,-0.056,False,18.6,122.0,False
+PHI@MIL,Anfernee Simons,PR,11.5,,PHI,12.17,0.473,0.12,0.353,False,20.8,159.0,False
+PHI@MIL,A.J. Green,PR,12.5,,MIL,13.03,0.477,0.489,-0.012,False,28.7,185.0,False
+PHI@MIL,Kel'el Ware,PRA,28.5,,MIL,28.01,0.448,0.487,-0.039,False,31.5,176.0,False
+PHI@MIL,Dominick Barlow,PRA,10.5,,PHI,11.01,0.461,0.533,-0.072,False,18.6,122.0,False
+PHI@MIL,Ryan Rollins,PRA,22.5,,MIL,24.38,0.547,0.475,0.072,False,30.4,160.0,False
+PHI@MIL,A.J. Green,PRA,14.5,,MIL,14.97,0.478,0.496,-0.019,False,28.7,185.0,False
+PHI@MIL,Anfernee Simons,PRA,12.5,,PHI,13.65,0.497,0.822,-0.325,False,20.8,159.0,False
+PHI@MIL,Ryan Rollins,REB,3.5,,MIL,4.41,0.609,0.466,0.142,False,30.4,160.0,False
+PHI@MIL,Dominick Barlow,REB,3.5,,PHI,3.97,0.517,0.505,0.012,False,18.6,122.0,False
+PHI@MIL,Kel'el Ware,RA,11.5,,MIL,12.41,0.556,0.542,0.014,False,31.5,176.0,False
+PHI@MIL,Ryan Rollins,RA,8.5,,MIL,9.33,0.555,0.481,0.074,False,30.4,160.0,False
+PHI@MIL,A.J. Green,RA,4.5,,MIL,4.76,0.493,0.523,-0.029,False,28.7,185.0,False
+PHI@MIL,Dominick Barlow,RA,4.5,,PHI,4.81,0.487,0.509,-0.022,False,18.6,122.0,False
+DAL@HOU,Fred VanVleet,AST,4.5,,HOU,4.54,0.47,0.514,-0.044,False,27.0,87.0,False
+DAL@HOU,Naji Marshall,AST,4.5,,DAL,2.78,0.169,0.44,-0.271,False,25.9,170.0,False
+DAL@HOU,Morez Johnson Jr.,AST,2.5,,DAL,2.05,0.333,0.483,-0.15,False,29.4,30.0,False
+DAL@HOU,Santi Aldama,AST,3.5,,DAL,2.31,0.222,0.397,-0.175,False,27.1,130.0,False
+DAL@HOU,Amen Thompson,AST,3.5,,HOU,3.54,0.461,0.522,-0.062,False,32.6,181.0,False
+DAL@HOU,Kevin Durant,AST,3.5,,HOU,3.58,0.473,0.468,0.005,False,31.7,174.0,False
+DAL@HOU,Alperen Sengun,AST,6.5,,HOU,6.46,0.462,0.515,-0.052,False,32.7,179.0,False
+DAL@HOU,Kevin Durant,PTS,20.5,,HOU,20.19,0.457,0.51,-0.053,False,31.7,174.0,False
+DAL@HOU,Naji Marshall,PTS,15.5,,DAL,11.83,0.255,0.499,-0.244,False,25.9,170.0,False
+DAL@HOU,Fred VanVleet,PTS,10.5,,HOU,10.77,0.472,0.5,-0.028,False,27.0,87.0,False
+DAL@HOU,Jabari Smith Jr,PTS,13.5,,HOU,13.35,0.452,0.5,-0.048,False,29.7,166.0,False
+DAL@HOU,Amen Thompson,PTS,15.5,,HOU,15.66,0.474,0.498,-0.024,False,32.6,181.0,False
+DAL@HOU,Tari Eason,PTS,8.5,,HOU,9.49,0.495,0.519,-0.024,False,22.6,148.0,False
+DAL@HOU,Santi Aldama,PTS,15.5,,DAL,11.47,0.254,0.48,-0.227,False,27.1,130.0,False
+DAL@HOU,Max Christie,PTS,11.5,,DAL,9.1,0.31,0.515,-0.205,False,25.4,183.0,False
+DAL@HOU,Morez Johnson Jr.,PTS,12.5,,DAL,10.53,0.328,0.504,-0.176,False,29.4,30.0,False
+DAL@HOU,Zaccharie Risacher,PTS,13.5,,DAL,10.99,0.312,0.469,-0.157,False,29.0,173.0,False
+DAL@HOU,Alperen Sengun,PTS,22.5,,HOU,21.92,0.445,0.479,-0.033,False,32.7,179.0,False
+DAL@HOU,Naji Marshall,PA,20.5,,DAL,14.61,0.185,0.48,-0.294,False,25.9,170.0,False
+DAL@HOU,Morez Johnson Jr.,PA,15.5,,DAL,12.58,0.293,0.494,-0.201,False,29.4,30.0,False
+DAL@HOU,Kevin Durant,PA,24.5,,HOU,23.77,0.437,0.49,-0.053,False,31.7,174.0,False
+DAL@HOU,Amen Thompson,PA,19.5,,HOU,19.2,0.453,0.486,-0.033,False,32.6,181.0,False
+DAL@HOU,Santi Aldama,PA,18.5,,DAL,13.78,0.244,0.493,-0.25,False,27.1,130.0,False
+DAL@HOU,Fred VanVleet,PA,15.5,,HOU,15.31,0.446,0.483,-0.037,False,27.0,87.0,False
+DAL@HOU,Alperen Sengun,PA,28.5,,HOU,28.38,0.474,0.523,-0.05,False,32.7,179.0,False
+DAL@HOU,Zaccharie Risacher,PR,18.5,,DAL,15.22,0.296,0.49,-0.194,False,29.0,173.0,False
+DAL@HOU,Jabari Smith Jr,PR,19.5,,HOU,19.2,0.453,0.492,-0.039,False,29.7,166.0,False
+DAL@HOU,Morez Johnson Jr.,PR,20.5,,DAL,17.0,0.29,0.499,-0.209,False,29.4,30.0,False
+DAL@HOU,Amen Thompson,PR,22.5,,HOU,22.71,0.483,0.506,-0.023,False,32.6,181.0,False
+DAL@HOU,Kevin Durant,PR,25.5,,HOU,24.81,0.442,0.49,-0.048,False,31.7,174.0,False
+DAL@HOU,Fred VanVleet,PR,12.5,,HOU,13.22,0.502,0.517,-0.015,False,27.0,87.0,False
+DAL@HOU,Santi Aldama,PR,21.5,,DAL,16.35,0.243,0.506,-0.263,False,27.1,130.0,False
+DAL@HOU,Max Christie,PR,15.5,,DAL,11.65,0.248,0.499,-0.251,False,25.4,183.0,False
+DAL@HOU,Tari Eason,PR,14.5,,HOU,14.97,0.464,0.478,-0.014,False,22.6,148.0,False
+DAL@HOU,Alperen Sengun,PR,30.5,,HOU,31.17,0.511,0.52,-0.009,False,32.7,179.0,False
+DAL@HOU,Naji Marshall,PR,19.5,,DAL,14.68,0.221,0.489,-0.268,False,25.9,170.0,False
+DAL@HOU,Zaccharie Risacher,PRA,20.5,,DAL,16.42,0.267,0.484,-0.217,False,29.0,173.0,False
+DAL@HOU,Jabari Smith Jr,PRA,21.5,,HOU,20.68,0.427,0.478,-0.051,False,29.7,166.0,False
+DAL@HOU,Morez Johnson Jr.,PRA,23.5,,DAL,19.05,0.265,0.496,-0.231,False,29.4,30.0,False
+DAL@HOU,Amen Thompson,PRA,26.5,,HOU,26.25,0.464,0.497,-0.033,False,32.6,181.0,False
+DAL@HOU,Santi Aldama,PRA,24.5,,DAL,18.66,0.234,0.509,-0.275,False,27.1,130.0,False
+DAL@HOU,Tari Eason,PRA,15.5,,HOU,16.37,0.481,0.506,-0.025,False,22.6,148.0,False
+DAL@HOU,Max Christie,PRA,17.5,,DAL,13.01,0.228,0.481,-0.252,False,25.4,183.0,False
+DAL@HOU,Fred VanVleet,PRA,17.5,,HOU,17.76,0.476,0.511,-0.035,False,27.0,87.0,False
+DAL@HOU,Alperen Sengun,PRA,37.5,,HOU,37.63,0.488,0.512,-0.024,False,32.7,179.0,False
+DAL@HOU,Kevin Durant,PRA,28.5,,HOU,28.39,0.471,0.506,-0.035,False,31.7,174.0,False
+DAL@HOU,Naji Marshall,PRA,23.5,,DAL,17.46,0.193,0.507,-0.314,False,25.9,170.0,False
+DAL@HOU,Zaccharie Risacher,REB,4.5,,DAL,4.23,0.412,0.565,-0.153,False,29.0,173.0,False
+DAL@HOU,Max Christie,REB,3.5,,DAL,2.54,0.264,0.449,-0.185,False,25.4,183.0,False
+DAL@HOU,Morez Johnson Jr.,REB,7.5,,DAL,6.48,0.338,0.492,-0.154,False,29.4,30.0,False
+DAL@HOU,Fred VanVleet,REB,2.5,,HOU,2.45,0.431,0.46,-0.029,False,27.0,87.0,False
+DAL@HOU,Santi Aldama,REB,6.5,,DAL,4.88,0.251,0.442,-0.191,False,27.1,130.0,False
+DAL@HOU,Jabari Smith Jr,REB,5.5,,HOU,5.85,0.504,0.983,-0.479,False,29.7,166.0,False
+DAL@HOU,Kevin Durant,REB,4.5,,HOU,4.62,0.478,0.455,0.022,False,31.7,174.0,False
+DAL@HOU,Amen Thompson,REB,6.5,,HOU,7.05,0.542,0.545,-0.003,False,32.6,181.0,False
+DAL@HOU,Tari Eason,REB,5.5,,HOU,5.49,0.445,0.432,0.013,False,22.6,148.0,False
+DAL@HOU,Alperen Sengun,REB,8.5,,HOU,9.25,0.561,0.52,0.04,False,32.7,179.0,False
+DAL@HOU,Naji Marshall,REB,3.5,,DAL,2.85,0.322,0.48,-0.157,False,25.9,170.0,False
+DAL@HOU,Morez Johnson Jr.,RA,10.5,,DAL,8.52,0.272,0.462,-0.19,False,29.4,30.0,False
+DAL@HOU,Amen Thompson,RA,10.5,,HOU,10.59,0.485,0.966,-0.481,False,32.6,181.0,False
+DAL@HOU,Kevin Durant,RA,7.5,,HOU,8.21,0.559,0.531,0.028,False,31.7,174.0,False
+DAL@HOU,Fred VanVleet,RA,7.5,,HOU,6.99,0.404,0.456,-0.052,False,27.0,87.0,False
+DAL@HOU,Santi Aldama,RA,9.5,,DAL,7.2,0.235,0.469,-0.234,False,27.1,130.0,False
+DAL@HOU,Alperen Sengun,RA,15.5,,HOU,15.71,0.504,0.49,0.014,False,32.7,179.0,False
+DAL@HOU,Naji Marshall,RA,7.5,,DAL,5.63,0.235,0.518,-0.283,False,25.9,170.0,False
+DAL@HOU,Max Christie,AST,1.5,,DAL,1.36,0.382,0.589,-0.207,False,25.4,183.0,False
+DAL@HOU,Jabari Smith Jr,AST,1.5,,HOU,1.48,0.416,0.465,-0.048,False,29.7,166.0,False
+DAL@HOU,Tari Eason,AST,1.5,,HOU,1.39,0.385,0.447,-0.062,False,22.6,148.0,False
+DAL@HOU,Zaccharie Risacher,AST,1.5,,DAL,1.2,0.328,0.523,-0.195,False,29.0,173.0,False
+DAL@HOU,Reed Sheppard,PA,11.5,,HOU,12.1,0.469,0.523,-0.054,False,19.7,164.0,False
+DAL@HOU,Tari Eason,PA,10.5,,HOU,10.88,0.456,0.506,-0.05,False,22.6,148.0,False
+DAL@HOU,Marcus Smart,PR,9.5,,HOU,10.03,0.467,0.506,-0.039,False,21.6,123.0,False
+DAL@HOU,Reed Sheppard,PR,11.5,,HOU,11.71,0.45,0.487,-0.036,False,19.7,164.0,False
+DAL@HOU,Marcus Smart,PRA,12.5,,HOU,12.55,0.442,0.49,-0.048,False,21.6,123.0,False
+DAL@HOU,Reed Sheppard,PRA,13.5,,HOU,14.04,0.466,0.525,-0.059,False,19.7,164.0,False
+DAL@HOU,Walter Clayton Jr.,PRA,17.5,,DAL,12.27,0.19,0.483,-0.293,False,19.3,99.0,False
+DAL@HOU,Zaccharie Risacher,RA,6.5,,DAL,5.43,0.317,0.526,-0.21,False,29.0,173.0,False
+DAL@HOU,Zaccharie Risacher,PA,15.5,,DAL,12.19,0.281,0.467,-0.186,False,29.0,173.0,False
+DAL@HOU,Walter Clayton Jr.,PA,14.5,,DAL,10.56,0.229,0.526,-0.297,False,19.3,99.0,False
+DAL@HOU,Max Christie,PA,13.5,,DAL,10.46,0.281,0.474,-0.193,False,25.4,183.0,False
+DAL@HOU,Marcus Smart,PA,9.5,,HOU,10.09,0.47,0.538,-0.069,False,21.6,123.0,False
+DAL@HOU,Walter Clayton Jr.,PR,12.5,,DAL,9.04,0.241,0.525,-0.284,False,19.3,99.0,False
+DAL@HOU,Jabari Smith Jr,RA,7.5,,HOU,7.33,0.437,0.548,-0.11,False,29.7,166.0,False
+DAL@HOU,Tari Eason,RA,6.5,,HOU,6.88,0.491,0.528,-0.038,False,22.6,148.0,False
+DAL@HOU,Jabari Smith Jr,PA,16.5,,HOU,14.83,0.377,0.435,-0.058,False,29.7,166.0,False
+DAL@HOU,Max Christie,RA,5.5,,DAL,3.9,0.224,0.438,-0.215,False,25.4,183.0,False
+DAL@HOU,Walter Clayton Jr.,AST,4.5,,DAL,3.23,0.241,0.427,-0.186,False,19.3,99.0,False
+DAL@HOU,Reed Sheppard,AST,2.5,,HOU,2.33,0.396,0.461,-0.064,False,19.7,164.0,False
+DAL@HOU,Marcus Smart,AST,2.5,,HOU,2.52,0.436,0.52,-0.085,False,21.6,123.0,False
+DAL@HOU,Marcus Smart,PTS,7.5,,HOU,7.57,0.433,0.477,-0.044,False,21.6,123.0,False
+DAL@HOU,Reed Sheppard,PTS,9.5,,HOU,9.77,0.448,0.477,-0.029,False,19.7,164.0,False
+DAL@HOU,Walter Clayton Jr.,PTS,10.5,,DAL,7.33,0.243,0.506,-0.263,False,19.3,99.0,False
+DAL@HOU,Marcus Smart,RA,4.5,,HOU,4.97,0.505,0.559,-0.055,False,21.6,123.0,False
+DAL@HOU,Reed Sheppard,RA,4.5,,HOU,4.27,0.408,0.475,-0.067,False,19.7,164.0,False
+BOS@UTAH,Derrick White,AST,5.5,,BOS,5.12,0.406,0.515,-0.109,False,32.5,185.0,False
+BOS@UTAH,Payton Pritchard,AST,5.5,,BOS,4.55,0.308,0.463,-0.155,False,31.7,190.0,False
+BOS@UTAH,Paul George,AST,4.5,,BOS,3.62,0.307,0.479,-0.172,False,32.3,106.0,False
+BOS@UTAH,Neemias Queta,AST,2.5,,BOS,1.96,0.314,0.443,-0.129,False,23.9,167.0,False
+BOS@UTAH,Svi Mykhailiuk,AST,2.5,,UTAH,1.93,0.303,0.397,-0.095,False,25.8,116.0,False
+BOS@UTAH,Keyonte George,AST,7.5,,UTAH,7.16,0.428,0.508,-0.08,False,36.8,155.0,False
+BOS@UTAH,Cam Thomas,AST,2.5,,UTAH,2.53,0.447,0.567,-0.12,False,19.9,80.0,False
+BOS@UTAH,Jayson Tatum,AST,7.5,,BOS,6.16,0.288,0.438,-0.15,False,32.9,121.0,False
+BOS@UTAH,Brice Sensabaugh,AST,2.5,,UTAH,1.71,0.253,0.387,-0.134,False,25.2,179.0,False
+BOS@UTAH,Neemias Queta,PTS,11.5,,BOS,10.92,0.414,0.522,-0.108,False,23.9,167.0,False
+BOS@UTAH,Josh Okogie,PTS,5.5,,UTAH,4.88,0.376,0.504,-0.128,False,20.4,151.0,False
+BOS@UTAH,Svi Mykhailiuk,PTS,8.5,,UTAH,8.5,0.452,0.5,-0.048,False,25.8,116.0,False
+BOS@UTAH,Derrick White,PTS,17.5,,BOS,15.16,0.341,0.491,-0.15,False,32.5,185.0,False
+BOS@UTAH,Brice Sensabaugh,PTS,12.5,,UTAH,12.46,0.449,0.499,-0.05,False,25.2,179.0,False
+BOS@UTAH,Payton Pritchard,PTS,18.5,,BOS,16.2,0.348,0.503,-0.155,False,31.7,190.0,False
+BOS@UTAH,Lauri Markkanen,PTS,19.5,,UTAH,19.81,0.484,0.492,-0.008,False,35.1,107.0,False
+BOS@UTAH,Jaren Jackson Jr,PTS,12.5,,UTAH,12.26,0.444,0.485,-0.041,False,22.2,135.0,False
+BOS@UTAH,Cam Thomas,PTS,12.5,,UTAH,11.4,0.384,0.509,-0.125,False,19.9,80.0,False
+BOS@UTAH,Paul George,PTS,21.5,,BOS,19.09,0.354,0.51,-0.155,False,32.3,106.0,False
+BOS@UTAH,Keyonte George,PTS,18.5,,UTAH,19.64,0.525,0.496,0.029,False,36.8,155.0,False
+BOS@UTAH,Jayson Tatum,PTS,27.5,,BOS,26.98,0.451,0.488,-0.037,False,32.9,121.0,False
+BOS@UTAH,Derrick White,PA,23.5,,BOS,20.28,0.315,0.483,-0.168,False,32.5,185.0,False
+BOS@UTAH,Cam Thomas,PA,15.5,,UTAH,13.92,0.369,0.516,-0.146,False,19.9,80.0,False
+BOS@UTAH,Svi Mykhailiuk,PA,10.5,,UTAH,10.43,0.444,0.516,-0.071,False,25.8,116.0,False
+BOS@UTAH,Brice Sensabaugh,PA,14.5,,UTAH,14.17,0.435,0.519,-0.085,False,25.2,179.0,False
+BOS@UTAH,Payton Pritchard,PA,24.5,,BOS,20.75,0.294,0.48,-0.185,False,31.7,190.0,False
+BOS@UTAH,Neemias Queta,PA,14.5,,BOS,12.89,0.359,0.484,-0.125,False,23.9,167.0,False
+BOS@UTAH,Jaren Jackson Jr,PA,14.5,,UTAH,13.67,0.412,0.478,-0.066,False,22.2,135.0,False
+BOS@UTAH,Jayson Tatum,PA,34.5,,BOS,33.14,0.422,0.5,-0.078,False,32.9,121.0,False
+BOS@UTAH,Paul George,PA,26.5,,BOS,22.71,0.308,0.496,-0.188,False,32.3,106.0,False
+BOS@UTAH,Keyonte George,PA,26.5,,UTAH,26.79,0.486,0.498,-0.012,False,36.8,155.0,False
+BOS@UTAH,Josh Okogie,PR,9.5,,UTAH,8.21,0.34,0.492,-0.153,False,20.4,151.0,False
+BOS@UTAH,Derrick White,PR,21.5,,BOS,19.05,0.349,0.502,-0.153,False,32.5,185.0,False
+BOS@UTAH,Svi Mykhailiuk,PR,11.5,,UTAH,11.4,0.447,0.508,-0.061,False,25.8,116.0,False
+BOS@UTAH,Brice Sensabaugh,PR,16.5,,UTAH,16.74,0.472,0.517,-0.045,False,25.2,179.0,False
+BOS@UTAH,Payton Pritchard,PR,22.5,,BOS,19.45,0.32,0.486,-0.166,False,31.7,190.0,False
+BOS@UTAH,Keyonte George,PR,22.5,,UTAH,23.65,0.526,0.489,0.038,False,36.8,155.0,False
+BOS@UTAH,Lauri Markkanen,PR,26.5,,UTAH,26.95,0.493,0.484,0.009,False,35.1,107.0,False
+BOS@UTAH,Neemias Queta,PR,20.5,,BOS,18.46,0.356,0.508,-0.152,False,23.9,167.0,False
+BOS@UTAH,Cam Thomas,PR,15.5,,UTAH,13.55,0.345,0.482,-0.136,False,19.9,80.0,False
+BOS@UTAH,Paul George,PR,27.5,,BOS,24.16,0.331,0.079,0.252,False,32.3,106.0,False
+BOS@UTAH,Jayson Tatum,PR,34.5,,BOS,33.91,0.451,0.505,-0.053,False,32.9,121.0,False
+BOS@UTAH,Jaren Jackson Jr,PR,16.5,,UTAH,16.7,0.472,0.504,-0.032,False,22.2,135.0,False
+BOS@UTAH,Paul George,PRA,31.5,,BOS,27.78,0.324,0.507,-0.183,False,32.3,106.0,False
+BOS@UTAH,Josh Okogie,PRA,10.5,,UTAH,9.39,0.359,0.512,-0.153,False,20.4,151.0,False
+BOS@UTAH,Derrick White,PRA,27.5,,BOS,24.17,0.321,0.489,-0.168,False,32.5,185.0,False
+BOS@UTAH,Cam Thomas,PRA,18.5,,UTAH,16.07,0.332,0.49,-0.158,False,19.9,80.0,False
+BOS@UTAH,Jayson Tatum,PRA,42.5,,BOS,40.08,0.389,0.492,-0.103,False,32.9,121.0,False
+BOS@UTAH,Svi Mykhailiuk,PRA,13.5,,UTAH,13.33,0.444,0.519,-0.075,False,25.8,116.0,False
+BOS@UTAH,Brice Sensabaugh,PRA,19.5,,UTAH,18.45,0.411,0.481,-0.07,False,25.2,179.0,False
+BOS@UTAH,Payton Pritchard,PRA,27.5,,BOS,23.99,0.311,0.5,-0.189,False,31.7,190.0,False
+BOS@UTAH,Neemias Queta,PRA,23.5,,BOS,20.42,0.317,0.48,-0.162,False,23.9,167.0,False
+BOS@UTAH,Lauri Markkanen,PRA,27.5,,UTAH,28.64,0.521,0.519,0.001,False,35.1,107.0,False
+BOS@UTAH,Jaren Jackson Jr,PRA,18.5,,UTAH,18.1,0.444,0.496,-0.052,False,22.2,135.0,False
+BOS@UTAH,Keyonte George,PRA,29.5,,UTAH,30.8,0.529,0.526,0.003,False,36.8,155.0,False
+BOS@UTAH,Svi Mykhailiuk,REB,2.5,,UTAH,2.9,0.531,0.564,-0.033,False,25.8,116.0,False
+BOS@UTAH,Lauri Markkanen,REB,6.5,,UTAH,7.14,0.546,0.505,0.041,False,35.1,107.0,False
+BOS@UTAH,Payton Pritchard,REB,3.5,,BOS,3.25,0.402,0.453,-0.051,False,31.7,190.0,False
+BOS@UTAH,Derrick White,REB,3.5,,BOS,3.89,0.527,0.561,-0.033,False,32.5,185.0,False
+BOS@UTAH,Neemias Queta,REB,8.5,,BOS,7.53,0.353,0.499,-0.146,False,23.9,167.0,False
+BOS@UTAH,Jayson Tatum,REB,7.5,,BOS,6.93,0.395,0.472,-0.078,False,32.9,121.0,False
+BOS@UTAH,Paul George,REB,5.5,,BOS,5.07,0.399,0.431,-0.032,False,32.3,106.0,False
+BOS@UTAH,Jaren Jackson Jr,REB,4.5,,UTAH,4.44,0.443,0.453,-0.01,False,22.2,135.0,False
+BOS@UTAH,Josh Okogie,REB,3.5,,UTAH,3.33,0.417,0.495,-0.077,False,20.4,151.0,False
+BOS@UTAH,Keyonte George,REB,3.5,,UTAH,4.01,0.543,0.517,0.026,False,36.8,155.0,False
+BOS@UTAH,Cam Thomas,REB,2.5,,UTAH,2.15,0.36,0.444,-0.084,False,19.9,80.0,False
+BOS@UTAH,Brice Sensabaugh,REB,4.5,,UTAH,4.27,0.419,0.434,-0.016,False,25.2,179.0,False
+BOS@UTAH,Svi Mykhailiuk,RA,5.5,,UTAH,4.83,0.356,0.446,-0.09,False,25.8,116.0,False
+BOS@UTAH,Derrick White,RA,9.5,,BOS,9.01,0.418,0.523,-0.105,False,32.5,185.0,False
+BOS@UTAH,Brice Sensabaugh,RA,6.5,,UTAH,5.98,0.394,0.478,-0.084,False,25.2,179.0,False
+BOS@UTAH,Keyonte George,RA,11.5,,UTAH,11.16,0.442,0.493,-0.051,False,36.8,155.0,False
+BOS@UTAH,Payton Pritchard,RA,8.5,,BOS,7.8,0.381,0.52,-0.139,False,31.7,190.0,False
+BOS@UTAH,Paul George,RA,9.5,,BOS,8.69,0.38,0.509,-0.129,False,32.3,106.0,False
+BOS@UTAH,Jayson Tatum,RA,14.5,,BOS,13.1,0.347,0.498,-0.151,False,32.9,121.0,False
+BOS@UTAH,Cam Thomas,RA,5.5,,UTAH,4.68,0.337,0.473,-0.136,False,19.9,80.0,False
+BOS@UTAH,Neemias Queta,RA,10.5,,BOS,9.49,0.363,0.539,-0.176,False,23.9,167.0,False
+BOS@UTAH,Lauri Markkanen,AST,1.5,,UTAH,1.69,0.48,0.532,-0.053,False,35.1,107.0,False
+BOS@UTAH,Lauri Markkanen,PA,20.5,,UTAH,21.5,0.514,0.522,-0.008,False,35.1,107.0,False
+BOS@UTAH,Lauri Markkanen,RA,8.5,,UTAH,8.83,0.508,0.488,0.02,False,35.1,107.0,False
+BOS@UTAH,Jordan Walsh,PTS,4.5,,BOS,5.11,0.466,0.54,-0.074,False,15.3,150.0,False
+BOS@UTAH,Mitchell Robinson,PTS,4.5,,BOS,5.29,0.507,0.486,0.021,False,17.7,105.0,False
+BOS@UTAH,Jordan Walsh,REB,3.5,,BOS,3.01,0.359,0.452,-0.092,False,15.3,150.0,False
+BOS@UTAH,Jordan Walsh,PRA,9.5,,BOS,8.79,0.381,0.469,-0.088,False,15.3,150.0,False
+BOS@UTAH,Mitchell Robinson,PR,11.5,,BOS,11.52,0.45,0.506,-0.056,False,17.7,105.0,False
+BOS@UTAH,Mitchell Robinson,PRA,12.5,,BOS,12.23,0.43,0.251,0.179,False,17.7,105.0,False
+BOS@UTAH,Mitchell Robinson,RA,7.5,,BOS,6.94,0.394,0.523,-0.128,False,17.7,105.0,False
+BOS@UTAH,Mo Bamba,PTS,5.5,,UTAH,4.1,0.302,0.37,-0.068,False,15.4,56.0,False
+BOS@UTAH,Mo Bamba,PR,12.5,,UTAH,9.34,0.263,0.5,-0.237,False,15.4,56.0,False
+BOS@UTAH,Mo Bamba,PRA,12.5,,UTAH,10.01,0.306,0.5,-0.194,False,15.4,56.0,False
+BOS@UTAH,Mo Bamba,REB,6.5,,UTAH,5.24,0.317,0.5,-0.183,False,15.4,56.0,False
+BOS@UTAH,Mitchell Robinson,REB,6.5,,BOS,6.23,0.422,0.068,0.353,False,17.7,105.0,False
+BOS@UTAH,Jaren Jackson Jr,RA,5.5,,UTAH,5.84,0.506,0.557,-0.05,False,22.2,135.0,False
+BOS@UTAH,Jordan Walsh,RA,4.5,,BOS,3.68,0.319,0.43,-0.111,False,15.3,150.0,False

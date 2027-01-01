@@ -1,43 +1,55 @@
 game,team,player,stat,line,side,p,price,ev,mean,where,first_price,first_seen,first_ev,move,status
-BOS@UTAH,UTAH,Josh Okogie,PRA,10.5,Less,0.585,-110,0.116,9.39,Kalshi / Novig / books,100,08:30,0.166,toward,EV+ now
-PHI@MIL,MIL,Kel'el Ware,BLK,1.5,More,0.541,159,0.401,"<bound method Series.mean of game                     PHI@MIL
+BOS@UTAH,UTAH,Josh Okogie,PRA,10.5,Less,0.585,-110.0,0.116,9.39,Kalshi / Novig / books,100,08:30,0.166,toward,EV+ now
+PHI@MIL,MIL,Kel'el Ware,BLK,1.5,More,0.54,159.0,0.399,"<bound method Series.mean of game                     PHI@MIL
 team                         MIL
 player               Kel'el Ware
 stat                         BLK
 line                         1.5
 side                        More
-p                          0.541
+p                           0.54
 price                        159
-ev                         0.401
-mean                        1.93
+ev                         0.399
+mean                        1.92
 where     Kalshi / Novig / books
-Name: 13, dtype: object>",Kalshi / Novig / books,160,08:30,0.408,flat,EV+ now
-PHI@MIL,MIL,Tyler Herro,BLK,0.5,More,0.267,356,0.217,"<bound method Series.mean of game                     PHI@MIL
+Name: 3, dtype: object>",Kalshi / Novig / books,160,08:30,0.408,flat,EV+ now
+PHI@MIL,MIL,Tyler Herro,BLK,0.5,More,0.265,356.0,0.209,"<bound method Series.mean of game                     PHI@MIL
 team                         MIL
 player               Tyler Herro
 stat                         BLK
 line                         0.5
 side                        More
-p                          0.267
+p                          0.265
 price                        356
-ev                         0.217
-mean                        0.34
+ev                         0.209
+mean                        0.33
 where     Kalshi / Novig / books
-Name: 12, dtype: object>",Kalshi / Novig / books,355,08:30,0.236,flat,EV+ now
-ORL@DET,ORL,Kevin Porter Jr.,3PM,0.5,Less,0.547,123,0.221,"<bound method Series.mean of game                     ORL@DET
+Name: 2, dtype: object>",Kalshi / Novig / books,355,08:30,0.236,flat,EV+ now
+ORL@DET,ORL,Kevin Porter Jr.,3PM,0.5,Less,0.543,123.0,0.21,"<bound method Series.mean of game                     ORL@DET
 team                         ORL
 player          Kevin Porter Jr.
 stat                         3PM
 line                         0.5
 side                        Less
-p                          0.547
+p                          0.543
 price                        123
-ev                         0.221
-mean                        0.65
+ev                          0.21
+mean                        0.66
 where     Kalshi / Novig / books
-Name: 8, dtype: object>",Kalshi / Novig / books,123,08:30,0.229,flat,EV+ now
-ORL@DET,ORL,Jalen Suggs,BLK,0.5,More,0.391,211,0.217,0.55,Kalshi / Novig / books,211,09:32,0.217,flat,EV+ now
-BOS@UTAH,BOS,Mitchell Robinson,RA,7.5,Less,0.564,110,0.184,"<bound method Series.mean of game                    BOS@UTAH
+Name: 0, dtype: object>",Kalshi / Novig / books,123,08:30,0.229,flat,EV+ now
+ORL@DET,ORL,Jalen Suggs,BLK,0.5,More,0.403,211.0,0.253,"<bound method Series.mean of game                     ORL@DET
+team                         ORL
+player               Jalen Suggs
+stat                         BLK
+line                         0.5
+side                        More
+p                          0.403
+price                        211
+ev                         0.253
+mean                        0.56
+where     Kalshi / Novig / books
+Name: 1, dtype: object>",Kalshi / Novig / books,211,09:32,0.217,flat,EV+ now
+SA@WSH,SA,Carter Bryant,PRA,15.5,Less,0.565,114.0,0.209,14.31,Kalshi / Novig / books,114,12:24,0.209,flat,EV+ now
+BOS@UTAH,BOS,Mitchell Robinson,RA,7.5,Less,0.564,110.0,0.184,"<bound method Series.mean of game                    BOS@UTAH
 team                         BOS
 player         Mitchell Robinson
 stat                          RA
@@ -48,30 +60,30 @@ price                        110
 ev                         0.184
 mean                        6.94
 where     Kalshi / Novig / books
-Name: 31, dtype: object>",Kalshi / Novig / books,110,08:30,0.186,flat,EV+ now
-DAL@HOU,HOU,Kevin Durant,STL,0.5,Less,0.522,128,0.189,"<bound method Series.mean of game                     DAL@HOU
+Name: 22, dtype: object>",Kalshi / Novig / books,110,08:30,0.186,flat,EV+ now
+DAL@HOU,HOU,Kevin Durant,STL,0.5,Less,0.52,128.0,0.185,"<bound method Series.mean of game                     DAL@HOU
 team                         HOU
 player              Kevin Durant
 stat                         STL
 line                         0.5
 side                        Less
-p                          0.522
+p                           0.52
 price                        128
-ev                         0.189
-mean                        0.64
+ev                         0.185
+mean                        0.65
 where     Kalshi / Novig / books
-Name: 24, dtype: object>",Kalshi / Novig / books,128,08:30,0.185,flat,EV+ now
-BOS@UTAH,BOS,Mitchell Robinson,BLK,0.5,Less,0.435,172,0.183,0.8,Kalshi / Novig / books,172,09:32,0.183,flat,EV+ now
-DAL@HOU,HOU,Jabari Smith Jr,RA,7.5,Less,0.537,122,0.191,"<bound method Series.mean of game                     DAL@HOU
+Name: 15, dtype: object>",Kalshi / Novig / books,128,08:30,0.185,flat,EV+ now
+BOS@UTAH,BOS,Mitchell Robinson,BLK,0.5,Less,0.435,172.0,0.183,0.8,Kalshi / Novig / books,172,09:32,0.183,flat,EV+ now
+DAL@HOU,HOU,Jabari Smith Jr,RA,7.5,Less,0.538,122.0,0.194,"<bound method Series.mean of game                     DAL@HOU
 team                         HOU
 player           Jabari Smith Jr
 stat                          RA
 line                         7.5
 side                        Less
-p                          0.537
+p                          0.538
 price                        122
-ev                         0.191
-mean                        7.29
+ev                         0.194
+mean                        7.33
 where     Kalshi / Novig / books
-Name: 23, dtype: object>",Kalshi / Novig / books,120,08:30,0.17,flat,EV+ now
-SA@WSH,SA,Julian Champagnie,STL,0.5,Less,0.449,161,0.173,0.76,Kalshi / Novig / books,158,08:30,0.167,against,EV+ now
+Name: 14, dtype: object>",Kalshi / Novig / books,120,08:30,0.17,flat,EV+ now
+SA@WSH,SA,Julian Champagnie,STL,0.5,Less,0.449,,,0.76,Kalshi / Novig / books,158,08:30,0.167,off,kept
