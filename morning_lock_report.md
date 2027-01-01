@@ -4,15 +4,15 @@ Lock = steady Overs from the morning card, graded at the line and price posted t
 
 ## Live test (this is the one that counts)
 
-2026-12-28 to 2026-12-30
+2026-12-28 to 2026-12-31
 
 | group | W-L | void | win % | units | ROI | still on final card |
 |---|---|---|---|---|---|---|
-| **Morning locks** | 6-1 | 0 | 85.7% | +4.5 | +64.1% | 71% |
-| Watch (not posted) | 1-2 | 1 | 33.3% | -0.9 | -30.3% | 25% |
-| Whole morning card | 7-3 | 1 | 70.0% | +3.6 | +35.7% | 55% |
-| Late adds | 5-5 | 0 | 50.0% | +0.1 | +1.2% | 80% |
-| Final card, same days | 7-6 | 0 | 53.8% | +0.1 | +0.6% | 100% |
+| **Morning locks** | 8-4 | 0 | 66.7% | +3.2 | +26.9% | 83% |
+| Watch (not posted) | 2-4 | 1 | 33.3% | -2.0 | -34.1% | 43% |
+| Whole morning card | 10-8 | 1 | 55.6% | +1.2 | +6.5% | 68% |
+| Late adds | 11-11 | 0 | 50.0% | -0.4 | -2.0% | 82% |
+| Final card, same days | 15-13 | 0 | 53.6% | +0.2 | +0.9% | 100% |
 
 ## Replay of past days (the rule was picked after looking at these, so not proof)
 
