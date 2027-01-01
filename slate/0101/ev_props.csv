@@ -1,66 +1,65 @@
 game,team,player,stat,line,side,p,price,ev,mean,where,first_price,first_seen,first_ev,move,status
-BOS@UTAH,UTAH,Josh Okogie,PRA,10.5,Less,0.585,-110.0,0.116,9.39,Kalshi / Novig / books,100,08:30,0.166,toward,EV+ now
-PHI@MIL,MIL,Kel'el Ware,BLK,1.5,More,0.54,159.0,0.399,"<bound method Series.mean of game                     PHI@MIL
+BOS@UTAH,UTAH,Josh Okogie,PRA,10.5,Less,0.587,-123.0,0.064,9.28,Kalshi / Novig / books,100,08:30,0.166,toward,EV+ now
+PHI@MIL,MIL,Kel'el Ware,BLK,1.5,More,0.538,159.0,0.394,"<bound method Series.mean of game                     PHI@MIL
 team                         MIL
 player               Kel'el Ware
 stat                         BLK
 line                         1.5
 side                        More
-p                           0.54
+p                          0.538
 price                        159
-ev                         0.399
+ev                         0.394
 mean                        1.92
 where     Kalshi / Novig / books
 Name: 3, dtype: object>",Kalshi / Novig / books,160,08:30,0.408,flat,EV+ now
-PHI@MIL,MIL,Tyler Herro,BLK,0.5,More,0.265,356.0,0.209,"<bound method Series.mean of game                     PHI@MIL
+PHI@MIL,MIL,Tyler Herro,BLK,0.5,More,0.261,356.0,0.191,"<bound method Series.mean of game                     PHI@MIL
 team                         MIL
 player               Tyler Herro
 stat                         BLK
 line                         0.5
 side                        More
-p                          0.265
+p                          0.261
 price                        356
-ev                         0.209
+ev                         0.191
 mean                        0.33
 where     Kalshi / Novig / books
 Name: 2, dtype: object>",Kalshi / Novig / books,355,08:30,0.236,flat,EV+ now
-ORL@DET,ORL,Kevin Porter Jr.,3PM,0.5,Less,0.543,123.0,0.21,"<bound method Series.mean of game                     ORL@DET
+ORL@DET,ORL,Kevin Porter Jr.,3PM,0.5,Less,0.546,123.0,0.218,"<bound method Series.mean of game                     ORL@DET
 team                         ORL
 player          Kevin Porter Jr.
 stat                         3PM
 line                         0.5
 side                        Less
-p                          0.543
+p                          0.546
 price                        123
-ev                          0.21
+ev                         0.218
 mean                        0.66
 where     Kalshi / Novig / books
 Name: 0, dtype: object>",Kalshi / Novig / books,123,08:30,0.229,flat,EV+ now
-ORL@DET,ORL,Jalen Suggs,BLK,0.5,More,0.403,211.0,0.253,"<bound method Series.mean of game                     ORL@DET
+ORL@DET,ORL,Jalen Suggs,BLK,0.5,More,0.397,211.0,0.235,"<bound method Series.mean of game                     ORL@DET
 team                         ORL
 player               Jalen Suggs
 stat                         BLK
 line                         0.5
 side                        More
-p                          0.403
+p                          0.397
 price                        211
-ev                         0.253
-mean                        0.56
+ev                         0.235
+mean                        0.55
 where     Kalshi / Novig / books
 Name: 1, dtype: object>",Kalshi / Novig / books,211,09:32,0.217,flat,EV+ now
-SA@WSH,SA,Carter Bryant,PRA,15.5,Less,0.565,114.0,0.209,14.31,Kalshi / Novig / books,114,12:24,0.209,flat,EV+ now
-BOS@UTAH,BOS,Mitchell Robinson,RA,7.5,Less,0.564,110.0,0.184,"<bound method Series.mean of game                    BOS@UTAH
-team                         BOS
-player         Mitchell Robinson
-stat                          RA
-line                         7.5
+SA@WSH,SA,Carter Bryant,PRA,15.5,Less,0.565,114.0,0.21,"<bound method Series.mean of game                      SA@WSH
+team                          SA
+player             Carter Bryant
+stat                         PRA
+line                        15.5
 side                        Less
-p                          0.564
-price                        110
-ev                         0.184
-mean                        6.94
+p                          0.565
+price                        114
+ev                          0.21
+mean                       14.36
 where     Kalshi / Novig / books
-Name: 22, dtype: object>",Kalshi / Novig / books,110,08:30,0.186,flat,EV+ now
+Name: 26, dtype: object>",Kalshi / Novig / books,114,12:24,0.209,flat,EV+ now
 DAL@HOU,HOU,Kevin Durant,STL,0.5,Less,0.52,128.0,0.185,"<bound method Series.mean of game                     DAL@HOU
 team                         HOU
 player              Kevin Durant
@@ -73,7 +72,7 @@ ev                         0.185
 mean                        0.65
 where     Kalshi / Novig / books
 Name: 15, dtype: object>",Kalshi / Novig / books,128,08:30,0.185,flat,EV+ now
-BOS@UTAH,BOS,Mitchell Robinson,BLK,0.5,Less,0.435,172.0,0.183,0.8,Kalshi / Novig / books,172,09:32,0.183,flat,EV+ now
+BOS@UTAH,BOS,Sam Hauser,RA,5.5,Less,0.552,114.0,0.18,5.2,Kalshi / Novig / books,114,13:23,0.18,flat,EV+ now
 DAL@HOU,HOU,Jabari Smith Jr,RA,7.5,Less,0.538,122.0,0.194,"<bound method Series.mean of game                     DAL@HOU
 team                         HOU
 player           Jabari Smith Jr
@@ -86,4 +85,17 @@ ev                         0.194
 mean                        7.33
 where     Kalshi / Novig / books
 Name: 14, dtype: object>",Kalshi / Novig / books,120,08:30,0.17,flat,EV+ now
+BOS@UTAH,BOS,Mitchell Robinson,RA,7.5,Less,0.564,,,"<bound method Series.mean of game                    BOS@UTAH
+team                         BOS
+player         Mitchell Robinson
+stat                          RA
+line                         7.5
+side                        Less
+p                          0.564
+price                        110
+ev                         0.184
+mean                        6.94
+where     Kalshi / Novig / books
+Name: 22, dtype: object>",Kalshi / Novig / books,110,08:30,0.186,off,kept
+BOS@UTAH,BOS,Mitchell Robinson,BLK,0.5,Less,0.435,,,0.8,Kalshi / Novig / books,172,09:32,0.183,off,kept
 SA@WSH,SA,Julian Champagnie,STL,0.5,Less,0.449,,,0.76,Kalshi / Novig / books,158,08:30,0.167,off,kept

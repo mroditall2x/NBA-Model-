@@ -22,7 +22,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2027-01-01,ORL@DET,DET,Daniss Jenkins,REB,3.5,Less,10,5.0,2.8,0.515,G,ORL,0.947,False,False,OK,,cleared 3.5 REB in 5 of last 10
 2027-01-01,ORL@DET,ORL,Jalen Suggs,REB,4.5,More,10,5.0,5.4,0.6,G,DET,0.937,False,False,,,cleared 4.5 REB in 5 of last 10
 2027-01-01,ORL@DET,ORL,Anthony Black,REB,4.5,More,10,7.0,5.0,0.621,G,DET,0.937,False,True,,,cleared 4.5 REB in 7 of last 10
-2027-01-01,ORL@DET,DET,Isaiah Joe,RA,5.5,More,10,6.0,6.9,0.364,G,ORL,0.947,False,False,,,cleared 5.5 RA in 6 of last 10
+2027-01-01,ORL@DET,DET,Isaiah Joe,RA,5.5,Less,10,6.0,6.9,0.364,G,ORL,0.947,False,False,SKIP,clears this line often: 6 of 10,cleared 5.5 RA in 6 of last 10
 2027-01-01,ORL@DET,ORL,Kevin Porter Jr.,RA,5.5,More,10,4.0,6.4,0.5,G,DET,0.937,False,False,,,cleared 5.5 RA in 4 of last 10
 2027-01-01,ORL@DET,DET,Ausar Thompson,RA,12.5,More,10,6.0,14.4,0.594,G,ORL,0.947,False,False,,,cleared 12.5 RA in 6 of last 10
 2027-01-01,ORL@DET,ORL,Anthony Black,RA,8.5,More,10,7.0,9.3,0.655,G,DET,0.937,False,True,,,cleared 8.5 RA in 7 of last 10
@@ -103,47 +103,6 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2027-01-01,DAL@HOU,HOU,Marcus Smart,AST,2.5,Less,10,6.0,2.9,0.556,G,DAL,0.997,False,False,SKIP,clears this line often: 6 of 10,cleared 2.5 AST in 6 of last 10
 2027-01-01,DAL@HOU,HOU,Marcus Smart,RA,4.5,More,10,7.0,5.6,0.63,G,DAL,0.997,False,False,,,cleared 4.5 RA in 7 of last 10
 2027-01-01,DAL@HOU,HOU,Reed Sheppard,RA,4.5,Less,10,4.0,3.5,0.4,G,DAL,0.997,False,False,OK,,cleared 4.5 RA in 4 of last 10
-2027-01-01,BOS@UTAH,BOS,Derrick White,AST,5.5,Less,10,4.0,5.0,0.406,G,UTAH,1.012,False,False,OK,,cleared 5.5 AST in 4 of last 10
-2027-01-01,BOS@UTAH,BOS,Payton Pritchard,AST,5.5,Less,10,2.0,4.2,0.194,G,UTAH,1.012,False,False,OK,,cleared 5.5 AST in 2 of last 10
-2027-01-01,BOS@UTAH,BOS,Paul George,AST,4.5,Less,10,3.0,3.2,0.393,F,UTAH,0.983,False,False,OK,,cleared 4.5 AST in 3 of last 10
-2027-01-01,BOS@UTAH,BOS,Neemias Queta,AST,2.5,Less,10,6.0,2.7,0.419,C,UTAH,1.017,False,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 2.5 AST in 6 of last 10
-2027-01-01,BOS@UTAH,UTAH,Svi Mykhailiuk,AST,2.5,Less,10,3.0,1.5,0.31,G,BOS,0.978,False,False,OK,,cleared 2.5 AST in 3 of last 10
-2027-01-01,BOS@UTAH,UTAH,Keyonte George,AST,7.5,Less,10,8.0,9.8,0.485,G,BOS,0.978,False,False,SKIP,clears this line often: 8 of 10,cleared 7.5 AST in 8 of last 10
-2027-01-01,BOS@UTAH,UTAH,Cam Thomas,AST,2.5,Less,10,5.0,2.8,0.462,G,BOS,0.978,False,False,OK,,cleared 2.5 AST in 5 of last 10
-2027-01-01,BOS@UTAH,BOS,Jayson Tatum,AST,7.5,Less,10,4.0,7.2,0.355,F,UTAH,0.983,False,False,OK,,cleared 7.5 AST in 4 of last 10
-2027-01-01,BOS@UTAH,UTAH,Brice Sensabaugh,AST,2.5,Less,10,3.0,1.0,0.265,F,BOS,1.057,True,False,OK,,cleared 2.5 AST in 3 of last 10
-2027-01-01,BOS@UTAH,UTAH,Svi Mykhailiuk,REB,2.5,More,10,3.0,1.7,0.379,G,BOS,0.978,False,False,,,cleared 2.5 REB in 3 of last 10
-2027-01-01,BOS@UTAH,UTAH,Lauri Markkanen,REB,6.5,More,10,3.0,5.8,0.444,F,BOS,1.057,True,False,,,cleared 6.5 REB in 3 of last 10
-2027-01-01,BOS@UTAH,BOS,Payton Pritchard,REB,3.5,Less,10,2.0,2.5,0.323,G,UTAH,1.012,False,False,OK,,cleared 3.5 REB in 2 of last 10
-2027-01-01,BOS@UTAH,BOS,Derrick White,REB,3.5,More,10,6.0,4.1,0.469,G,UTAH,1.012,False,False,,,cleared 3.5 REB in 6 of last 10
-2027-01-01,BOS@UTAH,BOS,Neemias Queta,REB,8.5,Less,10,3.0,7.7,0.258,C,UTAH,1.017,False,True,OK,,cleared 8.5 REB in 3 of last 10
-2027-01-01,BOS@UTAH,BOS,Jayson Tatum,REB,7.5,Less,10,3.0,7.6,0.323,F,UTAH,0.983,False,False,OK,,cleared 7.5 REB in 3 of last 10
-2027-01-01,BOS@UTAH,BOS,Paul George,REB,5.5,Less,10,3.0,4.8,0.357,F,UTAH,0.983,False,False,OK,,cleared 5.5 REB in 3 of last 10
-2027-01-01,BOS@UTAH,UTAH,Jaren Jackson Jr,REB,4.5,Less,0,,,,,BOS,,False,False,NO DATA,,no recent games
-2027-01-01,BOS@UTAH,UTAH,Josh Okogie,REB,3.5,Less,10,4.0,2.5,0.303,G,BOS,0.978,False,False,OK,,cleared 3.5 REB in 4 of last 10
-2027-01-01,BOS@UTAH,UTAH,Keyonte George,REB,3.5,More,10,4.0,3.1,0.515,G,BOS,0.978,False,False,,,cleared 3.5 REB in 4 of last 10
-2027-01-01,BOS@UTAH,UTAH,Cam Thomas,REB,2.5,Less,10,3.0,2.2,0.231,G,BOS,0.978,False,False,OK,,cleared 2.5 REB in 3 of last 10
-2027-01-01,BOS@UTAH,UTAH,Brice Sensabaugh,REB,4.5,Less,10,3.0,4.3,0.176,F,BOS,1.057,True,False,OK,BOS gives up a lot of REB to Fs (lean against Under),cleared 4.5 REB in 3 of last 10
-2027-01-01,BOS@UTAH,UTAH,Svi Mykhailiuk,RA,5.5,Less,10,2.0,3.2,0.207,G,BOS,0.978,False,False,OK,,cleared 5.5 RA in 2 of last 10
-2027-01-01,BOS@UTAH,BOS,Derrick White,RA,9.5,Less,10,5.0,9.1,0.438,G,UTAH,1.012,False,False,OK,,cleared 9.5 RA in 5 of last 10
-2027-01-01,BOS@UTAH,UTAH,Brice Sensabaugh,RA,6.5,Less,10,2.0,5.3,0.235,F,BOS,1.057,True,False,OK,BOS gives up a lot of REB to Fs (lean against Under),cleared 6.5 RA in 2 of last 10
-2027-01-01,BOS@UTAH,UTAH,Keyonte George,RA,11.5,Less,10,5.0,12.9,0.394,G,BOS,0.978,False,False,OK,,cleared 11.5 RA in 5 of last 10
-2027-01-01,BOS@UTAH,BOS,Payton Pritchard,RA,8.5,Less,10,0.0,6.7,0.226,G,UTAH,1.012,False,False,OK,,cleared 8.5 RA in 0 of last 10
-2027-01-01,BOS@UTAH,BOS,Paul George,RA,9.5,Less,10,3.0,8.0,0.357,F,UTAH,0.983,False,False,OK,,cleared 9.5 RA in 3 of last 10
-2027-01-01,BOS@UTAH,BOS,Jayson Tatum,RA,14.5,Less,10,4.0,14.8,0.419,F,UTAH,0.983,False,False,OK,,cleared 14.5 RA in 4 of last 10
-2027-01-01,BOS@UTAH,UTAH,Cam Thomas,RA,5.5,Less,10,5.0,5.0,0.385,G,BOS,0.978,False,False,OK,,cleared 5.5 RA in 5 of last 10
-2027-01-01,BOS@UTAH,BOS,Neemias Queta,RA,10.5,Less,10,4.0,10.4,0.323,C,UTAH,1.017,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 10.5 RA in 4 of last 10
-2027-01-01,BOS@UTAH,UTAH,Lauri Markkanen,AST,1.5,Less,10,6.0,1.6,0.556,F,BOS,1.057,True,False,SKIP,clears this line often: 6 of 10,cleared 1.5 AST in 6 of last 10
-2027-01-01,BOS@UTAH,UTAH,Lauri Markkanen,RA,8.5,More,10,3.0,7.4,0.444,F,BOS,1.057,True,False,,,cleared 8.5 RA in 3 of last 10
-2027-01-01,BOS@UTAH,UTAH,Josh Okogie,AST,1.5,Less,10,2.0,0.8,0.273,G,BOS,0.978,False,False,OK,,cleared 1.5 AST in 2 of last 10
-2027-01-01,BOS@UTAH,UTAH,Jaren Jackson Jr,AST,1.5,Less,0,,,,,BOS,,False,False,NO DATA,,no recent games
-2027-01-01,BOS@UTAH,BOS,Jordan Walsh,REB,3.5,Less,10,6.0,3.7,0.375,G,UTAH,1.012,False,False,OK,,cleared 3.5 REB in 6 of last 10
-2027-01-01,BOS@UTAH,BOS,Mitchell Robinson,RA,7.5,Less,10,3.0,8.8,0.296,C,UTAH,1.017,False,False,OK,,cleared 7.5 RA in 3 of last 10
-2027-01-01,BOS@UTAH,UTAH,Mo Bamba,REB,6.5,Less,10,5.0,6.0,0.5,C,BOS,0.797,False,False,OK,,cleared 6.5 REB in 5 of last 10
-2027-01-01,BOS@UTAH,BOS,Mitchell Robinson,REB,6.5,Less,10,5.0,8.0,0.407,C,UTAH,1.017,False,False,OK,,cleared 6.5 REB in 5 of last 10
-2027-01-01,BOS@UTAH,UTAH,Jaren Jackson Jr,RA,5.5,More,0,,,,,BOS,,False,False,NO DATA,,no recent games
-2027-01-01,BOS@UTAH,BOS,Jordan Walsh,RA,4.5,Less,10,4.0,4.5,0.312,G,UTAH,1.012,False,False,OK,,cleared 4.5 RA in 4 of last 10
-2027-01-01,BOS@UTAH,UTAH,Mo Bamba,RA,7.0,Less,10,5.0,6.8,0.5,C,BOS,0.797,False,False,OK,,cleared 7 RA in 5 of last 10
 2027-01-01,SA@WSH,WSH,Trae Young,AST,7.5,More,10,7.0,9.0,0.706,G,SA,1.117,True,False,,,cleared 7.5 AST in 7 of last 10
 2027-01-01,SA@WSH,WSH,AJ Dybantsa,AST,3.5,Less,10,6.0,3.6,0.367,F,SA,0.971,False,False,SKIP,clears this line often: 6 of 10,cleared 3.5 AST in 6 of last 10
 2027-01-01,SA@WSH,SA,Devin Vassell,AST,3.5,More,10,3.0,2.9,0.294,G,WSH,1.091,True,False,,,cleared 3.5 AST in 3 of last 10
@@ -204,3 +163,41 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2027-01-01,LAC@TOR,TOR,Jakob Poeltl,RA,10.5,Less,10,5.0,9.4,0.429,C,LAC,1.012,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 10.5 RA in 5 of last 10
 2027-01-01,LAC@TOR,LAC,Brook Lopez,RA,5.5,More,10,4.0,5.7,0.606,C,TOR,0.995,False,False,,,cleared 5.5 RA in 4 of last 10
 2027-01-01,LAC@TOR,TOR,Ja'Kobe Walter,RA,5.5,More,10,4.0,5.1,0.545,G,LAC,1.017,True,True,,,cleared 5.5 RA in 4 of last 10
+2027-01-01,BOS@UTAH,BOS,Derrick White,AST,5.5,More,10,4.0,5.0,0.406,G,UTAH,1.012,False,False,,,cleared 5.5 AST in 4 of last 10
+2027-01-01,BOS@UTAH,BOS,Payton Pritchard,AST,5.5,Less,10,2.0,4.2,0.194,G,UTAH,1.012,False,False,OK,,cleared 5.5 AST in 2 of last 10
+2027-01-01,BOS@UTAH,BOS,Paul George,AST,4.5,Less,10,3.0,3.2,0.393,F,UTAH,0.983,False,False,OK,,cleared 4.5 AST in 3 of last 10
+2027-01-01,BOS@UTAH,UTAH,Svi Mykhailiuk,AST,2.5,Less,10,3.0,1.5,0.31,G,BOS,0.978,False,False,OK,,cleared 2.5 AST in 3 of last 10
+2027-01-01,BOS@UTAH,UTAH,Keyonte George,AST,7.5,Less,10,8.0,9.8,0.485,G,BOS,0.978,False,False,SKIP,clears this line often: 8 of 10,cleared 7.5 AST in 8 of last 10
+2027-01-01,BOS@UTAH,UTAH,Cam Thomas,AST,2.5,Less,10,5.0,2.8,0.462,G,BOS,0.978,False,False,OK,,cleared 2.5 AST in 5 of last 10
+2027-01-01,BOS@UTAH,UTAH,Brice Sensabaugh,AST,2.5,Less,10,3.0,1.0,0.265,F,BOS,1.057,True,False,OK,,cleared 2.5 AST in 3 of last 10
+2027-01-01,BOS@UTAH,BOS,Baylor Scheierman,REB,4.5,More,10,6.0,6.7,0.394,G,UTAH,1.012,False,False,,,cleared 4.5 REB in 6 of last 10
+2027-01-01,BOS@UTAH,BOS,Sam Hauser,REB,3.5,Less,10,1.0,2.2,0.235,F,UTAH,0.983,False,False,OK,,cleared 3.5 REB in 1 of last 10
+2027-01-01,BOS@UTAH,UTAH,Svi Mykhailiuk,REB,2.5,More,10,3.0,1.7,0.379,G,BOS,0.978,False,False,,,cleared 2.5 REB in 3 of last 10
+2027-01-01,BOS@UTAH,BOS,Neemias Queta,REB,8.5,More,10,3.0,7.7,0.258,C,UTAH,1.017,False,True,,,cleared 8.5 REB in 3 of last 10
+2027-01-01,BOS@UTAH,UTAH,Josh Okogie,REB,3.5,Less,10,4.0,2.5,0.303,G,BOS,0.978,False,False,OK,,cleared 3.5 REB in 4 of last 10
+2027-01-01,BOS@UTAH,UTAH,Cam Thomas,REB,2.5,Less,10,3.0,2.2,0.231,G,BOS,0.978,False,False,OK,,cleared 2.5 REB in 3 of last 10
+2027-01-01,BOS@UTAH,UTAH,Lauri Markkanen,REB,6.5,More,10,3.0,5.8,0.444,F,BOS,1.057,True,False,,,cleared 6.5 REB in 3 of last 10
+2027-01-01,BOS@UTAH,BOS,Payton Pritchard,REB,3.5,More,10,2.0,2.5,0.323,G,UTAH,1.012,False,False,,,cleared 3.5 REB in 2 of last 10
+2027-01-01,BOS@UTAH,BOS,Derrick White,REB,4.5,Less,10,4.0,4.1,0.281,G,UTAH,1.012,False,False,OK,,cleared 4.5 REB in 4 of last 10
+2027-01-01,BOS@UTAH,BOS,Paul George,REB,5.5,More,10,3.0,4.8,0.357,F,UTAH,0.983,False,False,,,cleared 5.5 REB in 3 of last 10
+2027-01-01,BOS@UTAH,UTAH,Jaren Jackson Jr,REB,4.5,Less,0,,,,,BOS,,False,False,NO DATA,,no recent games
+2027-01-01,BOS@UTAH,BOS,Jordan Walsh,REB,3.5,Less,10,6.0,3.7,0.375,G,UTAH,1.012,False,False,OK,,cleared 3.5 REB in 6 of last 10
+2027-01-01,BOS@UTAH,UTAH,Keyonte George,REB,3.5,More,10,4.0,3.1,0.515,G,BOS,0.978,False,False,,,cleared 3.5 REB in 4 of last 10
+2027-01-01,BOS@UTAH,UTAH,Brice Sensabaugh,REB,4.5,Less,10,3.0,4.3,0.176,F,BOS,1.057,True,False,OK,BOS gives up a lot of REB to Fs (lean against Under),cleared 4.5 REB in 3 of last 10
+2027-01-01,BOS@UTAH,UTAH,Svi Mykhailiuk,RA,5.5,Less,10,2.0,3.2,0.207,G,BOS,0.978,False,False,OK,,cleared 5.5 RA in 2 of last 10
+2027-01-01,BOS@UTAH,BOS,Derrick White,RA,10.5,Less,10,4.0,9.1,0.281,G,UTAH,1.012,False,False,OK,,cleared 10.5 RA in 4 of last 10
+2027-01-01,BOS@UTAH,UTAH,Brice Sensabaugh,RA,6.5,Less,10,2.0,5.3,0.235,F,BOS,1.057,True,False,OK,BOS gives up a lot of REB to Fs (lean against Under),cleared 6.5 RA in 2 of last 10
+2027-01-01,BOS@UTAH,UTAH,Keyonte George,RA,11.5,Less,10,5.0,12.9,0.394,G,BOS,0.978,False,False,OK,,cleared 11.5 RA in 5 of last 10
+2027-01-01,BOS@UTAH,BOS,Payton Pritchard,RA,8.5,More,10,0.0,6.7,0.226,G,UTAH,1.012,False,False,,,cleared 8.5 RA in 0 of last 10
+2027-01-01,BOS@UTAH,BOS,Paul George,RA,9.5,More,10,3.0,8.0,0.357,F,UTAH,0.983,False,False,,,cleared 9.5 RA in 3 of last 10
+2027-01-01,BOS@UTAH,UTAH,Cam Thomas,RA,4.5,Less,10,6.0,5.0,0.538,G,BOS,0.978,False,False,SKIP,clears this line often: 6 of 10,cleared 4.5 RA in 6 of last 10
+2027-01-01,BOS@UTAH,UTAH,Lauri Markkanen,AST,1.5,Less,10,6.0,1.6,0.556,F,BOS,1.057,True,False,SKIP,clears this line often: 6 of 10,cleared 1.5 AST in 6 of last 10
+2027-01-01,BOS@UTAH,UTAH,Lauri Markkanen,RA,8.5,More,10,3.0,7.4,0.444,F,BOS,1.057,True,False,,,cleared 8.5 RA in 3 of last 10
+2027-01-01,BOS@UTAH,BOS,Neemias Queta,AST,2.5,Less,10,6.0,2.7,0.419,C,UTAH,1.017,False,True,SKIP,clears this line often: 6 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 2.5 AST in 6 of last 10
+2027-01-01,BOS@UTAH,UTAH,Jaren Jackson Jr,AST,1.5,Less,0,,,,,BOS,,False,False,NO DATA,,no recent games
+2027-01-01,BOS@UTAH,BOS,Neemias Queta,RA,11.5,Less,10,3.0,10.4,0.29,C,UTAH,1.017,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 11.5 RA in 3 of last 10
+2027-01-01,BOS@UTAH,UTAH,Jaren Jackson Jr,RA,6.5,Less,0,,,,,BOS,,False,False,NO DATA,,no recent games
+2027-01-01,BOS@UTAH,UTAH,Mo Bamba,REB,6.5,Less,10,5.0,6.0,0.5,C,BOS,0.797,False,False,OK,,cleared 6.5 REB in 5 of last 10
+2027-01-01,BOS@UTAH,BOS,Jordan Walsh,RA,4.5,Less,10,4.0,4.5,0.312,G,UTAH,1.012,False,False,OK,,cleared 4.5 RA in 4 of last 10
+2027-01-01,BOS@UTAH,BOS,Sam Hauser,RA,5.5,Less,10,1.0,3.8,0.176,F,UTAH,0.983,False,False,OK,,cleared 5.5 RA in 1 of last 10
+2027-01-01,BOS@UTAH,UTAH,Mo Bamba,RA,7.0,Less,10,5.0,6.8,0.5,C,BOS,0.797,False,False,OK,,cleared 7 RA in 5 of last 10
