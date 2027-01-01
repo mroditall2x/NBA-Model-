@@ -1,44 +1,57 @@
 game,team,player,stat,line,side,p,price,ev,mean,where,first_price,first_seen,first_ev,move,status
-MIA@OKC,OKC,Kenrich Williams,RA,6.5,Less,0.577,126.0,0.305,"<bound method Series.mean of game                     MIA@OKC
+MIA@OKC,OKC,Kenrich Williams,RA,6.5,Less,0.579,126.0,0.309,"<bound method Series.mean of game                     MIA@OKC
 team                         OKC
 player          Kenrich Williams
 stat                          RA
 line                         6.5
 side                        Less
-p                          0.577
+p                          0.579
 price                        126
-ev                         0.305
-mean                        5.84
+ev                         0.309
+mean                        5.83
 where     Kalshi / Novig / books
-Name: 24, dtype: object>",Kalshi / Novig / books,126,08:30,0.301,flat,EV+ now
-NY@PHX,PHX,Oso Ighodaro,REB,4.5,Less,0.541,134.0,0.267,"<bound method Series.mean of game                      NY@PHX
+Name: 21, dtype: object>",Kalshi / Novig / books,126,08:30,0.301,flat,EV+ now
+NY@PHX,PHX,Oso Ighodaro,REB,4.5,Less,0.543,134.0,0.27,"<bound method Series.mean of game                      NY@PHX
 team                         PHX
 player              Oso Ighodaro
 stat                         REB
 line                         4.5
 side                        Less
-p                          0.541
+p                          0.543
 price                        134
-ev                         0.267
+ev                          0.27
 mean                        4.36
 where     Kalshi / Novig / books
-Name: 33, dtype: object>",Kalshi / Novig / books,134,08:30,0.26,flat,EV+ now
+Name: 32, dtype: object>",Kalshi / Novig / books,134,08:30,0.26,flat,EV+ now
+LAL@NO,LAL,Austin Reaves,REB,4.5,More,0.557,124.0,0.248,5.32,Kalshi / Novig / books,124,18:23,0.248,flat,EV+ now
 DEN@MIN,MIN,Ayo Dosunmu,STL,1.5,More,0.405,197.0,0.202,1.47,Kalshi / Novig / books,197,09:32,0.219,flat,EV+ now
-NY@PHX,PHX,Oso Ighodaro,RA,6.5,Less,0.54,124.0,0.209,"<bound method Series.mean of game                      NY@PHX
+NY@PHX,PHX,Oso Ighodaro,RA,6.5,Less,0.538,124.0,0.206,"<bound method Series.mean of game                      NY@PHX
 team                         PHX
 player              Oso Ighodaro
 stat                          RA
 line                         6.5
 side                        Less
-p                           0.54
+p                          0.538
 price                        124
-ev                         0.209
-mean                         6.3
+ev                         0.206
+mean                        6.33
 where     Kalshi / Novig / books
-Name: 31, dtype: object>",Kalshi / Novig / books,124,13:23,0.203,flat,EV+ now
-NY@PHX,PHX,Oso Ighodaro,PR,9.5,Less,0.556,106.0,0.146,9.03,Kalshi / Novig / books,106,16:46,0.146,flat,EV+ now
-NY@PHX,PHX,Oso Ighodaro,PRA,11.5,Less,0.553,106.0,0.139,10.98,Kalshi / Novig / books,106,16:46,0.139,flat,EV+ now
-MIA@OKC,MIA,Klay Thompson,BLK,0.5,More,0.534,111.0,0.126,0.83,Kalshi / Novig / books,111,16:46,0.126,flat,EV+ now
+Name: 30, dtype: object>",Kalshi / Novig / books,124,13:23,0.203,flat,EV+ now
+LAL@NO,LAL,Matisse Thybulle,BLK,0.5,More,0.616,-116.0,0.147,1.23,PrizePicks / Underdog,-116,18:23,0.147,flat,EV+ now
+NY@PHX,PHX,Oso Ighodaro,PR,9.5,Less,0.556,106.0,0.145,"<bound method Series.mean of game                      NY@PHX
+team                         PHX
+player              Oso Ighodaro
+stat                          PR
+line                         9.5
+side                        Less
+p                          0.556
+price                        106
+ev                         0.145
+mean                         9.0
+where     Kalshi / Novig / books
+Name: 28, dtype: object>",Kalshi / Novig / books,106,16:46,0.146,flat,EV+ now
+NY@PHX,PHX,Oso Ighodaro,PRA,11.5,Less,0.552,106.0,0.138,10.96,Kalshi / Novig / books,106,16:46,0.139,flat,EV+ now
+MIA@OKC,MIA,Klay Thompson,BLK,0.5,More,0.528,111.0,0.113,0.81,Kalshi / Novig / books,111,16:46,0.126,flat,EV+ now
 SA@CHA,SA,Luke Kornet,RA,4.5,More,0.568,,,"<bound method Series.mean of game                      SA@CHA
 team                          SA
 player               Luke Kornet
