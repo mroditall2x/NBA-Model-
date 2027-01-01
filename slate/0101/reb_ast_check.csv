@@ -61,7 +61,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2027-01-01,PHI@MIL,PHI,Dominick Barlow,REB,3.5,More,10,4.0,3.0,0.562,F,MIL,1.061,True,False,,,cleared 3.5 REB in 4 of last 10
 2027-01-01,PHI@MIL,MIL,Kel'el Ware,RA,11.5,More,10,6.0,12.6,0.4,C,PHI,1.032,False,True,,,cleared 11.5 RA in 6 of last 10
 2027-01-01,PHI@MIL,MIL,Ryan Rollins,RA,8.5,More,10,5.0,8.2,0.548,G,PHI,1.166,True,True,,,cleared 8.5 RA in 5 of last 10
-2027-01-01,PHI@MIL,MIL,A.J. Green,RA,4.5,Less,0,,,,,PHI,,False,False,NO DATA,,no recent games
+2027-01-01,PHI@MIL,MIL,A.J. Green,RA,4.5,More,0,,,,,PHI,,False,False,NO DATA,,no recent games
 2027-01-01,PHI@MIL,PHI,Dominick Barlow,RA,4.5,Less,10,4.0,4.0,0.562,F,MIL,1.061,True,False,OK,MIL gives up a lot of REB to Fs (lean against Under),cleared 4.5 RA in 4 of last 10
 2027-01-01,PHI@MIL,MIL,A.J. Green,REB,2.5,More,0,,,,,PHI,,False,False,NO DATA,,no recent games
 2027-01-01,DAL@HOU,HOU,Fred VanVleet,AST,4.5,Less,10,7.0,5.6,0.667,G,DAL,0.997,False,False,SKIP,clears this line often: 7 of 10,cleared 4.5 AST in 7 of last 10
@@ -143,7 +143,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2027-01-01,BOS@UTAH,BOS,Baylor Scheierman,REB,4.5,More,10,6.0,6.7,0.394,G,UTAH,1.012,False,False,,,cleared 4.5 REB in 6 of last 10
 2027-01-01,BOS@UTAH,BOS,Sam Hauser,REB,3.5,Less,10,1.0,2.2,0.235,F,UTAH,0.983,False,False,OK,,cleared 3.5 REB in 1 of last 10
 2027-01-01,BOS@UTAH,UTAH,Svi Mykhailiuk,REB,2.5,More,10,3.0,1.7,0.379,G,BOS,0.978,False,False,,,cleared 2.5 REB in 3 of last 10
-2027-01-01,BOS@UTAH,BOS,Neemias Queta,REB,8.5,More,10,3.0,7.7,0.258,C,UTAH,1.017,False,True,,,cleared 8.5 REB in 3 of last 10
+2027-01-01,BOS@UTAH,BOS,Neemias Queta,REB,8.5,Less,10,3.0,7.7,0.258,C,UTAH,1.017,False,True,OK,,cleared 8.5 REB in 3 of last 10
 2027-01-01,BOS@UTAH,UTAH,Josh Okogie,REB,3.5,Less,10,4.0,2.5,0.303,G,BOS,0.978,False,False,OK,,cleared 3.5 REB in 4 of last 10
 2027-01-01,BOS@UTAH,UTAH,Cam Thomas,REB,2.5,Less,10,3.0,2.2,0.231,G,BOS,0.978,False,False,OK,,cleared 2.5 REB in 3 of last 10
 2027-01-01,BOS@UTAH,UTAH,Lauri Markkanen,REB,6.5,More,10,3.0,5.8,0.444,F,BOS,1.057,True,False,,,cleared 6.5 REB in 3 of last 10
@@ -180,7 +180,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2027-01-01,SA@WSH,SA,Dylan Harper,REB,5.5,Less,10,4.0,5.0,0.367,G,WSH,1.091,True,True,OK,WSH gives up a lot of REB to Gs (lean against Under),cleared 5.5 REB in 4 of last 10
 2027-01-01,SA@WSH,WSH,AJ Dybantsa,REB,6.5,Less,10,3.0,5.9,0.5,F,SA,0.971,False,False,OK,,cleared 6.5 REB in 3 of last 10
 2027-01-01,SA@WSH,SA,Carter Bryant,REB,5.5,Less,10,2.0,3.5,0.167,F,WSH,1.008,False,False,OK,,cleared 5.5 REB in 2 of last 10
-2027-01-01,SA@WSH,SA,Tobias Harris,REB,5.5,More,9,6.0,6.56,0.667,F,WSH,1.008,False,False,,,cleared 5.5 REB in 6 of last 9
+2027-01-01,SA@WSH,SA,Tobias Harris,REB,5.5,Less,9,6.0,6.56,0.667,F,WSH,1.008,False,False,OK,,cleared 5.5 REB in 6 of last 9
 2027-01-01,SA@WSH,WSH,Tre Johnson,REB,2.5,Less,10,3.0,1.9,0.226,G,SA,1.117,True,False,OK,SA gives up a lot of REB to Gs (lean against Under),cleared 2.5 REB in 3 of last 10
 2027-01-01,SA@WSH,SA,Devin Vassell,REB,4.5,Less,10,5.0,4.3,0.382,G,WSH,1.091,True,False,OK,WSH gives up a lot of REB to Gs (lean against Under),cleared 4.5 REB in 5 of last 10
 2027-01-01,SA@WSH,WSH,Trae Young,REB,2.5,Less,10,6.0,2.9,0.471,G,SA,1.117,True,False,OK,SA gives up a lot of REB to Gs (lean against Under),cleared 2.5 REB in 6 of last 10
