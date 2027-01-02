@@ -110,7 +110,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2027-01-02,LAL@CHI,CHI,Tre Jones,REB,2.5,More,10,5.0,2.3,0.515,G,LAL,1.006,False,False,,,cleared 2.5 REB in 5 of last 10
 2027-01-02,LAL@CHI,CHI,Nic Claxton,REB,7.5,Less,10,5.0,7.9,0.217,C,LAL,0.989,False,True,OK,,cleared 7.5 REB in 5 of last 10
 2027-01-02,LAL@CHI,LAL,Jake LaRavia,REB,4.5,Less,10,3.0,4.1,0.333,F,CHI,1.048,True,False,OK,CHI gives up a lot of REB to Fs (lean against Under),cleared 4.5 REB in 3 of last 10
-2027-01-02,LAL@CHI,CHI,Isaac Okoro,REB,2.5,Less,10,5.0,2.7,0.515,F,LAL,0.969,False,False,OK,,cleared 2.5 REB in 5 of last 10
+2027-01-02,LAL@CHI,CHI,Isaac Okoro,REB,2.5,More,10,5.0,2.7,0.515,F,LAL,0.969,False,False,,,cleared 2.5 REB in 5 of last 10
 2027-01-02,LAL@CHI,LAL,Matisse Thybulle,REB,2.5,Less,10,3.0,2.2,0.333,G,CHI,0.998,False,False,OK,,cleared 2.5 REB in 3 of last 10
 2027-01-02,LAL@CHI,CHI,Josh Giddey,REB,6.5,More,10,7.0,7.5,0.581,G,LAL,1.006,False,False,,,cleared 6.5 REB in 7 of last 10
 2027-01-02,LAL@CHI,LAL,Walker Kessler,REB,11.5,Less,10,6.0,11.9,0.5,C,CHI,1.013,False,False,OK,,cleared 11.5 REB in 6 of last 10
@@ -141,46 +141,6 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2027-01-02,LAL@CHI,CHI,Buddy Hield,RA,6.5,Less,10,4.0,5.3,0.258,G,LAL,1.006,False,False,OK,,cleared 6.5 RA in 4 of last 10
 2027-01-02,LAL@CHI,CHI,Isaac Okoro,RA,4.5,Less,10,4.0,4.3,0.485,F,LAL,0.969,False,False,OK,,cleared 4.5 RA in 4 of last 10
 2027-01-02,LAL@CHI,LAL,Matisse Thybulle,RA,3.5,Less,10,5.0,3.5,0.455,G,CHI,0.998,False,False,OK,,cleared 3.5 RA in 5 of last 10
-2027-01-02,UTAH@OKC,OKC,Shai Gilgeous-Alexander,AST,5.5,More,10,4.0,5.2,0.406,G,UTAH,1.024,True,False,,,cleared 5.5 AST in 4 of last 10
-2027-01-02,UTAH@OKC,UTAH,Keyonte George,AST,7.5,Less,10,7.0,9.0,0.471,G,OKC,0.929,False,False,SKIP,clears this line often: 7 of 10,cleared 7.5 AST in 7 of last 10
-2027-01-02,UTAH@OKC,UTAH,Svi Mykhailiuk,AST,2.5,Less,10,4.0,1.9,0.333,G,OKC,0.929,False,False,OK,,cleared 2.5 AST in 4 of last 10
-2027-01-02,UTAH@OKC,OKC,Isaiah Hartenstein,AST,3.5,More,10,4.0,3.1,0.516,C,UTAH,1.015,False,False,,,cleared 3.5 AST in 4 of last 10
-2027-01-02,UTAH@OKC,OKC,Bennett Stirtz,AST,2.5,Less,10,5.0,2.9,0.294,G,UTAH,1.024,True,False,OK,,cleared 2.5 AST in 5 of last 10
-2027-01-02,UTAH@OKC,OKC,Alex Caruso,AST,3.5,Less,10,6.0,3.2,0.391,G,UTAH,1.024,True,False,SKIP,clears this line often: 6 of 10,cleared 3.5 AST in 6 of last 10
-2027-01-02,UTAH@OKC,OKC,Aday Mara,REB,8.5,Less,10,3.0,7.9,0.379,C,UTAH,1.015,False,False,OK,,cleared 8.5 REB in 3 of last 10
-2027-01-02,UTAH@OKC,UTAH,Svi Mykhailiuk,REB,2.5,Less,10,4.0,1.9,0.4,G,OKC,0.929,False,False,OK,,cleared 2.5 REB in 4 of last 10
-2027-01-02,UTAH@OKC,OKC,Isaiah Hartenstein,REB,10.5,Less,10,6.0,10.2,0.613,C,UTAH,1.015,False,False,OK,,cleared 10.5 REB in 6 of last 10
-2027-01-02,UTAH@OKC,UTAH,Keyonte George,REB,3.5,Less,10,3.0,3.0,0.5,G,OKC,0.929,False,False,OK,,cleared 3.5 REB in 3 of last 10
-2027-01-02,UTAH@OKC,UTAH,Ace Bailey,REB,4.5,More,10,2.0,3.8,0.647,G,OKC,0.929,False,False,,,cleared 4.5 REB in 2 of last 10
-2027-01-02,UTAH@OKC,UTAH,Lauri Markkanen,REB,6.5,Less,10,3.0,5.5,0.421,F,OKC,1.094,True,False,OK,OKC gives up a lot of REB to Fs (lean against Under),cleared 6.5 REB in 3 of last 10
-2027-01-02,UTAH@OKC,UTAH,Jaren Jackson Jr,REB,4.5,Less,0,,,,,OKC,,False,False,NO DATA,,no recent games
-2027-01-02,UTAH@OKC,OKC,Shai Gilgeous-Alexander,REB,3.5,More,10,5.0,3.7,0.562,G,UTAH,1.024,True,False,,,cleared 3.5 REB in 5 of last 10
-2027-01-02,UTAH@OKC,OKC,Kenrich Williams,REB,4.5,Less,10,4.0,4.3,0.412,G,UTAH,1.024,True,False,OK,UTAH gives up a lot of REB to Gs (lean against Under),cleared 4.5 REB in 4 of last 10
-2027-01-02,UTAH@OKC,OKC,Bennett Stirtz,REB,2.5,Less,10,6.0,2.9,0.294,G,UTAH,1.024,True,False,OK,UTAH gives up a lot of REB to Gs (lean against Under),cleared 2.5 REB in 6 of last 10
-2027-01-02,UTAH@OKC,OKC,Alex Caruso,REB,3.5,Less,10,4.0,3.5,0.435,G,UTAH,1.024,True,False,OK,UTAH gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 4 of last 10
-2027-01-02,UTAH@OKC,OKC,Jared McCain,REB,3.5,Less,10,5.0,3.2,0.412,G,UTAH,1.024,True,False,OK,UTAH gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 5 of last 10
-2027-01-02,UTAH@OKC,UTAH,Keyonte George,RA,11.5,Less,10,4.0,12.0,0.382,G,OKC,0.929,False,False,OK,,cleared 11.5 RA in 4 of last 10
-2027-01-02,UTAH@OKC,UTAH,Svi Mykhailiuk,RA,4.5,Less,10,3.0,3.8,0.367,G,OKC,0.929,False,False,OK,,cleared 4.5 RA in 3 of last 10
-2027-01-02,UTAH@OKC,OKC,Alex Caruso,RA,6.5,Less,10,6.0,6.7,0.522,G,UTAH,1.024,True,False,SKIP,clears this line often: 6 of 10; UTAH gives up a lot of REB to Gs (lean against Under),cleared 6.5 RA in 6 of last 10
-2027-01-02,UTAH@OKC,OKC,Isaiah Hartenstein,RA,14.5,Less,10,2.0,13.3,0.387,C,UTAH,1.015,False,False,OK,,cleared 14.5 RA in 2 of last 10
-2027-01-02,UTAH@OKC,OKC,Bennett Stirtz,RA,4.5,Less,10,6.0,5.8,0.294,G,UTAH,1.024,True,False,SKIP,clears this line often: 6 of 10; UTAH gives up a lot of REB to Gs (lean against Under),cleared 4.5 RA in 6 of last 10
-2027-01-02,UTAH@OKC,OKC,Shai Gilgeous-Alexander,RA,9.5,More,10,5.0,8.9,0.5,G,UTAH,1.024,True,False,,,cleared 9.5 RA in 5 of last 10
-2027-01-02,UTAH@OKC,OKC,Aday Mara,AST,1.5,More,10,7.0,2.8,0.621,C,UTAH,1.015,False,False,,,cleared 1.5 AST in 7 of last 10
-2027-01-02,UTAH@OKC,UTAH,Ace Bailey,AST,1.5,More,10,4.0,1.7,0.559,G,OKC,0.929,False,False,,,cleared 1.5 AST in 4 of last 10
-2027-01-02,UTAH@OKC,UTAH,Jaren Jackson Jr,AST,1.5,Less,0,,,,,OKC,,False,False,NO DATA,,no recent games
-2027-01-02,UTAH@OKC,OKC,Jared McCain,AST,1.5,More,10,7.0,2.6,0.529,G,UTAH,1.024,True,False,,,cleared 1.5 AST in 7 of last 10
-2027-01-02,UTAH@OKC,UTAH,Lauri Markkanen,AST,1.5,Less,10,7.0,1.8,0.579,F,OKC,1.094,True,False,SKIP,clears this line often: 7 of 10,cleared 1.5 AST in 7 of last 10
-2027-01-02,UTAH@OKC,OKC,Kenrich Williams,AST,1.5,More,10,7.0,2.1,0.5,G,UTAH,1.024,True,False,,,cleared 1.5 AST in 7 of last 10
-2027-01-02,UTAH@OKC,UTAH,Lauri Markkanen,RA,7.5,Less,10,4.0,7.3,0.526,F,OKC,1.094,True,False,OK,OKC gives up a lot of REB to Fs (lean against Under),cleared 7.5 RA in 4 of last 10
-2027-01-02,UTAH@OKC,OKC,Jared McCain,RA,5.5,Less,10,6.0,5.8,0.471,G,UTAH,1.024,True,False,SKIP,clears this line often: 6 of 10; UTAH gives up a lot of REB to Gs (lean against Under),cleared 5.5 RA in 6 of last 10
-2027-01-02,UTAH@OKC,OKC,Aday Mara,RA,10.5,Less,10,4.0,10.7,0.448,C,UTAH,1.015,False,False,OK,,cleared 10.5 RA in 4 of last 10
-2027-01-02,UTAH@OKC,OKC,Kenrich Williams,RA,6.5,Less,10,5.0,6.4,0.324,G,UTAH,1.024,True,False,OK,UTAH gives up a lot of REB to Gs (lean against Under),cleared 6.5 RA in 5 of last 10
-2027-01-02,UTAH@OKC,UTAH,Ace Bailey,RA,6.5,More,10,3.0,5.5,0.529,G,OKC,0.929,False,False,,,cleared 6.5 RA in 3 of last 10
-2027-01-02,UTAH@OKC,UTAH,Jaren Jackson Jr,RA,5.5,Less,0,,,,,OKC,,False,False,NO DATA,,no recent games
-2027-01-02,UTAH@OKC,UTAH,Brice Sensabaugh,REB,3.5,Less,10,5.0,4.6,0.371,F,OKC,1.094,True,False,OK,OKC gives up a lot of REB to Fs (lean against Under),cleared 3.5 REB in 5 of last 10
-2027-01-02,UTAH@OKC,UTAH,Brice Sensabaugh,RA,5.5,Less,10,4.0,5.6,0.314,F,OKC,1.094,True,False,OK,OKC gives up a lot of REB to Fs (lean against Under),cleared 5.5 RA in 4 of last 10
-2027-01-02,UTAH@OKC,UTAH,Cam Thomas,AST,2.5,Less,10,5.0,2.8,0.5,G,OKC,0.929,False,False,OK,,cleared 2.5 AST in 5 of last 10
-2027-01-02,UTAH@OKC,UTAH,Cam Thomas,RA,4.5,Less,10,6.0,5.1,0.571,G,OKC,0.929,False,False,SKIP,clears this line often: 6 of 10,cleared 4.5 RA in 6 of last 10
 2027-01-02,BKN@GS,GS,Gui Santos,AST,2.5,More,10,6.0,3.1,0.419,F,BKN,0.922,False,True,,,cleared 2.5 AST in 6 of last 10
 2027-01-02,BKN@GS,BKN,Mikel Brown Jr.,AST,4.5,Less,10,3.0,4.0,0.345,G,GS,0.935,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 4.5 AST in 3 of last 10
 2027-01-02,BKN@GS,BKN,Julius Randle,AST,4.5,Less,10,3.0,3.5,0.382,F,GS,0.983,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 4.5 AST in 3 of last 10
@@ -290,12 +250,12 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2027-01-02,CLE@CHA,CHA,Grayson Allen,AST,2.5,More,10,4.0,2.6,0.607,G,CLE,1.007,False,False,,,cleared 2.5 AST in 4 of last 10
 2027-01-02,CLE@CHA,CHA,Naz Reid,AST,2.5,Less,10,9.0,3.5,0.531,C,CLE,1.075,True,False,SKIP,clears this line often: 9 of 10,cleared 2.5 AST in 9 of last 10
 2027-01-02,CLE@CHA,CLE,Sam Merrill,AST,2.5,Less,10,5.0,2.8,0.393,G,CHA,0.987,False,False,OK,,cleared 2.5 AST in 5 of last 10
-2027-01-02,CLE@CHA,CLE,James Harden,REB,4.5,Less,10,4.0,4.0,0.531,G,CHA,0.987,False,False,OK,,cleared 4.5 REB in 4 of last 10
+2027-01-02,CLE@CHA,CLE,James Harden,REB,4.5,More,10,4.0,4.0,0.531,G,CHA,0.987,False,False,,,cleared 4.5 REB in 4 of last 10
 2027-01-02,CLE@CHA,CLE,Donovan Mitchell,REB,4.5,Less,10,1.0,3.4,0.333,G,CHA,0.987,False,False,OK,,cleared 4.5 REB in 1 of last 10
 2027-01-02,CLE@CHA,CLE,Sam Merrill,REB,3.5,Less,10,4.0,3.8,0.321,G,CHA,0.987,False,False,OK,,cleared 3.5 REB in 4 of last 10
 2027-01-02,CLE@CHA,CLE,Peyton Watson,REB,4.5,Less,10,2.0,3.7,0.31,G,CHA,0.987,False,False,OK,,cleared 4.5 REB in 2 of last 10
 2027-01-02,CLE@CHA,CLE,Evan Mobley,REB,8.5,More,10,6.0,9.1,0.478,C,CHA,0.745,False,False,,,cleared 8.5 REB in 6 of last 10
-2027-01-02,CLE@CHA,CHA,Dennis Schroder,REB,2.5,More,10,3.0,2.4,0.409,G,CLE,1.007,False,False,,,cleared 2.5 REB in 3 of last 10
+2027-01-02,CLE@CHA,CHA,Dennis Schroder,REB,2.5,Less,10,3.0,2.4,0.409,G,CLE,1.007,False,False,OK,,cleared 2.5 REB in 3 of last 10
 2027-01-02,CLE@CHA,CHA,Brandon Miller,REB,4.5,More,10,7.0,5.6,0.484,F,CLE,0.927,False,False,,,cleared 4.5 REB in 7 of last 10
 2027-01-02,CLE@CHA,CHA,Naz Reid,REB,8.5,Less,10,6.0,9.7,0.5,C,CLE,1.075,True,False,OK,CLE gives up a lot of REB to Cs (lean against Under),cleared 8.5 REB in 6 of last 10
 2027-01-02,CLE@CHA,CHA,Moussa Diabate,REB,9.5,Less,10,4.0,8.7,0.444,F,CLE,0.927,False,True,OK,,cleared 9.5 REB in 4 of last 10
@@ -310,7 +270,7 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2027-01-02,CLE@CHA,CLE,James Harden,RA,10.5,More,10,7.0,11.5,0.562,G,CHA,0.987,False,False,,,cleared 10.5 RA in 7 of last 10
 2027-01-02,CLE@CHA,CHA,Naz Reid,RA,11.5,Less,10,7.0,13.2,0.469,C,CLE,1.075,True,False,SKIP,clears this line often: 7 of 10; CLE gives up a lot of REB to Cs (lean against Under),cleared 11.5 RA in 7 of last 10
 2027-01-02,CLE@CHA,CHA,Christian Anderson,REB,1.5,More,10,7.0,2.2,0.562,G,CLE,1.007,False,False,,,cleared 1.5 REB in 7 of last 10
-2027-01-02,CLE@CHA,CLE,Peyton Watson,AST,1.5,Less,10,3.0,1.2,0.586,G,CHA,0.987,False,False,OK,,cleared 1.5 AST in 3 of last 10
+2027-01-02,CLE@CHA,CLE,Peyton Watson,AST,1.5,More,10,3.0,1.2,0.586,G,CHA,0.987,False,False,,,cleared 1.5 AST in 3 of last 10
 2027-01-02,CLE@CHA,CHA,Grant Williams,REB,3.5,Less,10,3.0,2.4,0.421,F,CLE,0.927,False,False,OK,,cleared 3.5 REB in 3 of last 10
 2027-01-02,CLE@CHA,CHA,Christian Anderson,RA,4.5,More,10,6.0,5.0,0.531,G,CLE,1.007,False,False,,,cleared 4.5 RA in 6 of last 10
 2027-01-02,CLE@CHA,CLE,Peyton Watson,RA,6.5,Less,10,3.0,4.9,0.483,G,CHA,0.987,False,False,OK,,cleared 6.5 RA in 3 of last 10
@@ -346,3 +306,36 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2027-01-02,DAL@ATL,DAL,Morez Johnson Jr.,RA,10.5,Less,10,4.0,9.2,0.194,F,ATL,1.012,False,False,OK,,cleared 10.5 RA in 4 of last 10
 2027-01-02,DAL@ATL,ATL,Zuby Ejiofor,RA,7.5,Less,10,5.0,6.8,0.259,F,DAL,0.965,False,False,OK,,cleared 7.5 RA in 5 of last 10
 2027-01-02,DAL@ATL,DAL,Zaccharie Risacher,RA,6.5,Less,10,3.0,4.7,0.438,F,ATL,1.012,False,False,OK,,cleared 6.5 RA in 3 of last 10
+2027-01-02,UTAH@OKC,OKC,Shai Gilgeous-Alexander,AST,5.5,More,10,4.0,5.2,0.406,G,UTAH,1.024,True,False,,,cleared 5.5 AST in 4 of last 10
+2027-01-02,UTAH@OKC,UTAH,Svi Mykhailiuk,AST,2.5,Less,10,4.0,1.9,0.333,G,OKC,0.929,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 2.5 AST in 4 of last 10
+2027-01-02,UTAH@OKC,OKC,Isaiah Hartenstein,AST,3.5,More,10,4.0,3.1,0.516,C,UTAH,1.015,False,False,,,cleared 3.5 AST in 4 of last 10
+2027-01-02,UTAH@OKC,OKC,Alex Caruso,AST,3.5,Less,10,6.0,3.2,0.391,G,UTAH,1.024,True,False,SKIP,clears this line often: 6 of 10,cleared 3.5 AST in 6 of last 10
+2027-01-02,UTAH@OKC,UTAH,Keyonte George,AST,7.5,Less,10,7.0,9.0,0.471,G,OKC,0.929,False,False,SKIP,clears this line often: 7 of 10,cleared 7.5 AST in 7 of last 10
+2027-01-02,UTAH@OKC,OKC,Bennett Stirtz,AST,2.5,Less,10,5.0,2.9,0.294,G,UTAH,1.024,True,False,OK,,cleared 2.5 AST in 5 of last 10
+2027-01-02,UTAH@OKC,OKC,Aday Mara,REB,8.5,Less,10,3.0,7.9,0.379,C,UTAH,1.015,False,False,OK,,cleared 8.5 REB in 3 of last 10
+2027-01-02,UTAH@OKC,UTAH,Svi Mykhailiuk,REB,2.5,More,10,4.0,1.9,0.4,G,OKC,0.929,False,True,,,cleared 2.5 REB in 4 of last 10
+2027-01-02,UTAH@OKC,OKC,Isaiah Hartenstein,REB,10.5,Less,10,6.0,10.2,0.613,C,UTAH,1.015,False,False,OK,,cleared 10.5 REB in 6 of last 10
+2027-01-02,UTAH@OKC,UTAH,Keyonte George,REB,3.5,More,10,3.0,3.0,0.5,G,OKC,0.929,False,False,,,cleared 3.5 REB in 3 of last 10
+2027-01-02,UTAH@OKC,UTAH,Lauri Markkanen,REB,6.5,More,10,3.0,5.5,0.421,F,OKC,1.094,True,False,,,cleared 6.5 REB in 3 of last 10
+2027-01-02,UTAH@OKC,UTAH,Jaren Jackson Jr,REB,4.5,Less,0,,,,,OKC,,False,False,NO DATA,,no recent games
+2027-01-02,UTAH@OKC,OKC,Shai Gilgeous-Alexander,REB,3.5,More,10,5.0,3.7,0.562,G,UTAH,1.024,True,False,,,cleared 3.5 REB in 5 of last 10
+2027-01-02,UTAH@OKC,OKC,Kenrich Williams,REB,4.5,Less,10,4.0,4.3,0.412,G,UTAH,1.024,True,False,OK,UTAH gives up a lot of REB to Gs (lean against Under),cleared 4.5 REB in 4 of last 10
+2027-01-02,UTAH@OKC,OKC,Bennett Stirtz,REB,2.5,Less,10,6.0,2.9,0.294,G,UTAH,1.024,True,False,OK,UTAH gives up a lot of REB to Gs (lean against Under),cleared 2.5 REB in 6 of last 10
+2027-01-02,UTAH@OKC,OKC,Alex Caruso,REB,3.5,Less,10,4.0,3.5,0.435,G,UTAH,1.024,True,False,OK,UTAH gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 4 of last 10
+2027-01-02,UTAH@OKC,OKC,Jared McCain,REB,3.5,Less,10,5.0,3.2,0.412,G,UTAH,1.024,True,False,OK,UTAH gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 5 of last 10
+2027-01-02,UTAH@OKC,UTAH,Keyonte George,RA,11.5,Less,10,4.0,12.0,0.382,G,OKC,0.929,False,False,OK,,cleared 11.5 RA in 4 of last 10
+2027-01-02,UTAH@OKC,OKC,Alex Caruso,RA,6.5,Less,10,6.0,6.7,0.522,G,UTAH,1.024,True,False,SKIP,clears this line often: 6 of 10; UTAH gives up a lot of REB to Gs (lean against Under),cleared 6.5 RA in 6 of last 10
+2027-01-02,UTAH@OKC,OKC,Isaiah Hartenstein,RA,14.5,Less,10,2.0,13.3,0.387,C,UTAH,1.015,False,False,OK,,cleared 14.5 RA in 2 of last 10
+2027-01-02,UTAH@OKC,OKC,Bennett Stirtz,RA,4.5,Less,10,6.0,5.8,0.294,G,UTAH,1.024,True,False,SKIP,clears this line often: 6 of 10; UTAH gives up a lot of REB to Gs (lean against Under),cleared 4.5 RA in 6 of last 10
+2027-01-02,UTAH@OKC,OKC,Shai Gilgeous-Alexander,RA,9.5,More,10,5.0,8.9,0.5,G,UTAH,1.024,True,False,,,cleared 9.5 RA in 5 of last 10
+2027-01-02,UTAH@OKC,OKC,Aday Mara,RA,10.5,Less,10,4.0,10.7,0.448,C,UTAH,1.015,False,False,OK,,cleared 10.5 RA in 4 of last 10
+2027-01-02,UTAH@OKC,OKC,Kenrich Williams,RA,6.5,Less,10,5.0,6.4,0.324,G,UTAH,1.024,True,False,OK,UTAH gives up a lot of REB to Gs (lean against Under),cleared 6.5 RA in 5 of last 10
+2027-01-02,UTAH@OKC,UTAH,Svi Mykhailiuk,RA,5.5,Less,10,3.0,3.8,0.233,G,OKC,0.929,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 5.5 RA in 3 of last 10
+2027-01-02,UTAH@OKC,OKC,Jared McCain,RA,5.5,Less,10,6.0,5.8,0.471,G,UTAH,1.024,True,False,SKIP,clears this line often: 6 of 10; UTAH gives up a lot of REB to Gs (lean against Under),cleared 5.5 RA in 6 of last 10
+2027-01-02,UTAH@OKC,UTAH,Jaren Jackson Jr,AST,1.5,Less,0,,,,,OKC,,False,False,NO DATA,,no recent games
+2027-01-02,UTAH@OKC,OKC,Jared McCain,AST,1.5,More,10,7.0,2.6,0.529,G,UTAH,1.024,True,False,,,cleared 1.5 AST in 7 of last 10
+2027-01-02,UTAH@OKC,UTAH,Lauri Markkanen,AST,1.5,Less,10,7.0,1.8,0.579,F,OKC,1.094,True,False,SKIP,clears this line often: 7 of 10,cleared 1.5 AST in 7 of last 10
+2027-01-02,UTAH@OKC,OKC,Kenrich Williams,AST,1.5,More,10,7.0,2.1,0.5,G,UTAH,1.024,True,False,,,cleared 1.5 AST in 7 of last 10
+2027-01-02,UTAH@OKC,OKC,Aday Mara,AST,1.5,More,10,7.0,2.8,0.621,C,UTAH,1.015,False,False,,,cleared 1.5 AST in 7 of last 10
+2027-01-02,UTAH@OKC,UTAH,Jaren Jackson Jr,RA,5.5,Less,0,,,,,OKC,,False,False,NO DATA,,no recent games
+2027-01-02,UTAH@OKC,UTAH,Lauri Markkanen,RA,7.5,More,10,4.0,7.3,0.526,F,OKC,1.094,True,False,,,cleared 7.5 RA in 4 of last 10
