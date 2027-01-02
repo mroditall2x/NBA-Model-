@@ -39,38 +39,35 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2027-01-01,ORL@DET,ORL,Tristan da Silva,RA,5.5,More,10,5.0,5.7,0.419,F,DET,1.084,True,False,,,cleared 5.5 RA in 5 of last 10
 2027-01-01,PHI@MIL,MIL,Tyler Herro,AST,4.5,More,10,5.0,4.7,0.414,G,PHI,1.166,True,False,,,cleared 4.5 AST in 5 of last 10
 2027-01-01,PHI@MIL,PHI,Tyrese Maxey,AST,4.5,More,10,3.0,4.6,0.485,G,MIL,1.066,True,False,,,cleared 4.5 AST in 3 of last 10
-2027-01-01,PHI@MIL,PHI,VJ Edgecombe,AST,3.5,More,10,7.0,3.9,0.667,G,MIL,1.066,True,False,,,cleared 3.5 AST in 7 of last 10
-2027-01-01,PHI@MIL,PHI,LeBron James,AST,6.5,Less,10,3.0,6.4,0.4,F,MIL,1.061,True,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 6.5 AST in 3 of last 10
-2027-01-01,PHI@MIL,PHI,Jaylen Brown,AST,3.5,Less,10,3.0,2.8,0.5,G,MIL,1.066,True,False,OK,,cleared 3.5 AST in 3 of last 10
-2027-01-01,PHI@MIL,PHI,Joel Embiid,AST,3.5,Less,10,6.0,4.7,0.478,C,MIL,1.112,True,False,SKIP,clears this line often: 6 of 10,cleared 3.5 AST in 6 of last 10
+2027-01-01,PHI@MIL,PHI,LeBron James,AST,6.5,More,10,3.0,6.4,0.4,F,MIL,1.061,True,True,,,cleared 6.5 AST in 3 of last 10
+2027-01-01,PHI@MIL,PHI,Jaylen Brown,AST,3.5,More,10,3.0,2.8,0.5,G,MIL,1.066,True,False,,,cleared 3.5 AST in 3 of last 10
+2027-01-01,PHI@MIL,PHI,Joel Embiid,AST,3.5,More,10,6.0,4.7,0.478,C,MIL,1.112,True,False,,,cleared 3.5 AST in 6 of last 10
 2027-01-01,PHI@MIL,PHI,Tyrese Maxey,REB,3.5,Less,10,5.0,3.3,0.545,G,MIL,1.066,True,False,OK,MIL gives up a lot of REB to Gs (lean against Under),cleared 3.5 REB in 5 of last 10
 2027-01-01,PHI@MIL,PHI,Jaylen Brown,REB,5.5,Less,10,3.0,4.6,0.455,G,MIL,1.066,True,False,OK,MIL gives up a lot of REB to Gs (lean against Under),cleared 5.5 REB in 3 of last 10
 2027-01-01,PHI@MIL,PHI,Joel Embiid,REB,8.5,Less,10,7.0,9.8,0.522,C,MIL,1.112,True,False,SKIP,clears this line often: 7 of 10; MIL gives up a lot of REB to Cs (lean against Under),cleared 8.5 REB in 7 of last 10
-2027-01-01,PHI@MIL,PHI,VJ Edgecombe,REB,5.5,Less,10,2.0,4.3,0.485,G,MIL,1.066,True,False,OK,MIL gives up a lot of REB to Gs (lean against Under),cleared 5.5 REB in 2 of last 10
 2027-01-01,PHI@MIL,MIL,Kel'el Ware,REB,9.5,More,10,5.0,10.3,0.4,C,PHI,1.032,False,True,,,cleared 9.5 REB in 5 of last 10
 2027-01-01,PHI@MIL,PHI,LeBron James,REB,6.5,Less,10,6.0,6.5,0.6,F,MIL,1.061,True,True,OK,MIL gives up a lot of REB to Fs (lean against Under),cleared 6.5 REB in 6 of last 10
 2027-01-01,PHI@MIL,MIL,Tyler Herro,REB,3.5,More,10,6.0,4.0,0.552,G,PHI,1.166,True,False,,,cleared 3.5 REB in 6 of last 10
-2027-01-01,PHI@MIL,PHI,Tyrese Maxey,RA,8.5,Less,10,3.0,7.9,0.455,G,MIL,1.066,True,False,OK,MIL gives up a lot of REB to Gs (lean against Under),cleared 8.5 RA in 3 of last 10
+2027-01-01,PHI@MIL,PHI,Tyrese Maxey,RA,8.5,More,10,3.0,7.9,0.455,G,MIL,1.066,True,False,,,cleared 8.5 RA in 3 of last 10
 2027-01-01,PHI@MIL,MIL,Tyler Herro,RA,8.5,More,10,6.0,8.7,0.517,G,PHI,1.166,True,False,,,cleared 8.5 RA in 6 of last 10
-2027-01-01,PHI@MIL,PHI,LeBron James,RA,12.5,Less,10,6.0,12.9,0.6,F,MIL,1.061,True,True,SKIP,clears this line often: 6 of 10; MIL gives up a lot of REB to Fs (lean against Under); teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 12.5 RA in 6 of last 10
+2027-01-01,PHI@MIL,PHI,LeBron James,RA,12.5,More,10,6.0,12.9,0.6,F,MIL,1.061,True,True,,,cleared 12.5 RA in 6 of last 10
 2027-01-01,PHI@MIL,PHI,Jaylen Brown,RA,9.5,Less,10,2.0,7.4,0.364,G,MIL,1.066,True,False,OK,MIL gives up a lot of REB to Gs (lean against Under),cleared 9.5 RA in 2 of last 10
-2027-01-01,PHI@MIL,PHI,Joel Embiid,RA,11.5,Less,10,8.0,14.5,0.652,C,MIL,1.112,True,False,SKIP,clears this line often: 8 of 10; MIL gives up a lot of REB to Cs (lean against Under),cleared 11.5 RA in 8 of last 10
-2027-01-01,PHI@MIL,PHI,VJ Edgecombe,RA,8.5,More,10,5.0,8.2,0.727,G,MIL,1.066,True,False,,,cleared 8.5 RA in 5 of last 10
+2027-01-01,PHI@MIL,PHI,Joel Embiid,RA,11.5,More,10,8.0,14.5,0.652,C,MIL,1.112,True,False,,,cleared 11.5 RA in 8 of last 10
 2027-01-01,PHI@MIL,PHI,Dominick Barlow,REB,3.5,More,10,4.0,3.0,0.562,F,MIL,1.061,True,False,,,cleared 3.5 REB in 4 of last 10
 2027-01-01,PHI@MIL,MIL,Kel'el Ware,RA,11.5,More,10,6.0,12.6,0.4,C,PHI,1.032,False,True,,,cleared 11.5 RA in 6 of last 10
 2027-01-01,PHI@MIL,MIL,A.J. Green,RA,4.5,More,0,,,,,PHI,,False,False,NO DATA,,no recent games
-2027-01-01,PHI@MIL,PHI,Dominick Barlow,RA,4.5,Less,10,4.0,4.0,0.562,F,MIL,1.061,True,False,OK,MIL gives up a lot of REB to Fs (lean against Under),cleared 4.5 RA in 4 of last 10
+2027-01-01,PHI@MIL,PHI,Dominick Barlow,RA,4.5,More,10,4.0,4.0,0.562,F,MIL,1.061,True,False,,,cleared 4.5 RA in 4 of last 10
 2027-01-01,PHI@MIL,MIL,A.J. Green,REB,2.5,More,0,,,,,PHI,,False,False,NO DATA,,no recent games
-2027-01-01,DAL@HOU,HOU,Fred VanVleet,AST,4.5,Less,10,7.0,5.6,0.667,G,DAL,0.997,False,False,SKIP,clears this line often: 7 of 10,cleared 4.5 AST in 7 of last 10
+2027-01-01,DAL@HOU,HOU,Fred VanVleet,AST,4.5,More,10,7.0,5.6,0.667,G,DAL,0.997,False,False,,,cleared 4.5 AST in 7 of last 10
 2027-01-01,DAL@HOU,DAL,Naji Marshall,AST,4.5,Less,10,0.0,1.5,0.259,F,HOU,0.977,False,False,OK,,cleared 4.5 AST in 0 of last 10
-2027-01-01,DAL@HOU,DAL,Morez Johnson Jr.,AST,2.5,Less,10,1.0,1.7,0.133,F,HOU,0.977,False,False,OK,,cleared 2.5 AST in 1 of last 10
+2027-01-01,DAL@HOU,DAL,Morez Johnson Jr.,AST,2.5,More,10,1.0,1.7,0.133,F,HOU,0.977,False,False,,,cleared 2.5 AST in 1 of last 10
 2027-01-01,DAL@HOU,DAL,Santi Aldama,AST,3.5,Less,10,2.0,2.5,0.091,F,HOU,0.977,False,False,OK,,cleared 3.5 AST in 2 of last 10
-2027-01-01,DAL@HOU,HOU,Amen Thompson,AST,3.5,Less,10,5.0,3.6,0.469,G,DAL,0.997,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 3.5 AST in 5 of last 10
-2027-01-01,DAL@HOU,HOU,Kevin Durant,AST,3.5,Less,10,3.0,3.9,0.438,F,DAL,0.973,False,False,OK,,cleared 3.5 AST in 3 of last 10
-2027-01-01,DAL@HOU,HOU,Alperen Sengun,AST,6.5,Less,10,7.0,7.5,0.7,C,DAL,0.942,False,True,SKIP,clears this line often: 7 of 10; teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 6.5 AST in 7 of last 10
-2027-01-01,DAL@HOU,DAL,Zaccharie Risacher,REB,4.5,Less,10,2.0,3.3,0.484,F,HOU,0.977,False,False,OK,,cleared 4.5 REB in 2 of last 10
+2027-01-01,DAL@HOU,HOU,Amen Thompson,AST,3.5,More,10,5.0,3.6,0.469,G,DAL,0.997,False,True,,,cleared 3.5 AST in 5 of last 10
+2027-01-01,DAL@HOU,HOU,Kevin Durant,AST,3.5,More,10,3.0,3.9,0.438,F,DAL,0.973,False,False,,,cleared 3.5 AST in 3 of last 10
+2027-01-01,DAL@HOU,HOU,Alperen Sengun,AST,6.5,More,10,7.0,7.5,0.7,C,DAL,0.942,False,True,,,cleared 6.5 AST in 7 of last 10
+2027-01-01,DAL@HOU,DAL,Zaccharie Risacher,REB,4.5,More,10,2.0,3.3,0.484,F,HOU,0.977,False,False,,,cleared 4.5 REB in 2 of last 10
 2027-01-01,DAL@HOU,DAL,Max Christie,REB,3.5,Less,10,0.0,1.8,0.214,G,HOU,0.884,False,False,OK,,cleared 3.5 REB in 0 of last 10
-2027-01-01,DAL@HOU,DAL,Morez Johnson Jr.,REB,7.5,Less,10,5.0,6.6,0.267,F,HOU,0.977,False,False,OK,,cleared 7.5 REB in 5 of last 10
+2027-01-01,DAL@HOU,DAL,Morez Johnson Jr.,REB,7.5,More,10,5.0,6.6,0.267,F,HOU,0.977,False,False,,,cleared 7.5 REB in 5 of last 10
 2027-01-01,DAL@HOU,HOU,Fred VanVleet,REB,2.5,Less,10,5.0,2.1,0.519,G,DAL,0.997,False,False,OK,,cleared 2.5 REB in 5 of last 10
 2027-01-01,DAL@HOU,DAL,Santi Aldama,REB,6.5,Less,10,3.0,4.9,0.182,F,HOU,0.977,False,False,OK,,cleared 6.5 REB in 3 of last 10
 2027-01-01,DAL@HOU,HOU,Jabari Smith Jr,REB,5.5,More,0,,,,,DAL,,False,False,NO DATA,,no recent games
@@ -78,27 +75,25 @@ date,game,team,player,stat,line,side,l10_games,l10_cleared,l10_avg,season_clear,
 2027-01-01,DAL@HOU,HOU,Amen Thompson,REB,6.5,More,10,7.0,7.8,0.594,G,DAL,0.997,False,True,,,cleared 6.5 REB in 7 of last 10
 2027-01-01,DAL@HOU,HOU,Tari Eason,REB,5.5,Less,10,7.0,6.3,0.548,F,DAL,0.973,False,False,SKIP,clears this line often: 7 of 10,cleared 5.5 REB in 7 of last 10
 2027-01-01,DAL@HOU,HOU,Alperen Sengun,REB,8.5,More,10,6.0,9.8,0.567,C,DAL,0.942,False,True,,,cleared 8.5 REB in 6 of last 10
-2027-01-01,DAL@HOU,DAL,Naji Marshall,REB,3.5,Less,10,3.0,2.3,0.296,F,HOU,0.977,False,False,OK,,cleared 3.5 REB in 3 of last 10
-2027-01-01,DAL@HOU,DAL,Morez Johnson Jr.,RA,10.5,Less,10,3.0,8.3,0.167,F,HOU,0.977,False,False,OK,,cleared 10.5 RA in 3 of last 10
+2027-01-01,DAL@HOU,DAL,Naji Marshall,REB,3.5,More,10,3.0,2.3,0.296,F,HOU,0.977,False,False,,,cleared 3.5 REB in 3 of last 10
+2027-01-01,DAL@HOU,DAL,Morez Johnson Jr.,RA,10.5,More,10,3.0,8.3,0.167,F,HOU,0.977,False,False,,,cleared 10.5 RA in 3 of last 10
 2027-01-01,DAL@HOU,HOU,Amen Thompson,RA,10.5,Less,10,4.0,11.4,0.438,G,DAL,0.997,False,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 10.5 RA in 4 of last 10
 2027-01-01,DAL@HOU,HOU,Kevin Durant,RA,7.5,More,10,5.0,7.1,0.562,F,DAL,0.973,False,False,,,cleared 7.5 RA in 5 of last 10
 2027-01-01,DAL@HOU,HOU,Fred VanVleet,RA,7.5,Less,10,6.0,7.7,0.63,G,DAL,0.997,False,False,SKIP,clears this line often: 6 of 10,cleared 7.5 RA in 6 of last 10
-2027-01-01,DAL@HOU,DAL,Santi Aldama,RA,9.5,Less,10,3.0,7.4,0.182,F,HOU,0.977,False,False,OK,,cleared 9.5 RA in 3 of last 10
+2027-01-01,DAL@HOU,DAL,Santi Aldama,RA,9.5,More,10,3.0,7.4,0.182,F,HOU,0.977,False,False,,,cleared 9.5 RA in 3 of last 10
 2027-01-01,DAL@HOU,HOU,Alperen Sengun,RA,15.5,More,10,7.0,17.3,0.633,C,DAL,0.942,False,True,,,cleared 15.5 RA in 7 of last 10
-2027-01-01,DAL@HOU,DAL,Naji Marshall,RA,7.5,Less,10,0.0,3.8,0.222,F,HOU,0.977,False,False,OK,,cleared 7.5 RA in 0 of last 10
-2027-01-01,DAL@HOU,DAL,Max Christie,AST,1.5,Less,10,2.0,0.6,0.286,G,HOU,0.884,False,False,OK,,cleared 1.5 AST in 2 of last 10
+2027-01-01,DAL@HOU,DAL,Naji Marshall,RA,7.5,More,10,0.0,3.8,0.222,F,HOU,0.977,False,False,,,cleared 7.5 RA in 0 of last 10
+2027-01-01,DAL@HOU,DAL,Max Christie,AST,1.5,More,10,2.0,0.6,0.286,G,HOU,0.884,False,False,,,cleared 1.5 AST in 2 of last 10
 2027-01-01,DAL@HOU,HOU,Jabari Smith Jr,AST,1.5,Less,0,,,,,DAL,,False,False,NO DATA,,no recent games
 2027-01-01,DAL@HOU,HOU,Tari Eason,AST,1.5,Less,10,5.0,1.6,0.548,F,DAL,0.973,False,False,OK,,cleared 1.5 AST in 5 of last 10
-2027-01-01,DAL@HOU,DAL,Zaccharie Risacher,AST,1.5,Less,10,3.0,1.1,0.29,F,HOU,0.977,False,False,OK,,cleared 1.5 AST in 3 of last 10
-2027-01-01,DAL@HOU,DAL,Zaccharie Risacher,RA,6.5,Less,10,2.0,4.4,0.419,F,HOU,0.977,False,False,OK,,cleared 6.5 RA in 2 of last 10
-2027-01-01,DAL@HOU,DAL,Walter Clayton Jr.,RA,6.5,Less,10,0.0,2.4,0.267,G,HOU,0.884,False,False,OK,,cleared 6.5 RA in 0 of last 10
+2027-01-01,DAL@HOU,DAL,Zaccharie Risacher,AST,1.5,More,10,3.0,1.1,0.29,F,HOU,0.977,False,False,,,cleared 1.5 AST in 3 of last 10
+2027-01-01,DAL@HOU,DAL,Zaccharie Risacher,RA,6.5,More,10,2.0,4.4,0.419,F,HOU,0.977,False,False,,,cleared 6.5 RA in 2 of last 10
+2027-01-01,DAL@HOU,DAL,Walter Clayton Jr.,RA,6.5,More,10,0.0,2.4,0.267,G,HOU,0.884,False,False,,,cleared 6.5 RA in 0 of last 10
 2027-01-01,DAL@HOU,HOU,Jabari Smith Jr,RA,7.5,Less,0,,,,,DAL,,False,False,NO DATA,,no recent games
 2027-01-01,DAL@HOU,HOU,Tari Eason,RA,6.5,Less,10,6.0,7.9,0.645,F,DAL,0.973,False,False,SKIP,clears this line often: 6 of 10,cleared 6.5 RA in 6 of last 10
-2027-01-01,DAL@HOU,DAL,Max Christie,RA,5.5,Less,10,0.0,2.4,0.143,G,HOU,0.884,False,False,OK,,cleared 5.5 RA in 0 of last 10
-2027-01-01,DAL@HOU,DAL,Walter Clayton Jr.,AST,4.5,Less,10,1.0,1.9,0.2,G,HOU,0.884,False,False,OK,,cleared 4.5 AST in 1 of last 10
+2027-01-01,DAL@HOU,DAL,Max Christie,RA,5.5,More,10,0.0,2.4,0.143,G,HOU,0.884,False,False,,,cleared 5.5 RA in 0 of last 10
+2027-01-01,DAL@HOU,DAL,Walter Clayton Jr.,AST,4.5,More,10,1.0,1.9,0.2,G,HOU,0.884,False,False,,,cleared 4.5 AST in 1 of last 10
 2027-01-01,DAL@HOU,HOU,Reed Sheppard,AST,2.5,Less,10,4.0,2.0,0.433,G,DAL,0.997,False,False,OK,,cleared 2.5 AST in 4 of last 10
-2027-01-01,DAL@HOU,HOU,Marcus Smart,AST,2.5,Less,10,6.0,2.9,0.556,G,DAL,0.997,False,False,SKIP,clears this line often: 6 of 10,cleared 2.5 AST in 6 of last 10
-2027-01-01,DAL@HOU,HOU,Marcus Smart,RA,4.5,More,10,7.0,5.6,0.63,G,DAL,0.997,False,False,,,cleared 4.5 RA in 7 of last 10
 2027-01-01,DAL@HOU,HOU,Reed Sheppard,RA,4.5,Less,10,4.0,3.5,0.4,G,DAL,0.997,False,False,OK,,cleared 4.5 RA in 4 of last 10
 2027-01-01,LAC@TOR,TOR,Immanuel Quickley,AST,7.5,Less,10,3.0,6.9,0.31,G,LAC,1.017,True,True,OK,teammates shooting cold lately - assists due to bounce back (lean against Under),cleared 7.5 AST in 3 of last 10
 2027-01-01,LAC@TOR,LAC,Keaton Wagler,AST,2.5,More,10,3.0,2.4,0.469,G,TOR,0.96,False,False,,,cleared 2.5 AST in 3 of last 10
