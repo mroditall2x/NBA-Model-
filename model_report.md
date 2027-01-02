@@ -1,6 +1,6 @@
 # Model error report
 
-_Updated 2027-01-01 23:44 CT. 605 graded picks with a model probability (2026-10-21 to 2027-01-01). Report only: nothing here changes the model._
+_Updated 2027-01-02 01:00 CT. 605 graded picks with a model probability (2026-10-21 to 2027-01-01). Report only: nothing here changes the model._
 
 **Overall:** model said 61.2%, picks hit 57.4% (347-258). z = -2.0 -> watch (running cold).
 
