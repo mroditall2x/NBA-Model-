@@ -1,16 +1,16 @@
 game,team,player,stat,line,side,p,price,ev,mean,where,first_price,first_seen,first_ev,move,status
-DAL@ATL,DAL,Cooper Flagg,BLK,0.5,Less,0.455,181.0,0.279,"<bound method Series.mean of game                     DAL@ATL
+DAL@ATL,DAL,Cooper Flagg,BLK,0.5,Less,0.453,181.0,0.273,"<bound method Series.mean of game                     DAL@ATL
 team                         DAL
 player              Cooper Flagg
 stat                         BLK
 line                         0.5
 side                        Less
-p                          0.455
+p                          0.453
 price                        181
-ev                         0.279
+ev                         0.273
 mean                        0.75
 where     Kalshi / Novig / books
-Name: 35, dtype: object>",Kalshi / Novig / books,191,08:29,0.341,toward,EV+ now
+Name: 23, dtype: object>",Kalshi / Novig / books,191,08:29,0.341,toward,EV+ now
 LAL@CHI,LAL,Walker Kessler,STL,0.5,Less,0.472,154.0,0.199,"<bound method Series.mean of game                     LAL@CHI
 team                         LAL
 player            Walker Kessler
@@ -22,8 +22,61 @@ price                        154
 ev                         0.199
 mean                        0.72
 where     Kalshi / Novig / books
-Name: 43, dtype: object>",Kalshi / Novig / books,162,08:29,0.318,toward,EV+ now
-CLE@CHA,CLE,Jarrett Allen,STL,0.5,Less,0.474,151.0,0.19,"<bound method Series.mean of game                     CLE@CHA
+Name: 31, dtype: object>",Kalshi / Novig / books,162,08:29,0.318,toward,EV+ now
+DAL@ATL,ATL,C.J. McCollum,BLK,0.5,More,0.426,198.0,0.268,0.63,Kalshi / Novig / books,205,08:29,0.26,toward,EV+ now
+UTAH@OKC,OKC,Kenrich Williams,RA,6.5,Less,0.561,108.0,0.167,"<bound method Series.mean of game                    UTAH@OKC
+team                         OKC
+player          Kenrich Williams
+stat                          RA
+line                         6.5
+side                        Less
+p                          0.561
+price                        108
+ev                         0.167
+mean                        6.03
+where     Kalshi / Novig / books
+Name: 36, dtype: object>",Kalshi / Novig / books,114,08:29,0.204,toward,EV+ now
+LAL@CHI,LAL,Austin Reaves,STL,0.5,Less,0.4,184.0,0.136,0.89,Kalshi / Novig / books,188,08:29,0.182,toward,EV+ now
+CLE@CHA,CLE,James Harden,STL,0.5,Less,0.353,209.0,0.092,1.02,Kalshi / Novig / books,213,08:29,0.178,toward,EV+ now
+UTAH@OKC,UTAH,Brice Sensabaugh,PRA,16.5,Less,0.573,112.0,0.214,"<bound method Series.mean of game                    UTAH@OKC
+team                        UTAH
+player          Brice Sensabaugh
+stat                         PRA
+line                        16.5
+side                        Less
+p                          0.573
+price                        112
+ev                         0.214
+mean                       15.03
+where     Kalshi / Novig / books
+Name: 39, dtype: object>",Kalshi / Novig / books,112,09:33,0.216,flat,EV+ now
+UTAH@OKC,UTAH,Brice Sensabaugh,PA,12.5,Less,0.564,113.0,0.202,"<bound method Series.mean of game                    UTAH@OKC
+team                        UTAH
+player          Brice Sensabaugh
+stat                          PA
+line                        12.5
+side                        Less
+p                          0.564
+price                        113
+ev                         0.202
+mean                       11.51
+where     Kalshi / Novig / books
+Name: 38, dtype: object>",Kalshi / Novig / books,113,09:33,0.202,flat,EV+ now
+BOS@POR,POR,Toumani Camara,RA,6.5,Less,0.543,121.0,0.199,"<bound method Series.mean of game                     BOS@POR
+team                         POR
+player            Toumani Camara
+stat                          RA
+line                         6.5
+side                        Less
+p                          0.543
+price                        121
+ev                         0.199
+mean                        6.27
+where     Kalshi / Novig / books
+Name: 49, dtype: object>",Kalshi / Novig / books,121,09:33,0.189,flat,EV+ now
+UTAH@OKC,UTAH,Brice Sensabaugh,REB,3.5,Less,0.528,121.0,0.166,3.52,Kalshi / Novig / books,121,11:24,0.166,flat,EV+ now
+CLE@CHA,CHA,Naz Reid,BLK,0.5,More,0.565,104.0,0.152,0.95,Kalshi / Novig / books,104,11:24,0.152,flat,EV+ now
+CLE@CHA,CLE,Jarrett Allen,STL,0.5,Less,0.474,,,"<bound method Series.mean of game                     CLE@CHA
 team                         CLE
 player             Jarrett Allen
 stat                         STL
@@ -34,34 +87,5 @@ price                        151
 ev                          0.19
 mean                        0.72
 where     Kalshi / Novig / books
-Name: 12, dtype: object>",Kalshi / Novig / books,155,08:29,0.283,toward,EV+ now
-DAL@ATL,ATL,C.J. McCollum,BLK,0.5,More,0.417,198.0,0.243,"<bound method Series.mean of game                     DAL@ATL
-team                         ATL
-player             C.J. McCollum
-stat                         BLK
-line                         0.5
-side                        More
-p                          0.417
-price                        198
-ev                         0.243
-mean                         0.6
-where     Kalshi / Novig / books
-Name: 34, dtype: object>",Kalshi / Novig / books,205,08:29,0.26,toward,EV+ now
-UTAH@OKC,OKC,Kenrich Williams,RA,6.5,Less,0.567,108.0,0.179,"<bound method Series.mean of game                    UTAH@OKC
-team                         OKC
-player          Kenrich Williams
-stat                          RA
-line                         6.5
-side                        Less
-p                          0.567
-price                        108
-ev                         0.179
-mean                        5.99
-where     Kalshi / Novig / books
-Name: 48, dtype: object>",Kalshi / Novig / books,114,08:29,0.204,toward,EV+ now
-LAL@CHI,LAL,Austin Reaves,STL,0.5,Less,0.4,184.0,0.136,0.89,Kalshi / Novig / books,188,08:29,0.182,toward,EV+ now
-UTAH@OKC,UTAH,Brice Sensabaugh,PRA,16.5,Less,0.574,112.0,0.216,15.03,Kalshi / Novig / books,112,09:33,0.216,flat,EV+ now
-UTAH@OKC,UTAH,Brice Sensabaugh,PA,12.5,Less,0.564,113.0,0.202,11.52,Kalshi / Novig / books,113,09:33,0.202,flat,EV+ now
-BOS@POR,POR,Toumani Camara,RA,6.5,Less,0.538,121.0,0.189,6.28,Kalshi / Novig / books,121,09:33,0.189,flat,EV+ now
+Name: 12, dtype: object>",Kalshi / Novig / books,155,08:29,0.283,off,kept
 LAL@CHI,CHI,Buddy Hield,RA,5.5,Less,0.555,,,5.19,Kalshi / Novig / books,119,08:29,0.215,off,kept
-CLE@CHA,CLE,James Harden,STL,0.5,Less,0.376,,,0.96,Kalshi / Novig / books,213,08:29,0.178,off,kept
