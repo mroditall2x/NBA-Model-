@@ -6,13 +6,13 @@ _Built by `spread_watch.py` from `ats_log.csv` (pre-tip lines, re-graded 12/30) 
 
 | group | record | hit % | units (ROI) |
 |---|---|---|---|
-| **model spread side, every game** | 5-10 | 33% | -5.4u (-36.3%) |
-| spread, edge 3+ pts | 2-6 | 25% | -4.1u (-51.8%) |
-| spread, edge under 3 | 3-4 | 43% | -1.3u (-18.5%) |
-| spread, no note | 4-7 | 36% | -3.4u (-30.5%) |
+| **model spread side, every game** | 7-14 | 33% | -7.6u (-36.3%) |
+| spread, edge 3+ pts | 3-9 | 25% | -6.2u (-52.1%) |
+| spread, edge under 3 | 4-5 | 44% | -1.4u (-15.2%) |
+| spread, no note | 5-11 | 31% | -6.4u (-40.2%) |
 | spread, follow market | 0-1 | 0% | -1.0u (-100.0%) |
-| spread, skip: model >6 off market | 1-2 | 33% | -1.1u (-36.4%) |
-| **model total side, every game** | 7-7 | 50% | -0.6u (-4.5%) |
+| spread, skip: model >6 off market | 2-2 | 50% | -0.2u (-4.7%) |
+| **model total side, every game** | 12-8 | 60% | +2.9u (+14.7%) |
 
 ## 2026-12-18 to 12/29 (found after looking: not proof)
 

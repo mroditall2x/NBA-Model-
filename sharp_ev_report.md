@@ -6,22 +6,22 @@ _Built by `sharp_ev.py` from `sharp_ev_log.csv` (live since 2026-12-03). EV+ = b
 
 | sharp | record | win % | units | ROI |
 |---|---|---|---|---|
-| circasports | 1-2 | 33.3% | -0.35 | -11.7% |
-| pinnacle | 1-6 | 14.3% | -3.35 | -47.9% |
+| circasports | 1-3 | 25.0% | -1.35 | -33.8% |
+| pinnacle | 1-7 | 12.5% | -4.35 | -54.4% |
 
 ## By sharp book and market
 
 | sharp | market | record | win % | units | ROI |
 |---|---|---|---|---|---|
-| circasports | ML | 1-2 | 33.3% | -0.35 | -11.7% |
-| pinnacle | ML | 1-6 | 14.3% | -3.35 | -47.9% |
+| circasports | ML | 1-3 | 25.0% | -1.35 | -33.8% |
+| pinnacle | ML | 1-7 | 12.5% | -4.35 | -54.4% |
 
 ## By EV size (avg method, both sharps)
 
 | ev | record | win % | units | ROI |
 |---|---|---|---|---|
 | 2-3% | 0-2 | 0.0% | -2.00 | -100.0% |
-| 3-5% | 1-4 | 20.0% | -2.35 | -47.0% |
+| 3-5% | 1-6 | 14.3% | -4.35 | -62.1% |
 | 5-10% | 0-2 | 0.0% | -2.00 | -100.0% |
 | 10%+ | 1-0 | 100.0% | +2.65 | +265.0% |
 
@@ -39,3 +39,5 @@ _Built by `sharp_ev.py` from `sharp_ev_log.csv` (live since 2026-12-03). EV+ = b
 | 2026-12-27 | pinnacle | BKN@NY | BKN ML | +375 (betrivers) | +365 | +2.2% | Loss | -1.00 |
 | 2026-12-29 | pinnacle | PHI@SAC | SAC ML | +330 (fanduel) | +312 | +4.4% | Loss | -1.00 |
 | 2026-12-30 | circasports | HOU@GS | GS ML | +165 (betrivers) | +154 | +4.2% | Win | +1.65 |
+| 2027-01-01 | pinnacle | SA@WSH | WSH ML | +480 (fanduel) | +454 | +4.8% | Loss | -1.00 |
+| 2027-01-01 | circasports | BOS@UTAH | UTAH ML | +295 (fanduel) | +282 | +3.3% | Loss | -1.00 |
